@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hỏi AI · Thiệp News OS</title>
+  <meta name="description" content="Đặt câu hỏi về đề tài, dữ liệu, cách làm nội dung hay quy trình xuất bản.">
+  <meta name="theme-color" content="#164426">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="hoi-ai" class="no-footer">
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Mục Hỏi AI">
+      <nav class="side-nav">
+        <button type="button" data-view="chat" class="on"><span data-ic="message" data-size="20"></span>Hỏi AI</button>
+        <button type="button" data-view="goi-y"><span data-ic="listOrdered" data-size="20"></span>Gợi ý câu hỏi</button>
+        <button type="button" data-view="lich-su"><span data-ic="clock" data-size="20"></span>Lịch sử hỏi đáp</button>
+        <button type="button" data-view="kho"><span data-ic="book" data-size="20"></span>Kho kiến thức</button>
+      </nav>
+      <div class="side-sep"></div>
+      <div class="side-card">
+        <b><span data-ic="sparkles"></span>Trợ lý biên tập của THIỆP NEWS OS</b>
+        <p>Hỗ trợ tìm ý, lên dàn ý, kiểm tra thông tin và gợi ý cách triển khai bài.</p>
+      </div>
+    </aside>
+
+    <main class="app-main" id="main">
+      <div class="app-head">
+        <div class="row">
+          <div>
+            <h1 id="v-title">Hỏi AI</h1>
+            <p id="v-sub">Đặt câu hỏi về đề tài, dữ liệu, cách làm nội dung hay quy trình xuất bản.</p>
+          </div>
+          <span data-badge></span>
+        </div>
+      </div>
+
+      <section class="view on" id="v-chat">
+        <div class="ask-grid">
+          <div>
+            <div class="chat" id="chat" aria-live="polite"></div>
+            <form class="composer" id="composer" autocomplete="off">
+              <button type="button" class="icon-btn attach" id="attach" title="Đính kèm"><span data-ic="paperclip" data-size="20"></span></button>
+              <label for="ask" class="sr-only">Câu hỏi</label>
+              <input id="ask" placeholder="Nhập câu hỏi…" maxlength="300">
+              <button class="send" type="submit" aria-label="Gửi câu hỏi"><span data-ic="send" data-size="20"></span></button>
+            </form>
+            <div class="quick-q" id="quick"></div>
+            <p class="demo-note"><span data-ic="info" data-size="15"></span><span>Trợ lý tra cứu: trả lời từ các bài Tổng Biên Tập đã đăng trong 7 ngày, luôn dẫn nguồn — chưa kết nối mô hình AI trực tiếp.</span></p>
+          </div>
+          <aside><div class="card reading-card" id="reading"></div></aside>
+        </div>
+      </section>
+
+      <section class="view" id="v-goi-y"><div class="q-grid" id="q-grid"></div></section>
+
+      <section class="view" id="v-lich-su">
+        <div class="toolbar"><span class="muted" id="hist-n"></span><span class="spacer"></span>
+          <button type="button" class="btn btn-ghost btn-sm" id="hist-clear"><span data-ic="trash" data-size="16"></span>Xoá lịch sử</button></div>
+        <div class="card" id="hist"></div>
+      </section>
+
+      <section class="view" id="v-kho">
+        <div class="toolbar">
+          <div class="search-box"><span data-ic="search"></span><label for="kb-q" class="sr-only">Tìm trong kho</label><input id="kb-q" type="search" placeholder="Tìm trong kho kiến thức…"></div>
+          <span class="spacer"></span><span class="muted" id="kb-n"></span>
+        </div>
+        <div class="card" id="kb"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/hoi-ai.js"></script>
+</body>
+</html>
