@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hôm nay · Thiệp News OS</title>
+  <meta name="description" content="Thiệp News OS — tin nổi bật, phân tích ngắn và những cơ hội đáng chú ý cho doanh nghiệp Việt.">
+  <meta name="theme-color" content="#164426">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="hom-nay">
+  <main id="main">
+    <div class="wrap">
+      <div class="page-head">
+        <div>
+          <h1>Hôm nay</h1>
+          <p>Tin nổi bật, phân tích ngắn và những cơ hội đáng chú ý.</p>
+        </div>
+        <span data-badge></span>
+      </div>
+
+      <div class="grid-2">
+        <section class="card card-pad" aria-labelledby="t-bantin">
+          <div class="sec-head">
+            <h2 class="sec-title bar" id="t-bantin">Bản tin hôm nay</h2>
+            <span class="date-label" id="today"></span>
+          </div>
+          <div id="feature"></div>
+          <div id="news-list"></div>
+          <div style="padding-top:14px;border-top:1px solid var(--line)">
+            <a class="link-more" href="kham-pha.html">Xem tất cả tin trong Khám phá <span data-ic="arrowRight"></span></a>
+          </div>
+        </section>
+
+        <aside class="stack">
+          <section class="card card-pad" aria-labelledby="t-cohoi">
+            <div class="sec-head">
+              <h2 class="sec-title" id="t-cohoi"><span data-ic="trending"></span>Cơ hội mới</h2>
+              <a class="link-more" href="co-hoi.html">Xem tất cả <span data-ic="arrowRight"></span></a>
+            </div>
+            <div id="opp-mini"></div>
+          </section>
+
+          <section class="card card-pad ask-card" aria-labelledby="t-hoiai">
+            <h2 class="sec-title" id="t-hoiai"><span data-ic="sparkles"></span>Hỏi AI về tin hôm nay</h2>
+            <p>Tóm tắt, so sánh hoặc gợi ý hành động từ các tin nổi bật.</p>
+            <a class="btn btn-primary btn-block" href="hoi-ai.html?hoi=T%C3%B3m%20t%E1%BA%AFt%20tin%20n%E1%BB%95i%20b%E1%BA%ADt%20h%C3%B4m%20nay">
+              <span data-ic="message"></span>Hỏi AI ngay<span data-ic="arrowRight"></span>
+            </a>
+          </section>
+
+          <section class="card card-pad" aria-labelledby="t-nhip">
+            <h2 class="sec-title" id="t-nhip"><span data-ic="bars"></span>Nhịp tin 24 giờ</h2>
+            <div class="mini-stats" id="mini-stats"></div>
+          </section>
+        </aside>
+      </div>
+
+      <section style="margin-top:28px" aria-labelledby="t-chude">
+        <div class="sec-head">
+          <h2 class="sec-title bar" id="t-chude">Theo chủ đề</h2>
+          <a class="link-more" href="kham-pha.html">Mở Khám phá <span data-ic="arrowRight"></span></a>
+        </div>
+        <div class="topic-strip" id="topics"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/hom-nay.js"></script>
+</body>
+</html>
