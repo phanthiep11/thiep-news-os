@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bàn biên tập · Thiệp News OS</title>
+  <meta name="description" content="Quản lý toàn bộ nội dung, theo dõi tiến độ và duyệt xuất bản.">
+  <meta name="theme-color" content="#164426">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="ban-bien-tap" class="no-footer">
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Mục Bàn biên tập">
+      <nav class="side-nav">
+        <button type="button" data-view="desk" class="on"><span data-ic="layers" data-size="20"></span>Bàn biên tập</button>
+        <button type="button" data-view="new"><span data-ic="pen" data-size="20"></span>Tạo bài mới</button>
+        <button type="button" data-view="mine"><span data-ic="inbox" data-size="20"></span>Bài của tôi</button>
+        <button type="button" data-view="stats"><span data-ic="bars" data-size="20"></span>Thống kê</button>
+        <button type="button" data-view="assign"><span data-ic="users" data-size="20"></span>Phân công</button>
+      </nav>
+      <div class="side-sep"></div>
+      <div class="side-card">
+        <b><span data-ic="pen"></span>Bàn biên tập số</b>
+        <p>Quản lý, biên tập và duyệt nội dung đa nền tảng của tòa soạn.</p>
+      </div>
+    </aside>
+
+    <main class="app-main" id="main">
+      <div class="app-head">
+        <div class="row">
+          <div>
+            <h1 id="v-title">Bàn biên tập</h1>
+            <p id="v-sub">Quản lý toàn bộ nội dung, theo dõi tiến độ và duyệt xuất bản.</p>
+          </div>
+          <span data-badge></span>
+        </div>
+      </div>
+
+      <section class="view on" id="v-desk">
+        <div class="toolbar">
+          <div class="tabs" role="tablist" id="tabs"></div>
+          <span class="spacer"></span>
+          <div class="search-box"><span data-ic="search"></span><label for="dq" class="sr-only">Tìm bài</label><input id="dq" type="search" placeholder="Tìm theo tiêu đề, nguồn…"></div>
+          <div class="pop-anchor">
+            <button type="button" class="square-btn" data-pop="pop-nhom" title="Lọc theo nhóm" id="btn-nhom"><span data-ic="filter"></span></button>
+            <div class="popover" id="pop-nhom"></div>
+          </div>
+        </div>
+        <div class="bulk-bar" id="bulk"></div>
+        <div class="desk-grid">
+          <div class="card">
+            <table class="table">
+              <thead><tr>
+                <th style="width:44px"><input type="checkbox" id="chk-all" aria-label="Chọn tất cả"></th>
+                <th>Tiêu đề</th><th style="width:150px">Nguồn</th><th style="width:150px">Trạng thái</th><th style="width:52px"><span class="sr-only">Thao tác</span></th>
+              </tr></thead>
+              <tbody id="rows"></tbody>
+            </table>
+          </div>
+          <div class="card preview" id="preview"></div>
+        </div>
+      </section>
+
+      <section class="view" id="v-new">
+        <form class="card form" id="form" autocomplete="off">
+          <input type="hidden" id="f-id">
+          <div class="field">
+            <label for="f-tu-tin">Lấy ý từ tin (không bắt buộc)</label>
+            <select id="f-tu-tin"><option value="">— Viết bài mới từ đầu —</option></select>
+            <div class="hint">Chọn một tin để tự điền tiêu đề và tóm tắt gợi ý.</div>
+          </div>
+          <div class="field">
+            <label for="f-tieu-de">Tiêu đề *</label>
+            <input id="f-tieu-de" required maxlength="180" placeholder="Ví dụ: 5 bước thử video AI cho cửa hàng nhỏ">
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="f-nguon">Nhóm / nguồn</label><select id="f-nguon"></select></div>
+            <div class="field"><label for="f-the-loai">Thể loại</label><select id="f-the-loai"></select></div>
+          </div>
+          <div class="field">
+            <label for="f-tom-tat">Tóm tắt</label>
+            <textarea id="f-tom-tat" maxlength="600" placeholder="2–3 câu nêu ý chính của bài"></textarea>
+          </div>
+          <div class="field">
+            <label for="f-noi-dung">Nội dung</label>
+            <textarea id="f-noi-dung" style="min-height:180px" placeholder="Dàn ý hoặc nội dung bài…"></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" data-luu-nhap="nhap"><span data-ic="pen" data-size="17"></span>Lưu bản nháp</button>
+            <button type="submit" class="btn btn-lime" data-luu-nhap="cho"><span data-ic="send" data-size="17"></span>Lưu &amp; gửi duyệt</button>
+            <button type="button" class="btn btn-ghost" id="f-huy">Huỷ</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="view" id="v-stats">
+        <div class="stat-grid" id="stat-tiles"></div>
+        <div class="grid-2" style="grid-template-columns:1fr 1fr">
+          <div class="card bar-chart"><h3>Số bài theo nhóm</h3><div id="chart-nhom"></div></div>
+          <div class="card bar-chart"><h3>Số bài theo thể loại</h3><div id="chart-loai"></div></div>
+        </div>
+      </section>
+
+      <section class="view" id="v-assign">
+        <div class="team-grid" id="teams"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/ban-bien-tap.js"></script>
+</body>
+</html>
