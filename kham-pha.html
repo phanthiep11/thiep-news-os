@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khám phá · Thiệp News OS</title>
+  <meta name="description" content="Tìm kiếm, lọc và khám phá tin tức, phân tích và cơ hội theo chủ đề.">
+  <meta name="theme-color" content="#164426">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="kham-pha">
+  <main id="main">
+    <div class="wrap">
+      <div class="page-head">
+        <div>
+          <h1>Khám phá</h1>
+          <p>Tìm kiếm, lọc và khám phá tin tức, phân tích và cơ hội theo chủ đề.</p>
+        </div>
+        <span data-badge></span>
+      </div>
+
+      <form class="search-box" id="search-form" role="search" onsubmit="return false">
+        <span data-ic="search" data-size="20"></span>
+        <label for="q" class="sr-only">Tìm tin</label>
+        <input id="q" type="search" placeholder="Tìm tin, chủ đề hoặc xu hướng…" autocomplete="off">
+        <button type="button" class="clear" id="q-clear" aria-label="Xoá từ khoá"><span data-ic="x"></span></button>
+      </form>
+
+      <div class="filter-bar" id="filter-bar"></div>
+      <div class="card filter-panel" id="filter-panel"></div>
+
+      <div class="grid-2 wide-aside">
+        <section class="card" aria-labelledby="t-kq">
+          <div class="results-head">
+            <h2 id="t-kq">Kết quả (<span id="kq-n">0</span>)</h2>
+            <label class="sort">Sắp xếp:
+              <select id="sort">
+                <option value="moi">Mới nhất</option>
+                <option value="cu">Cũ nhất</option>
+                <option value="nguon">Nguồn A–Z</option>
+              </select>
+            </label>
+          </div>
+          <div id="active-filters" class="active-filters" style="padding:0 20px"></div>
+          <div id="results"></div>
+          <nav class="pager" id="pager" aria-label="Phân trang"></nav>
+        </section>
+
+        <aside class="card card-pad" aria-labelledby="t-them">
+          <h2 class="sec-title" id="t-them" style="margin-bottom:8px"><span data-ic="compass" data-size="22"></span>Khám phá thêm</h2>
+          <div class="more-list">
+            <a href="bai-viet.html?id=a1"><span class="ic-main" data-ic="fileText" data-size="26"></span><span><b>Chi tiết &amp; phân tích</b><span>Đọc phân tích sâu, dữ kiện và nguồn.</span></span><span class="go" data-ic="arrowRight"></span></a>
+            <a href="co-hoi.html"><span class="ic-main" data-ic="trending" data-size="26"></span><span><b>Cơ hội &amp; xu hướng</b><span>Khám phá cơ hội mới và cách thử.</span></span><span class="go" data-ic="arrowRight"></span></a>
+            <a href="hoi-ai.html"><span class="ic-main" data-ic="message" data-size="26"></span><span><b>Hỏi AI</b><span>Đặt câu hỏi, nhận phân tích có nguồn.</span></span><span class="go" data-ic="arrowRight"></span></a>
+            <a href="ban-bien-tap.html"><span class="ic-main" data-ic="grid" data-size="26"></span><span><b>Bàn biên tập</b><span>Theo dõi và duyệt bài trước khi đăng.</span></span><span class="go" data-ic="arrowRight"></span></a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/kham-pha.js"></script>
+</body>
+</html>
