@@ -527,10 +527,11 @@ window.TNO = {
     "coHoi": "Soạn một checklist một trang tặng học viên: dữ liệu nào không nên đưa vào công cụ AI, cần kiểm điều khoản lưu dữ liệu của từng công cụ. Theo tác giả bài Huxiu, nhiều hợp đồng doanh nghiệp của OpenAI và Anthropic ghi thời hạn lưu 7 năm."
    },
    "chuoi": [
-    "Bitcoin sát 52.100 USD, giảm 12% trong 24 giờ",
-    "Nhà đầu tư tiền số có thể giảm tài sản rủi ro",
-    "Quỹ ETF Bitcoin có thể bị rút thêm",
-    "Giá tiền số có thể chịu thêm sức ép"
+    "8 hãng Mỹ thúc chuyển mật mã chống lượng tử",
+    "Lo ngại cho mật mã blockchain có thể dấy lên",
+    "Người giữ tiền số có thể bán bớt",
+    "Giá Bitcoin có thể chịu thêm sức ép",
+    "Dòng rút khỏi quỹ ETF Bitcoin có thể kéo dài"
    ],
    "capNhat": true,
    "phien": "2026-12-03-21h",
@@ -742,8 +743,9 @@ window.TNO = {
    },
    "chuoi": [
     "VHM giảm 6,78% giữa tin đồn giãn tiến độ",
-    "Nhà đầu tư có thể đòi thêm thông tin dòng tiền",
-    "Cổ phiếu bất động sản có thể biến động mạnh",
+    "Nhà đầu tư có thể lo về dòng tiền Vinhomes",
+    "Lo ngại có thể lan sang cổ phiếu bất động sản khác",
+    "Định giá nhóm bất động sản có thể bị hạ",
     "Chủ đầu tư có thể khó huy động vốn hơn"
    ],
    "phien": "2026-12-03-21h",
@@ -831,7 +833,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Theo VIX, từ 23/11 đến 1/12 NHNN bơm ròng khoảng 152.200 tỷ đồng qua OMO; riêng 27/11 là 76.363 tỷ, cao nhất một phiên từ 2017. Trước đó, từ sau Tết 2026, NHNN chủ yếu hút ròng.",
     "taiSao": "VIX cho rằng đợt bơm chủ yếu đáp ứng nhu cầu thanh khoản cuối năm. Nguồn cũng nêu từ nửa cuối tháng 10 NHNN đã định hướng giảm lãi suất cho vay.",
-    "kinhTe": "Thanh khoản hệ thống tăng: số dư cầm cố lưu hành từ khoảng 83.150 tỷ lên 229.100 tỷ đồng. VIX cho rằng dư địa giảm lãi suất vẫn bị tỷ giá giới hạn: tỷ giá trung tâm giữ 25.700, USD ngân hàng thương mại 26.090/26.470 đồng.",
+    "kinhTe": "Thanh khoản hệ thống tăng: số dư cầm cố lưu hành từ khoảng 83.150 tỷ lên 229.100 tỷ đồng. VIX cho rằng dư địa giảm lãi suất vẫn bị tỷ giá giới hạn. Tối 3/12, tỷ giá trung tâm giữ 25.700 đồng/USD, USD ngân hàng thương mại bán ra 26.470 đồng (Tin nhanh Chứng khoán).",
     "huongLoi": [
      "Ngân hàng thương mại: có thêm nguồn vay ngắn hạn từ NHNN qua OMO",
      "Doanh nghiệp cần vốn lưu động cuối năm: thanh khoản hệ thống dồi dào hơn"
@@ -913,11 +915,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261203-21h-11",
-     "ly": "Chuỗi cung ứng: AI văn phòng Trung Quốc đạt 193 triệu MAU tháng 10 cần máy chủ chạy token; bài DRAM nói nhà cung cấp đám mây Trung Quốc (bài không nêu tên) đã giảm mua bộ nhớ từ đầu quý IV/2026."
-    },
-    {
-     "id": "20261203-21h-14",
-     "ly": "Công nghệ: WorkBuddy xử lý hơn 100.000 tỷ token mỗi ngày — đây là loại tải mà trung tâm dữ liệu AI như STARMASON (TP HCM) được xây để phục vụ."
+     "ly": "Chuỗi cung ứng: AI văn phòng Trung Quốc cần máy chủ chạy token (WorkBuddy hơn 100.000 tỷ token/ngày, số Tencent tự công bố); bài DRAM nói nhà cung cấp đám mây Trung Quốc (bài không nêu tên) đã giảm mua bộ nhớ từ đầu quý IV/2026."
     }
    ],
    "tk": [
@@ -964,8 +962,7 @@ window.TNO = {
    },
    "phien": "2026-12-03-21h",
    "lq": [
-    "20261203-21h-11",
-    "20261203-21h-14"
+    "20261203-21h-11"
    ]
   },
   {
@@ -1266,10 +1263,11 @@ window.TNO = {
     ],
     "batLoi": [
      "Doanh nghiệp Nhật nhập nguyên liệu: yên yếu đẩy giá nhập lên",
-     "Người vay yên: lãi suất BOJ tăng lên 1,5% làm chi phí vay tăng"
+     "Người vay yên: lãi suất BOJ tăng lên 1,5% làm chi phí vay tăng",
+     "Doanh nghiệp Việt Nam vay hoặc nhập hàng bằng USD: USD lên cao nhất 21 tháng làm chi phí quy ra đồng đắt hơn"
     ],
     "dongTien": "Nếu BOJ nâng lãi suất lên 1,5% ngày 17–18/12 và Fed tăng ngày 9/12 như Reuters khảo sát thì chênh lệch lãi suất Mỹ – Nhật vẫn là yếu tố chính. Nếu Nhật can thiệp tỷ giá như ông Katayama cảnh báo thì yên có thể biến động mạnh hơn trong ngắn hạn.",
-    "coHoi": "Viết một bài fanpage dạng hỏi – đáp cho chủ doanh nghiệp có hàng nhập từ Nhật hoặc bán sang Nhật: khi yên yếu và BOJ họp 17–18/12 thì cần hỏi nhà cung cấp điều gì. Giữ đúng mức dự kiến, không viết như đã chắc chắn."
+    "coHoi": "Thêm một bài tập vào buổi học AI cho chủ doanh nghiệp: dán tin yên 161/USD và lịch Fed 8–9/12, BOJ 17–18/12 vào AI, yêu cầu tách số liệu, lời quan chức và phần dự kiến, rồi soạn lịch theo dõi tỷ giá cho tháng 12."
    },
    "chuoi": [
     "Yên yếu quanh 161 yên/USD",
@@ -1447,8 +1445,8 @@ window.TNO = {
      "ly": "Chi phí: bộ nhớ là một khoản trong giá vốn NIO tăng 16.000 NDT mỗi xe ở bài 14h; bài này dự báo hướng giá DRAM từ nửa cuối 2027."
     },
     {
-     "id": "20261203-21h-06",
-     "ly": "Chuỗi cung ứng: bài này nói nhà cung cấp đám mây Trung Quốc giảm mua DRAM từ đầu quý IV/2026; bài Qwen Office cho thấy nhu cầu AI văn phòng ở Trung Quốc vẫn tăng (193 triệu MAU tháng 10, +84,4% so tháng 7)."
+     "id": "20261203-21h-14",
+     "ly": "Chi phí: bộ nhớ DRAM là đầu vào của máy chủ trung tâm dữ liệu; TrendForce dự báo giá đi ngang nửa cuối 2027, giảm từ 2028 — trước khi STARMASON vận hành giai đoạn đầu nửa đầu 2029."
     }
    ],
    "tk": [
@@ -1482,7 +1480,7 @@ window.TNO = {
    "phien": "2026-12-03-21h",
    "lq": [
     "20261203-14h-14",
-    "20261203-21h-06"
+    "20261203-21h-14"
    ]
   },
   {
@@ -1572,7 +1570,7 @@ window.TNO = {
      {
       "ten": "Khả năng tự động hóa",
       "gt": 45,
-      "ly": "Chỉ tự động phần phụ, việc chính làm tay: tỷ lệ qua 24,2%, tức phần lớn mục tiêu mô hình chưa giải được."
+      "ly": "Chỉ tự động phần phụ, việc chính làm tay: mô hình chỉ mở qua cổng có kiểm soát cho người đã duyệt, doanh nghiệp chưa tự gắn vào quy trình của mình được."
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
@@ -1745,8 +1743,8 @@ window.TNO = {
    "gn": "Nhìn xa: vận hành từ 2029 nên đừng kể như hạ tầng sẵn sàng ngay. Điều đáng kể với chủ doanh nghiệp là hướng đi — AI cần hạ tầng trong nước — chứ chưa phải dịch vụ có thể thuê hôm nay.",
    "lienHe": [
     {
-     "id": "20261203-21h-06",
-     "ly": "Công nghệ: bài Qwen Office nêu WorkBuddy xử lý hơn 100.000 tỷ token mỗi ngày — loại tải AI mà trung tâm dữ liệu phục vụ; hai bài ở hai thị trường khác nhau, không so số với nhau."
+     "id": "20261203-21h-11",
+     "ly": "Chi phí: STARMASON (60 MW, vận hành nửa đầu 2029) sẽ mua máy chủ có bộ nhớ DRAM; TrendForce dự báo giá DRAM đi ngang nửa cuối 2027, giảm từ 2028."
     }
    ],
    "tk": [
@@ -1785,7 +1783,7 @@ window.TNO = {
    ],
    "phien": "2026-12-03-21h",
    "lq": [
-    "20261203-21h-06"
+    "20261203-21h-11"
    ]
   },
   {
