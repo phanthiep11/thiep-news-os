@@ -259,7 +259,7 @@ window.TNO = {
        "id": "20261203-14h-10"
       },
       {
-       "t": "Chuỗi cung ứng: Việt Nam nhập 243,6 tỷ USD điện tử, máy tính, linh kiện trong 11 tháng; NIO nói bộ nhớ tăng giá đẩy giá vốn mỗi xe thêm 16.000 NDT.",
+       "t": "Chuỗi cung ứng: Việt Nam nhập 243,6 tỷ USD điện tử, máy tính, linh kiện trong 11 tháng; NIO nói bộ nhớ, đồng, nhôm tăng giá làm giá vốn mỗi xe tăng khoảng 16.000 NDT.",
        "id": "20261203-14h-07"
       },
       {
@@ -709,7 +709,7 @@ window.TNO = {
     "taiSao": "Bài nêu mô hình chi phí: OpenAI phục vụ lượng lớn người dùng miễn phí (ChatGPT có 1,2 tỷ người dùng hằng tuần, gần 100 triệu người trả phí), mỗi tin nhắn, ảnh, lần chạy Agent đều tốn chi phí tính toán. Báo chưa nêu nguyên nhân hạ mục tiêu gọi vốn; nhiều khả năng liên quan đến định giá mục tiêu cũng bị hạ từ 1.400 xuống 1.250 tỷ USD (suy luận).",
     "kinhTe": "Một hãng AI lớn tiêu tiền mặt nhiều hơn dự báo trong khi gọi vốn thấp hơn mục tiêu thì nhu cầu mua chip và thuê trung tâm dữ liệu của hãng đó phụ thuộc vào dòng vốn bên ngoài. Hãng cần vốn ngoài sẽ nhạy với tâm lý thị trường cổ phiếu công nghệ.",
     "huongLoi": [
-     "Hãng AI có dòng tiền dương và thị phần doanh nghiệp tăng (Anthropic trong bài): ít phụ thuộc gọi vốn mới hơn.",
+     "Hãng AI có dòng tiền dương và thị phần doanh nghiệp tăng: ít phụ thuộc gọi vốn mới hơn.",
      "Ngành đám mây và trung tâm dữ liệu cho thuê sức tính: nếu OpenAI tiêu tiền đúng dự kiến thì nhu cầu thuê vẫn còn."
     ],
     "batLoi": [
@@ -721,10 +721,10 @@ window.TNO = {
    },
    "chuoi": [
     "OpenAI dự kiến tiêu 45 tỷ USD, gọi vốn dưới mục tiêu",
-    "Nhu cầu vốn ngoài của hãng có thể căng hơn",
-    "Hãng có thể siết chi phí cho người dùng miễn phí",
-    "Gói và giá cho khách doanh nghiệp có thể đổi",
-    "Doanh nghiệp có thể phải thêm nhà cung cấp dự phòng"
+    "Hãng có thể khó bù chi phí tính toán bằng vốn mới",
+    "Hãng có thể thu thêm tiền từ người dùng trả phí",
+    "Giá gói AI cho doanh nghiệp có thể tăng",
+    "Chi phí dùng AI của doanh nghiệp có thể tăng"
    ],
    "phien": "2026-12-03-14h",
    "lq": [
@@ -1004,7 +1004,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261203-14h-14",
-     "ly": "Chuỗi cung ứng: Việt Nam nhập điện tử, máy tính, linh kiện 243,6 tỷ USD trong 11 tháng; NIO ghi nhận giá bộ nhớ tăng vì máy chủ AI hút nguồn cung (giá vốn mỗi xe tăng 16.000 NDT), nên chi phí linh kiện điện tử có thể chịu sức ép chung."
+     "ly": "Chuỗi cung ứng: Việt Nam nhập điện tử, máy tính, linh kiện 243,6 tỷ USD trong 11 tháng; ban lãnh đạo NIO nói bộ nhớ, đồng, nhôm tăng giá làm giá vốn mỗi xe tăng khoảng 16.000 NDT, còn tác giả bài quy phần bộ nhớ cho máy chủ AI hút nguồn cung. Nguồn không nói giá bộ nhớ đã tới doanh nghiệp Việt hay chưa."
     },
     {
      "id": "20261203-14h-02",
@@ -1533,7 +1533,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261203-14h-01",
-     "ly": "Dòng vốn: khối ngoại tháng 11 bán ròng 10.271 tỷ đồng trên cả 3 sàn và tỷ lệ sở hữu nước ngoài ở 482 mã HOSE, HNX còn 13,01%; khi 299 cổ phiếu HNX về HoSE, dòng vốn ngoại sẽ được theo dõi tập trung ở một sàn."
+     "ly": "Dòng vốn: tỷ lệ sở hữu nước ngoài ở 482 mã HOSE, HNX đã giảm còn 13,01%; khi 299 cổ phiếu HNX về HoSE, số liệu khối ngoại mua bán sẽ gom về một sàn. Nguồn không nói việc chuyển sàn kéo vốn ngoại về."
     }
    ],
    "tk": [
@@ -1739,7 +1739,7 @@ window.TNO = {
     "taiSao": "Ban lãnh đạo NIO nói bộ nhớ, đồng, nhôm tăng giá làm giá vốn mỗi xe tăng. Tác giả cho rằng bộ nhớ đắt lên vì máy chủ AI hút nguồn cung, cùng một chu kỳ vừa làm cổ phiếu CXMT tăng vừa làm xe NIO đắt hơn.",
     "kinhTe": "Nếu giá bộ nhớ tăng thật như tác giả nêu thì giá vốn của ngành xe điện có thể tăng theo, và hãng nào biên gộp mỏng chịu sức ép trước. Chu kỳ chip nhớ phục vụ máy chủ AI vì thế có thể lan sang ngành xe qua giá linh kiện.",
     "huongLoi": [
-     "Hãng chip nhớ và nhà đầu tư giữ cổ phiếu của họ: theo tác giả, máy chủ AI kéo nhu cầu bộ nhớ lên.",
+     "Ngành chip nhớ: theo tác giả, máy chủ AI kéo nhu cầu bộ nhớ lên.",
      "Hãng xe có biên gộp dày hơn: chịu được giá linh kiện tăng tốt hơn."
     ],
     "batLoi": [
@@ -1764,7 +1764,7 @@ window.TNO = {
    "id": "20261203-14h-15",
    "loai": "phan-tich",
    "noiBat": false,
-   "tieuDe": "Tín dụng tăng 14,4% đến cuối tháng 11, 12/21 ngân hàng tăng lãi suất cho vay",
+   "tieuDe": "Tín dụng tăng 14,4% đến cuối tháng 11; 12/21 ngân hàng tăng lãi suất cho vay trong tháng 10",
    "tieuDeNgan": "Tín dụng +14,4%, 12/21 ngân hàng tăng lãi suất cho vay",
    "phuDe": "Chi phí vốn của ngân hàng chưa giảm nên lãi suất cho vay chưa hạ: chủ doanh nghiệp vay vốn cần rà chi phí trước khi mở thêm ngân sách.",
    "tomTat": "NHNN cho biết tín dụng đến cuối tháng 11 tăng 14,4%, bằng 155% GDP. Trong 21 ngân hàng công bố số tháng 10, 12 ngân hàng tăng lãi suất cho vay, 7 ngân hàng giảm.",
@@ -5849,7 +5849,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Tín dụng tăng 14,4% đến cuối tháng 11, 12/21 ngân hàng tăng lãi suất cho vay",
+   "tieuDe": "Tín dụng tăng 14,4% đến cuối tháng 11; 12/21 ngân hàng tăng lãi suất cho vay trong tháng 10",
    "tomTat": "NHNN cho biết tín dụng đến cuối tháng 11 tăng 14,4%, bằng 155% GDP. Trong 21 ngân hàng công bố số tháng 10, 12 ngân hàng tăng lãi suất cho vay, 7 ngân hàng giảm.",
    "noiDung": "Dữ kiện:\n- Tín dụng đến cuối tháng 11 tăng 14,4%, dư nợ khoảng 21,1–21,2 triệu tỷ đồng (bài VietnamBiz ghi hai số), bằng 155% GDP (Tin nhanh CK 12:43 03/12)\n- Số NHNN đến 16/11: dư nợ 21.067.123 tỷ đồng, tăng 13,29% so cuối 2025 (cùng kỳ tăng 15,78%); tín dụng ngoại tệ tăng 56,41%; huy động 20.002.216 tỷ, tăng 13,25% (Tin nhanh CK 12:43 03/12)\n- Trong 21 ngân hàng công bố số tháng 10, 12 ngân hàng tăng lãi suất cho vay, 7 giảm; số ngân hàng có lãi suất cho vay bình quân trên 11%/năm lên 4 (Tin nhanh CK 12:43 03/12)\n- VPBankS cho biết lãi suất tiền gửi kỳ hạn 6–36 tháng đã giảm phổ biến 0,5 điểm % (Tin nhanh CK 12:43 03/12)\n- NHNN cho phép cấp tín dụng dựa trên dòng tiền, khoản phải thu, tài sản trí tuệ thay vì chỉ tài sản thế chấp; CIC đang làm đề án chia sẻ dữ liệu doanh nghiệp (Tin nhanh CK 12:43 03/12)\n\nGóc nhìn: Tín dụng 14,4% là số của NHNN đến cuối tháng 11, còn 13,29% là số đến 16/11; đừng lẫn hai mốc. Lãi suất cho vay chưa hạ nên chủ doanh nghiệp vay vốn cần rà chi phí vốn trước khi mở thêm ngân sách.",
    "tao": 1796282637000,
