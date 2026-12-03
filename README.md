@@ -4,6 +4,8 @@ Website tổng hợp **tin nổi bật, phân tích ngắn và cơ hội đáng 
 
 > **Tin thật, cập nhật 3 lần/ngày (07h · 14h · 21h)** bởi agent **Tổng Biên Tập** — xem `projects/tong-bien-tap/README.md`. Tổng Biên Tập đọc bản tin của hai agent *Bản tin tài chính* và *Bản tin AI Trung Quốc*, viết lại thành bài phân tích rồi sinh `assets/js/data.js`. Dữ liệu mẫu cũ được giữ ở `projects/tong-bien-tap/_data-mau-goc.js`.
 
+🌐 **Trên mạng:** https://phanthiep11.github.io/thiep-news-os/ (GitHub Pages, repo `phanthiep11/thiep-news-os`, cập nhật tự động sau mỗi lần Tổng Biên Tập xuất bản).
+
 ## Các trang
 
 | Trang | File | Làm được gì |
