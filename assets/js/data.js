@@ -178,10 +178,10 @@ window.TNO = {
    "id": "20261203-07h-00",
    "loai": "tong-hop",
    "noiBat": true,
-   "tieuDe": "Bản tin 07h 03/12: PNJ tính đổi hàng thay tiền, Agent AI chi tiêu gấp 115 lần, ngân hàng vay hơn 3,6 tỷ USD",
+   "tieuDe": "Bản tin 07h 03/12: PNJ tính đổi hàng thay tiền, Agent AI chi tiêu gấp 115 lần, Techcombank vay 1,45 tỷ USD",
    "tieuDeNgan": "Bản tin 07h · 03/12",
    "phuDe": "Tổng Biên Tập tổng hợp 14 bài từ Bản tin tài chính và Bản tin AI Trung Quốc khung 06h ngày 03/12.",
-   "tomTat": "PNJ đưa phương án đổi hàng thay tiền cho nghĩa vụ gần 26.000 tỷ đồng. Ngân hàng Việt vay hơn 3,6 tỷ USD vốn ngoại. Bên AI: chi tiêu qua Agent trên ví Link của Stripe lên gấp 115 lần so với 1/9.",
+   "tomTat": "PNJ đưa phương án đổi hàng thay tiền cho nghĩa vụ gần 26.000 tỷ đồng. Techcombank, VPBank, SHB đồng loạt huy động vốn ngoại. Bên AI: chi tiêu qua Agent trên ví Link của Stripe lên gấp 115 lần so với 1/9.",
    "vung": "vn",
    "chuDe": [
     "vi-mo",
@@ -250,7 +250,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Dòng vốn: các hyperscaler (tập đoàn đám mây lớn) dự kiến phát hành 225 tỷ USD trái phiếu năm 2027 cho AI, còn chi tiêu qua Agent mới quy năm hơn 1 tỷ USD — doanh thu AI còn rất nhỏ so với tiền vay.",
+       "t": "Công nghệ: thị trường trái phiếu Mỹ lo AI làm gián đoạn ngành phần mềm; cùng lúc Salesforce giảm hơn 12% sau giờ vì dòng tiền tự do giảm 33% và dự báo quý 4 thấp hơn kỳ vọng.",
        "id": "20261203-07h-06"
       },
       {
@@ -394,7 +394,6 @@ window.TNO = {
     "taiSao": "Theo ông Công, PNJ không đủ tiền trả đồng loạt: hơn 6.000 tỷ đồng tồn kho đã thế chấp, đợt trả tiền mặt tháng 7 hết khoảng 4.000 tỷ sau 18 ngày, và công ty lỗ hoạt động 120–150 tỷ đồng mỗi tháng.",
     "kinhTe": "Phương án đổi hàng kéo thêm 3 tháng cho một doanh nghiệp bán lẻ trang sức lớn xoay xở thanh khoản. Nếu khách từ chối đổi, chính ông Công nhận rủi ro mất khả năng thanh toán là có thật. Cam kết mua lại vàng, kim cương của ngành bán lẻ trang sức vì thế bị nhìn kỹ hơn.",
     "huongLoi": [
-     "Ngân hàng cho PNJ vay có tài sản đảm bảo: khoản vay 3.700 tỷ đồng được thế chấp bằng hơn 6.000 tỷ đồng tồn kho.",
      "Nhà bán lẻ trang sức không cam kết mua lại theo tỷ lệ cố định: ít nghĩa vụ treo hơn."
     ],
     "batLoi": [
@@ -476,10 +475,6 @@ window.TNO = {
     {
      "id": "20261202-21h-04",
      "ly": "Công nghệ: cùng là Agent AI mua hàng hộ; bài 21h có số 53% đơn qua Meta Muse là khách mới, bài này thêm số Stripe và thử nghiệm JoyAI của JD."
-    },
-    {
-     "id": "20261203-07h-06",
-     "ly": "Dòng vốn: JPMorgan dự báo hyperscaler phát hành 225 tỷ USD trái phiếu năm 2027 cho hạ tầng AI, còn chi tiêu qua Agent trên ví Link mới quy năm hơn 1 tỷ USD — doanh thu AI từ người mua còn nhỏ so với tiền vay."
     }
    ],
    "tk": [
@@ -519,23 +514,22 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 70,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: cách trình bày trang sản phẩm có cấu trúc để Agent đọc."
+      "gt": 85,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: dựng bài giảng “khách hàng là Agent” từ số của Stripe và JD JoyAI."
      }
     ]
    },
    "phien": "2026-12-03-07h",
    "lq": [
-    "20261202-21h-04",
-    "20261203-07h-06"
+    "20261202-21h-04"
    ]
   },
   {
    "id": "20261203-07h-03",
    "loai": "phan-tich",
    "noiBat": true,
-   "tieuDe": "Ngân hàng Việt vay hơn 3,6 tỷ USD vốn ngoại, Moody's nâng hạng 8 ngân hàng",
-   "tieuDeNgan": "Ngân hàng Việt vay hơn 3,6 tỷ USD vốn ngoại",
+   "tieuDe": "Techcombank vay 1,45 tỷ USD, VPBank 730 triệu USD vốn ngoại; Moody's nâng hạng 8 ngân hàng Việt",
+   "tieuDeNgan": "Ngân hàng Việt đồng loạt vay vốn ngoại",
    "phuDe": "Vay USD, SGD rẻ hơn nhưng ngân hàng thu tiền đồng: rủi ro tỷ giá và tái tài trợ sẽ nằm ở khâu phòng ngừa.",
    "tomTat": "Techcombank vay hợp vốn 1,45 tỷ USD, SHB niêm yết 229 triệu SGD trái phiếu, VPBank vay 730 triệu USD. Moody's nâng một bậc xếp hạng 8 ngân hàng; Fiin Ratings cảnh báo rủi ro tỷ giá và tái tài trợ.",
    "vung": "vn",
@@ -727,10 +721,10 @@ window.TNO = {
    },
    "chuoi": [
     "Thuế TMĐT 10 tháng đạt 241 nghìn tỷ đồng, tăng 42%",
-    "Cơ quan thuế siết quản lý người bán online và KOL",
-    "Sàn có thể phải khấu trừ thuế thay hộ cá thể",
+    "Kênh online có thể thành nguồn thu được ưu tiên",
+    "Kiểm tra người bán, KOL có thể dày hơn",
     "Chi phí tuân thủ của người bán có thể tăng",
-    "Người bán có thể chuẩn hoá sổ sách hoặc chỉnh giá bán"
+    "Người bán có thể chỉnh giá hoặc chuẩn hoá sổ sách"
    ],
    "phien": "2026-12-03-07h",
    "lq": [
@@ -914,10 +908,6 @@ window.TNO = {
     {
      "id": "20261203-07h-07",
      "ly": "Dòng vốn: bài này là chênh lệch lợi suất nhóm yếu nới rộng, bài kia là ETF Bitcoin bị rút ròng; cùng đo mức ngại rủi ro của dòng USD tại Mỹ."
-    },
-    {
-     "id": "20261203-07h-02",
-     "ly": "Dòng vốn: tiền vay cho hạ tầng AI cần doanh thu đi kèm; mua sắm qua Agent (quy năm hơn 1 tỷ USD qua ví Link của Stripe) là một nguồn thu mới đã có số, cùng tính bằng USD ở Mỹ."
     }
    ],
    "tk": [
@@ -954,8 +944,7 @@ window.TNO = {
    "lq": [
     "20261202-21h-11",
     "20261203-07h-09",
-    "20261203-07h-07",
-    "20261203-07h-02"
+    "20261203-07h-07"
    ]
   },
   {
@@ -1101,7 +1090,7 @@ window.TNO = {
      "huong": "tang"
     }
    ],
-   "gn": "GMV nước ngoài gấp đôi trong một năm là case \"thương hiệu Trung Quốc ra nước ngoài\" có số thật để kể cho chủ chuỗi F&B. Nhớ giữ nhãn Chagee là bổ sung ngoài, và bài chưa giải thích vì sao GMV cùng cửa hàng đổi chiều.",
+   "gn": "GMV nước ngoài gấp đôi trong một năm là case \"thương hiệu Trung Quốc ra nước ngoài\" có số thật để kể cho chủ chuỗi F&B. Bài gốc chưa giải thích vì sao GMV cùng cửa hàng đổi chiều, nên đừng kể nguyên nhân thay báo.",
    "lienHe": [
     {
      "id": "20261202-21h-09",
@@ -1129,8 +1118,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 85,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: viết bài và kể case cho học viên chủ chuỗi F&B."
+      "gt": 35,
+      "ly": "Chủ yếu để theo dõi, chưa nên làm: mở chuỗi cửa hàng ra nước ngoài nằm ngoài việc anh đang làm; chỉ dùng làm case kể cho học viên."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1260,8 +1249,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 80,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: cần chọn tình huống thật và cách chấm điểm."
+      "gt": 85,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: chạy thử 3–4 mô hình trên vài chục tình huống thật để làm mẫu cho buổi học."
      }
     ]
    },
@@ -1456,9 +1445,9 @@ window.TNO = {
    },
    "chuoi": [
     "Vàng miếng SJC cao hơn thế giới 18,48 triệu/lượng",
-    "Người mua vàng trong nước phải trả thêm phần chênh",
-    "Nếu chênh lệch thu hẹp, người mua giá cao có thể lỗ",
-    "Nhu cầu mua vàng của người dân có thể chậm lại"
+    "Chênh lệch thu hẹp có thể kéo giá trong nước giảm",
+    "Người mua ở giá cao có thể chịu lỗ",
+    "Nhu cầu mua vàng tích trữ có thể chậm lại"
    ],
    "phien": "2026-12-03-07h",
    "lq": [
@@ -1547,14 +1536,14 @@ window.TNO = {
      "SpaceX: bị giám sát chặt hơn vì là nhà thầu quốc phòng.",
      "Cổ đông Tesla: tỷ lệ sở hữu công ty hợp nhất chỉ khoảng 51–52% theo ước tính của Morningstar."
     ],
-    "dongTien": "Nếu thương vụ được công bố thì dòng tiền trong nhóm cổ phiếu công nghệ lớn ở Mỹ có thể dịch chuyển theo giá trị hợp nhất. Nếu đàm phán đổ vỡ thì giá hai công ty có thể quay về định giá riêng.",
+    "dongTien": "Nếu thương vụ được công bố và SpaceX vào S&P 500 sớm hơn, các quỹ theo chỉ số có thể phải điều chỉnh danh mục theo công ty hợp nhất. Nếu đàm phán đổ vỡ, hai công ty giữ định giá riêng và dòng tiền chỉ số không đổi.",
     "coHoi": "Viết một bài fanpage cho chủ doanh nghiệp: ‘đàm phán’ khác ‘công bố’ ở chỗ nào, dạy cách đọc tin sáp nhập theo mức chắc chắn. Có thể làm thành video AI ngắn lấy ca Tesla – SpaceX làm ví dụ."
    },
    "chuoi": [
     "WSJ: Tesla và SpaceX đàm phán sáp nhập",
-    "SpaceX có thể nằm trong công ty niêm yết",
+    "SpaceX có thể thành một phần công ty niêm yết",
     "SpaceX có thể vào S&P 500 sớm hơn",
-    "SpaceX có thể bị giám sát chặt hơn"
+    "Quỹ theo chỉ số có thể phải mua cổ phiếu hợp nhất"
    ],
    "phien": "2026-12-03-07h",
    "lq": [
@@ -1645,8 +1634,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 65,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: phải đọc thêm nguồn khác để kiểm chứng trước khi kể case."
+      "gt": 35,
+      "ly": "Chủ yếu để theo dõi, chưa nên làm: chiến lược ra game và mua lại nằm ngoài việc anh đang làm; chỉ dùng làm case kể cho học viên."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -3780,8 +3769,8 @@ window.TNO = {
    "nguon": "Tổng Biên Tập AI",
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 07h 03/12: PNJ tính đổi hàng thay tiền, Agent AI chi tiêu gấp 115 lần, ngân hàng vay hơn 3,6 tỷ USD",
-   "tomTat": "PNJ đưa phương án đổi hàng thay tiền cho nghĩa vụ gần 26.000 tỷ đồng. Ngân hàng Việt vay hơn 3,6 tỷ USD vốn ngoại. Bên AI: chi tiêu qua Agent trên ví Link của Stripe lên gấp 115 lần so với 1/9.",
+   "tieuDe": "Bản tin 07h 03/12: PNJ tính đổi hàng thay tiền, Agent AI chi tiêu gấp 115 lần, Techcombank vay 1,45 tỷ USD",
+   "tomTat": "PNJ đưa phương án đổi hàng thay tiền cho nghĩa vụ gần 26.000 tỷ đồng. Techcombank, VPBank, SHB đồng loạt huy động vốn ngoại. Bên AI: chi tiêu qua Agent trên ví Link của Stripe lên gấp 115 lần so với 1/9.",
    "noiDung": "",
    "tao": 1796263291000,
    "baiId": "20261203-07h-00"
@@ -3816,7 +3805,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Ngân hàng Việt vay hơn 3,6 tỷ USD vốn ngoại, Moody's nâng hạng 8 ngân hàng",
+   "tieuDe": "Techcombank vay 1,45 tỷ USD, VPBank 730 triệu USD vốn ngoại; Moody's nâng hạng 8 ngân hàng Việt",
    "tomTat": "Techcombank vay hợp vốn 1,45 tỷ USD, SHB niêm yết 229 triệu SGD trái phiếu, VPBank vay 730 triệu USD. Moody's nâng một bậc xếp hạng 8 ngân hàng; Fiin Ratings cảnh báo rủi ro tỷ giá và tái tài trợ.",
    "noiDung": "Dữ kiện:\n- Ngày 2/12 Techcombank hoàn tất khoản vay hợp vốn 1,45 tỷ USD (28 định chế, kỳ hạn 3 và 4 năm); SHB niêm yết 229 triệu SGD (khoảng 177 triệu USD) trái phiếu tại Singapore (VnExpress 06:00 03/12)\n- Tháng trước VPBank vay 730 triệu USD do IFC và SMBC thu xếp; SHB đã huy động 1,5 tỷ USD vốn quốc tế từ cuối 2025 (VnExpress 06:00 03/12)\n- Ngày 30/11 Moody's nâng một bậc xếp hạng của 8 ngân hàng: Vietcombank, BIDV, Agribank, VietinBank, ACB, SeABank, VPBank, Techcombank; VPBank từ Ba3 lên Ba2 (VnExpress 06:00 03/12)\n- Cộng 1,45 tỷ + 1,5 tỷ + 0,73 tỷ ≈ 3,68 tỷ USD là phép cộng suy luận từ số trong bài, không phải số do ngân hàng hay báo công bố (VnExpress 06:00 03/12)\n- Ngày 27/11 Moody's nâng tín nhiệm quốc gia Việt Nam lên Ba1 (Tin nhanh CK 11:37 01/12)\n\nGóc nhìn: Con số hơn 3,6 tỷ USD là tổng cộng suy luận, không phải số công bố. Chủ doanh nghiệp có nợ USD nên đọc kỹ cảnh báo của Fiin Ratings: vay ngoại tệ có thể rẻ hơn nhưng rủi ro tỷ giá nằm ở phần chưa phòng ngừa.",
    "tao": 1796263291000,
@@ -3878,7 +3867,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Bawang Chaji (霸王茶姬) quý 3: GMV nước ngoài tăng 105,1% lên 616 triệu NDT, 438 cửa hàng ở 8 nước",
    "tomTat": "Bawang Chaji quý 3/2026: tổng GMV 8,878 tỷ NDT (+12,0%), GMV nước ngoài 616 triệu NDT (+105,1%), 7.702 cửa hàng trong đó 438 ở 8 nước ngoài.",
-   "noiDung": "Dữ kiện:\n- Tổng GMV (tổng giá trị hàng bán) quý 3/2026 đạt 8,878 tỷ NDT, tăng 12,0% so cùng kỳ; doanh thu thuần 4,013 tỷ NDT (+25,1%) (Ebrun 05:35 03/12)\n- Lợi nhuận hoạt động 606 triệu NDT (+33,3%); lợi nhuận ròng theo chuẩn GAAP (kế toán Mỹ) 485 triệu NDT (+21,9%) (Ebrun 05:35 03/12)\n- GMV nước ngoài 616 triệu NDT, tăng 105,1%; Đại Trung Hoa 8,262 tỷ NDT, tăng 8,3% (Ebrun 05:35 03/12)\n- GMV cùng cửa hàng toàn cầu tăng 1,9% so cùng kỳ, lần đầu dương kể từ quý 3/2024; bài không giải thích nguyên nhân đổi chiều (Ebrun 05:35 03/12)\n- Chuỗi có 7.702 cửa hàng toàn cầu, trong đó 438 ở nước ngoài, phủ 8 quốc gia; ông Yin Dengfeng (尹登峰) làm CEO toàn cầu từ 30/11 (Ebrun 05:35 03/12)\n\nGóc nhìn: GMV nước ngoài gấp đôi trong một năm là case \"thương hiệu Trung Quốc ra nước ngoài\" có số thật để kể cho chủ chuỗi F&B. Nhớ giữ nhãn Chagee là bổ sung ngoài, và bài chưa giải thích vì sao GMV cùng cửa hàng đổi chiều.",
+   "noiDung": "Dữ kiện:\n- Tổng GMV (tổng giá trị hàng bán) quý 3/2026 đạt 8,878 tỷ NDT, tăng 12,0% so cùng kỳ; doanh thu thuần 4,013 tỷ NDT (+25,1%) (Ebrun 05:35 03/12)\n- Lợi nhuận hoạt động 606 triệu NDT (+33,3%); lợi nhuận ròng theo chuẩn GAAP (kế toán Mỹ) 485 triệu NDT (+21,9%) (Ebrun 05:35 03/12)\n- GMV nước ngoài 616 triệu NDT, tăng 105,1%; Đại Trung Hoa 8,262 tỷ NDT, tăng 8,3% (Ebrun 05:35 03/12)\n- GMV cùng cửa hàng toàn cầu tăng 1,9% so cùng kỳ, lần đầu dương kể từ quý 3/2024; bài không giải thích nguyên nhân đổi chiều (Ebrun 05:35 03/12)\n- Chuỗi có 7.702 cửa hàng toàn cầu, trong đó 438 ở nước ngoài, phủ 8 quốc gia; ông Yin Dengfeng (尹登峰) làm CEO toàn cầu từ 30/11 (Ebrun 05:35 03/12)\n\nGóc nhìn: GMV nước ngoài gấp đôi trong một năm là case \"thương hiệu Trung Quốc ra nước ngoài\" có số thật để kể cho chủ chuỗi F&B. Bài gốc chưa giải thích vì sao GMV cùng cửa hàng đổi chiều, nên đừng kể nguyên nhân thay báo.",
    "tao": 1796263291000,
    "baiId": "20261203-07h-08"
   },
