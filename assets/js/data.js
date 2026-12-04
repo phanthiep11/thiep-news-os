@@ -178,7 +178,7 @@ window.TNO = {
    "id": "20261204-14h-00",
    "loai": "tong-hop",
    "noiBat": true,
-   "tieuDe": "Bản tin 14h 04/12: VN-Index đảo chiều về 1.647,02, vàng SJC lên 137,5 triệu, VNG chuẩn bị IPO tại Mỹ",
+   "tieuDe": "Bản tin 14h 04/12: VN-Index về 1.647,02, vàng SJC 137,5 triệu, theo Bloomberg VNG chuẩn bị IPO Mỹ",
    "tieuDeNgan": "Bản tin 14h · 04/12",
    "phuDe": "Tổng Biên Tập tổng hợp 16 bài từ Bản tin tài chính và Bản tin AI Trung Quốc khung 13h ngày 04/12.",
    "tomTat": "VN-Index sáng 4/12 mất 2,72 điểm về 1.647,02 sau khi có lúc tăng 12,1 điểm; vàng SJC lên 133,5–137,5 triệu đồng/lượng. Bên AI: MiniMax ra M4 giá 0,80/3,10 USD mỗi triệu token; lượt có AI và đặt hàng trên BigCommerce tăng 196%.",
@@ -255,11 +255,11 @@ window.TNO = {
        "id": "20261204-14h-10"
       },
       {
-       "t": "Tỷ giá: Trung Quốc mua 65,4% rau quả Việt Nam xuất đi và thủy sản sang đây tăng 30,6%, trong khi sang Mỹ giảm 1,5% — nguồn ngoại tệ nông sản đang dồn về một thị trường.",
+       "t": "Chuỗi cung ứng: Trung Quốc mua 65,4% rau quả Việt Nam xuất đi và thủy sản sang đây tăng 30,6%, trong khi sang Mỹ giảm 1,5% — nguồn ngoại tệ nông sản đang dồn về một thị trường.",
        "id": "20261204-14h-11"
       },
       {
-       "t": "Dòng vốn: VNG lãi quý III nhờ trò chơi trực tuyến đang chuẩn bị IPO tại Mỹ; ở Hồng Kông, NetEase mất 17,6% giá khi lo phim ngắn chia giờ chơi.",
+       "t": "Dòng vốn: VNG lãi quý III nhờ trò chơi trực tuyến, theo Bloomberg chuẩn bị IPO tại Mỹ; ở Hồng Kông, NetEase giảm 17,6% sau báo cáo khi Đinh Lỗi nói phim ngắn sẽ chia sự chú ý.",
        "id": "20261204-14h-15"
       },
       {
@@ -406,9 +406,9 @@ window.TNO = {
    },
    "chuoi": [
     "VN-Index đảo chiều, mất 2,72 điểm sau đỉnh 9h38",
-    "Nhà đầu tư có thể e ngại mua đuổi ở nhịp hồi",
-    "Thanh khoản có thể khó cải thiện bền",
-    "Doanh nghiệp có thể lùi kế hoạch phát hành cổ phiếu"
+    "Nhà đầu tư có thể e ngại mua đuổi phiên chiều",
+    "Lực cầu nhóm ngân hàng, midcap có thể yếu tiếp",
+    "Chỉ số có thể giằng co trong ngắn hạn"
    ],
    "phien": "2026-12-04-14h",
    "lq": [
@@ -515,10 +515,11 @@ window.TNO = {
     "coHoi": "Làm một video AI ngắn giải thích vì sao giá vàng trong nước còn chênh với giá thế giới, ghi rõ ba cách tính của ba báo (16,9; 17,5; 18,5 triệu). Đưa ví dụ ba báo ba con số vào buổi học AI cho chủ doanh nghiệp: cách yêu cầu AI đối chiếu nguồn trước khi đăng."
    },
    "chuoi": [
-    "SJC nâng vàng miếng lên 133,5–137,5 triệu đồng/lượng",
-    "Tiền nhàn rỗi có thể dồn thêm vào vàng",
-    "Tiền gửi, vốn kinh doanh có thể bị chia bớt",
-    "Vốn cho sản xuất, tiêu dùng có thể hụt đi"
+    "Quỹ SPDR mua ròng trở lại 2,85 tấn vàng",
+    "Nguồn cầu vàng thế giới có thể vững hơn",
+    "Giá vàng thế giới có thể được đỡ",
+    "Giá vàng trong nước có thể neo ở mức cao",
+    "Chênh lệch trong nước – thế giới có thể chưa thu hẹp"
    ],
    "phien": "2026-12-04-14h",
    "lq": [
@@ -589,7 +590,7 @@ window.TNO = {
     },
     {
      "id": "20261204-14h-15",
-     "ly": "Dòng vốn: lãi quý III của VNG tăng nhờ trò chơi trực tuyến; ở Hồng Kông cổ phiếu NetEase mất 17,6% khi lo phim ngắn chia giờ chơi — định giá hãng game nhạy với số giờ người dùng dành cho game."
+     "ly": "Dòng vốn: lãi quý III của VNG tăng nhờ trò chơi trực tuyến; ở Hồng Kông, cổ phiếu NetEase giảm 17,6% sau báo cáo khi Đinh Lỗi nói 1.800 phim ngắn mỗi ngày sẽ chia sự chú ý — giá cổ phiếu game phản ứng mạnh với cạnh tranh giành sự chú ý."
     }
    ],
    "tk": [
@@ -698,6 +699,10 @@ window.TNO = {
     {
      "id": "20261204-14h-12",
      "ly": "Công nghệ: M4 hứa mở trọng số nhưng chưa hẹn ngày, chưa có giấy phép; khung L1–L3 của DeepSeek cho thấy hãng Trung Quốc đặt điều kiện trước khi mở — câu khách nên hỏi trước khi chờ M4."
+    },
+    {
+     "id": "20261204-14h-05",
+     "ly": "Chi phí: giá API M4 tính bằng USD; thị trường dự báo Fed tăng thêm 0,25 điểm % ngày 8–9/12 — USD mạnh lên thì tiền API quy ra đồng Việt Nam có thể đắt hơn."
     }
    ],
    "tk": [
@@ -722,8 +727,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 40,
-      "ly": "Tự làm mô hình cỡ này cần vốn, đội ngũ hoặc đối tác mới; anh chỉ dùng được qua API."
+      "gt": 70,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: dùng khóa API M4 trong Claude Code, Cursor cho dự án tác tử AI của khách; tự làm mô hình như hãng thì không."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -746,7 +751,8 @@ window.TNO = {
    "lq": [
     "20261203-14h-10",
     "20261204-14h-10",
-    "20261204-14h-12"
+    "20261204-14h-12",
+    "20261204-14h-05"
    ]
   },
   {
@@ -813,6 +819,10 @@ window.TNO = {
     {
      "id": "20261204-07h-01",
      "ly": "Tỷ giá: Fed họp tác động trực tiếp đến USD; bài 07h nêu tỷ giá liên ngân hàng tăng 0,84% và NHNN nâng giá bán can thiệp lên 26.935 đồng/USD."
+    },
+    {
+     "id": "20261204-14h-04",
+     "ly": "Chi phí: giá API M4 niêm yết bằng USD (0,80/3,10 USD mỗi triệu token); nếu Fed tăng lãi suất và USD mạnh lên, chi phí API quy ra đồng Việt Nam của doanh nghiệp dùng AI có thể tăng."
     }
    ],
    "tk": [
@@ -848,7 +858,8 @@ window.TNO = {
    "lq": [
     "20261204-14h-02",
     "20261203-14h-06",
-    "20261204-07h-01"
+    "20261204-07h-01",
+    "20261204-14h-04"
    ]
   },
   {
@@ -1022,7 +1033,7 @@ window.TNO = {
     },
     {
      "id": "20261203-21h-03",
-     "ly": "Dòng vốn: startup Miracly (theo dõi chatbot nói gì về thương hiệu) gọi được 2 triệu USD; CEO PureblueAI nói GEO đã thành ngân sách năm riêng — tiền đang chảy vào dịch vụ GEO."
+     "ly": "Dòng vốn: bài này nêu startup Miracly (theo dõi chatbot nói gì về thương hiệu) gọi được 2 triệu USD; bài 21h 3/12 nêu CEO PureblueAI nói GEO đã thành ngân sách năm riêng — tiền đang chảy vào dịch vụ GEO."
     }
    ],
    "tk": [
@@ -1061,8 +1072,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 70,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: hỏi chatbot về thương hiệu của một shop rồi ghi lại kết quả."
+      "gt": 85,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: hỏi 2–3 chatbot về thương hiệu của một shop rồi ghi lại kết quả."
      }
     ]
    },
@@ -1128,8 +1139,8 @@ window.TNO = {
    "gn": "Khi dẫn tin, giữ chữ ước tính và chưa phải báo cáo tài chính chính thức. Bài không có lời lãnh đạo nên đừng gán lý do tăng trưởng cho Masan.",
    "lienHe": [
     {
-     "id": "20261204-14h-16",
-     "ly": "Chuỗi cung ứng: tác giả Kinh Diễm dự báo ở huyện, thị trấn Trung Quốc siêu thị địa phương vẫn là chủ lực, còn kiểu sống bằng phí kệ bị đào thải; WinCommerce mở 806 cửa hàng nông thôn — đối chiếu mô hình, hai thị trường khác nhau."
+     "id": "20261204-14h-01",
+     "ly": "Dòng vốn: lúc 10h30 khối ngoại bán ròng MSN 8,06 tỷ (Vietstock) ngay sáng Masan công bố ước lãi gấp 2,2 lần — tin lãi chưa kéo được vốn ngoại vào mã này trong phiên sáng."
     }
    ],
    "tk": [
@@ -1149,8 +1160,7 @@ window.TNO = {
      "Ngành vật liệu công nghệ cao — doanh thu gấp 5,1 lần và có thêm nhà đầu tư ngoại"
     ],
     "batLoi": [
-     "Cửa hàng tạp hóa truyền thống ở nông thôn — chuỗi bán lẻ mở thêm hàng trăm cửa hàng ngay tại khu vực này",
-     "Người dùng số ước tính làm căn cứ — chưa phải báo cáo tài chính chính thức"
+     "Cửa hàng tạp hóa truyền thống ở nông thôn — chuỗi bán lẻ mở thêm hàng trăm cửa hàng ngay tại khu vực này"
     ],
     "dongTien": "Nếu báo cáo tài chính chính thức khớp số ước tính thì dòng tiền có thể tiếp tục chảy vào nhóm bán lẻ và vật liệu của doanh nghiệp đã nâng kế hoạch. Nếu số chính thức thấp hơn thì kỳ vọng có thể điều chỉnh. Nếu Sojitz hoàn tất mua 5% MSR thì dòng vốn chiến lược nước ngoài vào ngành vật liệu có thể tăng.",
     "coHoi": "Viết bài fanpage về một chuỗi mở 806 cửa hàng nông thôn làm bài học cho chủ doanh nghiệp: tìm khách ở nơi đối thủ chưa tới. Đưa vào buổi học AI bài tập đọc số liệu ước tính, bắt buộc ghi chữ ước tính ở tiêu đề trước khi đăng."
@@ -1163,7 +1173,7 @@ window.TNO = {
    ],
    "phien": "2026-12-04-14h",
    "lq": [
-    "20261204-14h-16"
+    "20261204-14h-01"
    ]
   },
   {
@@ -1324,7 +1334,6 @@ window.TNO = {
     "taiSao": "Quốc hội Mỹ và BIS gây sức ép buộc hãng chip chặn đường tuồn lậu chip AI sang các nước bị hạn chế xuất khẩu.",
     "kinhTe": "Công cụ này cho phép Nvidia và BIS biết chip còn nằm ở trung tâm dữ liệu ghi trong giấy phép xuất khẩu hay không. Nhà cung cấp đám mây ngoài Mỹ thêm một khâu tuân thủ và phải gửi số liệu vận hành về máy chủ Nvidia. Chuỗi cung ứng chip AI toàn cầu có thêm một lớp giám sát sau bán hàng.",
     "huongLoi": [
-     "Hãng chip và cơ quan quản lý — theo dõi được vị trí chip sau bán",
      "Nhà cung cấp đám mây tuân thủ — có thêm bằng chứng chip nằm đúng chỗ trong giấy phép"
     ],
     "batLoi": [
@@ -1664,6 +1673,7 @@ window.TNO = {
    "tomTat": "Ngày 03/12 Xiaohongshu mở tính năng trong Qianfan cho shop mời nhiều blogger cùng lúc, trả giá cố định mỗi bài hoặc theo lượt đọc. Bài không nêu giá, hoa hồng nền tảng, số shop và blogger tham gia.",
    "vung": "cn",
    "chuDe": [
+    "thuong-mai",
     "kinh-doanh"
    ],
    "nhan": "Báo cáo nghiên cứu",
@@ -1809,7 +1819,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261204-14h-03",
-     "ly": "Dòng vốn: NetEase mất 17,6% giá ở Hồng Kông khi lo phim ngắn chia giờ chơi; VNG — lãi quý III tăng nhờ trò chơi trực tuyến — đang chuẩn bị IPO tại Mỹ theo Bloomberg, nên định giá sẽ chịu cùng phép thử về giờ chơi."
+     "ly": "Dòng vốn: NetEase giảm 17,6% ở Hồng Kông sau báo cáo khi Đinh Lỗi nói phim ngắn sẽ chia sự chú ý; VNG — lãi quý III tăng nhờ trò chơi trực tuyến — theo Bloomberg chuẩn bị IPO tại Mỹ, định giá sẽ chịu cùng câu hỏi về sức hút của game."
     }
    ],
    "tk": [
@@ -1917,7 +1927,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261204-14h-08",
-     "ly": "Chuỗi cung ứng: tác giả dự báo siêu thị địa phương vẫn là chủ lực ở huyện, thị trấn Trung Quốc; WinCommerce mở mới ròng 1.047 cửa hàng, 806 ở nông thôn (VND) — đối chiếu mô hình, không so thẳng số cửa hàng."
+     "ly": "Chi phí: tác giả cho rằng siêu thị sống bằng phí kệ thu từ nhà cung cấp sẽ bị đào thải, kho hội viên lãi nhờ phí hội viên và nhãn riêng; WinCommerce đang mở mới ròng 1.047 cửa hàng — mô hình lãi của chuỗi mở nhanh là câu hỏi cần soi."
     }
    ],
    "tk": [
@@ -10675,7 +10685,7 @@ window.TNO = {
    "nguon": "Tổng Biên Tập AI",
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 14h 04/12: VN-Index đảo chiều về 1.647,02, vàng SJC lên 137,5 triệu, VNG chuẩn bị IPO tại Mỹ",
+   "tieuDe": "Bản tin 14h 04/12: VN-Index về 1.647,02, vàng SJC 137,5 triệu, theo Bloomberg VNG chuẩn bị IPO Mỹ",
    "tomTat": "VN-Index sáng 4/12 mất 2,72 điểm về 1.647,02 sau khi có lúc tăng 12,1 điểm; vàng SJC lên 133,5–137,5 triệu đồng/lượng. Bên AI: MiniMax ra M4 giá 0,80/3,10 USD mỗi triệu token; lượt có AI và đặt hàng trên BigCommerce tăng 196%.",
    "noiDung": "",
    "tao": 1796369400000,
