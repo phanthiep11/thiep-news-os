@@ -251,16 +251,16 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Công nghệ: AI giỏi toán lên rất nhanh — Claude vừa dựng phản ví dụ được Lean 4 kiểm — nên lo ngại về mã hóa có cơ sở; nhưng nguồn tin nói RSA-2048 chưa bị phá.",
-       "id": "20261204-07h-12"
+       "t": "Công nghệ: GenK dẫn nghiên cứu Anthropic, Claude Mythos Preview cải thiện cách tấn công chữ ký số HAWK — loại phát hiện khiến NSA thúc chuyển mật mã, kéo Bitcoin xuống; nguồn tin nói RSA-2048 chưa bị phá.",
+       "id": "20261204-07h-04"
       },
       {
-       "t": "Chuỗi cung ứng: TikTok Shop vừa tăng mạnh nhờ livestream ở Mỹ, vừa nằm trong 9 nền tảng Việt Nam phải cho người mua chọn đơn vị giao hàng từ 1/1/2027.",
-       "id": "20261204-07h-08"
-      },
-      {
-       "t": "Dòng vốn: châu Á dồn vào cổ phiếu AI và đòn bẩy nên KOSPI mất khoảng 48% từ đỉnh; kế hoạch chi đầu tư AI mà ByteDance mới cân nhắc là thứ nhà đầu tư đang soi.",
+       "t": "Dòng vốn: lo ngại siết đầu tư AI kéo KOSPI mất khoảng 48% từ đỉnh; nếu nỗi lo lan rộng, kế hoạch chi đầu tư AI mà ByteDance mới cân nhắc có thể bị xem lại.",
        "id": "20261204-07h-09"
+      },
+      {
+       "t": "Dòng vốn: Phố Wall 3/12 Nasdaq +0,34%, cổ phiếu Anthropic tăng hơn 8%, còn cổ phiếu Trung Quốc niêm yết ở Mỹ giảm đồng loạt (36Kr ~05:00 04/12).",
+       "id": "20261204-07h-11"
       },
       {
        "t": "Thuế: ông Kokalari (VinaCapital) dự báo thuế bình quân Mỹ lên hàng Việt Nam tăng từ khoảng 7% lên khoảng 10% từ tháng 3/2027, cộng thêm sức ép cho các ngành mà mô phỏng đo.",
@@ -372,7 +372,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261204-07h-10",
-     "ly": "Tỷ giá: lãi suất VND qua đêm tụt từ 7,4% xuống 4%, sát mức 3,84% của USD, làm mất lợi thế giữ VND → vì thế áp lực tỷ giá là phông nền cho dự báo lãi suất VND giữ cao nửa đầu 2027 của ông Kokalari."
+     "ly": "Tỷ giá: lãi suất VND qua đêm tụt từ 7,4% xuống 4%, sát mức 3,84% của USD, kéo tỷ giá lên → vì thế dư địa hạ lãi suất VND sớm bị hạn chế, cùng chiều với dự báo lãi suất giữ cao nửa đầu 2027 của ông Kokalari."
     },
     {
      "id": "20261204-07h-02",
@@ -424,8 +424,8 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": true,
    "capNhat": true,
-   "tieuDe": "Cập nhật: Mô phỏng Bộ Tài chính — thuế Mục 301 mức 35% (đề xuất) có thể làm GDP 2027 thấp hơn 1,19 điểm %",
-   "tieuDeNgan": "Cập nhật: Mô phỏng thuế 35% (đề xuất) — GDP 2027 thấp hơn 1,19 điểm %",
+   "tieuDe": "Cập nhật: Mô phỏng của TS. Trần Toàn Thắng (Bộ Tài chính): thuế 35% đề xuất, GDP 2027 thấp hơn 1,19 điểm %",
+   "tieuDeNgan": "Mô phỏng: thuế 35% có thể kéo GDP 2027 thấp hơn 1,19 điểm %",
    "phuDe": "Chủ doanh nghiệp dệt may, da giày, thủy sản cần thấy quy mô thiệt hại mà một mô phỏng chính thức đưa ra — nhưng đây là mô phỏng, chưa phải mức thuế đã áp.",
    "tomTat": "Theo mô phỏng của TS. Trần Toàn Thắng (Bộ Tài chính), mức thuế 35% Mỹ đề xuất có thể làm GDP 2027 thấp hơn 1,19 điểm %; nếu đàm phán về 20% thì thấp hơn 0,66 điểm %.",
    "vung": "vn",
@@ -578,7 +578,7 @@ window.TNO = {
     },
     {
      "id": "20261204-07h-11",
-     "ly": "Dòng vốn: đòn bẩy cá nhân dồn vào cổ phiếu AI khiến KOSPI mất gần nửa giá trị → vì thế Hàn Quốc phải tạm dừng quy định ký quỹ 140%; trần 200% trong dự thảo của Việt Nam là cách chặn đòn bẩy từ trước."
+     "ly": "Dòng vốn: Vietstock nêu thị trường châu Á dồn vào cổ phiếu AI và đòn bẩy cá nhân, KOSPI mất khoảng 48% từ đỉnh → vì thế trần margin trong dự thảo là cách chặn đòn bẩy từ trước; Hàn Quốc thì đang tạm nới quy định ký quỹ 140% đến 31/1/2027."
     }
    ],
    "tk": [
@@ -675,7 +675,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261204-07h-12",
-     "ly": "Công nghệ: năng lực toán học của AI tăng nhanh — Claude dựng được phản ví dụ cho bài toán hàng chục năm → vì thế lo ngại AI tìm ra điểm yếu của thuật toán mã hóa, lý do NSA thúc chuyển mật mã, có cơ sở; dù nguồn tin nói RSA-2048 chưa bị phá."
+     "ly": "Công nghệ: GenK dẫn nghiên cứu Anthropic — Claude Mythos Preview cải thiện đáng kể cách tấn công chữ ký số HAWK — loại phát hiện khiến NSA thúc chuyển mật mã → vì thế năng lực toán học của Claude (bài 12) là chuyện đáng theo dõi; nguồn tin nói RSA-2048 chưa bị phá."
     }
    ],
    "tk": [
@@ -948,8 +948,7 @@ window.TNO = {
    "tomTat": "HVN đóng cửa giá sàn 21.850 đồng phiên 3/12, vốn hóa mất gần 5.000 tỷ; công ty mẹ lỗ 284 tỷ quý III khi chi phí nhiên liệu tăng 61%, còn doanh thu và thu nhập khác chỉ tăng 15%.",
    "vung": "vn",
    "chuDe": [
-    "chung-khoan",
-    "kinh-doanh"
+    "chung-khoan"
    ],
    "nhan": "Chứng khoán",
    "the": [
@@ -995,7 +994,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261203-07h-14",
-     "ly": "Chi phí: Iran cảnh báo vùng Vịnh không xuất được dầu → vì thế giá nhiên liệu khó hạ nhanh, đúng khoản chi đã đẩy công ty mẹ Vietnam Airlines lỗ 284 tỷ quý III."
+     "ly": "Chi phí: Iran cảnh báo vùng Vịnh không xuất được dầu → vì thế rủi ro biến động giá nhiên liệu, khoản chi đã đẩy công ty mẹ Vietnam Airlines lỗ 284 tỷ quý III, chưa hết."
     }
    ],
    "tk": [
@@ -1011,7 +1010,7 @@ window.TNO = {
     "taiSao": "Theo văn bản giải trình của hãng, giá nhiên liệu biến động từ quý II, chủ yếu do căng thẳng địa chính trị Trung Đông, làm chi phí nhiên liệu công ty mẹ quý III tăng 61% trong khi tổng doanh thu và thu nhập khác chỉ tăng 15%.",
     "kinhTe": "Nhiên liệu là khoản chi lớn của hàng không nên giá nhiên liệu tăng ăn thẳng vào biên lợi nhuận. Hãng đang có nợ ngắn hạn cao hơn tài sản ngắn hạn, nên cú lỗ làm thị trường lo về sức khỏe tài chính.",
     "huongLoi": [
-     "Nhóm ít phụ thuộc nhiên liệu — chi phí đầu vào không chịu cú tăng như hàng không"
+     "Doanh nghiệp vận tải ít dùng nhiên liệu hoặc đã khóa giá nhiên liệu — ít bị ép biên khi giá biến động"
     ],
     "batLoi": [
      "Ngành hàng không — chi phí nhiên liệu tăng nhanh hơn doanh thu",
@@ -1021,11 +1020,11 @@ window.TNO = {
     "coHoi": "Đưa ví dụ này vào buổi học AI cho chủ doanh nghiệp: cho AI đọc văn bản giải trình lợi nhuận và tách đâu là nguyên nhân chi phí, đâu là doanh thu, để học viên tự đọc báo cáo của đối tác."
    },
    "chuoi": [
-    "Giá nhiên liệu tăng do căng thẳng Trung Đông",
-    "Chi phí hoạt động của hãng bay có thể tăng",
-    "Lợi nhuận hãng có thể giảm hoặc chuyển lỗ",
-    "Niềm tin của nhà đầu tư có thể yếu đi",
-    "Giá cổ phiếu ngành hàng không có thể chịu áp lực"
+    "Giá nhiên liệu biến động do căng thẳng Trung Đông",
+    "Chi phí bay có thể tăng nhanh hơn doanh thu",
+    "Biên lợi nhuận hãng bay có thể thu hẹp, thậm chí lỗ",
+    "Áp lực trả nợ ngắn hạn có thể nặng hơn",
+    "Niềm tin nhà đầu tư vào ngành có thể giảm"
    ],
    "phien": "2026-12-04-07h",
    "lq": [
@@ -1226,8 +1225,8 @@ window.TNO = {
    "id": "20261204-07h-10",
    "loai": "phan-tich",
    "noiBat": false,
-   "tieuDe": "VinaCapital dự báo lãi suất VND giữ cao nửa đầu 2027; tỷ lệ cho vay trên huy động 112,8% bắt đầu đi xuống",
-   "tieuDeNgan": "VinaCapital dự báo lãi suất VND giữ cao nửa đầu 2027",
+   "tieuDe": "Kinh tế trưởng VinaCapital dự báo lãi suất VND giữ cao nửa đầu 2027; tỷ lệ cho vay trên huy động 112,8%",
+   "tieuDeNgan": "Ông Kokalari: lãi suất VND giữ cao nửa đầu 2027",
    "phuDe": "Đây là dự báo của một chuyên gia, nhưng cho chủ doanh nghiệp một mốc để tính chi phí vốn và kế hoạch vay năm sau.",
    "tomTat": "Ông Michael Kokalari (VinaCapital) cho rằng áp lực thanh khoản ngân hàng đã qua đỉnh, lãi suất VND ổn định nửa đầu 2027 và giảm nửa cuối; tỷ lệ cho vay trên huy động theo cách tính của VinaCapital là 112,8%.",
    "vung": "vn",
@@ -1270,11 +1269,11 @@ window.TNO = {
      "huong": "tang"
     }
    ],
-   "gn": "Đây là dự báo của ông Kokalari chứ không phải kết luận của VinaCapital hay cơ quan nhà nước. Doanh nghiệp nên lập kế hoạch vay dựa trên hai kịch bản lãi suất thay vì dựa vào một dự báo.",
+   "gn": "Đây là dự báo của ông Kokalari, Kinh tế trưởng VinaCapital, không phải số liệu đã xảy ra hay kết luận của cơ quan nhà nước. Doanh nghiệp nên lập kế hoạch vay theo hai kịch bản lãi suất thay vì dựa vào một dự báo.",
    "lienHe": [
     {
      "id": "20261204-07h-01",
-     "ly": "Tỷ giá: chênh lệch lãi suất VND–USD qua đêm thu hẹp còn 0,16 điểm % đẩy tỷ giá liên ngân hàng lên → vì thế dư địa để lãi suất VND giảm sớm bị hạn chế, khớp với dự báo giữ cao nửa đầu 2027."
+     "ly": "Tỷ giá: chênh lệch lãi suất VND–USD qua đêm thu hẹp còn 0,16 điểm % đẩy tỷ giá liên ngân hàng lên → vì thế dư địa hạ lãi suất VND sớm bị hạn chế; ông Kokalari thì dựa vào lý do khác — áp lực thanh khoản đã qua đỉnh."
     },
     {
      "id": "20261204-07h-02",
@@ -1299,7 +1298,7 @@ window.TNO = {
     "taiSao": "Theo ông Kokalari, áp lực thanh khoản ngân hàng đã qua đỉnh nên lãi suất có thể ổn định rồi giảm. Đây là dự báo của ông, bài không nêu mô hình tính toán.",
     "kinhTe": "Lãi suất tiền gửi cao làm tiền có thể rời chứng khoán về ngân hàng, còn lãi suất vay cao làm chi phí vốn doanh nghiệp nặng hơn. Nếu LDR đi xuống thì áp lực thanh khoản ngân hàng có thể nhẹ dần.",
     "huongLoi": [
-     "Người gửi tiền — lãi suất tiền gửi cao"
+     "Ngân hàng có nguồn huy động ổn định — nếu tỷ lệ cho vay trên huy động giảm như ông Kokalari nói, áp lực vốn nhẹ dần"
     ],
     "batLoi": [
      "Doanh nghiệp vay vốn — chi phí vốn giữ ở mức cao",
@@ -1372,11 +1371,11 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261204-07h-09",
-     "ly": "Dòng vốn: cổ phiếu AI châu Á giảm vì lo chi đầu tư AI bị siết sau bầu cử giữa kỳ Mỹ → vì thế các kế hoạch chi lớn, như ByteDance cân nhắc theo Bloomberg, là thứ nhà đầu tư soi để đo nhu cầu chip, máy chủ."
+     "ly": "Dòng vốn: lo ngại siết đầu tư AI sau bầu cử giữa kỳ Mỹ kéo KOSPI mất khoảng 48% từ đỉnh → vì thế nếu nỗi lo này lan rộng, kế hoạch tăng chi đầu tư AI mà ByteDance mới cân nhắc (theo Bloomberg) có thể bị xem lại."
     },
     {
      "id": "20261204-07h-03",
-     "ly": "Dòng vốn: KOSPI mất gần nửa giá trị khi đòn bẩy cá nhân dồn vào cổ phiếu AI → vì thế bài học cho Việt Nam là trần margin, đúng thứ dự thảo sửa Thông tư 121 đang đặt."
+     "ly": "Dòng vốn: đòn bẩy cá nhân dồn vào cổ phiếu AI là một lý do Vietstock nêu cho cú giảm của KOSPI → vì thế trần margin 200% trong dự thảo của Việt Nam là cách hạn chế đòn bẩy trước khi giá biến động."
     }
    ],
    "tk": [
@@ -1392,7 +1391,7 @@ window.TNO = {
     "taiSao": "Theo bài Vietstock, cú sốc đầu tháng 11 là việc Đảng Dân chủ thắng bầu cử giữa kỳ Mỹ, làm dấy lo ngại siết đầu tư AI; thị trường châu Á tập trung vào cổ phiếu AI và đòn bẩy cá nhân.",
     "kinhTe": "Khi thị trường rơi mạnh, Nhà nước dùng quỹ để đỡ giá và tạm dừng quy định ký quỹ để tránh bán tháo dây chuyền. Việc Đài Loan, Trung Quốc cùng làm cho thấy rủi ro tập trung vào cổ phiếu AI và đòn bẩy là mối lo chung của khu vực.",
     "huongLoi": [
-     "Thị trường chứng khoán có quỹ bình ổn — giảm bớt nguy cơ bán tháo dây chuyền"
+     "Cổ phiếu được quỹ bình ổn Hàn Quốc mua vào — có thêm lực đỡ khi giá giảm mạnh"
     ],
     "batLoi": [
      "Cổ phiếu công nghệ, AI châu Á — chịu áp lực giảm vì lo ngại siết đầu tư AI",
@@ -1466,7 +1465,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261204-07h-04",
-     "ly": "Công nghệ: AI tự dựng được chứng minh toán học mới → vì thế mối lo AI tìm ra điểm yếu của mã hóa, lý do NSA khuyến cáo mật mã hậu lượng tử, có cơ sở; bài này không nói về mật mã, và nguồn tin nói RSA-2048 chưa bị phá."
+     "ly": "Công nghệ: Claude vừa tự dựng chứng minh toán học được Lean 4 kiểm; nghiên cứu khác của Anthropic (Claude Mythos Preview) cải thiện cách tấn công chữ ký số HAWK → vì thế NSA thúc chuyển sang mật mã hậu lượng tử, kéo theo Bitcoin giảm."
     }
    ],
    "tk": [
@@ -8904,7 +8903,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: Mô phỏng Bộ Tài chính — thuế Mục 301 mức 35% (đề xuất) có thể làm GDP 2027 thấp hơn 1,19 điểm %",
+   "tieuDe": "Cập nhật: Mô phỏng của TS. Trần Toàn Thắng (Bộ Tài chính): thuế 35% đề xuất, GDP 2027 thấp hơn 1,19 điểm %",
    "tomTat": "Theo mô phỏng của TS. Trần Toàn Thắng (Bộ Tài chính), mức thuế 35% Mỹ đề xuất có thể làm GDP 2027 thấp hơn 1,19 điểm %; nếu đàm phán về 20% thì thấp hơn 0,66 điểm %.",
    "noiDung": "Dữ kiện:\n- Mô phỏng (mô hình GTAP) của TS. Trần Toàn Thắng tại Diễn đàn thương mại Việt Nam – Hoa Kỳ ngày 3/12: thuế 35% theo Mục 301 (mức Mỹ đề xuất) làm GDP 2027 thấp hơn 1,19 điểm %, xuất khẩu 3,02 và nhập khẩu 4,29 điểm % so với không áp Mục 301 (Vietstock 16:05 03/12)\n- Kịch bản 20%: GDP thấp hơn 0,66 điểm %, xuất khẩu 1,57, nhập khẩu 2,25; riêng phần tăng từ mức hiện hành 12,5% lên 35% làm GDP giảm thêm 0,76 điểm % (Vietstock 16:05 03/12)\n- Xuất khẩu thấp hơn ở mức 35% / 20%: dệt may 21,98 / 13,56 điểm %, da giày 9,39 / 2,70, thủy sản 6,94 / 4,43; điện tử lại cao hơn 1,77 và máy móc 1,98 điểm % (giả định 70% kim ngạch điện tử được miễn) (Vietstock 16:05 03/12)\n- Tổng thu thuế 2027 thấp hơn 3,7% (mức 35%) hoặc 2,3% (mức 20%) (Vietstock 16:05 03/12)\n- Bangladesh, Campuchia, Indonesia, Malaysia, Thái Lan được đề xuất 18%; ở mức 35% Việt Nam bất lợi 17 điểm % so với nhóm này (Vietstock 16:05 03/12)\n\nGóc nhìn: Đây là mô phỏng, không phải kết quả đã xảy ra, và mức 35% mới là đề xuất. Doanh nghiệp xuất sang Mỹ nên chuẩn bị song song hai kịch bản 35% và 20% thay vì chọn một.",
    "tao": 1796343663000,
@@ -9000,9 +8999,9 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "VinaCapital dự báo lãi suất VND giữ cao nửa đầu 2027; tỷ lệ cho vay trên huy động 112,8% bắt đầu đi xuống",
+   "tieuDe": "Kinh tế trưởng VinaCapital dự báo lãi suất VND giữ cao nửa đầu 2027; tỷ lệ cho vay trên huy động 112,8%",
    "tomTat": "Ông Michael Kokalari (VinaCapital) cho rằng áp lực thanh khoản ngân hàng đã qua đỉnh, lãi suất VND ổn định nửa đầu 2027 và giảm nửa cuối; tỷ lệ cho vay trên huy động theo cách tính của VinaCapital là 112,8%.",
-   "noiDung": "Dữ kiện:\n- Ông Michael Kokalari, Kinh tế trưởng VinaCapital, cho rằng áp lực thanh khoản ngân hàng đã qua đỉnh, lãi suất ổn định nửa đầu 2027 và giảm nửa cuối (Tin nhanh Chứng khoán 22:35 03/12)\n- Tỷ lệ cho vay trên huy động (LDR) theo cách tính của VinaCapital là 112,8%, theo ông đã bắt đầu đi xuống (Tin nhanh Chứng khoán 22:35 03/12)\n- Theo ông, lãi suất tiền gửi 12 tháng trên 7% là ngưỡng khiến tiền rời chứng khoán về ngân hàng; lãi suất vay mua nhà trên 13–15% thì giá nhà thường đảo chiều (VietnamBiz 16:29 03/12)\n- Ông dự báo thuế suất bình quân Mỹ áp lên hàng Việt Nam có thể tăng từ khoảng 7% lên khoảng 10% từ tháng 3/2027 (Tin nhanh Chứng khoán 22:35 03/12)\n- 9 tháng 2026: GDP +9%, chế biến chế tạo +13%, xuất khẩu +27,5% (Tin nhanh Chứng khoán 22:35 03/12)\n\nGóc nhìn: Đây là dự báo của ông Kokalari chứ không phải kết luận của VinaCapital hay cơ quan nhà nước. Doanh nghiệp nên lập kế hoạch vay dựa trên hai kịch bản lãi suất thay vì dựa vào một dự báo.",
+   "noiDung": "Dữ kiện:\n- Ông Michael Kokalari, Kinh tế trưởng VinaCapital, cho rằng áp lực thanh khoản ngân hàng đã qua đỉnh, lãi suất ổn định nửa đầu 2027 và giảm nửa cuối (Tin nhanh Chứng khoán 22:35 03/12)\n- Tỷ lệ cho vay trên huy động (LDR) theo cách tính của VinaCapital là 112,8%, theo ông đã bắt đầu đi xuống (Tin nhanh Chứng khoán 22:35 03/12)\n- Theo ông, lãi suất tiền gửi 12 tháng trên 7% là ngưỡng khiến tiền rời chứng khoán về ngân hàng; lãi suất vay mua nhà trên 13–15% thì giá nhà thường đảo chiều (VietnamBiz 16:29 03/12)\n- Ông dự báo thuế suất bình quân Mỹ áp lên hàng Việt Nam có thể tăng từ khoảng 7% lên khoảng 10% từ tháng 3/2027 (Tin nhanh Chứng khoán 22:35 03/12)\n- 9 tháng 2026: GDP +9%, chế biến chế tạo +13%, xuất khẩu +27,5% (Tin nhanh Chứng khoán 22:35 03/12)\n\nGóc nhìn: Đây là dự báo của ông Kokalari, Kinh tế trưởng VinaCapital, không phải số liệu đã xảy ra hay kết luận của cơ quan nhà nước. Doanh nghiệp nên lập kế hoạch vay theo hai kịch bản lãi suất thay vì dựa vào một dự báo.",
    "tao": 1796343663000,
    "baiId": "20261204-07h-10"
   },
@@ -9457,7 +9456,7 @@ window.TNO = {
   {
    "id": "n3",
    "icon": "globe",
-   "text": "Cập nhật: Mô phỏng thuế 35% (đề xuất) — GDP 2027 thấp hơn 1,19 điểm %",
+   "text": "Mô phỏng: thuế 35% có thể kéo GDP 2027 thấp hơn 1,19 điểm %",
    "link": "bai-viet.html?id=20261204-07h-02",
    "thoiGian": "2026-12-03T16:05:00+07:00"
   },
