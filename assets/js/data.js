@@ -213,7 +213,7 @@ window.TNO = {
        "id": "20261204-21h-03"
       },
       {
-       "t": "Đề án 2027–2030 do Thủ tướng ký: 100% người bán, người livestream, người tiếp thị liên kết phải xác thực danh tính điện tử.",
+       "t": "Đề án 2027–2030 do Thủ tướng ký đặt mục tiêu 100% người bán, người livestream, người tiếp thị liên kết xác thực danh tính điện tử ở giai đoạn 2027–2028.",
        "id": "20261204-21h-04"
       },
       {
@@ -259,8 +259,8 @@ window.TNO = {
        "id": "20261204-21h-04"
       },
       {
-       "t": "Dòng vốn: ai giữ giờ xem thì bán được quảng cáo — hãng Trung Quốc vì thế dồn vào phim ngắn; ở Việt Nam, nền tảng xuyên biên giới giữ 70–75% quảng cáo số.",
-       "id": "20261204-21h-08"
+       "t": "Công nghệ: theo Mianbi (Trung Quốc), mô hình vài tỷ tham số đã chạy trên điện thoại → AI dịch từ máy chủ xuống thiết bị, đúng hướng chip AI tại thiết bị mà Tổng giám đốc FPT nêu khi đề xuất Nhà nước đặt hàng chip Việt.",
+       "id": "20261204-21h-13"
       }
      ]
     },
@@ -387,7 +387,7 @@ window.TNO = {
      "Tiêu dùng thiết yếu — tăng 0,99%, góp đỡ chỉ số"
     ],
     "batLoi": [
-     "Một số cổ phiếu ngân hàng — khối ngoại vẫn bán ròng HDB 143 tỷ, STB 47 tỷ"
+     "Nhóm cổ phiếu ngân hàng bị khối ngoại bán ròng mạnh nhất phiên — áp lực bán chưa dứt dù cả phiên mua ròng; khối ngoại cả tuần vẫn bán ròng hơn 3.100 tỷ"
     ],
     "dongTien": "Nếu khối ngoại mua ròng tiếp thì dòng tiền có thể giữ ở nhóm công nghệ và vốn hóa lớn. Nếu khối ngoại quay lại bán ròng như cả tuần qua thì nhịp tăng có thể thiếu xác nhận, đúng nhận xét của Vietstock. Nếu thanh khoản còn thấp thì dòng tiền khó lan sang nhóm vừa và nhỏ.",
     "coHoi": "Viết bài fanpage về phiên 4/12 đảo chiều từ −2,72 sang +9,81, kèm cách đọc hai con số thanh khoản lệch nhau 9.100 và 13.587,8 tỷ. Đưa vào buổi học AI một bài tập: nhờ AI tóm tắt bản tin chứng khoán rồi tự đối chiếu từng con số với bài gốc."
@@ -478,7 +478,7 @@ window.TNO = {
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 55,
-      "ly": "Dùng làm tư liệu giảng dạy; muốn tự dùng Douyin CLI thì cần vốn, đội ngũ hoặc đối tác mới (tài khoản Douyin cá nhân)."
+      "ly": "Mức cần đối tác mới: Douyin CLI chỉ mở cho tài khoản Douyin cá nhân; ở Việt Nam dùng làm tư liệu dạy quy trình \"AI làm nháp, người duyệt\"."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -487,13 +487,13 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 40,
-      "ly": "Mới có dấu hiệu gián tiếp: bài không có số liệu Việt Nam; chỉ có đề án định danh người bán, người livestream ở bài 04."
+      "gt": 35,
+      "ly": "Mức chưa có dấu hiệu: bài không có số liệu Việt Nam, công cụ chỉ chạy trên Douyin."
      },
      {
       "ten": "Dễ thử nghiệm",
       "gt": 50,
-      "ly": "Cần vốn, đội ngũ hoặc đối tác mới: giai đoạn một chỉ ưu tiên Codex và Doubao, chỉ tài khoản cá nhân Douyin."
+      "ly": "Mức cần đối tác mới: phải có tài khoản Douyin cá nhân và Agent được ưu tiên (Codex, Doubao) mới thử được."
      }
     ]
    },
@@ -597,7 +597,7 @@ window.TNO = {
      "Doanh nghiệp vay tiền đồng — áp lực lãi suất ngắn hạn có thể nhẹ hơn"
     ],
     "batLoi": [
-     "Doanh nghiệp có nợ USD — Vietcombank bán 26.350 vẫn cao hơn tỷ giá trung tâm 25.700",
+     "Doanh nghiệp có nợ USD — giá bán USD đã hạ 200 đồng so đỉnh nhưng vẫn cao hơn tỷ giá trung tâm 25.700; tỷ giá còn có phiên tăng trên 100 đồng",
      "Ngân hàng tham gia — sẽ mua lại USD kỳ hạn ở giá 24.720, đáo hạn đầu tháng 6/2027"
     ],
     "dongTien": "Nếu tiền đồng bớt căng thì dòng tiền ngắn hạn có thể ít phải chạy theo lãi suất liên ngân hàng cao. Nếu giá USD ngân hàng tiếp tục hạ thì nhu cầu giữ USD có thể giảm. Nếu giá USD quay lại tăng như phiên 3/12 thì dòng tiền có thể nghiêng về giữ ngoại tệ.",
@@ -1168,7 +1168,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261203-21h-13",
-     "ly": "Chi phí: bài 03/12 nêu 8 nhóm biện pháp và tin đồn hạn mức 500 phim/ngày; bài này thêm chi phí làm phim bị ép xuống 200–300 NDT/phút khi công cụ AI phổ biến (NDT, Trung Quốc)."
+     "ly": "Chi phí: Tổng cục họp chấn chỉnh 1/12 với 8 nhóm biện pháp (bài 03/12) → theo người trong ngành ẩn danh, báo giá nhận làm phim ngắn AI có dự án chỉ còn 200–300 NDT/phút, xưởng tạm dừng dự án."
     },
     {
      "id": "20261204-21h-15",
@@ -1184,7 +1184,7 @@ window.TNO = {
    ],
    "coHoi": null,
    "cauHoi": {
-    "xayRa": "Sau cuộc họp chấn chỉnh 1/12 của Tổng cục, công ty sản xuất phim ngắn tạm dừng dự án, đổi sang kịch bản 'tích cực'; một công ty phim AI cắt bộ phận dựng. Theo Tổng cục, 10 tháng đầu 2026 có gần 550.000 phim lên sóng, hơn 94% là phim AI.",
+    "xayRa": "Sau cuộc họp chấn chỉnh 1/12 của Tổng cục, theo lời người trong ngành ẩn danh (Huxiu đăng lại), công ty sản xuất phim ngắn tạm dừng dự án, đổi sang kịch bản 'tích cực'; một nhân viên kể công ty phim AI của mình cắt bộ phận dựng. Theo Tổng cục, 10 tháng đầu 2026 có gần 550.000 phim lên sóng, hơn 94% là phim AI.",
     "taiSao": "Theo bài, công cụ AI (như mô hình video Seedance) làm giá thành giảm, người vào ngành tăng vọt, đề tài trùng lặp. Tổng cục nêu mục tiêu xử lý chạy theo lưu lượng, nội dung thấp tục và đồng chất.",
     "kinhTe": "Mô hình làm nhanh, mua lưu lượng, đẩy số lượng bị đánh trúng. Giờ xem dịch sang phim ngắn (tăng ròng 13,33 tỷ giờ) trong khi phim dài yếu đi (video trực tuyến giảm 1,38 tỷ giờ).",
     "huongLoi": [
@@ -1200,8 +1200,8 @@ window.TNO = {
    "chuoi": [
     "Tổng cục siết đề tài, duyệt bằng người toàn bộ phim",
     "Phim AI làm hàng loạt có thể khó lên sóng hơn",
-    "Xưởng nhận làm thuê có thể mất đơn, thu hẹp",
-    "Phim người đóng, phim chất lượng có thể có thêm chỗ"
+    "Xưởng làm phim AI hàng loạt có thể mất đơn",
+    "Nhóm nhỏ làm phim AI có thể rời ngành"
    ],
    "phien": "2026-12-04-21h",
    "lq": [
@@ -1452,7 +1452,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261204-07h-05",
-     "ly": "Công nghệ: Claude Code đạt doanh thu quy năm 2,5 tỷ USD đầu 2026 (bài 07h) → nghiên cứu này cho thấy ai đang dùng nó: 42% nhóm 35–44 tuổi so với 24% nhóm 18–24 tuổi."
+     "ly": "Công nghệ: bài 07h nêu Claude Code là mảng doanh thu lớn của Anthropic (số theo báo chí) → nghiên cứu này cho thấy ai đang dùng nó: 42% nhóm 35–44 tuổi so với 24% nhóm 18–24 tuổi."
     }
    ],
    "tk": [
@@ -1492,8 +1492,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 85,
-      "ly": "Mức làm được ngay tuần này bằng thứ anh đang có: đưa bài tập 'đặt mục tiêu trước khi mở AI' cho học viên thử."
+      "gt": 65,
+      "ly": "Mức làm được trong 1 tháng, cần học thêm một phần: dùng làm tư liệu, phải đọc báo cáo gốc 47 trang trước khi dựng bài tập."
      }
     ]
    },
@@ -1505,7 +1505,7 @@ window.TNO = {
   {
    "noiBat": false,
    "vung": "vn",
-   "tuBanTin": "ca-hai",
+   "tuBanTin": "tai-chinh",
    "anh": null,
    "coHoi": null,
    "id": "20261204-21h-13",
@@ -1527,8 +1527,7 @@ window.TNO = {
    "thoiGian": "2026-12-04T15:58:00+07:00",
    "dk": [
     "Tại SEMIEXPO Việt Nam 2026 (TP HCM, 3–4/12), ông Nguyễn Văn Khoa, Tổng giám đốc FPT, đề xuất Nhà nước trở thành khách hàng dùng chip Việt qua các đơn đặt hàng (CafeF 15:58 04/12)",
-    "Sau hơn 10 năm FPT có 25 dòng chip; tháng 12/2025 xuất lô chip quản lý nguồn sang Nhật Bản (CafeF 15:58 04/12)",
-    "Mục tiêu đào tạo 10.000 nhân lực bán dẫn đến 2030 (CafeF 15:58 04/12)",
+    "Sau hơn 10 năm FPT có 25 dòng chip; tháng 12/2025 xuất lô chip quản lý nguồn sang Nhật Bản; mục tiêu đào tạo 10.000 nhân lực bán dẫn đến 2030 (CafeF 15:58 04/12)",
     "Ông Khoa nêu ba hướng: đưa chip ra thị trường, làm chip chuyên dụng (chip nguồn, chip AI tại thiết bị, chip điều khiển UAV), mở rộng hợp tác quốc tế với Jeju Semiconductor và APACT (CafeF 15:58 04/12)",
     "Giám đốc FPT Semiconductor Nguyễn Vinh Quang đề nghị thúc đẩy mô hình thiết kế không sở hữu nhà máy (fabless) và năng lực đóng gói, kiểm thử (CafeF 15:58 04/12)",
     "Phó chủ tịch Mianbi Zhineng Chu Thụ Phong (周树峰): theo \"định luật mật độ\", năm 2023 cần mô hình trên 100 tỷ tham số cho mức GPT-4V, nay \"vài tỷ tham số\" đã chạy trên điện thoại; bài không giải thích chênh lệch với mô hình 35B MoE công ty đã đưa vào điện thoại; bài do Tân Hoa Xã cung cấp (QbitAI 13:24 04/12)"
@@ -12590,12 +12589,12 @@ window.TNO = {
   {
    "id": "d-20261204-21h-13",
    "trangThai": "xb",
-   "nguon": "Tổng Biên Tập AI",
+   "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Tổng giám đốc FPT đề xuất Nhà nước đặt hàng chip Việt; FPT đã có 25 dòng chip",
    "tomTat": "Ông Nguyễn Văn Khoa, Tổng giám đốc FPT, đề xuất Nhà nước trở thành khách hàng dùng chip Việt qua đơn đặt hàng. FPT nêu đã có 25 dòng chip sau hơn 10 năm, mục tiêu đào tạo 10.000 nhân lực bán dẫn đến 2030.",
-   "noiDung": "Dữ kiện:\n- Tại SEMIEXPO Việt Nam 2026 (TP HCM, 3–4/12), ông Nguyễn Văn Khoa, Tổng giám đốc FPT, đề xuất Nhà nước trở thành khách hàng dùng chip Việt qua các đơn đặt hàng (CafeF 15:58 04/12)\n- Sau hơn 10 năm FPT có 25 dòng chip; tháng 12/2025 xuất lô chip quản lý nguồn sang Nhật Bản (CafeF 15:58 04/12)\n- Mục tiêu đào tạo 10.000 nhân lực bán dẫn đến 2030 (CafeF 15:58 04/12)\n- Ông Khoa nêu ba hướng: đưa chip ra thị trường, làm chip chuyên dụng (chip nguồn, chip AI tại thiết bị, chip điều khiển UAV), mở rộng hợp tác quốc tế với Jeju Semiconductor và APACT (CafeF 15:58 04/12)\n- Giám đốc FPT Semiconductor Nguyễn Vinh Quang đề nghị thúc đẩy mô hình thiết kế không sở hữu nhà máy (fabless) và năng lực đóng gói, kiểm thử (CafeF 15:58 04/12)\n- Phó chủ tịch Mianbi Zhineng Chu Thụ Phong (周树峰): theo \"định luật mật độ\", năm 2023 cần mô hình trên 100 tỷ tham số cho mức GPT-4V, nay \"vài tỷ tham số\" đã chạy trên điện thoại; bài không giải thích chênh lệch với mô hình 35B MoE công ty đã đưa vào điện thoại; bài do Tân Hoa Xã cung cấp (QbitAI 13:24 04/12)\n\nGóc nhìn: Đây là đề xuất của ông Khoa, chưa phải chủ trương của Nhà nước: mọi chỗ nhắc phải giữ chữ đề xuất. Con số 25 dòng chip là số FPT nêu tại hội thảo.",
+   "noiDung": "Dữ kiện:\n- Tại SEMIEXPO Việt Nam 2026 (TP HCM, 3–4/12), ông Nguyễn Văn Khoa, Tổng giám đốc FPT, đề xuất Nhà nước trở thành khách hàng dùng chip Việt qua các đơn đặt hàng (CafeF 15:58 04/12)\n- Sau hơn 10 năm FPT có 25 dòng chip; tháng 12/2025 xuất lô chip quản lý nguồn sang Nhật Bản; mục tiêu đào tạo 10.000 nhân lực bán dẫn đến 2030 (CafeF 15:58 04/12)\n- Ông Khoa nêu ba hướng: đưa chip ra thị trường, làm chip chuyên dụng (chip nguồn, chip AI tại thiết bị, chip điều khiển UAV), mở rộng hợp tác quốc tế với Jeju Semiconductor và APACT (CafeF 15:58 04/12)\n- Giám đốc FPT Semiconductor Nguyễn Vinh Quang đề nghị thúc đẩy mô hình thiết kế không sở hữu nhà máy (fabless) và năng lực đóng gói, kiểm thử (CafeF 15:58 04/12)\n- Phó chủ tịch Mianbi Zhineng Chu Thụ Phong (周树峰): theo \"định luật mật độ\", năm 2023 cần mô hình trên 100 tỷ tham số cho mức GPT-4V, nay \"vài tỷ tham số\" đã chạy trên điện thoại; bài không giải thích chênh lệch với mô hình 35B MoE công ty đã đưa vào điện thoại; bài do Tân Hoa Xã cung cấp (QbitAI 13:24 04/12)\n\nGóc nhìn: Đây là đề xuất của ông Khoa, chưa phải chủ trương của Nhà nước: mọi chỗ nhắc phải giữ chữ đề xuất. Con số 25 dòng chip là số FPT nêu tại hội thảo.",
    "tao": 1796395200000,
    "baiId": "20261204-21h-13"
   },
