@@ -1412,7 +1412,7 @@ window.TNO = {
     "coHoi": "Làm video AI hoặc bài fanpage giải thích 3 mẫu hồ sơ và các mốc thời hạn cho chủ doanh nghiệp đang tính mở nhà máy. Buổi học AI: dùng AI lập checklist hồ sơ và lịch theo dõi thủ tục."
    },
    "chuoi": [
-    "Từ 15/12, xét công nghệ dự án dựa vào chứng thư giám định",
+    "Từ 15/12, xét công nghệ dựa vào chứng thư giám định",
     "Cơ quan không chỉ dựa mô tả của nhà đầu tư",
     "Dây chuyền cũ, lạc hậu khó được chấp thuận hơn",
     "Nhà đầu tư có thể chuyển sang thiết bị mới",
