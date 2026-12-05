@@ -178,10 +178,10 @@ window.TNO = {
    "id": "20261205-14h-00",
    "loai": "tong-hop",
    "noiBat": true,
-   "tieuDe": "Bản tin 14h 05/12: Vietcombank bán riêng lẻ thu khoảng 17.817 tỷ, Nasdaq −2,37% vì Nvidia, vàng SJC 138 triệu",
+   "tieuDe": "Bản tin 14h 05/12: Vietcombank chào bán riêng lẻ 17.817 tỷ, Nasdaq −2,37% vì Nvidia, vàng SJC 138 triệu",
    "tieuDeNgan": "Bản tin 14h · 05/12",
    "phuDe": "Tổng Biên Tập tổng hợp 14 bài từ Bản tin tài chính và Bản tin AI Trung Quốc khung 13h ngày 05/12.",
-   "tomTat": "Vietcombank bán riêng lẻ gần 357,7 triệu cổ phiếu, Mizuho chi khoảng 9.200 tỷ. Phố Wall 4/12: Nasdaq −2,37%, Nvidia gần −8% vì hoãn nộp báo cáo quý. Theo WSJ (nguồn ẩn danh), doanh thu quy năm OpenAI thấp hơn dự kiến gần 20%.",
+   "tomTat": "Vietcombank lập phương án chào bán riêng lẻ gần 357,7 triệu cổ phiếu, Mizuho dự kiến mua khoảng 9.200 tỷ. Phố Wall 4/12: Nasdaq −2,37%, Nvidia gần −8% vì hoãn nộp báo cáo quý. Theo WSJ (nguồn ẩn danh), doanh thu quy năm OpenAI thấp hơn dự kiến gần 20%.",
    "vung": "vn",
    "chuDe": [
     "tai-chinh",
@@ -206,7 +206,7 @@ window.TNO = {
      "q": "Thế giới đang xảy ra chuyện gì?",
      "y": [
       {
-       "t": "Vietcombank bán riêng lẻ gần 357,7 triệu cổ phiếu giá 49.815 đồng, thu khoảng 17.817 tỷ; Mizuho chi khoảng 9.200 tỷ, SCIC lần đầu mua 5.000 tỷ.",
+       "t": "Vietcombank lập phương án chào bán riêng lẻ gần 357,7 triệu cổ phiếu giá 49.815 đồng, dự kiến thu khoảng 17.817 tỷ; chờ Ủy ban Chứng khoán chấp thuận.",
        "id": "20261205-14h-01"
       },
       {
@@ -264,7 +264,7 @@ window.TNO = {
        "id": "20261205-14h-05"
       },
       {
-       "t": "Tỷ giá: thị trường đặt xác suất Fed tăng 0,25 điểm % ngày 9/12 trên 94%; MBS dựa vào USD mạnh để dự báo USD/VND cuối năm 26.400–26.600.",
+       "t": "Tỷ giá: thị trường đặt xác suất Fed tăng 0,25 điểm % ngày 9/12 trên 94%; USD mạnh thêm thì càng sát nhận định của MBS rằng áp lực USD/VND còn tới cuối năm.",
        "id": "20261205-14h-08"
       }
      ]
@@ -326,10 +326,10 @@ window.TNO = {
    "id": "20261205-14h-01",
    "loai": "phan-tich",
    "noiBat": true,
-   "tieuDe": "Vietcombank bán riêng lẻ 357,7 triệu cổ phiếu giá 49.815 đồng, Mizuho chi 9.200 tỷ, SCIC lần đầu mua",
-   "tieuDeNgan": "Vietcombank bán riêng lẻ 357,7 triệu cổ phiếu, Mizuho chi 9.200 tỷ",
+   "tieuDe": "Vietcombank lập phương án chào bán riêng lẻ 357,7 triệu cổ phiếu giá 49.815 đồng, Mizuho dự kiến mua 9.200 tỷ",
+   "tieuDeNgan": "Vietcombank chào bán riêng lẻ, dự kiến thu 17.817 tỷ",
    "phuDe": "Vốn mới của Vietcombank được nguồn gắn với tín dụng 2027–2028, ưu tiên doanh nghiệp FDI, tín dụng xanh và bán lẻ.",
-   "tomTat": "Vietcombank chào bán riêng lẻ gần 357,7 triệu cổ phiếu giá 49.815 đồng, thu khoảng 17.817 tỷ. Mizuho mua khoảng 9.200 tỷ, SCIC lần đầu mua khoảng 5.000 tỷ; sở hữu nước ngoài lên tối đa 24,54%.",
+   "tomTat": "Vietcombank lập phương án chào bán riêng lẻ gần 357,7 triệu cổ phiếu giá 49.815 đồng, dự kiến thu khoảng 17.817 tỷ, chờ Ủy ban Chứng khoán chấp thuận. Mizuho dự kiến mua khoảng 9.200 tỷ, SCIC khoảng 5.000 tỷ.",
    "vung": "vn",
    "chuDe": [
     "chung-khoan",
@@ -380,7 +380,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261205-14h-06",
-     "ly": "Dòng vốn: ông Scriven nói khối ngoại rút ròng khoảng 1,5 tỷ USD khỏi chứng khoán qua sàn; đợt bán riêng lẻ này vẫn đưa sở hữu nước ngoài ở Vietcombank từ 19,64% lên tối đa 24,54%, tức vốn ngoại vào qua thỏa thuận riêng với nhà đầu tư chiến lược."
+     "ly": "Dòng vốn: ông Scriven nói khối ngoại rút ròng khoảng 1,5 tỷ USD khỏi chứng khoán qua sàn; phương án chào bán riêng lẻ này, nếu được duyệt, đưa sở hữu nước ngoài ở Vietcombank từ 19,64% lên tối đa 24,54% qua thỏa thuận với nhà đầu tư chiến lược."
     }
    ],
    "tk": [
@@ -397,7 +397,7 @@ window.TNO = {
    ],
    "coHoi": null,
    "cauHoi": {
-    "xayRa": "Ngày 4/12, Vietcombank công bố phương án bán riêng lẻ khoảng 4,28% số cổ phiếu đang lưu hành cho 6 nhà đầu tư, giá 49.815 đồng/cổ phiếu, thu khoảng 17.817 tỷ. Mizuho Bank mua khoảng 9.200 tỷ; SCIC lần đầu thành cổ đông với khoảng 5.000 tỷ.",
+    "xayRa": "Ngày 4/12, Vietcombank công bố nghị quyết HĐQT về phương án phát hành riêng lẻ khoảng 4,28% số cổ phiếu đang lưu hành cho 6 nhà đầu tư, giá 49.815 đồng/cổ phiếu, dự kiến thu khoảng 17.817 tỷ. Theo phương án, Mizuho Bank mua khoảng 9.200 tỷ, SCIC khoảng 5.000 tỷ; chào bán trong tháng 12/2026 sau khi Ủy ban Chứng khoán Nhà nước chấp thuận.",
     "taiSao": "Nghị quyết nêu tiền dùng cho tín dụng giai đoạn 2027–2028, ưu tiên doanh nghiệp FDI, tín dụng xanh và bán lẻ. Bài ghi thêm bối cảnh: quý III lãi trước thuế xấp xỉ cùng kỳ do dự phòng tăng gần 8 lần, nợ xấu +32% so đầu năm; bài không nói đây là lý do của đợt bán.",
     "kinhTe": "Vốn điều lệ tăng thêm 3.577 tỷ, lên khoảng 87.134 tỷ. Vốn mới có thể mở thêm dư địa cho vay 2027–2028 ở ba nhóm nguồn nêu. Sở hữu nước ngoài tối đa 24,54% vẫn dưới trần 30%, nên khối ngoại còn chỗ vào tiếp.",
     "huongLoi": [
@@ -411,7 +411,7 @@ window.TNO = {
     "coHoi": "Soạn một bài tập thực hành cho học viên là chủ doanh nghiệp: dùng AI đọc nghị quyết phát hành riêng lẻ rồi lập bảng ‘ai mua, mua bao nhiêu, giá nào, hạn chế chuyển nhượng bao lâu’. Dùng chính số của đợt Vietcombank làm đề mẫu."
    },
    "chuoi": [
-    "Vietcombank bán riêng lẻ, thu khoảng 17.817 tỷ",
+    "Vietcombank chào bán riêng lẻ, dự kiến thu 17.817 tỷ",
     "Vốn tự có của ngân hàng có thể dày hơn",
     "Dư địa cho vay 2027–2028 có thể rộng hơn",
     "Doanh nghiệp FDI, dự án xanh có thể dễ vay hơn"
@@ -773,8 +773,7 @@ window.TNO = {
     "Bitcoin lao xuống 41.985 USD, giảm tới 22% trong ngày 4/12, thấp nhất từ tháng 1/2024 (Tin nhanh CK 08:42 05/12)",
     "Theo Reuters qua CafeF: Bitcoin 50.861 USD (−gần 14%), vốn hóa tiền số dưới 2.000 tỷ USD, mất khoảng 200 tỷ USD trong 24 giờ; Tin nhanh CK ghi vốn hóa dưới 1.000 tỷ USD — hai báo lệch gấp đôi, chưa phân xử được (CafeF 12:07 05/12; Tin nhanh CK 08:42 05/12)",
     "Hơn 3,7 tỷ USD vị thế bị thanh lý (đóng lệnh cưỡng bức khi giá đi ngược) của 513.199 người giao dịch trong 24 giờ, 86,1% là vị thế đặt cược giá lên (CoinGlass); ETF Bitcoin giao ngay ở Mỹ rút ròng 715,61 triệu USD ngày 3/12 (Tin nhanh CK 08:42 05/12)",
-    "Standard Chartered hạ dự báo Bitcoin cuối năm từ 100.000 xuống 60.000 USD; Tin nhanh CK ghi năm 2027 còn 100.000 USD, 36Kr ghi mục tiêu 2030 còn 250.000 USD (Tin nhanh CK 08:42 05/12; 36Kr ~12:20 05/12)",
-    "Hangzhou Liang'an (杭州量安), công ty mật mã chống máy tính lượng tử, gọi hơn 100 triệu NDT vòng B và B+ từ 9 nhà đầu tư; tiền dùng làm chip mật mã chống lượng tử, mô hình lớn về an toàn mật mã và mở rộng thị trường (36Kr ~11:20 05/12)"
+    "Standard Chartered hạ dự báo Bitcoin cuối năm từ 100.000 xuống 60.000 USD; Tin nhanh CK ghi năm 2027 còn 100.000 USD, 36Kr ghi mục tiêu 2030 còn 250.000 USD (Tin nhanh CK 08:42 05/12; 36Kr ~12:20 05/12)"
    ],
    "bc": "Bản 06h 05/12 đã đưa Bitcoin khoảng 51.750 USD và việc hơn 2.300 BTC đời đầu bị chuyển ví. Hai mức giá 41.985 và 50.861 USD được các báo ghi ở thời điểm khác nhau trong ngày 4/12.",
    "cs": [
@@ -821,20 +820,15 @@ window.TNO = {
      "nguon": "kr36",
      "tieuDe": "Standard Chartered hạ một nửa dự báo giá bitcoin 2027–2030 vì AI và máy tính lượng tử",
      "url": "https://36kr.com/newsflashes/4098664255734792"
-    },
-    {
-     "nguon": "kr36",
-     "tieuDe": "Hangzhou Liang'an (杭州量安) gọi vốn hơn 100 triệu NDT vòng B và B+",
-     "url": "https://36kr.com/newsflashes/4098807103996931"
     }
    ],
    "coHoi": null,
    "cauHoi": {
     "xayRa": "Ngày 4/12, Bitcoin có lúc rơi xuống 41.985 USD (−22%, Tin nhanh CK); CafeF theo Reuters ghi 50.861 USD (−gần 14%) ở thời điểm khác. Hơn 3,7 tỷ USD vị thế bị thanh lý trong 24 giờ. Standard Chartered hạ dự báo cuối năm từ 100.000 xuống 60.000 USD.",
     "taiSao": "Theo Tin nhanh CK: lo ngại máy tính lượng tử và AI phá mật mã sớm hơn dự kiến, sau lời kêu gọi ngày 2/12 của 8 công ty công nghệ Mỹ và cảnh báo của NSA; cùng bài lưu ý chưa có bằng chứng thông cáo NSA là nguyên nhân trực tiếp. Ray Yang (CEO WasabiCard) nói chưa có bằng chứng công khai máy tính lượng tử hiện nay phá được mật mã tiền số; Richard Teng (đồng CEO Binance) cho rằng nhà đầu tư phản ứng thái quá.",
-    "kinhTe": "Tiền số rơi mạnh trong ngày kéo theo thanh lý vị thế vay (đòn bẩy) và rút vốn khỏi ETF, tức là áp lực chủ yếu đến từ dòng tiền và tâm lý ngắn hạn. Cùng ngày, một công ty mật mã chống lượng tử ở Trung Quốc công bố gọi vốn; nguồn không nêu liên hệ trực tiếp với đợt bán. Theo nguồn, đợt bán tháo cũng làm dòng tiền trú ẩn chuyển sang vàng (bài 04).",
+    "kinhTe": "Tiền số rơi mạnh trong ngày kéo theo thanh lý vị thế vay (đòn bẩy) và rút vốn khỏi ETF, tức là áp lực chủ yếu đến từ dòng tiền và tâm lý ngắn hạn. Theo VnEconomy, đợt bán tháo cũng làm dòng tiền trú ẩn chuyển sang vàng (bài 04).",
     "huongLoi": [
-     "Doanh nghiệp mật mã chống lượng tử: Hangzhou Liang'an vừa gọi hơn 100 triệu NDT cho chip mật mã chống lượng tử, cho thấy có nhà đầu tư rót vào nhóm này"
+     "Vàng và tài sản trú ẩn: VnEconomy nêu Bitcoin bị bán tháo khiến dòng tiền trú ẩn chuyển sang vàng"
     ],
     "batLoi": [
      "Người giao dịch tiền số dùng đòn bẩy: hơn 3,7 tỷ USD vị thế bị thanh lý, 86,1% là vị thế đặt cược giá lên",
@@ -845,8 +839,8 @@ window.TNO = {
    },
    "chuoi": [
     "Lo ngại lượng tử và AI phá mật mã tăng",
-    "Bitcoin có lúc rơi xuống 41.985 USD",
-    "Vị thế đặt giá lên bị thanh lý hơn 3,7 tỷ USD",
+    "Người giữ tiền số đặt cược giá lên bán ra",
+    "Giá giảm buộc vị thế đòn bẩy bị đóng cưỡng bức",
     "Tâm lý né rủi ro có thể lan sang tiền số khác",
     "Thanh khoản tiền số có thể mỏng đi ngắn hạn"
    ],
@@ -908,7 +902,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261205-14h-01",
-     "ly": "Dòng vốn: khối ngoại rút ròng khỏi sàn theo ông Scriven, nhưng Mizuho vẫn chi khoảng 9.200 tỷ đồng mua cổ phiếu Vietcombank phát hành riêng lẻ, khóa chuyển nhượng 3 năm."
+     "ly": "Dòng vốn: khối ngoại rút ròng khỏi sàn theo ông Scriven, nhưng theo phương án chào bán riêng lẻ của Vietcombank, Mizuho dự kiến chi khoảng 9.200 tỷ đồng, khóa chuyển nhượng 3 năm."
     },
     {
      "id": "20261205-14h-08",
@@ -1006,7 +1000,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261205-14h-12",
-     "ly": "Công nghệ: tác tử AI đọc thẳng giá, bỏ qua banner quảng cáo nên Cloudflare chặn tác tử trên trang có quảng cáo (bài 07); Siri của Apple dẫn link về bài gốc để báo đối tác vẫn có lượt đọc khi AI trả lời thay."
+     "ly": "Công nghệ: theo bài 07, tác tử AI đọc thẳng giá, bỏ qua banner quảng cáo — nguồn lợi nhuận của sàn; Siri của Apple dẫn link về bài gốc để báo đối tác vẫn có lượt đọc khi AI trả lời thay."
     }
    ],
    "tk": [
@@ -1042,8 +1036,8 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 45,
-      "ly": "Mới có dấu hiệu gián tiếp: Việt Nam chiếm 0,47% yêu cầu mua sắm của tác tử, hạng 13."
+      "gt": 70,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ: chủ shop thương mại điện tử; số Việt Nam 0,47%, hạng 13 còn rất nhỏ nên chưa đủ coi là nhu cầu."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -1115,7 +1109,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261205-14h-02",
-     "ly": "Tỷ giá: thị trường Mỹ đặt xác suất Fed tăng 0,25 điểm % ngày 9/12 trên 94% (bài 02); MBS dựa vào USD mạnh (DXY +2,46% tháng 11) và kỳ Fed này để nói áp lực USD/VND còn tới cuối năm."
+     "ly": "Tỷ giá: thị trường Mỹ đặt xác suất Fed tăng 0,25 điểm % ngày 9/12 trên 94% (bài 02); Fed tăng lãi suất thì USD có thể mạnh thêm, đúng lúc MBS nhận định áp lực USD/VND còn tới cuối năm."
     },
     {
      "id": "20261205-14h-06",
@@ -1132,7 +1126,7 @@ window.TNO = {
    "coHoi": null,
    "cauHoi": {
     "xayRa": "MBS Research nhận định áp lực tỷ giá còn đến cuối năm và dự báo USD/VND cuối năm 26.400–26.600. Trong tháng 11, NHNN bơm ròng 101.200 tỷ qua OMO; DXY +2,46% lên 104,39.",
-    "taiSao": "Theo MBS: USD mạnh toàn cầu (DXY +2,46% tháng 11) tạo áp lực lên tỷ giá; trong nước, lãi suất tương đối cao, FDI và xuất khẩu hỗ trợ tiền đồng (xuất siêu hàng hóa tháng 11 là 4,2 tỷ USD). Lãi huy động khó tăng nhờ NHNN bơm qua OMO và hoán đổi ngoại tệ.",
+    "taiSao": "Theo MBS: lãi suất trong nước tương đối cao, FDI và xuất khẩu hỗ trợ tiền đồng; lãi huy động khó tăng nhờ NHNN bơm qua OMO và hoán đổi ngoại tệ. Báo chưa nêu MBS giải thích vì sao áp lực tỷ giá còn kéo dài; số liệu đi kèm cho thấy DXY tháng 11 +2,46% (suy luận: USD mạnh là bối cảnh).",
     "kinhTe": "Tỷ giá USD/VND vẫn chịu sức ép từ USD mạnh, nhưng xuất siêu và FDI giữ tiền đồng ổn định hơn. Tín dụng riêng tháng 11 tăng 2,4%, nhanh nhất 5 tháng, cho thấy nhu cầu vốn cao trong khi NHNN dùng OMO giữ thanh khoản. Khảo sát Reuters ngày 2/12 với 93 chuyên gia: toàn bộ dự báo Fed tăng 0,25 điểm % ngày 9/12.",
     "huongLoi": [
      "Doanh nghiệp xuất khẩu: tỷ giá còn áp lực nên giá trị đơn hàng tính ra đồng có thể cao hơn",
@@ -1145,10 +1139,10 @@ window.TNO = {
     "coHoi": "Viết một bài fanpage kèm file bảng tính mẫu do AI dựng: chủ doanh nghiệp nhập khẩu điền tỷ giá hiện hành và khoảng 26.400–26.600 (dự báo của MBS) để xem chi phí đơn hàng tính ra đồng thay đổi thế nào."
    },
    "chuoi": [
-    "DXY tháng 11 tăng 2,46% lên 104,39",
-    "Áp lực lên tỷ giá USD/VND có thể còn đến cuối năm",
-    "NHNN có thể tiếp tục bơm tiền, hoán đổi ngoại tệ",
-    "Lãi huy động có thể đi ngang hoặc giảm nhẹ"
+    "Fed được dự báo tăng 0,25 điểm % ngày 9/12",
+    "USD có thể giữ sức mạnh so với các đồng tiền",
+    "Giá USD tính ra đồng có thể tiếp tục chịu sức ép",
+    "Chi phí nhập khẩu, trả nợ ngoại tệ có thể tăng"
    ],
    "phien": "2026-12-05-14h",
    "lq": [
@@ -1238,7 +1232,7 @@ window.TNO = {
      "Nhà máy AI đóng container",
      "Tính toán trên quỹ đạo"
     ],
-    "vietNam": "Bài không có số liệu về Việt Nam. Với chủ doanh nghiệp Việt, đây là bối cảnh để giải thích vì sao chi phí suy luận của tác tử AI nhiều bước cao hơn chat thường.",
+    "vietNam": "Bài không có số liệu về Việt Nam. Với chủ doanh nghiệp Việt, đây là bối cảnh để giải thích vì sao chi phí suy luận của tác tử AI nhiều bước cao hơn chat thường. Việc làm được: đưa ví dụ một yêu cầu Agent đẻ ra hàng chục tác tử con, hàng chục triệu token vào buổi học để giải thích vì sao chi phí dùng Agent cao hơn chat.",
     "ruiRo": "Số 600 tỷ USD, 1.000 tủ/tháng và mốc 2027 là lời Nvidia, chưa kiểm chứng độc lập. Việc chip tiên tiến có lọt sang Trung Quốc hay không vẫn đang bị chất vấn; bài Ebrun chỉ đọc khoảng 70%.",
     "diem": [
      {
@@ -1326,7 +1320,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261205-14h-07",
-     "ly": "Chuỗi cung ứng: Amazon đang siết sản phẩm và công cụ AI trên sàn của mình — đồ chơi AI phải duyệt trước khi bán, còn theo Ebrun ở bài 07, Amazon đã chặn tác tử Muse đặt hàng; người bán trên Amazon Mỹ chịu luật sàn chặt hơn với mọi thứ có AI."
+     "ly": "Công nghệ: Amazon đang siết sản phẩm và công cụ AI trên sàn của mình — đồ chơi AI phải duyệt trước khi bán, còn theo Ebrun ở bài 07, Amazon đã chặn tác tử Muse đặt hàng; người bán trên Amazon Mỹ chịu luật sàn chặt hơn với mọi thứ có AI."
     }
    ],
    "tk": [
@@ -1441,7 +1435,7 @@ window.TNO = {
      "Trường miễn phí, có trợ cấp",
      "Đổi sang chip, robot, y tế"
     ],
-    "vietNam": "Bài không có số liệu Việt Nam. Nhóm có thể liên quan là công ty phần mềm sản phẩm, công ty gia công và người trẻ muốn vào nghề lập trình.",
+    "vietNam": "Bài không có số liệu Việt Nam. Nhóm có thể liên quan là công ty phần mềm sản phẩm, công ty gia công và người trẻ muốn vào nghề lập trình. Việc làm được: thêm vào khoá AI cho chủ doanh nghiệp một phần về vị trí người mới khi AI viết mã thay, lấy ca Zoho và TCS, Infosys làm so sánh.",
     "ruiRo": "Đây là trường hợp của một hãng, và các hãng dịch vụ IT Ấn Độ vẫn tuyển. Số của SignalFire và Stanford là số chung của ngành. Bài đăng lại từ WeChat nên cần đối chiếu nguồn gốc trước khi dẫn.",
     "diem": [
      {
@@ -1519,7 +1513,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261205-14h-07",
-     "ly": "Công nghệ: khi trợ lý AI đọc thay người, trang nội dung mất lượt xem quảng cáo — Cloudflare đã chặn tác tử mua sắm trên trang có quảng cáo vì vậy (bài 07); Apple chọn ký với tòa soạn và dẫn link về bài gốc."
+     "ly": "Công nghệ: theo bài 07, tác tử AI đọc thẳng giá và bỏ qua banner quảng cáo, còn Cloudflare mặc định chặn tác tử mua sắm trên trang có quảng cáo; Apple chọn ký với tòa soạn và dẫn link về bài gốc."
     }
    ],
    "tk": [
@@ -1644,7 +1638,7 @@ window.TNO = {
      "Lớp tương thích CUDA (KUDA)",
      "Một mô hình chạy nhiều hãng chip"
     ],
-    "vietNam": "Bài không có số liệu Việt Nam. Người làm robot, thiết bị biên (edge) hay bo mạch nhúng có thể theo dõi; chủ doanh nghiệp dịch vụ thông thường chưa dùng được ngay.",
+    "vietNam": "Bài không có số liệu Việt Nam. Người làm robot, thiết bị biên (edge) hay bo mạch nhúng có thể theo dõi; chủ doanh nghiệp dịch vụ thông thường chưa dùng được ngay. Với anh, tin này chỉ dùng làm tư liệu khi giảng về rủi ro phụ thuộc một nhà cung cấp chip.",
     "ruiRo": "Mọi số đo hiệu năng do tác giả tự công bố, chưa có đo độc lập. Đây là mã của một cá nhân; chưa có phản hồi từ Nvidia, Qualcomm hay Broadcom.",
     "diem": [
      {
@@ -1760,10 +1754,10 @@ window.TNO = {
    },
    "chuoi": [
     "Moutai hạ giá chính thức xuống 218 NDT",
-    "Giá niêm yết sát giá thị trường hơn",
-    "Người uống thật thử rượu với chi phí thấp hơn",
+    "Giá niêm yết có thể sát giá bán thật hơn",
+    "Người uống thật có thể thử rượu rẻ hơn",
     "Kênh bán chính thức có thể hút thêm khách",
-    "Hãng Tương hương khác có thể cân nhắc giá"
+    "Hãng Tương hương khác có thể chịu sức ép giữ khách"
    ],
    "phien": "2026-12-05-14h",
    "lq": [
@@ -15409,8 +15403,8 @@ window.TNO = {
    "nguon": "Tổng Biên Tập AI",
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 14h 05/12: Vietcombank bán riêng lẻ thu khoảng 17.817 tỷ, Nasdaq −2,37% vì Nvidia, vàng SJC 138 triệu",
-   "tomTat": "Vietcombank bán riêng lẻ gần 357,7 triệu cổ phiếu, Mizuho chi khoảng 9.200 tỷ. Phố Wall 4/12: Nasdaq −2,37%, Nvidia gần −8% vì hoãn nộp báo cáo quý. Theo WSJ (nguồn ẩn danh), doanh thu quy năm OpenAI thấp hơn dự kiến gần 20%.",
+   "tieuDe": "Bản tin 14h 05/12: Vietcombank chào bán riêng lẻ 17.817 tỷ, Nasdaq −2,37% vì Nvidia, vàng SJC 138 triệu",
+   "tomTat": "Vietcombank lập phương án chào bán riêng lẻ gần 357,7 triệu cổ phiếu, Mizuho dự kiến mua khoảng 9.200 tỷ. Phố Wall 4/12: Nasdaq −2,37%, Nvidia gần −8% vì hoãn nộp báo cáo quý. Theo WSJ (nguồn ẩn danh), doanh thu quy năm OpenAI thấp hơn dự kiến gần 20%.",
    "noiDung": "",
    "tao": 1796455380000,
    "baiId": "20261205-14h-00"
@@ -15421,8 +15415,8 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Vietcombank bán riêng lẻ 357,7 triệu cổ phiếu giá 49.815 đồng, Mizuho chi 9.200 tỷ, SCIC lần đầu mua",
-   "tomTat": "Vietcombank chào bán riêng lẻ gần 357,7 triệu cổ phiếu giá 49.815 đồng, thu khoảng 17.817 tỷ. Mizuho mua khoảng 9.200 tỷ, SCIC lần đầu mua khoảng 5.000 tỷ; sở hữu nước ngoài lên tối đa 24,54%.",
+   "tieuDe": "Vietcombank lập phương án chào bán riêng lẻ 357,7 triệu cổ phiếu giá 49.815 đồng, Mizuho dự kiến mua 9.200 tỷ",
+   "tomTat": "Vietcombank lập phương án chào bán riêng lẻ gần 357,7 triệu cổ phiếu giá 49.815 đồng, dự kiến thu khoảng 17.817 tỷ, chờ Ủy ban Chứng khoán chấp thuận. Mizuho dự kiến mua khoảng 9.200 tỷ, SCIC khoảng 5.000 tỷ.",
    "noiDung": "Dữ kiện:\n- Vietcombank chào bán riêng lẻ (phát hành cho 6 nhà đầu tư chọn trước) khoảng 4,28% số cổ phiếu đang lưu hành, giá 49.815 đồng/cổ phiếu, thu khoảng 17.817 tỷ; thị giá phiên 4/12 là 49.800 đồng (Vietstock 11:09 05/12)\n- Mizuho Bank (đang nắm 15%) mua hơn 184,7 triệu cổ phiếu, khoảng 9.200 tỷ, lên 16,5%; SCIC mua hơn 100,37 triệu cổ phiếu, khoảng 5.000 tỷ, sở hữu 1,15% — trước đó không nắm cổ phiếu VCB (Vietstock 11:09 05/12)\n- Vốn điều lệ từ 83.557 tỷ lên khoảng 87.134 tỷ; sở hữu nước ngoài từ 19,64% lên tối đa 24,54% (trần 30%); hạn chế chuyển nhượng 1 năm, riêng Mizuho 3 năm (Vietstock 11:09 05/12)\n- Quý III/2026 lãi trước thuế gần 11.218 tỷ, xấp xỉ cùng kỳ do trích lập dự phòng tăng gần 8 lần; nợ xấu cuối quý III +32% so đầu năm; cổ phiếu VCB −13% từ đầu năm (Vietstock 11:09 05/12)\n- Chào bán trong tháng 12/2026 sau khi Ủy ban Chứng khoán Nhà nước chấp thuận; tiền dùng cho tín dụng 2027–2028, ưu tiên doanh nghiệp FDI, tín dụng xanh và bán lẻ (Vietstock 11:09 05/12)\n\nGóc nhìn: Đây là tin về vốn, chưa phải tin về giá cổ phiếu. Điểm cần theo dõi là hạn mức và điều kiện vay năm 2027–2028; nguồn chỉ nêu nhóm ưu tiên, chưa có số hạn mức.",
    "tao": 1796455380000,
    "baiId": "20261205-14h-01"
@@ -15471,7 +15465,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: Bitcoin có lúc rơi xuống 41.985 USD, Standard Chartered hạ dự báo cuối năm còn 60.000 USD",
    "tomTat": "Tin nhanh CK ghi Bitcoin có lúc xuống 41.985 USD (−22% ngày 4/12); CafeF ghi 50.861 USD (−gần 14%). Standard Chartered hạ dự báo cuối năm từ 100.000 xuống 60.000 USD vì lo ngại lượng tử và AI.",
-   "noiDung": "Dữ kiện:\n- Bitcoin lao xuống 41.985 USD, giảm tới 22% trong ngày 4/12, thấp nhất từ tháng 1/2024 (Tin nhanh CK 08:42 05/12)\n- Theo Reuters qua CafeF: Bitcoin 50.861 USD (−gần 14%), vốn hóa tiền số dưới 2.000 tỷ USD, mất khoảng 200 tỷ USD trong 24 giờ; Tin nhanh CK ghi vốn hóa dưới 1.000 tỷ USD — hai báo lệch gấp đôi, chưa phân xử được (CafeF 12:07 05/12; Tin nhanh CK 08:42 05/12)\n- Hơn 3,7 tỷ USD vị thế bị thanh lý (đóng lệnh cưỡng bức khi giá đi ngược) của 513.199 người giao dịch trong 24 giờ, 86,1% là vị thế đặt cược giá lên (CoinGlass); ETF Bitcoin giao ngay ở Mỹ rút ròng 715,61 triệu USD ngày 3/12 (Tin nhanh CK 08:42 05/12)\n- Standard Chartered hạ dự báo Bitcoin cuối năm từ 100.000 xuống 60.000 USD; Tin nhanh CK ghi năm 2027 còn 100.000 USD, 36Kr ghi mục tiêu 2030 còn 250.000 USD (Tin nhanh CK 08:42 05/12; 36Kr ~12:20 05/12)\n- Hangzhou Liang'an (杭州量安), công ty mật mã chống máy tính lượng tử, gọi hơn 100 triệu NDT vòng B và B+ từ 9 nhà đầu tư; tiền dùng làm chip mật mã chống lượng tử, mô hình lớn về an toàn mật mã và mở rộng thị trường (36Kr ~11:20 05/12)\n\nGóc nhìn: Hai mức giá, hai mức vốn hóa lệch nhau chưa phân xử được — khi trích phải ghi báo nào, giờ nào. Chưa có bằng chứng công khai máy tính lượng tử hiện nay phá được mật mã tiền số; đừng viết như đã xác nhận.",
+   "noiDung": "Dữ kiện:\n- Bitcoin lao xuống 41.985 USD, giảm tới 22% trong ngày 4/12, thấp nhất từ tháng 1/2024 (Tin nhanh CK 08:42 05/12)\n- Theo Reuters qua CafeF: Bitcoin 50.861 USD (−gần 14%), vốn hóa tiền số dưới 2.000 tỷ USD, mất khoảng 200 tỷ USD trong 24 giờ; Tin nhanh CK ghi vốn hóa dưới 1.000 tỷ USD — hai báo lệch gấp đôi, chưa phân xử được (CafeF 12:07 05/12; Tin nhanh CK 08:42 05/12)\n- Hơn 3,7 tỷ USD vị thế bị thanh lý (đóng lệnh cưỡng bức khi giá đi ngược) của 513.199 người giao dịch trong 24 giờ, 86,1% là vị thế đặt cược giá lên (CoinGlass); ETF Bitcoin giao ngay ở Mỹ rút ròng 715,61 triệu USD ngày 3/12 (Tin nhanh CK 08:42 05/12)\n- Standard Chartered hạ dự báo Bitcoin cuối năm từ 100.000 xuống 60.000 USD; Tin nhanh CK ghi năm 2027 còn 100.000 USD, 36Kr ghi mục tiêu 2030 còn 250.000 USD (Tin nhanh CK 08:42 05/12; 36Kr ~12:20 05/12)\n\nGóc nhìn: Hai mức giá, hai mức vốn hóa lệch nhau chưa phân xử được — khi trích phải ghi báo nào, giờ nào. Chưa có bằng chứng công khai máy tính lượng tử hiện nay phá được mật mã tiền số; đừng viết như đã xác nhận.",
    "tao": 1796455380000,
    "baiId": "20261205-14h-05"
   },
@@ -15955,7 +15949,7 @@ window.TNO = {
   {
    "id": "n2",
    "icon": "chart",
-   "text": "Vietcombank bán riêng lẻ 357,7 triệu cổ phiếu, Mizuho chi 9.200 tỷ",
+   "text": "Vietcombank chào bán riêng lẻ, dự kiến thu 17.817 tỷ",
    "link": "bai-viet.html?id=20261205-14h-01",
    "thoiGian": "2026-12-05T11:09:00+07:00"
   },
