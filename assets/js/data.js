@@ -2,17 +2,17 @@
  * DỮ LIỆU THẬT — Thiệp News OS
  * File do Tổng Biên Tập AI sinh tự động (.claude/skills/tong-bien-tap/scripts/xuat_ban.py).
  * ĐỪNG sửa tay: sửa file projects/tong-bien-tap/so-bai/<phiên>.json rồi chạy lại script.
- * Phiên mới nhất: 2026-12-05-21h · xuất bản 2026-12-05T21:40:00+07:00 · 155 bài trong 10 lần chạy.
+ * Phiên mới nhất: 2026-12-05-21h · xuất bản 2026-12-05T21:24:00+07:00 · 155 bài trong 10 lần chạy.
  */
 window.TNO = {
  "meta": {
-  "capNhat": "2026-12-05T21:40:00+07:00",
+  "capNhat": "2026-12-05T21:24:00+07:00",
   "phien": "2026-12-05-21h",
   "khung": "21h",
   "ngay": "2026-12-05",
   "soPhien": 10,
   "soBai": 155,
-  "phienBan": "2026-12-05-21h@2026-12-05T21:40:00+07:00"
+  "phienBan": "2026-12-05-21h@2026-12-05T21:24:00+07:00"
  },
  "nguon": {
   "cafebiz": {
@@ -203,7 +203,7 @@ window.TNO = {
     "Thuế quan"
    ],
    "nguon": "tong-bien-tap",
-   "thoiGian": "2026-12-05T21:40:00+07:00",
+   "thoiGian": "2026-12-05T21:24:00+07:00",
    "tuBanTin": "ca-hai",
    "anh": null,
    "namCauHoi": [
@@ -16530,7 +16530,7 @@ window.TNO = {
     "20261202-21h-13",
     "20261203-07h-02"
    ],
-   "capNhat": "2026-12-05T21:40:00+07:00"
+   "capNhat": "2026-12-05T21:24:00+07:00"
   },
   {
    "id": "co-ai-chay-tai-may",
@@ -16562,7 +16562,7 @@ window.TNO = {
    "bai": [
     "20261205-21h-02"
    ],
-   "capNhat": "2026-12-05T21:40:00+07:00"
+   "capNhat": "2026-12-05T21:24:00+07:00"
   },
   {
    "id": "co-dao-tao-ai-sme",
@@ -16992,7 +16992,7 @@ window.TNO = {
    "tieuDe": "Bản tin 21h 05/12: khối ngoại bán ròng 3.184,8 tỷ/tuần, Bitcoin −26% sau 7 ngày, MiniCPM5 đạt 123/126 điểm CMO",
    "tomTat": "Khối ngoại bán ròng 3.184,8 tỷ đồng tuần 30/11–4/12, riêng HDB 1.176,2 tỷ. Bitcoin giảm gần 26% trong 7 ngày, Trump Media bị gọi ký quỹ khoản vay 200 triệu USD. ModelBest mở mã MiniCPM5-15B, đề CMO 123/126 điểm.",
    "noiDung": "",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-00"
   },
   {
@@ -17004,7 +17004,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: khối ngoại bán ròng 3.184,8 tỷ tuần 30/11–4/12, riêng HDB 1.176 tỷ; 7 mã ngân hàng đỡ VN-Index",
    "tomTat": "Khối ngoại bán ròng 3.184,8 tỷ đồng tuần 30/11–4/12, HDB bị bán 1.176,2 tỷ. VN-Index tăng 5,65 điểm nhờ nhóm ngân hàng, trong khi VHM lấy đi hơn 6,5 điểm.",
    "noiDung": "Dữ kiện:\n- Khối ngoại bán ròng toàn thị trường 3.184,8 tỷ đồng tuần 30/11–4/12, giảm 43,6% so với tuần trước (−5.646,2 tỷ); HOSE −3.197,4 tỷ, HNX +24,5 tỷ, UPCoM −12 tỷ (Tin nhanh CK 11:02 05/12)\n- HDB bị bán ròng 1.176,2 tỷ (gần 44,1 triệu cổ phiếu), TCB được mua ròng 345,6 tỷ (hơn 10,2 triệu cổ phiếu) (Tin nhanh CK 11:02 05/12)\n- Chứng chỉ quỹ FUEVFVND bị rút 780 tỷ, FPT được mua ròng 243 tỷ; riêng phiên 2/12 có giao dịch thỏa thuận gần 43 triệu cổ phiếu HDB (0,66% vốn điều lệ), gần 921 tỷ, giá bình quân 21.415 đồng (VietnamBiz 15:12 05/12)\n- Lũy kế từ đầu năm đến 4/12 khối ngoại bán ròng toàn thị trường 131.951 tỷ đồng (~5,06 tỷ USD); riêng phiên 4/12 HOSE mua ròng 164,8 tỷ (Tin nhanh CK 11:02 05/12)\n- Nhóm ngân hàng là lực đỡ chính giúp VN-Index tăng gần 6 điểm: 7/10 mã đóng góp tích cực nhiều nhất là ngân hàng (TCB gần 2,1 điểm, VCB gần 1,1, CTG gần 1); VHM lấy đi hơn 6,5 điểm, vốn hóa mất gần 33.000 tỷ đồng (Vietstock 20:02 05/12)\n\nGóc nhìn: Hơn một phần ba lượng bán ròng tuần đến từ một mã, có giao dịch thỏa thuận gần 921 tỷ, và phiên 4/12 HOSE đã mua ròng 164,8 tỷ. Nhưng lũy kế năm khối ngoại vẫn bán ròng 131.951 tỷ đồng — tuần này giảm tốc so với tuần trước, chưa đảo chiều.",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-01"
   },
   {
@@ -17016,7 +17016,7 @@ window.TNO = {
    "tieuDe": "ModelBest mở mã MiniCPM5-15B: 123/126 điểm đề CMO, theo hãng chạy 30 token/giây trên iPhone với ~3GB bộ nhớ",
    "tomTat": "ModelBest (面壁智能) mở mã MiniCPM5-15B-A2.5B: 15 tỷ tham số, mỗi token bật 2,5 tỷ. Đề CMO được 123/126 điểm (ban tổ chức xác nhận); iPhone 18 Pro Max 30 token/giây theo hãng.",
    "noiDung": "Dữ kiện:\n- ModelBest (面壁智能) mở mã MiniCPM5-15B-A2.5B, mô hình MoE (kiến trúc chia thành nhiều chuyên gia, mỗi lần chỉ bật một phần): tổng 15 tỷ tham số, mỗi token bật 2,5 tỷ (QbitAI 14:43 05/12)\n- Đề CMO: 123/126 điểm (ban tổ chức xác nhận), làm 4,5 giờ mỗi ngày như thí sinh; chỉ 1 thí sinh người đạt tuyệt đối cao điểm hơn; bị trừ 3 điểm ở câu 6 vì chỉ viết «tương tự suy ra» (QbitAI 14:43 05/12)\n- Theo ModelBest công bố: đề IMO năm nay 32/42 điểm (mốc huy chương vàng 29); trên iPhone 18 Pro Max chỉ dùng khoảng 3GB bộ nhớ thì chạy 30 token/giây, bỏ giới hạn bộ nhớ thì 52 token/giây (QbitAI 14:43 05/12)\n- QbitAI tự thử bản lượng tử 4 bit trên MacBook Pro M4 Pro 24GB, ngắt mạng: dựng lại chặng đua F1 50 vòng trong khoảng 3 phút; nhưng bài xác suất mô hình chọn chiến lược thắng 60% trong khi chiến lược tốt nhất thắng 61,2% (QbitAI 14:43 05/12)\n\nGóc nhìn: Đáng thử, nhưng thử trên máy và tài liệu thật của khách: các phép thử của QbitAI chỉ làm trên một máy 24GB và có cả kết quả chưa tối ưu.",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-02"
   },
   {
@@ -17028,7 +17028,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: Bitcoin giảm gần 26% trong 7 ngày; Trump Media bị gọi ký quỹ khoản vay 200 triệu USD",
    "tomTat": "Bitcoin giảm gần 26% trong 7 ngày, xuống dưới 45.000 USD. Trump Media nhận yêu cầu bổ sung tài sản cho khoản vay 200 triệu USD từ Blockchain.com; công ty nắm 15.649 BTC, giá mua bình quân 118.529 USD.",
    "noiDung": "Dữ kiện:\n- Bitcoin giảm gần 26% trong 7 ngày (CoinMarketCap), riêng thứ Sáu hơn 16%, xuống dưới 45.000 USD — thấp nhất từ cuối 1/2024 (VnEconomy 19:04 05/12)\n- Bài nêu Bitcoin bị bán vì lo ngại máy tính lượng tử phá được mã hóa (VnEconomy 19:04 05/12)\n- Ngày 5/12 Bitcoin xuống dưới 44.000 USD, kích hoạt làn sóng gọi ký quỹ (yêu cầu bổ sung tài sản thế chấp) ở các khoản vay bảo đảm bằng tiền số; Trump Media nhận yêu cầu tối 4/12 (giờ Mỹ) với khoản vay 200 triệu USD từ Blockchain.com (Vietstock 10:02 05/12)\n- Trump Media vay tổng 450 triệu USD (200 triệu từ Blockchain.com, 250 triệu từ Coinbase) bảo đảm bằng Bitcoin; nắm 15.649 BTC (cuối 9/2026), giá mua bình quân 118.529 USD/BTC (Vietstock 10:02 05/12)\n- Theo CoinDesk, Bitcoin giảm thêm 15% thì tài sản thế chấp có thể chạm ngưỡng thanh lý, bên cho vay có thể cho 12 giờ để trả nợ hoặc bổ sung tài sản; thông tin công ty chuyển thêm 25 triệu USD đến từ nguồn giấu tên, chưa xác nhận (Vietstock 10:02 05/12)\n\nGóc nhìn: Đây là bài học về đòn bẩy: vay thế chấp bằng tài sản biến động mạnh thì giá giảm là bị yêu cầu bổ sung ngay. Thông tin chuyển thêm 25 triệu USD mới từ nguồn giấu tên, chưa xác nhận.",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-03"
   },
   {
@@ -17040,7 +17040,7 @@ window.TNO = {
    "tieuDe": "VinEnergo và Trungnam đua 5 dự án điện tái tạo 1.400 MW, vốn gần 64.500 tỷ đồng",
    "tomTat": "VinEnergo và Trungnam Group cùng có tên trong 5 dự án điện gió, mặt trời ở Gia Lai, Khánh Hòa, tổng 1.400 MW, vốn gần 64.500 tỷ đồng. Techcombank bảo lãnh dự thầu cho VinEnergo, VPBank cho Trungnam.",
    "noiDung": "Dữ kiện:\n- Hòn Trâu (Gia Lai) giai đoạn 1: 750 MW, hơn 48.372 tỷ đồng — UBND Gia Lai chọn VinEnergo là nhà đầu tư duy nhất đáp ứng hồ sơ (Quyết định 464 ngày 3/2/2026) (CafeBiz 18:32 05/12)\n- Đợt sau gồm Hòa Sơn Suối Ông 4 (điện mặt trời, Khánh Hòa) 350 MW, ~5.592 tỷ; ba dự án điện gió Gia Lai mỗi dự án 100 MW: Xã Trang 3.408 tỷ, Xã Trang giai đoạn 2 3.350 tỷ, Bờ Ngoong 3.764 tỷ (CafeBiz 18:32 05/12)\n- Theo báo cáo ngành điện tháng 11 của SHS, danh mục VinEnergo được chấp thuận đến 9/2026 khoảng 2.921 MW, ~121.500 tỷ, gần 38% công suất điện gió – mặt trời địa phương mới chấp thuận từ 2025; đang khảo sát thêm gần 10.500 MW (CafeBiz 18:32 05/12)\n- Trungnam doanh thu 2025 khoảng 13.686 tỷ, đã đưa 1.630 MW tái tạo vào vận hành, dự kiến đầu tư ~165.000 tỷ giai đoạn 2026–2030 (CafeBiz 18:32 05/12)\n- Techcombank bảo lãnh dự thầu cho VinEnergo, VPBank bảo lãnh cho Trungnam (CafeBiz 18:32 05/12)\n\nGóc nhìn: Cuộc đua cho thấy điện tái tạo là lĩnh vực vốn lớn, cần cả bảo lãnh ngân hàng ngay từ khâu dự thầu. Bài chưa nêu kết quả đấu thầu của các dự án đợt sau.",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-04"
   },
   {
@@ -17052,7 +17052,7 @@ window.TNO = {
    "tieuDe": "Theo Ebrun dẫn lại, Tencent thử nội bộ trợ lý AI mua sắm Xiaotan; WeChat Store Double 12 giảm tối đa 12,5%",
    "tomTat": "Theo tin Ebrun dẫn lại (chưa có xác nhận chính thức), Tencent thử nội bộ Xiaotan, chưa mở cho người dùng. Double 12 trên WeChat Store chạy 4/12–30/12, phiếu liên cửa hàng tối đa 12,5%.",
    "noiDung": "Dữ kiện:\n- Theo tin Ebrun dẫn lại («据消息»), Tencent đang thử nội bộ Xiaotan (小探), trợ lý AI mua sắm trong WeChat; đây là thử nghiệm nội bộ, chưa mở cho người dùng (Ebrun 17:34 05/12)\n- Double 12 trên WeChat Store (微信小店) chạy từ 4/12 đến 30/12, phiếu giảm liên cửa hàng tối đa 12,5% (Ebrun 17:34 05/12)\n- Với nhà bán thường, nền tảng và nhà bán góp 1:1, phần nhà bán chịu tối đa 6,25% giá đăng ký; phiếu riêng của người livestream do nền tảng trả 100% (Ebrun 17:34 05/12)\n- Ngày 3/12, WeChat công bố xử phạt phòng livestream giả tạo cảnh «đang bán chạy»: có thể bị nhắc, giảm đề xuất, cắt sóng, cấm livestream hoặc khoá tài khoản (Ebrun 17:34 05/12)\n\nGóc nhìn: Xiaotan mới là tin dẫn lại, chưa ai xác nhận — dùng làm ví dụ cho bài giảng xu hướng mua sắm qua trợ lý AI, chưa phải việc cần làm ngay.",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-05"
   },
   {
@@ -17064,7 +17064,7 @@ window.TNO = {
    "tieuDe": "75,5% doanh nghiệp không vay được nếu thiếu tài sản bảo đảm; Luật DNNVV hiệu lực 1/7/2027",
    "tomTat": "Bộ Tài chính: 93,5% khoản vay đòi tài sản bảo đảm, cao hơn mức 67–68% của khu vực. Khảo sát VCCI: 75,5% doanh nghiệp không vay được nếu thiếu tài sản bảo đảm. Luật Phát triển doanh nghiệp nhỏ và vừa có hiệu lực 1/7/2027.",
    "noiDung": "Dữ kiện:\n- Đại diện Bộ Tài chính nêu 93,5% khoản vay đòi tài sản bảo đảm, cao hơn mức 67–68% của khu vực; khảo sát VCCI: 75,5% doanh nghiệp không vay được nếu thiếu tài sản bảo đảm (Báo Đầu tư 17:31 05/12)\n- Dư nợ doanh nghiệp nhỏ và vừa cuối 9/2026 trên 4,1 triệu tỷ (+~14% so cuối 2025), chiếm 19–20% dư nợ dù khối này chiếm ~98% số doanh nghiệp, ~30% GDP (Báo Đầu tư 17:31 05/12)\n- 20 ngân hàng có gói tín dụng ưu đãi 416.000 tỷ (đến 12/11); 24/29 quỹ bảo lãnh tín dụng còn hoạt động, tổng vốn ~1.510 tỷ, dư nợ bảo lãnh chỉ trên 133 tỷ (Báo Đầu tư 17:31 05/12)\n- Quỹ Phát triển doanh nghiệp nhỏ và vừa sau 13 năm mới giải ngân ~1.400/2.000 tỷ được chấp thuận (Báo Đầu tư 17:31 05/12)\n- Luật Phát triển doanh nghiệp nhỏ và vừa (Quốc hội thông qua 20/11/2026) có hiệu lực 1/7/2027: doanh nghiệp doanh thu tối đa 10 tỷ/năm được chọn cách tính thuế TNDN; dành ít nhất 20% giá trị mua sắm công hằng năm cho khối này (Báo Đầu tư 17:31 05/12)\n\nGóc nhìn: Dư nợ trên 4,1 triệu tỷ cho thấy khối này vẫn vay nhiều, nhưng dư nợ bảo lãnh chỉ trên 133 tỷ trên tổng vốn ~1.510 tỷ cho thấy kênh bảo lãnh mới giải ngân rất ít. Đề xuất đang hướng tới cho vay theo dòng tiền và hóa đơn, nên sổ sách hóa đơn rõ ràng là lợi thế.",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-06"
   },
   {
@@ -17076,7 +17076,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: theo một nhà sản xuất, người làm phim ngắn AI chỉ nhận 10–15% doanh thu; chi phí ~500 NDT/phút",
    "tomTat": "Theo nhà sản xuất tên «豆子», người làm phim chỉ nhận khoảng 10–15% doanh thu cuối; AI kéo chi phí xuống khoảng 500 NDT mỗi phút. Ba số 98,7% / 95% / 1,3% trong bài không nêu nguồn.",
    "noiDung": "Dữ kiện:\n- Theo một nhà sản xuất tên «豆子», nhà sản xuất chỉ nhận khoảng 10–15% doanh thu cuối, phần lớn không có mức bảo đảm; AI kéo chi phí xuống khoảng 500 NDT mỗi phút, đội khoảng 10 người làm 50 tập trong 20 ngày (36Kr 19:19 04/12)\n- Bài ghi 98,7% phim mới không hoàn vốn trong nửa năm, khoảng 95% đơn vị sản xuất vẫn lỗ, nếu lấy 50 triệu lượt xem làm mốc hoà vốn thì chỉ 1,3% vượt; bài không nêu nguồn của ba số này (36Kr 19:19 04/12)\n- DataEye ước tính thị trường phim hoạt hình AI năm 2025 đạt 16,8 tỷ NDT, dự báo năm 2026 (gồm cả phim hoạt hình và phim người thật mô phỏng) đạt 40 tỷ NDT; hai năm đếm khác phạm vi nên không so tăng trưởng (36Kr 19:19 04/12)\n- DataEye: đến tháng 2/2026 có 120.000 phim hoạt hình đang chiếu, chưa đến 150 phim vượt 100 triệu lượt xem; Hongguo (红果) đến 27/10 đã xử lý 20.426 phim kém chất lượng, trùng lặp (36Kr 19:19 04/12)\n\nGóc nhìn: Nói thẳng với học viên định đi đường phim ngắn: mức chia 10–15% là lời một nhà sản xuất, nhưng hai ca thắng trong bài đều nhờ gương mặt riêng và kịch bản có logic, không nhờ làm nhiều.",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-07"
   },
   {
@@ -17088,7 +17088,7 @@ window.TNO = {
    "tieuDe": "Starlink giảm 50% giá thiết bị, Mini còn 4,33 triệu; sau 3 tháng mới 633 thuê bao",
    "tomTat": "Website Starlink Việt Nam giảm 50% giá hai dòng thiết bị: Mini còn 4,33 triệu đồng (trước 8,65 triệu), Standard 4X còn 5,13 triệu. Dịch vụ chạy từ giữa tháng 8, sau khoảng 3 tháng có 633 thuê bao.",
    "noiDung": "Dữ kiện:\n- Mini 4,33 triệu đồng (trước 8,65 triệu); Standard 4X 5,13 triệu (trước hơn 10,27 triệu) — ưu đãi có thời hạn, bài không nêu ngày kết thúc (GenK 16:40 05/12)\n- Gói thấp nhất (Mini, 100 Mbps) tổng chi phí ban đầu ~4,9 triệu gồm cước tháng đầu; gói Max (tối đa 400 Mbps) ~5,7 triệu (GenK 16:40 05/12)\n- Dịch vụ chạy từ giữa tháng 8, sau khoảng 3 tháng có 633 thuê bao kích hoạt; giấy phép cho phép tối đa 600.000 thiết bị đầu cuối, 4 trạm gateway giai đoạn đầu (GenK 16:40 05/12)\n- Việt Nam đã phủ 4G 99,8% dân số, hơn 87% hộ có cáp quang; khảo sát của VnExpress với ~8.500 độc giả cho thấy 74% không định dùng Starlink (GenK 16:40 05/12)\n- Cuối tháng 11, Viettel Telecom đã công bố cung cấp dịch vụ Starlink (GenK 16:40 05/12)\n\nGóc nhìn: Bài không nêu lý do giảm giá. Số 633 thuê bao so với giấy phép 600.000 thiết bị cho thấy dịch vụ còn rất xa mức tối đa được cấp phép; cần xem số thuê bao sau khi ưu đãi kết thúc.",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-08"
   },
   {
@@ -17100,7 +17100,7 @@ window.TNO = {
    "tieuDe": "OpenAI tuyên bố bác bỏ giả thuyết Poincaré trơn 4 chiều bằng 6 bài do AI viết, chưa được kiểm chứng",
    "tomTat": "OpenAI đưa lên GitHub 6 bài báo do một mô hình nội bộ viết, bài đầu dài 177 trang, tuyên bố có phản ví dụ cho giả thuyết Poincaré trơn 4 chiều. Chưa được các nhà toán học thẩm định.",
    "noiDung": "Dữ kiện:\n- OpenAI đưa lên github.com/openai/math 6 bài báo do một mô hình nội bộ chưa đặt tên viết; bài đầu dài 177 trang, câu đầu tóm tắt tuyên bố đã tìm ra phản ví dụ cho giả thuyết Poincaré trơn 4 chiều (QbitAI 16:05 05/12)\n- Giả thuyết có từ năm 1904; bản tô-pô 4 chiều đã được Michael Freedman giải năm 1982, bản 3 chiều được Perelman giải năm 2003, bản trơn 4 chiều vẫn chưa ai giải (QbitAI 16:05 05/12)\n- Kho toán của OpenAI có 736 bài báo, 376 nhóm kết quả, từ cùng một mô hình nội bộ; khoảng 42% kết luận lõi có chứng minh bằng Lean (ngôn ngữ để máy kiểm chứng chứng minh) (QbitAI 16:05 05/12)\n- OpenAI ghi trên kho: nên coi các bài là dữ liệu nghiên cứu thô; trong yêu cầu gộp mã, OpenAI ghi lúc chuẩn bị chưa chạy Lean và công cụ đối chiếu; phần «vô hạn mặt cầu» không thuộc phạm vi kiểm chứng của bản Lean (QbitAI 16:05 05/12)\n\nGóc nhìn: Chưa có thẩm định thì chỉ nên nói «OpenAI tuyên bố». Dùng làm tư liệu cho buổi nói về giới hạn của AI: kết quả có đẹp đến đâu vẫn phải qua bước kiểm chứng.",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-09"
   },
   {
@@ -17112,7 +17112,7 @@ window.TNO = {
    "tieuDe": "Tuần 29/11–5/12: DXY +2,6% trong tháng, Mỹ công bố trần thuế quan mới với hàng Trung Quốc",
    "tomTat": "DXY +0,9% trong tuần, +2,6% trong tháng; đồng rial Iran mất khoảng 10% trong một tuần. Mỹ công bố trần thuế quan mới với hàng Trung Quốc (bài không nêu mức trần); Fed họp 8–9/12.",
    "noiDung": "Dữ kiện:\n- DXY (chỉ số USD) +0,9% trong tuần, +2,6% trong tháng; đồng rial Iran trên thị trường phi chính thức vượt 3 triệu rial/USD, mất khoảng 10% trong một tuần và gần một nửa kể từ cuối tháng 2 (VnEconomy 19:04 05/12)\n- Ấn Độ tăng trưởng quý III/2026 7,9% (VnEconomy 19:04 05/12)\n- Mỹ cảnh báo doanh nghiệp về rủi ro làm ăn với Trung Quốc và công bố trần thuế quan mới với hàng Trung Quốc; bài không nêu mức trần cụ thể (VnEconomy 19:04 05/12)\n- Cổ phiếu AI bị bán sau phiên điều trần của CEO Nvidia (VnEconomy 19:04 05/12)\n- Fed họp 8–9/12 và vẫn được dự báo tăng lãi suất; lãnh đạo Mỹ và Trung Quốc dự kiến gặp nhau tại G20 Miami trong chưa đầy hai tuần tới (VnEconomy 19:04 05/12)\n\nGóc nhìn: Bài nêu Mỹ công bố trần thuế quan mới nhưng không nêu mức cụ thể, nên chưa thể tính tác động lên hàng xuất khẩu. Cuộc họp Fed 8–9/12 và cuộc gặp tại G20 Miami là hai mốc cần theo dõi để đọc tiếp hướng đi của USD.",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-10"
   },
   {
@@ -17124,7 +17124,7 @@ window.TNO = {
    "tieuDe": "Danyang làm hơn 400 triệu tròng kính mỗi năm, ~40% thế giới, nhưng giá do người mua quyết định",
    "tomTat": "Danyang (丹阳, Giang Tô) làm hơn 400 triệu tròng kính mỗi năm, tỷ lệ thế giới ghi 40% (truyền thông) hoặc 50% (trang chính quyền). Wanxin chiếm 15,2% sản lượng nhưng chỉ 8,7% doanh số năm 2022.",
    "noiDung": "Dữ kiện:\n- Danyang (丹阳, Giang Tô) làm hơn 400 triệu «副» tròng kính mỗi năm (副 thường là «cặp», nhưng bài dùng lỏng), khoảng 70% cả nước; tỷ lệ thế giới truyền thông ghi 40%, trang chính quyền ghi 50%, bài chọn mức thấp (Huxiu 18:03 05/12)\n- Hơn 1.600 doanh nghiệp kính mắt, hơn 50.000 lao động; xuất khẩu kính năm 2025 là 5,162 tỷ NDT (+4,8%) (Huxiu 18:03 05/12)\n- Wanxin (万新), hãng tròng kính lớn nhất địa phương: năm 2022 chiếm 15,2% sản lượng bán cả nước (hạng 1) nhưng chỉ 8,7% doanh số (hạng 3); giao tròng đặt riêng đúng hạn 48 giờ trên 95% đơn (Huxiu 18:03 05/12)\n- Zeiss, Hoya và Essilor chiếm khoảng 60% doanh số kính toàn cầu; một mũi khoan báo giá ở nước ngoài hơn 300 NDT, ở Danyang vài chục NDT (Huxiu 18:03 05/12)\n\nGóc nhìn: Hai bài học nên mang vào tư vấn khách nhập khẩu: cụm giá rẻ không đồng nghĩa có quyền định giá, và phần chênh lời nằm ở thương hiệu, kênh bán, dịch vụ.",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-11"
   },
   {
@@ -17136,7 +17136,7 @@ window.TNO = {
    "tieuDe": "Hà Nội xử lý xong 185/251 dự án tồn đọng, vốn khoảng 126.390 tỷ; 38 dự án phải xong trong tháng 12",
    "tomTat": "Ngày 4/12 Hà Nội rà soát 251 dự án tồn đọng: xử lý xong 185 dự án (108 đầu tư công, 56 vốn ngoài ngân sách, 21 BT), vốn ~126.390 tỷ. Còn 66 dự án: 9 đề xuất chấm dứt, 19 xem xét điều chỉnh chủ trương, 38 xử lý trong tháng 12.",
    "noiDung": "Dữ kiện:\n- Ngày 4/12 Phó Bí thư Thường trực Thành ủy Hà Nội Nguyễn Trọng Đông chủ trì rà soát tiến độ tháo gỡ 251 dự án tồn đọng, kéo dài, theo dõi trên Hệ thống 751 (VnEconomy 06:17 05/12)\n- Đã xử lý 185 dự án (108 đầu tư công, 56 vốn ngoài ngân sách, 21 dự án BT), vốn ~126.390 tỷ, diện tích ~1.716,3 ha (VnEconomy 06:17 05/12)\n- Trong 108 dự án đầu tư công: 26 đã xây xong, 20 dừng/chấm dứt, 62 được tháo gỡ để làm tiếp (VnEconomy 06:17 05/12)\n- Còn 66 dự án: 9 đề xuất chấm dứt, 19 đủ điều kiện xem xét điều chỉnh chủ trương, 38 xử lý trong tháng 12 (VnEconomy 06:17 05/12)\n- Thanh tra: 23 kết luận; kiến nghị xử lý về kinh tế 286,475 tỷ, đã thực hiện 205,638 tỷ (VnEconomy 06:17 05/12)\n\nGóc nhìn: Hạn tháng 12 cho 38 dự án là mốc cụ thể để theo dõi; 9 dự án đề xuất chấm dứt cho thấy không phải dự án nào cũng được làm tiếp. Bài chưa nêu tiến độ giải ngân thực tế của khoản vốn ~126.390 tỷ.",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-12"
   },
   {
@@ -17148,7 +17148,7 @@ window.TNO = {
    "tieuDe": "Cổ phiếu mới niêm yết khó bán: LPS thấp hơn giá IPO 49,5%; Việt Nam 7 thương vụ IPO năm 2026",
    "tomTat": "Làn sóng IPO trên HOSE năm 2026 tăng nguồn cung nhưng nhiều mã khó bán: CCC khớp bình quân ~1.120 cổ phiếu/phiên; LPS 15.150 đồng so với giá IPO 30.000 (−49,5%). Theo Deloitte, Việt Nam có 7 thương vụ IPO.",
    "noiDung": "Dữ kiện:\n- Thanh khoản bình quân/phiên: CCC ~1.120 cổ phiếu · TSA ~6.115 · NTC ~7.900 · GHC ~12.900 · ANT ~25.600 · PDV ~26.900 · DSH ~67.000 · DVV ~89.300 · HIO ~154.000 (Tin nhanh CK 06:58 05/12)\n- LPS 15.150 đồng so với giá IPO 30.000 (−49,5%, đã huy động 4.256 tỷ); HPA 24.000 so với giá quy đổi 38.000 (−36,8%); giá ngày 23/11 (Tin nhanh CK 06:58 05/12)\n- DMX ~75.900 so với 80.000 (huy động 13.315 tỷ); GEL ~24.150 so với giá đấu thấp nhất 28.000 (Tin nhanh CK 06:58 05/12)\n- Theo Deloitte (đến 20/11/2026), Đông Nam Á có 89 thương vụ IPO, huy động 5,1 tỷ USD; Việt Nam 7 thương vụ (năm 2025: 2) (Tin nhanh CK 06:58 05/12)\n- Tỷ lệ sở hữu nước ngoài ở Việt Nam khoảng 8%, so với Hàn Quốc 30%, Thái Lan hơn 20%, Malaysia 18% (Tin nhanh CK 06:58 05/12)\n\nGóc nhìn: Giá IPO không bảo đảm giá sau niêm yết: LPS thấp hơn giá IPO 49,5% và HPA thấp hơn giá quy đổi 36,8%. Nhận định 2026 là đáy chu kỳ là quan điểm của ông Lê Anh Tuấn, chưa phải kết luận của thị trường.",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-13"
   },
   {
@@ -17160,7 +17160,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: vàng nhẫn DOJI lên 133–138 triệu/lượng; SJC cao hơn giá thế giới quy đổi 16,5–17,9 triệu",
    "tomTat": "Chiều 5/12 vàng nhẫn DOJI 133–138 triệu/lượng (+2 triệu), Bảo Tín Minh Châu 133,2–137,7. SJC 134–138, cao hơn giá thế giới quy đổi 17,9 triệu (VietnamBiz) hoặc ~16,5 triệu (Tin nhanh CK).",
    "noiDung": "Dữ kiện:\n- Vàng nhẫn DOJI 133,0–138,0 triệu đồng/lượng (+2,0 / +2,0); Bảo Tín Minh Châu 133,2–137,7; khảo sát lúc 13:30 5/12 (VietnamBiz 14:14 05/12)\n- Vàng miếng SJC 134,0–138,0 triệu đồng/lượng; Tin nhanh CK ghi +2,5 so với cuối ngày 4/12, VietnamBiz ghi +0,5 so với 4/12 — hai báo dùng mốc so sánh khác nhau (VietnamBiz 14:14 05/12; Tin nhanh CK 11:01 05/12)\n- Vàng thế giới giao ngay 3.794,1 USD/ounce (+1,65%), chốt phiên Mỹ 4/12, thị trường nghỉ cuối tuần (VietnamBiz 14:14 05/12, theo Kitco)\n- VietnamBiz quy đổi vàng thế giới theo giá USD Vietcombank 26.280 ra ~120,1 triệu/lượng, thấp hơn SJC 17,9 triệu (VietnamBiz 14:14 05/12)\n- Tin nhanh CK quy đổi đã tính thuế, phí ra 121,5 triệu/lượng, chênh ~16,5 triệu (Tin nhanh CK 11:01 05/12)\n\nGóc nhìn: Hai mức chênh 17,9 và ~16,5 triệu/lượng khác nhau vì cách quy đổi: VietnamBiz quy đổi thô theo giá Vietcombank 26.280, Tin nhanh CK đã tính thuế, phí. Khi so sánh cần dùng cùng cách tính; mức tăng SJC +2,5 hay +0,5 cũng phụ thuộc mốc so sánh của từng báo.",
-   "tao": 1796481600000,
+   "tao": 1796480640000,
    "baiId": "20261205-21h-14"
   },
   {
@@ -17506,7 +17506,7 @@ window.TNO = {
    "icon": "bell",
    "text": "Bản tin 21h 05/12: 14 bài mới",
    "link": "bai-viet.html?id=20261205-21h-00",
-   "thoiGian": "2026-12-05T21:40:00+07:00"
+   "thoiGian": "2026-12-05T21:24:00+07:00"
   },
   {
    "id": "n2",
@@ -17527,7 +17527,7 @@ window.TNO = {
    "icon": "target",
    "text": "Cơ hội “Chuẩn bị cho Agent mua hàng hộ” vừa cập nhật",
    "link": "co-hoi.html#co-agent-mua-hang",
-   "thoiGian": "2026-12-05T21:40:00+07:00"
+   "thoiGian": "2026-12-05T21:24:00+07:00"
   }
  ]
 };
