@@ -240,7 +240,7 @@ window.TNO = {
        "id": "20261205-21h-01"
       },
       {
-       "t": "VnEconomy nêu Bitcoin bị bán vì lo ngại máy tính lượng tử phá được mã hóa; giá dưới 44.000 USD kích hoạt gọi ký quỹ ở khoản vay bảo đảm bằng tiền số.",
+       "t": "VnEconomy nêu Bitcoin bị bán vì lo ngại máy tính lượng tử phá được mã hóa. Theo Vietstock, giá dưới 44.000 USD kích hoạt gọi ký quỹ ở khoản vay bảo đảm bằng tiền số.",
        "id": "20261205-21h-03"
       },
       {
@@ -257,7 +257,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Dòng vốn: CEO Nvidia điều trần gần 12 giờ trước Hạ viện Mỹ → theo VnEconomy, cổ phiếu AI bị bán trong tuần; DXY vẫn +2,6% trong tháng.",
+       "t": "Dòng vốn: CEO Nvidia điều trần gần 12 giờ trước Hạ viện Mỹ → theo VnEconomy, cổ phiếu AI bị bán sau phiên điều trần.",
        "id": "20261205-21h-10"
       },
       {
@@ -380,7 +380,7 @@ window.TNO = {
      "huong": "giam"
     }
    ],
-   "gn": "Hơn một phần ba lượng bán ròng đến từ một mã, trong đó có giao dịch thỏa thuận gần 921 tỷ, và phiên 4/12 HOSE đã mua ròng 164,8 tỷ. Anh nên đọc đây là dòng tiền cục bộ, chưa phải xu hướng rút vốn chung.",
+   "gn": "Hơn một phần ba lượng bán ròng tuần đến từ một mã, có giao dịch thỏa thuận gần 921 tỷ, và phiên 4/12 HOSE đã mua ròng 164,8 tỷ. Nhưng lũy kế năm khối ngoại vẫn bán ròng 131.951 tỷ đồng — tuần này giảm tốc so với tuần trước, chưa đảo chiều.",
    "lienHe": [
     {
      "id": "20261205-14h-06",
@@ -415,14 +415,14 @@ window.TNO = {
     ],
     "batLoi": [
      "Quỹ ETF theo dõi chỉ số Việt Nam: chứng chỉ quỹ bị rút 780 tỷ",
-     "Nhóm tập đoàn và bất động sản lớn: bị khối ngoại bán ròng 519 tỷ và 357 tỷ ở hai mã đầu bảng"
+     "Nhóm tập đoàn và bất động sản lớn: VIC bị bán ròng 519 tỷ, VHM 357 tỷ — đứng thứ 3 và 4 trong danh sách bán ròng"
     ],
     "dongTien": "Nếu khối ngoại tiếp tục bán ròng thì dòng tiền trong nước phải gánh thanh khoản, cổ phiếu vốn hóa lớn dễ biến động mạnh theo từng mã. Nếu các phiên tới khối ngoại mua ròng như phiên 4/12 (HOSE +164,8 tỷ) thì áp lực bán giảm; một phiên chưa đủ để xác nhận.",
     "coHoi": "Viết một bài fanpage hoặc video ngắn giải thích cho chủ doanh nghiệp cách đọc số liệu khối ngoại bán ròng mà không hoảng. Hoặc đưa vào buổi học AI một bài tập dùng AI tóm tắt bảng giao dịch khối ngoại hằng tuần thành vài dòng."
    },
    "chuoi": [
     "Khối ngoại bán ròng 3.184,8 tỷ trong tuần",
-    "Áp lực bán lên cổ phiếu vốn hóa lớn",
+    "Áp lực bán có thể đè lên cổ phiếu vốn hóa lớn",
     "Tâm lý nhà đầu tư thận trọng hơn",
     "Thanh khoản ngắn hạn có thể biến động mạnh"
    ],
@@ -723,7 +723,7 @@ window.TNO = {
    },
    "chuoi": [
     "Hai nhà đầu tư lớn cùng dự thầu 5 dự án",
-    "Nhu cầu vốn và bảo lãnh cho điện tái tạo tăng",
+    "Nhu cầu vốn, bảo lãnh cho điện tái tạo có thể tăng",
     "Ngân hàng có thể mở rộng tín dụng cho ngành",
     "Xây lắp, thiết bị có thể có thêm việc",
     "Công suất điện gió, mặt trời có thể tăng"
@@ -1264,7 +1264,7 @@ window.TNO = {
     "Cổ phiếu AI bị bán sau phiên điều trần của CEO Nvidia (VnEconomy 19:04 05/12)",
     "Fed họp 8–9/12 và vẫn được dự báo tăng lãi suất; lãnh đạo Mỹ và Trung Quốc dự kiến gặp nhau tại G20 Miami trong chưa đầy hai tuần tới (VnEconomy 19:04 05/12)"
    ],
-   "bc": "Mức DXY cao nhất 21 tháng đã đăng ở lần 07h 05/12. Phần Bitcoin, việc làm Mỹ yếu và vàng phục hồi của cùng bài điểm tuần đã được đăng ở bài khác hoặc các lần trước.",
+   "bc": "Mức DXY cao nhất 21 tháng đã đăng ở lần 07h 05/12. Lưu ý: bài này ghi Fed họp 8–9/12, bài 07h 05/12 ghi Fed họp 10/12 — hai báo nêu khác nhau, chưa có nguồn thứ ba phân xử. Phần Bitcoin, việc làm Mỹ, vàng của cùng bài điểm tuần đã đăng ở bài khác.",
    "cs": [
     {
      "ten": "DXY trong tuần",
@@ -1328,8 +1328,8 @@ window.TNO = {
    },
    "chuoi": [
     "DXY tăng 2,6% trong tháng",
-    "Nhiều đồng tiền yếu đi so với USD",
-    "Chi phí nhập khẩu tính bằng USD có thể tăng",
+    "Hàng nhập khẩu tính bằng USD có thể đắt hơn",
+    "Chi phí đầu vào của doanh nghiệp nhập khẩu có thể tăng",
     "Áp lực giá bán và biên lợi nhuận có thể tăng"
    ],
    "phien": "2026-12-05-21h",
@@ -1610,10 +1610,10 @@ window.TNO = {
    "coHoi": null,
    "cauHoi": {
     "xayRa": "Nhiều mã mới niêm yết trên HOSE năm 2026 thanh khoản rất thấp, CCC khớp bình quân ~1.120 cổ phiếu/phiên. LPS 15.150 đồng, thấp hơn giá IPO 30.000 đồng (−49,5%); HPA −36,8% so với giá quy đổi.",
-    "taiSao": "Bài nêu làn sóng IPO và niêm yết mới làm tăng nguồn cung cổ phiếu. Ông Philipp Rösler cho rằng Việt Nam cần chính sách có tính dự báo để hút vốn ngoại; tỷ lệ sở hữu nước ngoài ở Việt Nam khoảng 8%, so với Hàn Quốc 30%.",
+    "taiSao": "Bài nêu làn sóng IPO và niêm yết mới năm 2026 làm tăng nguồn cung cổ phiếu. Báo chưa nêu nguyên nhân trực tiếp của thanh khoản thấp ở từng mã. Ông Philipp Rösler (Phó Chủ tịch HĐQT Chứng khoán HD) cho rằng Việt Nam cần chính sách có tính dự báo để hút vốn ngoại.",
     "kinhTe": "Thanh khoản thấp khiến nhà đầu tư khó bán ở các mã mới niêm yết, làm tâm lý với nhóm này thận trọng hơn. Bài chưa nêu tác động lên kế hoạch huy động vốn của doanh nghiệp.",
     "huongLoi": [
-     "Nhóm cổ phiếu mới niêm yết có thanh khoản cao nhất trong nhóm: dễ giao dịch hơn các mã chỉ khớp vài nghìn cổ phiếu mỗi phiên"
+     "Doanh nghiệp tính niêm yết năm 2027: nếu năm 2027 tích cực hơn như kỳ vọng của ông Lê Anh Tuấn (Dragon Capital), có thêm dữ liệu từ đợt 2026 để định giá IPO sát thanh khoản thật"
     ],
     "batLoi": [
      "Nhà đầu tư mua ở giá IPO: một số mã đang thấp hơn giá IPO (−49,5%, −36,8%)",
@@ -1717,10 +1717,10 @@ window.TNO = {
     "coHoi": "Làm bài fanpage hoặc video AI giải thích cho chủ doanh nghiệp vì sao hai báo ra hai mức chênh lệch vàng khác nhau (cách quy đổi, thuế, phí). Hoặc bài tập trong buổi học AI: dùng AI so sánh hai nguồn số liệu và chỉ ra chỗ lệch."
    },
    "chuoi": [
-    "Vàng nhẫn DOJI lên 133–138 triệu/lượng",
-    "Chênh lệch với giá thế giới quy đổi còn lớn",
-    "Người mua mới phải trả giá cao hơn",
-    "Nhu cầu mua mới có thể giảm"
+    "Vàng nhẫn DOJI tăng 2 triệu, lên 133–138 triệu/lượng",
+    "Người mua vàng nhẫn mới có thể phải trả giá cao hơn",
+    "Nhu cầu mua mới có thể chững lại",
+    "Giao dịch vàng nhẫn ngắn hạn có thể chậm hơn"
    ],
    "phien": "2026-12-05-21h",
    "lq": [
@@ -16497,7 +16497,7 @@ window.TNO = {
   {
    "id": "co-agent-mua-hang",
    "ten": "Chuẩn bị cho Agent mua hàng hộ",
-   "trangThai": "Có tiềm năng",
+   "trangThai": "Theo dõi",
    "icon": "cart",
    "anh": null,
    "the": [
@@ -16941,7 +16941,7 @@ window.TNO = {
  "goiY": [
   {
    "id": "g1",
-   "text": "Thử MiniCPM5 bản 4 bit ngắt mạng với 3 tài liệu mẫu, ghi lại tốc độ và lỗi."
+   "text": "Trong tháng này, thử MiniCPM5 bản 4 bit ngắt mạng với 3 tài liệu mẫu, ghi lại tốc độ và lỗi."
   },
   {
    "id": "g2",
@@ -17003,7 +17003,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: khối ngoại bán ròng 3.184,8 tỷ tuần 30/11–4/12, riêng HDB 1.176 tỷ; 7 mã ngân hàng đỡ VN-Index",
    "tomTat": "Khối ngoại bán ròng 3.184,8 tỷ đồng tuần 30/11–4/12, HDB bị bán 1.176,2 tỷ. VN-Index tăng 5,65 điểm nhờ nhóm ngân hàng, trong khi VHM lấy đi hơn 6,5 điểm.",
-   "noiDung": "Dữ kiện:\n- Khối ngoại bán ròng toàn thị trường 3.184,8 tỷ đồng tuần 30/11–4/12, giảm 43,6% so với tuần trước (−5.646,2 tỷ); HOSE −3.197,4 tỷ, HNX +24,5 tỷ, UPCoM −12 tỷ (Tin nhanh CK 11:02 05/12)\n- HDB bị bán ròng 1.176,2 tỷ (gần 44,1 triệu cổ phiếu), TCB được mua ròng 345,6 tỷ (hơn 10,2 triệu cổ phiếu) (Tin nhanh CK 11:02 05/12)\n- Chứng chỉ quỹ FUEVFVND bị rút 780 tỷ, FPT được mua ròng 243 tỷ; riêng phiên 2/12 có giao dịch thỏa thuận gần 43 triệu cổ phiếu HDB (0,66% vốn điều lệ), gần 921 tỷ, giá bình quân 21.415 đồng (VietnamBiz 15:12 05/12)\n- Lũy kế từ đầu năm đến 4/12 khối ngoại bán ròng toàn thị trường 131.951 tỷ đồng (~5,06 tỷ USD); riêng phiên 4/12 HOSE mua ròng 164,8 tỷ (Tin nhanh CK 11:02 05/12)\n- Nhóm ngân hàng là lực đỡ chính giúp VN-Index tăng gần 6 điểm: 7/10 mã đóng góp tích cực nhiều nhất là ngân hàng (TCB gần 2,1 điểm, VCB gần 1,1, CTG gần 1); VHM lấy đi hơn 6,5 điểm, vốn hóa mất gần 33.000 tỷ đồng (Vietstock 20:02 05/12)\n\nGóc nhìn: Hơn một phần ba lượng bán ròng đến từ một mã, trong đó có giao dịch thỏa thuận gần 921 tỷ, và phiên 4/12 HOSE đã mua ròng 164,8 tỷ. Anh nên đọc đây là dòng tiền cục bộ, chưa phải xu hướng rút vốn chung.",
+   "noiDung": "Dữ kiện:\n- Khối ngoại bán ròng toàn thị trường 3.184,8 tỷ đồng tuần 30/11–4/12, giảm 43,6% so với tuần trước (−5.646,2 tỷ); HOSE −3.197,4 tỷ, HNX +24,5 tỷ, UPCoM −12 tỷ (Tin nhanh CK 11:02 05/12)\n- HDB bị bán ròng 1.176,2 tỷ (gần 44,1 triệu cổ phiếu), TCB được mua ròng 345,6 tỷ (hơn 10,2 triệu cổ phiếu) (Tin nhanh CK 11:02 05/12)\n- Chứng chỉ quỹ FUEVFVND bị rút 780 tỷ, FPT được mua ròng 243 tỷ; riêng phiên 2/12 có giao dịch thỏa thuận gần 43 triệu cổ phiếu HDB (0,66% vốn điều lệ), gần 921 tỷ, giá bình quân 21.415 đồng (VietnamBiz 15:12 05/12)\n- Lũy kế từ đầu năm đến 4/12 khối ngoại bán ròng toàn thị trường 131.951 tỷ đồng (~5,06 tỷ USD); riêng phiên 4/12 HOSE mua ròng 164,8 tỷ (Tin nhanh CK 11:02 05/12)\n- Nhóm ngân hàng là lực đỡ chính giúp VN-Index tăng gần 6 điểm: 7/10 mã đóng góp tích cực nhiều nhất là ngân hàng (TCB gần 2,1 điểm, VCB gần 1,1, CTG gần 1); VHM lấy đi hơn 6,5 điểm, vốn hóa mất gần 33.000 tỷ đồng (Vietstock 20:02 05/12)\n\nGóc nhìn: Hơn một phần ba lượng bán ròng tuần đến từ một mã, có giao dịch thỏa thuận gần 921 tỷ, và phiên 4/12 HOSE đã mua ròng 164,8 tỷ. Nhưng lũy kế năm khối ngoại vẫn bán ròng 131.951 tỷ đồng — tuần này giảm tốc so với tuần trước, chưa đảo chiều.",
    "tao": 1796481600000,
    "baiId": "20261205-21h-01"
   },
