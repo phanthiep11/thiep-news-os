@@ -2,17 +2,17 @@
  * DỮ LIỆU THẬT — Thiệp News OS
  * File do Tổng Biên Tập AI sinh tự động (.claude/skills/tong-bien-tap/scripts/xuat_ban.py).
  * ĐỪNG sửa tay: sửa file projects/tong-bien-tap/so-bai/<phiên>.json rồi chạy lại script.
- * Phiên mới nhất: 2026-12-05-07h · xuất bản 2026-12-05T07:45:00+07:00 · 125 bài trong 8 lần chạy.
+ * Phiên mới nhất: 2026-12-05-07h · xuất bản 2026-12-05T07:20:00+07:00 · 125 bài trong 8 lần chạy.
  */
 window.TNO = {
  "meta": {
-  "capNhat": "2026-12-05T07:45:00+07:00",
+  "capNhat": "2026-12-05T07:20:00+07:00",
   "phien": "2026-12-05-07h",
   "khung": "07h",
   "ngay": "2026-12-05",
   "soPhien": 8,
   "soBai": 125,
-  "phienBan": "2026-12-05-07h@2026-12-05T07:45:00+07:00"
+  "phienBan": "2026-12-05-07h@2026-12-05T07:20:00+07:00"
  },
  "nguon": {
   "cafef": {
@@ -198,7 +198,7 @@ window.TNO = {
     "Deloitte"
    ],
    "nguon": "tong-bien-tap",
-   "thoiGian": "2026-12-05T07:45:00+07:00",
+   "thoiGian": "2026-12-05T07:20:00+07:00",
    "tuBanTin": "ca-hai",
    "anh": null,
    "namCauHoi": [
@@ -13386,7 +13386,7 @@ window.TNO = {
     "20261202-21h-12",
     "20261202-21h-14"
    ],
-   "capNhat": "2026-12-05T07:45:00+07:00"
+   "capNhat": "2026-12-05T07:20:00+07:00"
   },
   {
    "id": "co-giao-quyet-dinh-ai",
@@ -13419,7 +13419,7 @@ window.TNO = {
    "bai": [
     "20261205-07h-03"
    ],
-   "capNhat": "2026-12-05T07:45:00+07:00"
+   "capNhat": "2026-12-05T07:20:00+07:00"
   },
   {
    "id": "co-agent-noi-dung-duyet",
@@ -13815,7 +13815,7 @@ window.TNO = {
    "tieuDe": "Bản tin 07h 05/12: Mỹ mất 6.000 việc làm, IDC dự báo điện thoại 2027 còn 953 triệu máy, DXY 105,16",
    "tomTat": "Mỹ mất 6.000 việc làm tháng 11, trái dự báo +86.000, trước cuộc họp Fed 10/12; DXY lên 105,16. IDC dự báo điện thoại 2027 còn 953 triệu máy vì AI hút chip nhớ. Bên AI: Vệ Triết đề xuất đo chuyển đổi AI bằng quyết định giao cho AI.",
    "noiDung": "",
-   "tao": 1796431500000,
+   "tao": 1796430000000,
    "baiId": "20261205-07h-00"
   },
   {
@@ -13827,7 +13827,7 @@ window.TNO = {
    "tieuDe": "Mỹ mất 6.000 việc làm tháng 11, trái dự báo +86.000; Fed họp 10/12, kỳ vọng nghiêng về tăng 0,25 điểm %",
    "tomTat": "Cục Thống kê Lao động Mỹ báo mất 6.000 việc làm tháng 11, khảo sát Dow Jones dự báo +86.000. Thất nghiệp giảm về 4% vì lực lượng lao động co 178.000 người. Fed họp 10/12.",
    "noiDung": "Dữ kiện:\n- Ngày 4/12, Cục Thống kê Lao động Mỹ (BLS) công bố tháng 11 mất 6.000 việc làm phi nông nghiệp; khảo sát Dow Jones dự báo +86.000 (Vietstock 22:50 04/12)\n- Tháng 10 sửa xuống +144.000 (−21.000), tháng 9 sửa xuống +3.000 (−57.000); bình quân 3 tháng +47.000/tháng (Vietstock 22:50 04/12)\n- Thất nghiệp giảm về 4% vì lực lượng lao động co 178.000 người; tháng 10 là 4,1% theo VietnamBiz (VietnamBiz 21:16 04/12)\n- Thời gian thất nghiệp bình quân 27,4 tuần, cao nhất từ 12/2021; lương giờ +0,2% tháng, +3% năm (Vietstock 22:50 04/12)\n- Theo ngành: y tế +17.000, sản xuất +13.000, chính phủ −12.000, vận tải kho bãi −13.000, bán lẻ −6.000 (Vietstock 22:50 04/12)\n\nGóc nhìn: Số việc làm yếu nhưng thất nghiệp thấp cho tín hiệu trái chiều; các nhà kinh tế đã chia ý kiến về bước đi của Fed. Với doanh nghiệp Việt có vay USD hoặc nhập hàng, mốc cần theo dõi là quyết định ngày 10/12.",
-   "tao": 1796431500000,
+   "tao": 1796430000000,
    "baiId": "20261205-07h-01"
   },
   {
@@ -13839,7 +13839,7 @@ window.TNO = {
    "tieuDe": "IDC: điện thoại 2027 còn 953 triệu máy, giá bình quân lên 682 USD vì AI hút chip nhớ",
    "tomTat": "IDC dự báo smartphone 2027 còn 953 triệu máy, giá bình quân 682 USD. Năm 2026: VietNamNet ghi −14% (1,09 tỷ máy), 36Kr ghi −12,9%; hai bài đưa số khác nhau.",
    "noiDung": "Dữ kiện:\n- IDC (báo cáo 2/12): smartphone từ 1,27 tỷ máy (2025) xuống 1,09 tỷ (2026, −14%) rồi 953 triệu (2027, −12,6%), lần đầu dưới 1 tỷ từ 2012 (VietNamNet 15:35 04/12)\n- Giá bình quân +28,7% lên 586 USD (2026), +16,5% lên 682 USD (2027); doanh thu ngành 2027 vẫn +1,9% lên 650 tỷ USD (VietNamNet 15:35 04/12)\n- Hai bài đưa số 2026 khác nhau: VietNamNet ghi IDC dự báo −14% (1,09 tỷ máy); 36Kr ghi IDC dự báo −12,9%, ít hơn năm trước khoảng 160 triệu máy (VietNamNet 15:35 04/12; 36Kr 06:27 04/12)\n- Trung tâm dữ liệu AI chiếm tới một nửa công suất DRAM và NAND toàn cầu; TrendForce: bộ nhớ từng chiếm 10–15% chi phí linh kiện, nay 30–40% (VietNamNet 15:35 04/12; 36Kr 06:27 04/12)\n- PC 2027 còn 227 triệu chiếc (−11,2%), thấp nhất từ 2005; máy dưới 200 USD từ 533 triệu (2025) còn khoảng 180 triệu (2027) (VietNamNet 15:35 04/12)\n\nGóc nhìn: Hai bài báo đưa hai số khác nhau cho năm 2026 (−14% và −12,9%); báo chưa giải thích vì sao khác. Tổng Biên Tập giữ cả hai, không chọn một, và không tự tính số mới.",
-   "tao": 1796431500000,
+   "tao": 1796430000000,
    "baiId": "20261205-07h-02"
   },
   {
@@ -13851,7 +13851,7 @@ window.TNO = {
    "tieuDe": "Vệ Triết (Jiayu Capital): đo chuyển đổi AI bằng “dám để AI làm giám đốc”; ca quảng cáo 50.000 → 2 triệu USD",
    "tomTat": "Theo Vệ Triết (卫哲), chủ tịch Jiayu Capital, đo chuyển đổi AI bằng token đã tiêu thì tiền ra mà kinh doanh không đổi. Ông kể một công ty cho AI thử lệnh quảng cáo 50.000 USD, nay lệnh 2 triệu USD đều hỏi AI trước.",
    "noiDung": "Dữ kiện:\n- Theo lời Vệ Triết kể (không nêu tên công ty): CEO mới của một công ty đặt quảng cáo cho AI thử quyết từng lệnh 50.000 USD, thử 10 lần, ban đầu có thể sai một nửa (Ebrun 16:47 04/12)\n- Cũng theo Vệ Triết: sau 2–3 tháng AI phán đoán tốt hơn đội cũ; nay các quyết định đặt quảng cáo 2 triệu USD đều hỏi AI trước (Ebrun 16:47 04/12)\n- Vệ Triết đề xuất lộ trình 3 nấc: AI như đồng hồ taplô (bảng đồng hồ trước mặt người lái) → AI góp ý, cùng phán đoán → giao cho AI trong phạm vi đã thoả thuận; một công ty có thể dùng cả 3 nấc cùng lúc (Ebrun 16:47 04/12)\n- Theo ông, AI trả lời thẳng câu hỏi nên quảng cáo bị đe doạ trước: tìm kiếm bị ảnh hưởng sớm nhất, mạng xã hội chậm hơn, TMĐT nằm giữa (Ebrun 16:47 04/12)\n- Ông dự đoán hạ tầng AI thế hệ 2 của Trung Quốc và Mỹ hình thành khoảng 2028–2029, rẻ hơn (Ebrun 16:47 04/12)\n\nGóc nhìn: Điều đáng làm: đổi câu hỏi từ “đã tiêu bao nhiêu token” sang “quyết định nào đã giao cho AI, trong hạn mức nào”. Ca 50.000 → 2 triệu USD là chuyện Vệ Triết kể lại, không nêu tên công ty — dùng làm ví dụ minh hoạ, không dùng như số liệu đã xác nhận.",
-   "tao": 1796431500000,
+   "tao": 1796430000000,
    "baiId": "20261205-07h-03"
   },
   {
@@ -13863,7 +13863,7 @@ window.TNO = {
    "tieuDe": "SpaceX muốn đưa Việt Nam thành trung tâm sản xuất thiết bị Starlink; chưa có số vốn, chưa ký kết",
    "tomTat": "Phó Chủ tịch SpaceX Ryan Goodnight gặp Phó Thủ tướng Hồ Quốc Dũng sáng 4/12, muốn Việt Nam thành trung tâm sản xuất thiết bị Starlink. Bài chưa nêu số vốn, việc làm hay ngày ký.",
    "noiDung": "Dữ kiện:\n- Sáng 4/12, Phó Thủ tướng Hồ Quốc Dũng tiếp ông Ryan Goodnight, Phó Chủ tịch phát triển thị trường của SpaceX; phía SpaceX muốn Việt Nam thành trung tâm sản xuất thiết bị Starlink cho khu vực và thế giới (GenK 21:20 04/12)\n- Phó Thủ tướng đề nghị SpaceX gửi nội dung hợp tác cụ thể, kèm lộ trình tăng tỷ lệ nội địa hóa và đưa doanh nghiệp Việt vào chuỗi cung ứng (GenK 21:20 04/12)\n- Ông Goodnight cam kết đầu tư lâu dài, đề xuất mở rộng sang AI, công nghệ vũ trụ và kinh tế không gian (GenK 21:20 04/12)\n- Quyết định 659/QĐ-TTg ngày 23/3/2025 cho SpaceX thí điểm có kiểm soát dịch vụ viễn thông vệ tinh quỹ đạo tầm thấp, lần đầu áp dụng ở Việt Nam (GenK 21:20 04/12)\n- Các bộ, ngành xem xét sau khi SpaceX gửi đề xuất; bài không có số vốn, số việc làm hay ngày ký kết (GenK 21:20 04/12)\n\nGóc nhìn: Đây mới là ý định của SpaceX, chưa có vốn, chưa có ngày ký; đừng viết như đã quyết. Điều đáng theo dõi là nội dung đề xuất và lộ trình nội địa hóa mà phía Việt Nam yêu cầu.",
-   "tao": 1796431500000,
+   "tao": 1796430000000,
    "baiId": "20261205-07h-04"
   },
   {
@@ -13875,7 +13875,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: DXY 105,16 điểm, cao nhất 21 tháng; USD Vietcombank +320 đồng trong tuần",
    "tomTat": "DXY tăng tuần thứ 6 liên tiếp, lên đỉnh 105,16. Tuần 30/11–4/12 USD Vietcombank +320 đồng, USD tự do −220 đồng. Bài Vietstock tự mâu thuẫn một số chỗ, đăng trước báo cáo việc làm Mỹ.",
    "noiDung": "Dữ kiện:\n- DXY (chỉ số sức mạnh đồng USD) tăng tuần thứ 6 liên tiếp, từ khoảng 103,7 lên đỉnh 105,16; bài ghi kết phiên 4/12 khoảng 105,17, cao nhất từ tháng 3/2025 (Vietstock 20:32 04/12)\n- EUR/USD sát 1,08, thấp nhất từ tháng 4/2025, giảm 6 phiên; USD/JPY vượt 160 (Vietstock 20:32 04/12)\n- Tỷ giá trung tâm 25.700 đồng (+13 đồng so cuối tuần trước); USD Vietcombank 25.940–26.350 (+320 đồng); USD tự do 26.290–26.340 (−170/−220 đồng) (Vietstock 20:32 04/12)\n- Biên độ ±5% cho ngân hàng giao dịch 24.415–26.985; giá bán USD can thiệp của NHNN 26.935 (+14 đồng) (Vietstock 20:32 04/12)\n- Bài nêu kỳ vọng Fed tiếp tục thắt chặt, lợi suất trái phiếu Mỹ 10 năm trên 5%, Bitcoin dưới 53.000 USD; Fed họp tuần tới, dự kiến tăng 0,25 điểm % (Vietstock 20:32 04/12)\n\nGóc nhìn: Lưu ý độ tin cậy: bài Vietstock tự mâu thuẫn ('giữ nguyên 3 ngày' và '+13 đồng/tuần'; đỉnh 105,16 và kết phiên khoảng 105,17) và viết trước báo cáo việc làm Mỹ 22:50. Dùng như bức tranh tuần, không dùng để suy ra xu hướng tuần sau.",
-   "tao": 1796431500000,
+   "tao": 1796430000000,
    "baiId": "20261205-07h-05"
   },
   {
@@ -13887,7 +13887,7 @@ window.TNO = {
    "tieuDe": "Deloitte Trung Quốc: 48,5% doanh nghiệp được khảo sát nói dự án AI lãi dưới kỳ vọng",
    "tomTat": "Báo cáo Deloitte Trung Quốc (9/2026): 48,5% doanh nghiệp được khảo sát nói dự án AI lãi thấp hơn kỳ vọng và 44,4% không tính được ROI (tỷ suất hoàn vốn) thực tế. Bài đăng lại từ WeChat, tác giả cảnh báo mẫu phỏng vấn rất nhỏ.",
    "noiDung": "Dữ kiện:\n- Báo cáo Deloitte Trung Quốc (9/2026): 48,5% doanh nghiệp được khảo sát nói dự án AI lãi thấp hơn kỳ vọng; kỳ vọng 10–25%, thực tế đa số dưới 10% (Huxiu 19:47 04/12)\n- Cũng theo báo cáo: tỷ lệ đưa AI vào sản xuất tăng từ 56,0% lên 64,4%; 44,4% không tính được ROI thực tế (Huxiu 19:47 04/12)\n- Gartner: đến cuối 2027, hơn 40% dự án AI dạng tác tử (agent, AI tự làm nhiều bước) sẽ bị huỷ (Huxiu 19:47 04/12)\n- Mạng sức mạnh tính toán được ước tính thu hút khoảng 4.000 tỷ NDT đầu tư trực tiếp mới giai đoạn “Kế hoạch 5 năm lần thứ 15” — ước tính của một cơ quan, Uỷ ban Cải cách và Phát triển dẫn lại; tác giả nhấn mạnh các con số đầu tư không cộng được với nhau (Huxiu 19:47 04/12)\n- Tác giả phỏng vấn 3 chủ doanh nghiệp vừa và nhỏ: 2 người không nói được thế nào là “dự án AI thành công”, người thứ 3 nói “chạy được là thành công”; tác giả tự nói mẫu rất nhỏ (Huxiu 19:47 04/12)\n\nGóc nhìn: Giữ hai cảnh báo của tác giả: con số 4.000 tỷ NDT là ước tính của một cơ quan do Uỷ ban Cải cách và Phát triển dẫn lại, và mẫu phỏng vấn 3 chủ doanh nghiệp rất nhỏ. Điều rút được cho anh: tác giả khuyên loại ngay từ cuộc gọi đầu bên cung cấp nào không chịu định nghĩa tiêu chí nghiệm thu từ trước.",
-   "tao": 1796431500000,
+   "tao": 1796430000000,
    "baiId": "20261205-07h-06"
   },
   {
@@ -13899,7 +13899,7 @@ window.TNO = {
    "tieuDe": "DMX chốt tạm ứng cổ tức 20% ngày 14/12, tổng chi khoảng 2.535 tỷ đồng",
    "tomTat": "HĐQT DMX dời ngày chốt tạm ứng cổ tức 2026 bằng tiền 20% từ 10/12 sang 14/12, tổng khoảng 2.535 tỷ đồng. Công ty mẹ nắm 85,96% nhận khoảng 2.179 tỷ.",
    "noiDung": "Dữ kiện:\n- DMX dời ngày đăng ký cuối cùng nhận tạm ứng cổ tức 2026 bằng tiền từ 10/12 sang 14/12/2026; ngày giao dịch không hưởng quyền 11/12 (Vietstock 19:47 04/12)\n- Tỷ lệ 20% (2.000 đồng/cổ phiếu) trên khoảng 1,27 tỷ cổ phiếu, tổng khoảng 2.535 tỷ đồng; công ty mẹ nắm 85,96% dự kiến nhận khoảng 2.179 tỷ (Vietstock 19:47 04/12)\n- Tháng 8/2026 DMX đã chi 5.071 tỷ cổ tức năm 2025 (40%); cổ tức tiền đã chi và dự kiến từ khi lên HOSE (8/2026) hơn 7.600 tỷ (Vietstock 19:47 04/12)\n- Quý III doanh thu 34.180 tỷ (+22%), biên lãi gộp từ gần 17% lên 20,4%, lãi sau thuế 2.825 tỷ (gấp 2 lần) (Vietstock 19:47 04/12)\n- 9 tháng doanh thu 99.460 tỷ (+25%), lãi sau thuế 7.701 tỷ (+83%) (Vietstock 19:47 04/12)\n\nGóc nhìn: Bài không nói vì sao lùi ngày chốt, nên đừng suy đoán lý do. Con số đáng nhớ là lãi 9 tháng tăng 83%, nền cho mức chia cổ tức cao.",
-   "tao": 1796431500000,
+   "tao": 1796430000000,
    "baiId": "20261205-07h-07"
   },
   {
@@ -13911,7 +13911,7 @@ window.TNO = {
    "tieuDe": "Stripe: trong khách hàng công ty AI, tỷ lệ thu thuê bao cố định giảm từ 40% xuống 24%, giá kết hợp lên 41%",
    "tomTat": "Theo Stripe, trong các khách hàng là công ty AI, tỷ lệ thu thuê bao cố định hoặc theo đầu người giảm từ 40% (2025) xuống 24% (2026); giá kết hợp tăng từ 27% lên 41%. Số này nằm trong bài về bảng xếp hạng do chính Huxiu tổ chức.",
    "noiDung": "Dữ kiện:\n- Stripe: trong khách hàng là công ty AI của Stripe, tỷ lệ công ty thu thuê bao cố định hoặc theo đầu người từ 40% (2025) xuống 24% (2026); giá kết hợp (thuê bao + tính thêm theo lượng dùng) từ 27% lên 41% (Huxiu 18:47 04/12)\n- Theo Stripe, công ty AI phải nói rõ “đơn vị giá trị” (token, lượt gọi API, một quy trình, một việc hoàn thành hay kết quả kinh doanh); phổ biến nhất là thuê bao nền + tính thêm khi dùng vượt; trả tiền theo kết quả còn sớm vì khó định nghĩa kết quả thống nhất (Huxiu 18:47 04/12)\n- Rủi ro Stripe ghi nhận: đánh cắp token, lạm dụng dùng thử và nhiều tài khoản, tấn công thử thẻ (Huxiu 18:47 04/12)\n- EU từ 1/7/2026 thu 3 euro mỗi kiện hàng xuyên biên giới dưới 150 euro; Thâm Quyến có khoảng 120.000 người bán TMĐT xuyên biên giới, khoảng 30% làm thương hiệu (Huxiu 18:47 04/12)\n- Bảng “Tiêu biểu toàn cầu hoá 2026” do chính Huxiu tổ chức có 17 doanh nghiệp (Dẫn đường 6, AI ra nước ngoài 6, Hỗ trợ ngành 5), phần chữ không có tên đủ 17; SmallRig có mặt ở 160 nước và vùng lãnh thổ với khoảng 5.000 sản phẩm (Huxiu 18:47 04/12)\n\nGóc nhìn: Dùng số Stripe như tham chiếu khi định giá khoá học hay dịch vụ AI: thuê bao nền cộng phí theo lượng hoặc việc hoàn thành. Nhớ đây là khách hàng công ty AI bán sản phẩm, không phải dịch vụ triển khai, nên không áp thẳng.",
-   "tao": 1796431500000,
+   "tao": 1796430000000,
    "baiId": "20261205-07h-08"
   },
   {
@@ -13923,7 +13923,7 @@ window.TNO = {
    "tieuDe": "DGW đặt mục tiêu quý IV 8.000 tỷ doanh thu; thị trường máy chủ Việt Nam dự báo vượt 1 tỷ USD năm 2027",
    "tomTat": "DGW đặt mục tiêu quý IV doanh thu 8.000 tỷ, lãi sau thuế 200 tỷ. Vietcap dự báo 2027 doanh thu +17%, máy chủ +50%; ban lãnh đạo DGW thấy mức tăng 20% khả thi.",
    "noiDung": "Dữ kiện:\n- DGW nêu mục tiêu quý IV/2026 doanh thu 8.000 tỷ (gần đi ngang cùng kỳ), lãi sau thuế chưa gồm hoàn nhập dự phòng 200 tỷ (+~25%) (CafeF 00:01 05/12)\n- Vietcap dự báo 2027 doanh thu +17%, lãi +18%; thiết bị văn phòng +40% (máy chủ +50%), vật tư công nghiệp +77%, điện thoại đi ngang (CafeF 00:01 05/12)\n- Thị trường máy chủ Việt Nam khoảng 800 triệu USD năm 2026, dự báo vượt 1 tỷ USD năm 2027; DGW ước nắm khoảng 10% (CafeF 00:01 05/12)\n- Việt Nam dự kiến 741 MW công suất trung tâm dữ liệu giai đoạn 2026–2030 theo VCBS (CafeF 00:01 05/12)\n- Ban lãnh đạo DGW thấy tăng 20% năm 2027 là khả thi; quy định cấm nhập thiết bị công nghệ đã qua sử dụng hiệu lực 1/1/2027, bài cho là lợi cho kênh hàng chính hãng (CafeF 00:01 05/12)\n\nGóc nhìn: Con số 8.000 tỷ là mục tiêu, không phải kết quả. Mảng máy chủ, hạ tầng AI đang kéo tăng trưởng, còn điện thoại đi ngang; bài này là mặt còn lại của câu chuyện giá chip nhớ ở bài IDC.",
-   "tao": 1796431500000,
+   "tao": 1796430000000,
    "baiId": "20261205-07h-09"
   },
   {
@@ -13935,7 +13935,7 @@ window.TNO = {
    "tieuDe": "Tesla đẩy “hỗ trợ lái” V14 ở Trung Quốc nhưng vẫn L2; tác giả Huxiu: FSD thật chờ sau 1/7/2027",
    "tomTat": "Tối 4/12 Tesla đẩy bản “hỗ trợ lái” tương đương FSD V14 cho xe ở Trung Quốc, ghi rõ là L2, gói 64.000 NDT. Tác giả bài Huxiu dự đoán FSD thật sớm nhất sau mốc quy chuẩn L3/L4 hiệu lực 1/7/2027.",
    "noiDung": "Dữ kiện:\n- Tối 4/12 Tesla đẩy phần mềm “Tesla hỗ trợ lái” (bản 2026.26.300.12 và 2026.14.300.5, tương đương FSD V14 ở nước ngoài) cho chủ xe ở Trung Quốc đại lục; thông báo OTA (cập nhật qua mạng) ghi rõ là L2 theo chuẩn GB/T 40429-2021, phải giữ tay trên vô-lăng, mắt nhìn đường (Huxiu 20:19 04/12)\n- Chỉ xe phần cứng HW4.0 (AI4); chủ xe HW3.0 từng trả 64.000 NDT mua FSD không nhận bản này; website bỏ gói EAP 32.000 NDT, chỉ còn gói 64.000 NDT, mua xong chờ 2–6 tuần mới mở (Huxiu 20:19 04/12)\n- Tesla bán lẻ ở Trung Quốc khoảng 390.000 xe tháng 1–10/2026, −15% so cùng kỳ; tỷ lệ xe con có hỗ trợ lái L2 là 70,5%, có NOA (dẫn đường tự động) là 34,2% (Bộ Công nghiệp – Thông tin, số tháng 7) (Huxiu 20:19 04/12)\n- Chip AI4.5 bị huỷ: bộ nhớ dự kiến từ 16GB lên 32GB mỗi chip, ngày 22/11 Musk nói giảm còn 24GB/chip (tổng 2 chip từ 64GB xuống 48GB) vì bộ nhớ đắt; bộ nhớ tăng giá đã làm chi phí phần cứng AI4 tăng gấp đôi (Huxiu 20:19 04/12)\n- Quy chuẩn bắt buộc L2 (GB 47955—2026) hiệu lực 1/1/2027; quy chuẩn an toàn hệ thống tự lái L3/L4 (GB 44721—2026) ban hành 30/7, hiệu lực 1/7/2027 (Huxiu 20:19 04/12)\n\nGóc nhìn: Khi viết hay nói về tin này, giữ đúng chữ: bản này vẫn là L2, người lái phải giữ tay trên vô-lăng. “Màn khói” và dự đoán FSD thật sau 1/7/2027 là của tác giả bài Huxiu, không phải của cơ quan nào.",
-   "tao": 1796431500000,
+   "tao": 1796430000000,
    "baiId": "20261205-07h-10"
   },
   {
@@ -13947,7 +13947,7 @@ window.TNO = {
    "tieuDe": "Từ 15/12, dự án đầu tư phải có chứng thư giám định thiết bị để xét công nghệ lạc hậu",
    "tomTat": "Quyết định 49/2026/QĐ-TTg hiệu lực 15/12: hồ sơ xét dự án dùng công nghệ lạc hậu, gây ô nhiễm phải kèm chứng thư giám định máy móc, dây chuyền; thời hạn từng khâu 2–20 ngày làm việc.",
    "noiDung": "Dữ kiện:\n- Thủ tướng ban hành quy định hồ sơ, trình tự xác định dự án dùng công nghệ lạc hậu, tiềm ẩn ô nhiễm, thâm dụng tài nguyên, căn cứ Luật Đầu tư 143/2025/QH15 và Nghị định 96/2026/NĐ-CP (VnEconomy 15:10 04/12)\n- Thời hạn: báo bổ sung hồ sơ 2 ngày làm việc; lấy ý kiến cơ quan môi trường, chuyên ngành 3 ngày; chuyên gia độc lập trả lời 5 ngày; hội đồng và khảo sát 20 ngày; kết luận 5 ngày sau khi có ý kiến (VnEconomy 15:10 04/12)\n- Hồ sơ gồm văn bản đề nghị (mẫu 01), thuyết minh hiện trạng công nghệ (mẫu 02), chứng thư giám định máy móc, dây chuyền còn hiệu lực (mẫu 03); nộp qua Cổng Dịch vụ công quốc gia, trực tiếp hoặc bưu chính (VnEconomy 15:10 04/12)\n- Kết quả giám định hợp pháp còn hiệu lực được dùng lại, không bắt đánh giá lại nếu không có căn cứ; không áp dụng cho dự án quốc phòng, an ninh (VnEconomy 15:10 04/12)\n- Hiệu lực 15/12/2026; Quyết định 29/2023/QĐ-TTg và Điều 4 Quyết định 02/2026/QĐ-TTg hết hiệu lực cùng ngày (VnEconomy 15:10 04/12)\n\nGóc nhìn: Với nhà đầu tư, nên chuẩn bị chứng thư giám định máy móc, dây chuyền ngay từ đầu để không mất thời gian ở bước bổ sung hồ sơ. Bài không nêu mức phí giám định.",
-   "tao": 1796431500000,
+   "tao": 1796430000000,
    "baiId": "20261205-07h-11"
   },
   {
@@ -13959,7 +13959,7 @@ window.TNO = {
    "tieuDe": "Reuters: tấn công mạng tháng 10 tăng mạnh, Sygnia từ chối khách mới; bài quy cho AI tự hành",
    "tomTat": "Khảo sát Reuters với 16 công ty: tháng 10/2026 số vụ tấn công mạng tăng vọt, Sygnia gấp 3 lần cùng kỳ và từ chối mọi yêu cầu mới. Bài quy cho AI tự hành; Rapid7 thận trọng hơn.",
    "noiDung": "Dữ kiện:\n- Khảo sát của Reuters với 16 công ty ứng phó sự cố, công nghệ và bảo hiểm: tháng 10/2026, giới an ninh mạng gọi là tháng 10 đen tối, số vụ tấn công tăng vọt (VnEconomy 13:45 04/12)\n- Sygnia ghi nhận số vụ gấp 3 lần cùng kỳ; Wiz (Google) yêu cầu điều tra gấp 3 lần; GuidePoint gấp 5 lần; Cisco gấp đôi bình quân 2026 (VnEconomy 13:45 04/12)\n- Kroll +72%, LevelBlue +60%, Rapid7 +41%, Booz Allen Hamilton +27% so cùng kỳ (VnEconomy 13:45 04/12)\n- Bài nhắc vụ tin tặc lấy 6 tỷ USD từ sàn Binance; ngày 21/10 nhiều chính phủ châu Âu phải tắt website sau khi lỗ hổng cũ của PHP bị phát hiện nhờ AI (VnEconomy 13:45 04/12)\n- Guy Segal (CEO Sygnia) cho biết công ty phải từ chối mọi yêu cầu mới vì hết nguồn lực (VnEconomy 13:45 04/12)\n\nGóc nhìn: Nguyên nhân AI là cách bài quy kết; Christiaan Beek (Phó chủ tịch Rapid7) cho rằng chưa thể nói AI áp đảo phòng thủ. Khi tự dùng AI agent, chủ doanh nghiệp nên coi bảo mật là việc phải làm từ đầu, không để sau.",
-   "tao": 1796431500000,
+   "tao": 1796430000000,
    "baiId": "20261205-07h-12"
   },
   {
@@ -14377,7 +14377,7 @@ window.TNO = {
    "icon": "bell",
    "text": "Bản tin 07h 05/12: 12 bài mới",
    "link": "bai-viet.html?id=20261205-07h-00",
-   "thoiGian": "2026-12-05T07:45:00+07:00"
+   "thoiGian": "2026-12-05T07:20:00+07:00"
   },
   {
    "id": "n2",
@@ -14398,7 +14398,7 @@ window.TNO = {
    "icon": "target",
    "text": "Cơ hội “Đào tạo AI cho doanh nghiệp nhỏ chưa bắt đầu” vừa cập nhật",
    "link": "co-hoi.html#co-dao-tao-ai-sme",
-   "thoiGian": "2026-12-05T07:45:00+07:00"
+   "thoiGian": "2026-12-05T07:20:00+07:00"
   }
  ]
 };
