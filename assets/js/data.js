@@ -252,12 +252,12 @@ window.TNO = {
        "id": "20261205-07h-10"
       },
       {
-       "t": "Chuỗi cung ứng: cùng lực hút chip nhớ đó, Vietcap dự báo mảng máy chủ của DGW tăng 50% năm 2027, còn điện thoại đi ngang.",
+       "t": "Chuỗi cung ứng: AI hút chip nhớ làm điện thoại đắt, bán ít; còn nhu cầu hạ tầng AI giúp Vietcap dự báo mảng máy chủ DGW +50% năm 2027, điện thoại đi ngang.",
        "id": "20261205-07h-09"
       },
       {
-       "t": "Công nghệ: Reuters ghi tấn công mạng tăng vọt, bài quy cho AI tự hành; Stripe nêu đánh cắp token, tấn công thử thẻ là rủi ro khi bán AI tính phí theo lượng dùng.",
-       "id": "20261205-07h-08"
+       "t": "Chi phí: Reuters ghi tấn công mạng tăng vọt, bài quy cho AI tự hành → bên bán AI tính phí theo lượng dùng phải lo thêm rủi ro Stripe nêu: đánh cắp token, tấn công thử thẻ.",
+       "id": "20261205-07h-12"
       },
       {
        "t": "Lãi suất: số việc làm yếu làm việc Fed tăng lãi suất ngày 10/12 không còn chắc chắn (Torsten Slok, Apollo) → hướng đi tiếp của DXY và giá USD ngân hàng phụ thuộc cuộc họp này.",
@@ -328,10 +328,10 @@ window.TNO = {
    "tomTat": "Cục Thống kê Lao động Mỹ báo mất 6.000 việc làm tháng 11, khảo sát Dow Jones dự báo +86.000. Thất nghiệp giảm về 4% vì lực lượng lao động co 178.000 người. Fed họp 10/12.",
    "vung": "qt",
    "chuDe": [
-    "tai-chinh",
-    "vi-mo"
+    "vi-mo",
+    "tai-chinh"
    ],
-   "nhan": "Tài chính – Ngân hàng",
+   "nhan": "Kinh tế vĩ mô",
    "the": [
     "Việc làm Mỹ",
     "Fed",
@@ -818,8 +818,7 @@ window.TNO = {
      "Doanh nghiệp xuất khẩu thu USD: quy đổi ra đồng nhiều hơn khi USD mạnh"
     ],
     "batLoi": [
-     "Doanh nghiệp nhập khẩu, vay USD: chi phí hàng hóa và trả nợ tăng",
-     "Thị trường tiền số: Bitcoin dưới 53.000 USD khi USD mạnh lên"
+     "Doanh nghiệp nhập khẩu, vay USD: chi phí hàng hóa và trả nợ tăng"
     ],
     "dongTien": "Nếu Fed tăng 0,25 điểm % ngày 10/12 và lợi suất Mỹ 10 năm còn trên 5%, vốn có thể tiếp tục ưu tiên tài sản USD. Nếu số việc làm yếu khiến Fed do dự, USD có thể hạ nhiệt và áp lực lên tỷ giá trong nước giảm.",
     "coHoi": "Làm bài fanpage hoặc video AI giải thích DXY, tỷ giá cho chủ doanh nghiệp nhập khẩu. Trong buổi học AI, hướng dẫn dùng AI dựng bảng tính chi phí nhập khẩu theo vài kịch bản tỷ giá."
@@ -828,8 +827,8 @@ window.TNO = {
     "DXY tăng tuần thứ 6, lên 105,16 điểm",
     "Giá USD Vietcombank tăng 320 đồng trong tuần",
     "Chi phí nhập khẩu và trả nợ USD có thể tăng",
-    "Áp lực lạm phát và tỷ giá có thể tăng",
-    "NHNN có thể điều hành tỷ giá thận trọng hơn"
+    "Giá hàng nhập đắt có thể đẩy lạm phát",
+    "NHNN có thể điều hành thận trọng hơn"
    ],
    "phien": "2026-12-05-07h",
    "lq": [
@@ -1017,7 +1016,7 @@ window.TNO = {
     "taiSao": "Báo chưa nêu lý do lùi ngày chốt. Bài gắn mức chia cao với kết quả kinh doanh: lãi sau thuế 9 tháng 7.701 tỷ (+83%), quý III biên lãi gộp lên 20,4%.",
     "kinhTe": "Khoản tiền mặt khoảng 2.535 tỷ đồng chuyển từ công ty bán lẻ về cổ đông; phần lớn về công ty mẹ, khoảng 2.179 tỷ. Mức chia này cho thấy dòng tiền của mảng bán lẻ điện máy đang dồi dào, nhưng bài không nêu kế hoạch dùng tiền.",
     "huongLoi": [
-     "Công ty mẹ của DMX và cổ đông: nhận tiền mặt khi chốt danh sách ngày 14/12",
+     "Cổ đông của doanh nghiệp: nhận tiền mặt khi chốt danh sách ngày 14/12",
      "Nhóm bán lẻ điện máy: lãi 9 tháng +83% cho thấy kết quả kinh doanh mạnh"
     ],
     "batLoi": [
@@ -1029,8 +1028,8 @@ window.TNO = {
    "chuoi": [
     "DMX tạm ứng cổ tức tiền 20%, chốt 14/12",
     "Tiền mặt của DMX giảm khoảng 2.535 tỷ",
-    "Công ty mẹ MWG có thêm tiền từ công ty con",
-    "MWG có thể dùng tiền cho đầu tư hoặc chia tiếp"
+    "Cổ đông nhận tiền mặt sau ngày chốt",
+    "Cổ đông có thể tái đầu tư hoặc chi tiêu"
    ],
    "phien": "2026-12-05-07h",
    "lq": [
@@ -1093,10 +1092,6 @@ window.TNO = {
    "gn": "Dùng số Stripe như tham chiếu khi định giá khoá học hay dịch vụ AI: thuê bao nền cộng phí theo lượng hoặc việc hoàn thành. Nhớ đây là khách hàng công ty AI bán sản phẩm, không phải dịch vụ triển khai, nên không áp thẳng.",
    "lienHe": [
     {
-     "id": "20261205-07h-12",
-     "ly": "Công nghệ: bài 12 quy làn sóng tấn công mạng cho AI tự hành giúp tin tặc; Stripe nêu rủi ro đánh cắp token và tấn công thử thẻ với cách tính phí theo lượng dùng."
-    },
-    {
      "id": "20261205-07h-06",
      "ly": "Chi phí: 44,4% doanh nghiệp không tính được ROI thực tế (Deloitte Trung Quốc); Stripe nói trả theo kết quả còn sớm vì khó định nghĩa kết quả."
     }
@@ -1145,7 +1140,6 @@ window.TNO = {
    },
    "phien": "2026-12-05-07h",
    "lq": [
-    "20261205-07h-12",
     "20261205-07h-06"
    ]
   },
@@ -1230,7 +1224,7 @@ window.TNO = {
      "Phân khúc điện thoại: Vietcap dự báo đi ngang 2027",
      "Người mua thiết bị cũ: không còn nhập hàng đã qua sử dụng từ 1/1/2027"
     ],
-    "dongTien": "Nếu 741 MW trung tâm dữ liệu được triển khai như dự kiến, vốn đầu tư có thể dịch về máy chủ, mạng và điện. Nếu giá chip nhớ tiếp tục đắt, ngân sách mua thiết bị có thể ưu tiên máy chủ hơn điện thoại.",
+    "dongTien": "Nếu 741 MW trung tâm dữ liệu được triển khai như dự kiến, vốn đầu tư có thể dịch về máy chủ, mạng và điện. Nếu kế hoạch chậm, mức tăng 50% của mảng máy chủ mà Vietcap dự báo khó đạt.",
     "coHoi": "Làm bài hoặc video AI giải thích cho chủ doanh nghiệp vì sao nhu cầu máy chủ AI tăng ở Việt Nam. Buổi học AI: giúp chủ doanh nghiệp quyết định chạy AI trên đám mây hay mua thiết bị riêng."
    },
    "chuoi": [
@@ -1418,11 +1412,11 @@ window.TNO = {
     "coHoi": "Làm video AI hoặc bài fanpage giải thích 3 mẫu hồ sơ và các mốc thời hạn cho chủ doanh nghiệp đang tính mở nhà máy. Buổi học AI: dùng AI lập checklist hồ sơ và lịch theo dõi thủ tục."
    },
    "chuoi": [
-    "Từ 15/12, xét công nghệ lạc hậu cần chứng thư giám định",
-    "Nhà đầu tư có thể phải trả chi phí giám định",
-    "Chuẩn bị hồ sơ dự án có thể mất thêm thời gian",
-    "Dự án dùng máy móc cũ có thể bị loại sớm hơn",
-    "Nhà đầu tư có thể chuyển sang thiết bị mới"
+    "Từ 15/12, xét công nghệ dự án dựa vào chứng thư giám định",
+    "Cơ quan không chỉ dựa mô tả của nhà đầu tư",
+    "Dây chuyền cũ, lạc hậu khó được chấp thuận hơn",
+    "Nhà đầu tư có thể chuyển sang thiết bị mới",
+    "Nhà cung cấp máy móc mới có thể có thêm đơn"
    ],
    "phien": "2026-12-05-07h",
    "lq": [
@@ -1485,7 +1479,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261205-07h-08",
-     "ly": "Công nghệ: tấn công nhờ AI tự hành liên quan tới các rủi ro Stripe nêu cho công ty AI: đánh cắp token, lạm dụng dùng thử, tấn công thử thẻ."
+     "ly": "Chi phí: tin tặc dùng AI tìm lỗ hổng nhanh hơn → bên bán AI tính phí theo lượng dùng phải lo thêm khoản chống đánh cắp token, tấn công thử thẻ mà Stripe đã nêu."
     }
    ],
    "tk": [
@@ -14387,7 +14381,7 @@ window.TNO = {
   },
   {
    "id": "n2",
-   "icon": "bars",
+   "icon": "globe",
    "text": "Mỹ mất 6.000 việc làm tháng 11, trái dự báo +86.000",
    "link": "bai-viet.html?id=20261205-07h-01",
    "thoiGian": "2026-12-04T22:50:00+07:00"
