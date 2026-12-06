@@ -184,7 +184,7 @@ window.TNO = {
    "id": "20261206-07h-00",
    "loai": "tong-hop",
    "noiBat": true,
-   "tieuDe": "Bản tin 07h 06/12: quỹ PYN lỗ 3 tháng liền, Tencent cân nhắc chuyển 1/2 ngân sách Nvidia, xăng giảm 8.183 đồng",
+   "tieuDe": "Bản tin 07h 06/12: quỹ PYN lỗ 3 tháng liền; theo Reuters, Tencent cân nhắc chuyển tối đa 1/2 ngân sách Nvidia",
    "tieuDeNgan": "Bản tin 07h · 06/12",
    "phuDe": "Tổng Biên Tập tổng hợp 14 bài từ Bản tin tài chính và Bản tin AI Trung Quốc khung 06h ngày 06/12 (Chủ Nhật, thị trường nghỉ).",
    "tomTat": "Quỹ PYN Elite lỗ 2,14% tháng 11, từ đầu năm −16,51%. Theo Reuters (nguồn giấu tên), Tencent cân nhắc chuyển tối đa một nửa ngân sách mua Nvidia 2027 sang chip nội địa. Xăng E5 giảm tổng 8.183 đồng/lít sau 7 kỳ.",
@@ -261,16 +261,15 @@ window.TNO = {
        "id": "20261206-07h-11"
       },
       {
-       "t": "Dòng vốn: sàn Mỹ mở 23 giờ để giành giao dịch của nhà đầu tư châu Á, khi giao dịch ở Việt Nam tháng 11 chỉ 637 triệu USD/phiên — so sánh hai thị trường, chưa có số tiền dịch chuyển.",
-       "id": "20261206-07h-06"
+       "t": "Công nghệ: Nvidia đưa Fleet Intelligence xác minh nơi đặt chip, BIS đưa truy cập từ xa vào diện xin phép → kênh thuê chip ở Đông Nam Á bị siết; theo Reuters, Tencent cân nhắc chip nội địa.",
+       "id": "20261206-07h-02"
       },
       {
-       "t": "Thuế: Trung Quốc truy thu thuế người bán khoá học (Khúc Khúc 7,58 triệu NDT); Quảng Ngãi cưỡng chế nợ thuế qua tài khoản trong 1 ngày làm việc.",
-       "id": "20261206-07h-07"
+       "t": "Chuỗi cung ứng: ngành ô tô Yueqing tăng 47,2% nhờ linh kiện xe năng lượng mới, trong khi xe năng lượng mới Trung Quốc 10 tháng −12,9%, Seres −56,36% tháng 11.",
+       "id": "20261206-07h-10"
       },
       {
-       "t": "Dòng vốn: quỹ ngoại lỗ, thanh khoản thấp → ông Dominic Scriven đề nghị cơ chế cho quỹ BHXH ~60 tỷ USD, bảo hiểm nhân thọ ~30 tỷ USD vào cổ phiếu.",
-       "id": "20261206-07h-13"
+       "t": "Lần chạy này chỉ có 1 sợi dây thật giữa tin tài chính và tin AI/Trung Quốc (thiết bị điện); các cặp còn lại chỉ là so sánh hai thị trường nên không nêu."
       }
      ]
     },
@@ -286,7 +285,7 @@ window.TNO = {
        "id": "20261206-07h-06"
       },
       {
-       "t": "Rủi ro: Seres trả hệ Huawei khoản chi cứng bằng 34% doanh thu năm 2025; nửa đầu 2026 chuyển sang lỗ ròng 1,717 tỷ NDT.",
+       "t": "Rủi ro: Seres mua hàng hệ Huawei bằng 34% doanh thu năm 2025, phần trả Huawei là chi phí cứng; nửa đầu 2026 Seres chuyển sang lỗ ròng 1,717 tỷ NDT.",
        "id": "20261206-07h-08"
       },
       {
@@ -375,7 +374,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261206-07h-13",
-     "ly": "Dòng vốn: giá trị giao dịch tháng 11 chỉ 637 triệu USD/phiên (theo quỹ PYN) — đúng khoảng trống ông Scriven muốn vốn nội BHXH ~60 tỷ USD, bảo hiểm nhân thọ ~30 tỷ USD lấp."
+     "ly": "Dòng vốn: quỹ PYN nêu giá trị giao dịch tháng 11 chỉ 637 triệu USD/phiên; ông Scriven đề nghị mở cơ chế cho vốn nội BHXH ~60 tỷ USD, bảo hiểm nhân thọ ~30 tỷ USD — nếu được mở, đây là nguồn có thể bù thanh khoản."
     },
     {
      "id": "20261206-07h-06",
@@ -507,7 +506,7 @@ window.TNO = {
     "Thuê chip Nvidia từ xa ở nước ngoài có thể khó hơn",
     "Tencent có thể chuyển một phần ngân sách sang chip nội địa",
     "Đơn hàng của nhà làm chip trong nước có thể tăng",
-    "Nghiên cứu AI ngắn hạn có thể chậm hơn"
+    "Nhà làm chip nội có thể mở rộng sản xuất"
    ],
    "phien": "2026-12-06-07h",
    "lq": [
@@ -703,8 +702,8 @@ window.TNO = {
    },
    "chuoi": [
     "9 mã ngân hàng nhỏ tăng 14,79%, P/B lên 1,28 lần",
-    "Giá có thể nhạy hơn với tin xấu về chất lượng",
-    "Lực mua dừng thì thanh khoản nhóm có thể co nhanh",
+    "Dư địa tăng giá tiếp có thể hẹp lại",
+    "Lực mua mới vào nhóm nhỏ có thể chậm lại",
     "Giá nhóm nhỏ có thể biến động mạnh ngắn hạn"
    ],
    "phien": "2026-12-06-07h",
@@ -819,10 +818,10 @@ window.TNO = {
    "tomTat": "Theo kế hoạch, Nasdaq, NYSE Arca, Cboe EDGX, MEMX và 24X giao dịch 23 giờ mỗi ngày từ 10 giờ sáng 7/12 giờ Bắc Kinh. Theo SEC, giao dịch qua đêm tháng 8 đạt 7,4 tỷ USD/ngày, mới chiếm khoảng 0,8% tổng giá trị.",
    "vung": "qt",
    "chuDe": [
-    "tai-chinh",
-    "chung-khoan"
+    "chung-khoan",
+    "tai-chinh"
    ],
-   "nhan": "Tài chính – Ngân hàng",
+   "nhan": "Chứng khoán",
    "the": [
     "Chứng khoán Mỹ",
     "Giao dịch qua đêm",
@@ -998,7 +997,7 @@ window.TNO = {
    "tieuDe": "Seres bán 24.100 xe năng lượng mới tháng 11 (−56,36%); năm 2025 mua hàng hệ Huawei bằng 34% doanh thu",
    "tieuDeNgan": "Seres tháng 11 −56,36%; mua hàng hệ Huawei 34%",
    "phuDe": "Khoản trả cho đối tác công nghệ không chia theo lợi nhuận là bài học về chi phí cứng cho chủ doanh nghiệp.",
-   "tomTat": "Seres bán 24.100 xe năng lượng mới tháng 11, −56,36% so cùng kỳ. Theo cáo bạch, năm 2025 mua hàng từ hệ Huawei 56,05 tỷ NDT, bằng 34% doanh thu; khoản này là chi phí cứng, không chia theo lợi nhuận.",
+   "tomTat": "Seres bán 24.100 xe năng lượng mới tháng 11, −56,36% so cùng kỳ. Theo cáo bạch, năm 2025 mua hàng từ hệ Huawei 56,05 tỷ NDT, bằng 34% doanh thu; riêng khoản trả cho Huawei là chi phí cứng, không chia theo lợi nhuận.",
    "vung": "cn",
    "chuDe": [
     "kinh-doanh",
@@ -1258,8 +1257,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 40,
-      "ly": "Cần vốn, đội ngũ hoặc đối tác mới nếu muốn làm sản xuất thiết bị điện; với anh chỉ dùng làm tư liệu cho nội dung và buổi học."
+      "gt": 35,
+      "ly": "Chủ yếu để theo dõi, chưa nên làm: sản xuất thiết bị điện cần vốn, nhà máy; với anh chỉ dùng làm tư liệu cho nội dung và buổi học."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1519,7 +1518,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261206-07h-01",
-     "ly": "Dòng vốn: quỹ ngoại PYN Elite lỗ 3 tháng liền và thanh khoản tháng 11 thấp nhất năm → ông Scriven nhấn vai trò nhà đầu tư nội là \"bệ đỡ\" của thị trường."
+     "ly": "Dòng vốn: quỹ PYN Elite nêu giao dịch tháng 11 thấp nhất năm, 637 triệu USD/phiên — đây là mức thanh khoản mà vốn nội ông Scriven đề nghị khơi thông có thể bổ sung, nếu có cơ chế."
     }
    ],
    "tk": [
@@ -18470,7 +18469,7 @@ window.TNO = {
    "nguon": "Tổng Biên Tập AI",
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 07h 06/12: quỹ PYN lỗ 3 tháng liền, Tencent cân nhắc chuyển 1/2 ngân sách Nvidia, xăng giảm 8.183 đồng",
+   "tieuDe": "Bản tin 07h 06/12: quỹ PYN lỗ 3 tháng liền; theo Reuters, Tencent cân nhắc chuyển tối đa 1/2 ngân sách Nvidia",
    "tomTat": "Quỹ PYN Elite lỗ 2,14% tháng 11, từ đầu năm −16,51%. Theo Reuters (nguồn giấu tên), Tencent cân nhắc chuyển tối đa một nửa ngân sách mua Nvidia 2027 sang chip nội địa. Xăng E5 giảm tổng 8.183 đồng/lít sau 7 kỳ.",
    "noiDung": "",
    "tao": 1796517000000,
@@ -18567,7 +18566,7 @@ window.TNO = {
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Seres bán 24.100 xe năng lượng mới tháng 11 (−56,36%); năm 2025 mua hàng hệ Huawei bằng 34% doanh thu",
-   "tomTat": "Seres bán 24.100 xe năng lượng mới tháng 11, −56,36% so cùng kỳ. Theo cáo bạch, năm 2025 mua hàng từ hệ Huawei 56,05 tỷ NDT, bằng 34% doanh thu; khoản này là chi phí cứng, không chia theo lợi nhuận.",
+   "tomTat": "Seres bán 24.100 xe năng lượng mới tháng 11, −56,36% so cùng kỳ. Theo cáo bạch, năm 2025 mua hàng từ hệ Huawei 56,05 tỷ NDT, bằng 34% doanh thu; riêng khoản trả cho Huawei là chi phí cứng, không chia theo lợi nhuận.",
    "noiDung": "Dữ kiện:\n- Ngày 1/12 Seres công bố: xe năng lượng mới tháng 11 bán 24.100 chiếc, −56,36% so cùng kỳ; Seres Auto 21.300 chiếc (−58,73%), tháng giảm thứ 7 liên tiếp; cả tập đoàn 27.000 xe (−53,51%) (Huxiu 13:06 04/12)\n- Theo cáo bạch, năm 2025 Seres mua hàng từ hệ Huawei 56,05 tỷ NDT, bằng 34% doanh thu; hợp tác \"không có thoả thuận chia lợi nhuận\", khoản trả là chi phí cứng (刚性支出), phải trả dù lãi hay lỗ (Huxiu 13:06 04/12)\n- Năm 2025 doanh thu 165,05 tỷ NDT, lãi ròng 5,96 tỷ NDT; nửa đầu 2026 lỗ ròng 1,717 tỷ NDT, đảo chiều từ lãi (Huxiu 13:06 04/12)\n- Theo LatePost (tin báo chí, không chính thức), mỗi xe bán ra Seres trả Huawei khoảng 10% cho cấp phép công nghệ và phí kênh, tiếp thị; bài không nói 10% của khoản nào (Huxiu 13:06 04/12)\n- Mức giảm so cùng kỳ: tháng 9 −34,48% (bài ghi \"2025年9月\", theo mạch bài nhiều khả năng là tháng 9/2026), tháng 10 −51,57%, tháng 11 −56,36% (Huxiu 13:06 04/12)\n\nGóc nhìn: Điều đáng lấy từ bài là chi phí cứng với đối tác lớn: doanh số giảm mà khoản phải trả không giảm theo. Nhóm tác giả gọi nguyên nhân là lệch lợi ích; đó là phân tích của họ, còn con số phí 10% mới là tin báo chí không chính thức.",
    "tao": 1796517000000,
    "baiId": "20261206-07h-08"
