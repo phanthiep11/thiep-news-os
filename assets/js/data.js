@@ -2,17 +2,17 @@
  * DỮ LIỆU THẬT — Thiệp News OS
  * File do Tổng Biên Tập AI sinh tự động (.claude/skills/tong-bien-tap/scripts/xuat_ban.py).
  * ĐỪNG sửa tay: sửa file projects/tong-bien-tap/so-bai/<phiên>.json rồi chạy lại script.
- * Phiên mới nhất: 2026-12-06-07h · xuất bản 2026-12-06T07:30:00+07:00 · 170 bài trong 11 lần chạy.
+ * Phiên mới nhất: 2026-12-06-07h · xuất bản 2026-12-06T07:25:00+07:00 · 170 bài trong 11 lần chạy.
  */
 window.TNO = {
  "meta": {
-  "capNhat": "2026-12-06T07:30:00+07:00",
+  "capNhat": "2026-12-06T07:25:00+07:00",
   "phien": "2026-12-06-07h",
   "khung": "07h",
   "ngay": "2026-12-06",
   "soPhien": 11,
   "soBai": 170,
-  "phienBan": "2026-12-06-07h@2026-12-06T07:30:00+07:00"
+  "phienBan": "2026-12-06-07h@2026-12-06T07:25:00+07:00"
  },
  "nguon": {
   "cafebiz": {
@@ -203,7 +203,7 @@ window.TNO = {
     "Thiết bị điện"
    ],
    "nguon": "tong-bien-tap",
-   "thoiGian": "2026-12-06T07:30:00+07:00",
+   "thoiGian": "2026-12-06T07:25:00+07:00",
    "tuBanTin": "ca-hai",
    "anh": null,
    "namCauHoi": [
@@ -18009,7 +18009,7 @@ window.TNO = {
     "20261202-21h-12",
     "20261202-21h-14"
    ],
-   "capNhat": "2026-12-06T07:30:00+07:00"
+   "capNhat": "2026-12-06T07:25:00+07:00"
   },
   {
    "id": "co-agent-mua-hang",
@@ -18472,7 +18472,7 @@ window.TNO = {
    "tieuDe": "Bản tin 07h 06/12: quỹ PYN lỗ 3 tháng liền; theo Reuters, Tencent cân nhắc chuyển tối đa 1/2 ngân sách Nvidia",
    "tomTat": "Quỹ PYN Elite lỗ 2,14% tháng 11, từ đầu năm −16,51%. Theo Reuters (nguồn giấu tên), Tencent cân nhắc chuyển tối đa một nửa ngân sách mua Nvidia 2027 sang chip nội địa. Xăng E5 giảm tổng 8.183 đồng/lít sau 7 kỳ.",
    "noiDung": "",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-00"
   },
   {
@@ -18484,7 +18484,7 @@ window.TNO = {
    "tieuDe": "Quỹ PYN Elite lỗ tháng thứ ba liên tiếp: tháng 11 −2,14%, từ đầu năm −16,51%",
    "tomTat": "Quỹ PYN Elite (Phần Lan) lỗ 2,14% tháng 11, tháng âm thứ ba liên tiếp; lũy kế 2026 −16,51%. Theo quỹ, giá trị giao dịch bình quân tháng 11 là 637 triệu USD/phiên, thấp nhất từ đầu năm.",
    "noiDung": "Dữ kiện:\n- Quỹ PYN Elite (Phần Lan) lỗ 2,14% trong tháng 11, sau −6,34% (tháng 9) và −2,3% (tháng 10); lũy kế 2026 −16,51%, trong khi cả năm 2025 quỹ +17,38% (CafeF 00:04 06/12)\n- Tổng tài sản quỹ 766 triệu EUR (khoảng 22.000 tỷ đồng), giá trị tài sản ròng mỗi chứng chỉ quỹ 480 EUR tại 30/11 (CafeF 00:04 06/12)\n- Tháng 11 VN-Index giảm 5,1%, tức quỹ giảm ít hơn chỉ số (CafeF 00:04 06/12)\n- Theo báo cáo của quỹ, giá trị giao dịch bình quân mỗi phiên tháng 11 chỉ 637 triệu USD, thấp nhất từ đầu năm và giảm 35% so với cùng kỳ (CafeF 00:04 06/12)\n\nGóc nhìn: Quỹ lỗ ba tháng liền, lũy kế −16,51%; nhưng quỹ giảm ít hơn VN-Index tháng 11. Nhận định về dư địa nới lỏng tiền tệ là của quỹ PYN, chưa phải quyết định của NHNN. Số giờ bài (00:04 06/12) có thể lệch so với thời điểm bài thực sự được tạo.",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-01"
   },
   {
@@ -18496,7 +18496,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: theo Reuters, Tencent cân nhắc chuyển tối đa 1/2 ngân sách Nvidia 2027 sang chip nội địa",
    "tomTat": "Theo Reuters dẫn 4 nguồn giấu tên, Tencent cân nhắc chuyển tối đa một nửa khoản chi Nvidia 2027 (dự kiến ít nhất 30 tỷ NDT) sang chip trong nước. Ông Trump nói nếu có thông tin mới thì ông \"rất dễ đổi ý\".",
    "noiDung": "Dữ kiện:\n- Theo Reuters (4 nguồn giấu tên, 2/12), Tencent định chi ít nhất 30 tỷ NDT mua chip Nvidia năm 2027 và đang cân nhắc chuyển tối đa một nửa sang nhà cung cấp trong nước; Tencent, Alibaba, ByteDance chưa trả lời Reuters (Huxiu 11:25 04/12)\n- Theo quy định của BIS (Bộ Thương mại Mỹ) tháng 11, 5 nước Singapore, Malaysia, Thái Lan, Indonesia, Brazil bị thêm yêu cầu giấy phép xuất khẩu chip; quy định đưa cả truy cập từ xa vào sức mạnh tính toán ở nước ngoài vào diện xin phép khi đạt điều kiện nhất định (Huxiu 11:25 04/12)\n- Ông Jensen Huang bị Quốc hội Mỹ chất vấn khoảng 15 giờ trong 3 ngày; bài Thiệp News OS đăng 14h 05/12 từng ghi gần 12 giờ, hai cách tính chưa đối chiếu được. Phiên công khai ở Thượng viện hơn 3 giờ, hơn 20 thượng nghị sĩ hỏi (Huxiu 11:25 04/12)\n- Ông Trump nói với New York Times đảng Cộng hoà \"có thể tự do điều tra\" ông Huang và nếu có thông tin mới thì ông \"rất dễ đổi ý\"; theo lời ông Huang, thị phần Nvidia ở Trung Quốc từ 95% cách đây 3–4 năm xuống gần 0 (Huxiu 11:25 04/12)\n- Dự kiến 17/12 Bộ trưởng Thương mại Lutnick bị chất vấn; theo Financial Times (bài dẫn lại), Dell và Supermicro báo một số khách ở 4 nước Đông Nam Á rằng Nvidia không cho giao một số đơn hàng (Huxiu 11:25 04/12)\n\nGóc nhìn: Chữ then chốt là \"cân nhắc\": Reuters chưa nói Tencent đã quyết, và nguồn là người giấu tên. Đừng viết thành \"Tencent bỏ Nvidia\" khi nhắc lại tin này.",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-02"
   },
   {
@@ -18508,7 +18508,7 @@ window.TNO = {
    "tieuDe": "\"Thầy tài chính\" Chu Văn Cường bị tạm giữ; phễu khoá học từ 9,9 NDT đến vài trăm nghìn NDT",
    "tomTat": "Ngày 30/11, công an Tăng Thành xác nhận tạm giữ hình sự \"thầy tài chính\" Chu Văn Cường; vụ án đang điều tra, bài không nêu cáo buộc. Phễu bán khoá đi từ mồi 1 NDT, bậc 9,9 NDT lên 3.980 NDT rồi lớp vài chục đến vài trăm nghìn NDT.",
    "noiDung": "Dữ kiện:\n- Ngày 30/11, đồn công an Vĩnh Tân, Tăng Thành (Quảng Đông) xác nhận ông Chu Văn Cường (周文强) bị tạm giữ hình sự, vụ án đang điều tra; bài không nêu cáo buộc cụ thể (36Kr 07:17 05/12)\n- Theo Southern Weekly, tháng 3 năm nay riêng phí ghi danh của một buổi học trực tiếp mang về cho Huicheng Group (汇成集团) hơn 30 triệu NDT (36Kr 07:17 05/12)\n- Theo công bố của cơ quan thuế, công ty cốt lõi của ông nợ thuế 5,9 triệu NDT; lời đồn vụ án \"cỡ 1 tỷ NDT\" chưa phải số chính thức (36Kr 07:17 05/12)\n- Khoá 《每个人的人工智能课》 của Lý Nhất Chu (李一舟) ra năm 2023, trong chưa đầy một năm ước doanh thu 25–50 triệu NDT; bài không nói ai ước tính và không nêu ông bị xử lý pháp lý (36Kr 07:17 05/12)\n\nGóc nhìn: Đối chiếu phễu để biết mình đang làm khác ở đâu, không để sao chép. Hoa hồng nhiều tầng kiểu \"kéo người\" là điểm nên tránh; vụ án chưa có cáo buộc công bố nên không kết luận gì về ông Chu.",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-03"
   },
   {
@@ -18520,7 +18520,7 @@ window.TNO = {
    "tieuDe": "9 cổ phiếu ngân hàng nhỏ: thanh khoản +190,7% trong 8 phiên, P/B trung vị lên 1,28 lần dù ROE thấp nhất",
    "tomTat": "Theo VietnamBiz, 9 cổ phiếu ngân hàng nhỏ khớp từ 28 tỷ lên hơn 81 tỷ đồng/phiên (+190,7%) trong 8 phiên, P/B trung vị từ 0,96 lên 1,28 lần; toàn ngành giảm 15,1%. ROE trung vị 13,77% so với 17,84% nhóm lớn.",
    "noiDung": "Dữ kiện:\n- Trong 8 phiên 25/11–4/12, 9 mã ngân hàng vốn hóa nhỏ tăng bình quân 14,79%; 28 cổ phiếu ngân hàng khớp bình quân 2.668 tỷ đồng/phiên, giảm 15,1% so với 20 phiên trước (VietnamBiz 19:36 05/12)\n- Nhóm nhỏ khớp từ 28 tỷ lên hơn 81 tỷ đồng/phiên (+190,7%), tỷ trọng khớp lệnh từ 0,89% lên 3,05%; nhóm vừa −26,3%, nhóm lớn −12,6% nhưng vẫn chiếm gần 70% (VietnamBiz 19:36 05/12)\n- P/B trung vị nhóm nhỏ từ 0,96 lên 1,28 lần, cao hơn nhóm lớn 1,21 lần; ROE trung vị 13,77% (nhóm lớn 17,84%), CASA 8,4% (nhóm lớn 20,1%), NIM 2,55% (nhóm lớn 3,09%) (VietnamBiz 19:36 05/12)\n- Nợ xấu nhóm nhỏ 2,28% với tỷ lệ bao phủ 54,8% (nhóm lớn 1,67% và 84,7%); KLB, ABB, PCB góp gần 82% phần khớp lệnh tăng thêm (VietnamBiz 19:36 05/12)\n\nGóc nhìn: Số liệu là của 8 phiên, chưa phải xu hướng dài hạn. Giá tăng và thanh khoản tăng ở nhóm nhỏ đi cùng ROE, CASA, NIM thấp hơn và nợ xấu cao hơn nhóm lớn. Lời giải thích về lực mua nhỏ kéo giá là nhận định của bài VietnamBiz, chưa kiểm chứng độc lập.",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-04"
   },
   {
@@ -18532,7 +18532,7 @@ window.TNO = {
    "tieuDe": "Xăng E5 giảm tổng 8.183 đồng/lít sau 7 kỳ, còn tối đa 17.844 đồng/lít",
    "tomTat": "Từ 1/11 đến kỳ 3/12, E5 RON92 giảm tổng 8.183 đồng/lít (từ 24.223 xuống 17.844), diesel giảm 5.459 đồng/lít còn 24.787. Theo Bộ Công Thương, xăng Việt Nam thấp hơn Thái Lan, Campuchia, Lào, Trung Quốc.",
    "noiDung": "Dữ kiện:\n- Từ 1/11 đến kỳ điều hành 3/12, xăng giảm 7 lần liên tiếp, diesel giảm 6 lần; E5 RON92 giảm tổng 8.183 đồng/lít (từ 24.223 ngày 1/11 xuống 17.844) (CafeBiz 09:50 05/12)\n- E10 RON95-III giảm tổng 7.152 đồng/lít (còn 18.582), diesel 0.05S giảm 5.459 đồng/lít (còn 24.787), mazut giảm 6.387 đồng/kg (còn 17.587) (CafeBiz 09:50 05/12)\n- Riêng kỳ 3/12: E5 −547, E10 −474, diesel −178, mazut +17; trích quỹ bình ổn 600 đồng/lít với xăng sinh học, không chi quỹ (CafeBiz 09:50 05/12)\n- Theo Bộ Công Thương (3/12), xăng Việt Nam tối đa 18.582 đồng/lít so với Thái Lan 29.253, Campuchia 24.206, Lào 41.868, Trung Quốc 32.612; dầu 24.787 so với 29.557–35.712 ở bốn nước (CafeBiz 09:50 05/12)\n\nGóc nhìn: Mức giảm 8.183 đồng/lít là cộng dồn của 7 kỳ, không phải mức giảm trong một kỳ; kỳ 3/12 mazut còn tăng nhẹ. So sánh với Thái Lan, Campuchia, Lào, Trung Quốc là số của Bộ Công Thương ngày 3/12, chưa nói gì về các kỳ sau.",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-05"
   },
   {
@@ -18544,7 +18544,7 @@ window.TNO = {
    "tieuDe": "5 sàn Mỹ theo kế hoạch giao dịch 23 giờ/ngày từ 7/12; giao dịch qua đêm tháng 8 đạt 7,4 tỷ USD/ngày",
    "tomTat": "Theo kế hoạch, Nasdaq, NYSE Arca, Cboe EDGX, MEMX và 24X giao dịch 23 giờ mỗi ngày từ 10 giờ sáng 7/12 giờ Bắc Kinh. Theo SEC, giao dịch qua đêm tháng 8 đạt 7,4 tỷ USD/ngày, mới chiếm khoảng 0,8% tổng giá trị.",
    "noiDung": "Dữ kiện:\n- Theo kế hoạch, 5 sàn Mỹ (Nasdaq, NYSE Arca, Cboe EDGX, MEMX, 24X) chạy chế độ \"23/5\" từ 10 giờ sáng 7/12 giờ Bắc Kinh (9 giờ VN): giao dịch 23 giờ mỗi ngày, 5 ngày mỗi tuần, nghỉ 1 giờ (Huxiu 19:42 05/12)\n- Theo SEC, tháng 8/2026 giao dịch qua đêm đạt 144,6 triệu cổ phiếu/ngày (+359% so cùng kỳ), trị giá 7,4 tỷ USD/ngày (+249%), khoảng 0,8% tổng giá trị giao dịch vốn là 938,7 tỷ USD/ngày (Huxiu 19:42 05/12)\n- Quý 2/2026, tài khoản nước ngoài chiếm khoảng 24% giá trị giao dịch qua đêm; theo dự báo của Broadridge, cuối 2027 khoảng 47% giá trị giao dịch cổ phiếu Mỹ của tổ chức châu Á – Thái Bình Dương sẽ nằm ngoài giờ thường (Huxiu 19:42 05/12)\n- Khảo sát 268 tổ chức tài chính (Broadridge, SIFMA, The ValueExchange, 24/11): 42% chưa quyết cách vận hành, 78% dự kiến phải chỉnh hệ thống đáng kể, chi phí trung bình dự kiến 3 triệu USD cho ngân hàng đầu tư và môi giới tổ chức (Huxiu 19:42 05/12)\n- DTCC và Ernst & Young dự báo đến 2028 tỷ trọng qua đêm có thể lên tối đa 10%; ngày 3/12 HKEX công bố tài liệu thảo luận về việc kéo dài giờ giao dịch, sàn Nhật JPX đang nghiên cứu (Huxiu 19:42 05/12)\n\nGóc nhìn: Đây là kế hoạch, chưa phải thực tế vận hành, và giao dịch qua đêm mới khoảng 0,8% tổng giá trị. Phần đáng theo dõi là ai trực được ca đêm: bài nêu chỉ 27% công ty môi giới bên bán định phục vụ ban đêm.",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-06"
   },
   {
@@ -18556,7 +18556,7 @@ window.TNO = {
    "tieuDe": "Quảng Ngãi cưỡng chế nợ thuế qua tài khoản ở 4 ngân hàng; phong tỏa trong 1 ngày làm việc",
    "tomTat": "Ngày 26/11, Thuế cơ sở 9 tỉnh Quảng Ngãi yêu cầu Vietcombank, Agribank, BIDV, ACB trích tiền hoặc phong tỏa tài khoản doanh nghiệp nợ thuế; khoản lớn nhất 968.952.967 đồng. Ngân hàng phải phong tỏa trong 1 ngày làm việc.",
    "noiDung": "Dữ kiện:\n- Ngày 26/11, Thuế cơ sở 9 tỉnh Quảng Ngãi công khai quyết định cưỡng chế nợ thuế, yêu cầu Vietcombank, Agribank, BIDV, ACB trích tiền hoặc phong tỏa tài khoản; bài không nêu tổng số doanh nghiệp (CafeBiz 23:44 05/12)\n- Khoản lớn nhất 968.952.967 đồng của HTX An Thịnh Phát tại ACB Kon Tum; Công ty TNHH Thuận Phát bị cưỡng chế trên nhiều tài khoản, mỗi tài khoản 83.360.706 đồng (CafeBiz 23:44 05/12)\n- Ngân hàng phải phong tỏa trong 1 ngày làm việc khi nhận quyết định, theo Nghị định 296/2025/NĐ-CP, hiệu lực 1/1/2026 (CafeBiz 23:44 05/12)\n- Luật Quản lý thuế 108/2025/QH15 (hiệu lực 1/7/2026) có 8 biện pháp cưỡng chế; nợ đang nộp dần không quá 12 tháng chưa bị cưỡng chế (CafeBiz 23:44 05/12)\n\nGóc nhìn: Đây là danh sách công khai của một địa phương (Quảng Ngãi), bài không nêu tổng số doanh nghiệp nên không suy ra quy mô toàn quốc. Doanh nghiệp tra cứu quyết định cưỡng chế tại gdt.gov.vn theo hướng dẫn của bài.",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-07"
   },
   {
@@ -18568,7 +18568,7 @@ window.TNO = {
    "tieuDe": "Seres bán 24.100 xe năng lượng mới tháng 11 (−56,36%); năm 2025 mua hàng hệ Huawei bằng 34% doanh thu",
    "tomTat": "Seres bán 24.100 xe năng lượng mới tháng 11, −56,36% so cùng kỳ. Theo cáo bạch, năm 2025 mua hàng từ hệ Huawei 56,05 tỷ NDT, bằng 34% doanh thu; riêng khoản trả cho Huawei là chi phí cứng, không chia theo lợi nhuận.",
    "noiDung": "Dữ kiện:\n- Ngày 1/12 Seres công bố: xe năng lượng mới tháng 11 bán 24.100 chiếc, −56,36% so cùng kỳ; Seres Auto 21.300 chiếc (−58,73%), tháng giảm thứ 7 liên tiếp; cả tập đoàn 27.000 xe (−53,51%) (Huxiu 13:06 04/12)\n- Theo cáo bạch, năm 2025 Seres mua hàng từ hệ Huawei 56,05 tỷ NDT, bằng 34% doanh thu; hợp tác \"không có thoả thuận chia lợi nhuận\", khoản trả là chi phí cứng (刚性支出), phải trả dù lãi hay lỗ (Huxiu 13:06 04/12)\n- Năm 2025 doanh thu 165,05 tỷ NDT, lãi ròng 5,96 tỷ NDT; nửa đầu 2026 lỗ ròng 1,717 tỷ NDT, đảo chiều từ lãi (Huxiu 13:06 04/12)\n- Theo LatePost (tin báo chí, không chính thức), mỗi xe bán ra Seres trả Huawei khoảng 10% cho cấp phép công nghệ và phí kênh, tiếp thị; bài không nói 10% của khoản nào (Huxiu 13:06 04/12)\n- Mức giảm so cùng kỳ: tháng 9 −34,48% (bài ghi \"2025年9月\", theo mạch bài nhiều khả năng là tháng 9/2026), tháng 10 −51,57%, tháng 11 −56,36% (Huxiu 13:06 04/12)\n\nGóc nhìn: Điều đáng lấy từ bài là chi phí cứng với đối tác lớn: doanh số giảm mà khoản phải trả không giảm theo. Nhóm tác giả gọi nguyên nhân là lệch lợi ích; đó là phân tích của họ, còn con số phí 10% mới là tin báo chí không chính thức.",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-08"
   },
   {
@@ -18580,7 +18580,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: thương mại Việt – Mỹ 9 tháng 218,7 tỷ USD (+44,5%); thuế tính theo lúc hàng vào Mỹ",
    "tomTat": "Theo Bộ Thương mại Mỹ, thương mại Việt – Mỹ 9 tháng 2026 đạt 218,7 tỷ USD (+44,5%), vượt cả năm 2025 (209,5 tỷ USD). Bộ Công Thương lưu ý thuế tính theo thời điểm hàng nhập vào Mỹ, không phải lúc ký hợp đồng.",
    "noiDung": "Dữ kiện:\n- Theo Bộ Thương mại Mỹ, thương mại hai chiều 9 tháng 2026 đạt 218,7 tỷ USD, tăng 44,5%, vượt mức 209,5 tỷ USD của cả năm 2025 (Báo Đầu tư 10:29 05/12)\n- Theo Cục Thống kê, 11 tháng trên 200 tỷ USD, trong đó nhập khẩu từ Mỹ 21,36 tỷ USD (+25,5%) (Báo Đầu tư 10:29 05/12)\n- Ông Nguyễn Hồng Dương (Phó Vụ trưởng, Bộ Công Thương): với hợp đồng giao trong 6 tháng tới, doanh nghiệp tính theo quy định có hiệu lực lúc hàng nhập vào Mỹ, không phải lúc ký hợp đồng, và thỏa thuận trước cách chia chi phí thuế với đối tác (Báo Đầu tư 10:29 05/12)\n- USTR (Đại diện Thương mại Mỹ) điều trần công khai từ 25/1/2027; quyết định cuối cùng sớm nhất tháng 2/2027, muộn nhất 11/3/2027 (Báo Đầu tư 10:29 05/12)\n\nGóc nhìn: Hai nguồn đo khác nhau (Bộ Thương mại Mỹ cho 9 tháng, Cục Thống kê Việt Nam cho 11 tháng) nên không cộng hay so trực tiếp. Mức thuế bổ sung theo Mục 301 mới ở dạng đề xuất; mốc quyết định nêu trong bài là sớm nhất tháng 2/2027, muộn nhất 11/3/2027.",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-09"
   },
   {
@@ -18592,7 +18592,7 @@ window.TNO = {
    "tieuDe": "Yueqing: thiết bị điện chiếm 52% sản lượng, State Grid vừa là đơn chắc nhất vừa là rủi ro lớn nhất",
    "tomTat": "Yueqing (Chiết Giang) có GDP 194,057 tỷ NDT năm 2025; ngành điện chiếm 52,0% sản lượng công nghiệp (tác giả tự tính). Tổng lợi nhuận chỉ tăng 1,1% dù tiêu thụ tăng 5,1%; State Grid vừa là khách lớn nhất vừa là rủi ro lớn nhất.",
    "noiDung": "Dữ kiện:\n- GDP Yueqing năm 2025 đạt 194,057 tỷ NDT, tăng 5,9% (cả nước 5,0%); sản lượng công nghiệp quy mô lớn 262,81 tỷ NDT, có 2.167 doanh nghiệp công nghiệp quy mô lớn (Huxiu 05:39 06/12)\n- Giá trị gia tăng công nghiệp tăng 9,9%: ngành điện tăng 10,7%, kéo 5,9 điểm phần trăm; ô tô tăng 47,2%, kéo 1,9 điểm; 26 ngành còn lại cộng lại kéo 2,1 điểm (Huxiu 05:39 06/12)\n- Sản lượng ngành điện 136,674 tỷ NDT, chiếm 52,0% (tác giả tự tính); hơn 14.000 doanh nghiệp ngành điện; theo Cục Kinh tế – Thông tin, thị phần thiết bị điện hạ thế toàn quốc trên 65% (Huxiu 05:39 06/12)\n- Giá trị tiêu thụ tăng 5,1% nhưng tổng lợi nhuận chỉ tăng 1,1%; 206 doanh nghiệp lỗ (9,5%), nhiều hơn năm trước 34 doanh nghiệp (Huxiu 05:39 06/12)\n- State Grid dự kiến đầu tư 4.000 tỷ NDT giai đoạn \"Thập ngũ\"; một doanh nghiệp tủ điện vòng ở Liushi (không nêu tên) cho biết đơn State Grid cộng dồn đến tháng 8 hơn 1,1 tỷ NDT, sản lượng nửa đầu 2026 tăng 30% (Huxiu 05:39 06/12)\n\nGóc nhìn: Con số 52,0% là tác giả tự tính, không phải số công bố. Bài hợp để học mô hình \"hàng chuẩn, khách lớn, lãi mỏng\" hơn là để sao chép; anh không tự làm cụm sản xuất này được.",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-10"
   },
   {
@@ -18604,7 +18604,7 @@ window.TNO = {
    "tieuDe": "Quảng Ngãi đề xuất bổ sung 16 dự án điện 1.215,9 MW vào Quy hoạch điện VIII điều chỉnh",
    "tomTat": "Sở Công Thương Quảng Ngãi đề xuất đưa 16 dự án điện, tổng 1.215,9 MW, vào Quy hoạch điện VIII điều chỉnh: 14 điện mặt trời (1.113,9 MW), 1 thủy điện (54 MW), 1 điện gió (48 MW). Bài không nêu thời điểm quyết định.",
    "noiDung": "Dữ kiện:\n- Sở Công Thương Quảng Ngãi đề xuất đưa 16 dự án nguồn điện vào danh mục Quy hoạch điện VIII điều chỉnh — đợt đề xuất đầu tiên sau khi tỉnh hợp nhất (Báo Đầu tư 12:09 05/12)\n- 14 dự án điện mặt trời 1.113,9 MW, 1 thủy điện 54 MW, 1 điện gió trên bờ 48 MW (Báo Đầu tư 12:09 05/12)\n- Bức xạ trung bình 4,63–5,7 kWh/m²/ngày, 2.200–2.600 giờ nắng/năm (Báo Đầu tư 12:09 05/12)\n- Phó Chủ tịch UBND tỉnh Trần Phước Hiền thống nhất đề xuất các dự án đủ điều kiện, các dự án còn lại rà soát cho đợt sau; tỉnh đề nghị EVN thực hiện cam kết truyền tải, đấu nối (Báo Đầu tư 12:09 05/12)\n\nGóc nhìn: Đây là đề xuất của Sở Công Thương, chưa được phê duyệt vào quy hoạch; các dự án chưa đủ điều kiện sẽ được rà soát cho đợt sau. Bài không có vốn hay tiến độ nên chưa thể suy ra quy mô đầu tư.",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-11"
   },
   {
@@ -18616,7 +18616,7 @@ window.TNO = {
    "tieuDe": "VietABank hạ mục tiêu lợi nhuận 2026 xuống 1.745 tỷ, cắt kế hoạch vốn điều lệ còn 9.201 tỷ",
    "tomTat": "Ngày 3/12, HĐQT VietABank (VAB) điều chỉnh kế hoạch 2026: lợi nhuận mục tiêu từ 1.945 xuống 1.745 tỷ, vốn điều lệ từ 12.688 xuống 9.201 tỷ. 9 tháng lãi trước thuế hơn 1.191 tỷ (+13%), đạt khoảng 68% mục tiêu mới.",
    "noiDung": "Dữ kiện:\n- Ngày 3/12, HĐQT Ngân hàng TMCP Việt Á (HOSE: VAB) thông qua điều chỉnh kế hoạch kinh doanh 2026; lợi nhuận mục tiêu từ 1.945 xuống 1.745 tỷ, giảm hơn 10%, bài không nói rõ trước hay sau thuế (Vietstock 11:45 05/12)\n- Vốn điều lệ mục tiêu từ 12.688 xuống 9.201 tỷ; dư nợ tín dụng từ 101.633 xuống 96.886 tỷ; ngược lại tổng tài sản nâng 2.000 tỷ lên hơn 152.500 tỷ (Vietstock 11:45 05/12)\n- Quý III lãi trước thuế hơn 366 tỷ (+9%) nhờ hoàn nhập dự phòng; 9 tháng hơn 1.191 tỷ (+13%), đạt khoảng 68% mục tiêu mới; nợ dưới tiêu chuẩn chiếm gần 98% nợ xấu cuối quý III (Vietstock 11:45 05/12)\n- Cổ phiếu khoảng 9.610 đồng (phiên 4/12), dưới mệnh giá, tăng 2% từ đầu năm; khớp bình quân hơn 650.000 cổ phiếu/phiên (Vietstock 11:45 05/12)\n\nGóc nhìn: Bài không nêu lý do điều chỉnh và chưa nói rõ lợi nhuận mục tiêu là trước hay sau thuế, nên chưa nên suy diễn nguyên nhân. Kết quả 9 tháng vẫn tăng 13% và đạt khoảng 68% mục tiêu mới.",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-12"
   },
   {
@@ -18628,7 +18628,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: ông Dominic Scriven nói quỹ BHXH ~60 tỷ USD, bảo hiểm nhân thọ ~30 tỷ USD là vốn nội cần khơi thông",
    "tomTat": "Ông Dominic Scriven (Chủ tịch Dragon Capital) nói Quỹ BHXH ~60 tỷ USD và bảo hiểm nhân thọ ~30 tỷ USD cần cơ chế đầu tư vào cổ phiếu, trái phiếu doanh nghiệp. Bài mới ghi vốn ngoại rút ròng 4,5 tỷ USD, lệch với bài trước (1,5 tỷ USD).",
    "noiDung": "Dữ kiện:\n- Quỹ Bảo hiểm xã hội Việt Nam quy mô khoảng 60 tỷ USD; tổng tài sản quản lý của các công ty bảo hiểm nhân thọ khoảng 30 tỷ USD (CafeF 00:06 06/12)\n- Bài CafeF 00:06 06/12 ghi vốn ngoại rút ròng khoảng 4,5 tỷ USD năm nay (CafeF 00:06 06/12)\n- Bài CafeF 08:03 05/12 (Thiệp News OS đã đăng lúc 14h 05/12) ghi con số 1,5 tỷ USD — cùng một phát biểu tại cùng hội nghị; chưa xác định bài nào ghi đúng lời ông Scriven (CafeF 08:03 05/12)\n- Số đếm khác: TCBS tính lũy kế bán ròng đến hết tháng 11 là 127.264 tỷ đồng (~4,89 tỷ USD); Tin nhanh CK 11:02 05/12 ghi 131.951 tỷ (~5,06 tỷ USD) (Tin nhanh CK 17:03 03/12)\n\nGóc nhìn: Hai con số vốn ngoại rút ròng (4,5 và 1,5 tỷ USD) cùng gán cho một phát biểu; bản tin chưa xác định bài nào đúng, nên bài này không chọn bên nào và chỉ dùng số 60 và 30 tỷ USD làm ý chính. Ý kiến là của ông Dominic Scriven, không phải quan điểm của cả Dragon Capital hay cơ quan quản lý.",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-13"
   },
   {
@@ -18640,7 +18640,7 @@ window.TNO = {
    "tieuDe": "Boli gọi vốn cộng dồn hơn 500 triệu NDT, in 3D đệm chân giảm ồn cho robot hình người",
    "tomTat": "Boli (博理科技, lập 2017), hãng giày in 3D, gọi vốn tổng cộng hơn 500 triệu NDT qua các vòng từ 2025 đến 11/2026 và làm thêm đệm chân giảm ồn cho robot. Tác giả bài nói đây chưa chắc là thị trường đủ lớn.",
    "noiDung": "Dữ kiện:\n- Boli Technology (博理科技) do Vương Văn Bân (王文斌) lập năm 2017; theo Qichacha, gọi vòng A+ năm 2021, năm 2025 gọi vòng B và B+, tháng 10 và 11/2026 gọi thêm hai vòng, tổng cộng hơn 500 triệu NDT (36Kr 16:33 05/12)\n- Công nghệ HALS mất 3 năm phát triển, in nhanh hơn cách cũ 20–100 lần; in nguyên đôi giày, đưa chi phí xuống 1/6 so với in 3D truyền thống (36Kr 16:33 05/12)\n- Changying Precision (长盈精密) góp vốn vòng B+ tháng 11/2026; năm 2025 hãng này giao khoảng 690.000 chi tiết chính xác cho robot hình người (36Kr 16:33 05/12)\n- Theo Guoxin Securities, lớp \"cơ\" của robot Iron (XPeng) gồm 42 cụm cấu trúc lưới TPU in 3D; năm 2018 Sony bán đệm chân robot chó Aibo giá 980 yên một bộ 4 miếng (36Kr 16:33 05/12)\n- Bài không nêu giá bán hay doanh thu của Boli; tác giả nói đệm chân \"chưa chắc là thị trường đủ lớn\" vì mỗi robot cần một loại khác và không phải robot nào cũng phải lắp thêm (36Kr 16:33 05/12)\n\nGóc nhìn: Bài không có giá bán hay doanh thu của Boli, nên vốn gọi được chưa chứng minh thị trường đệm chân đủ lớn; tác giả cũng tự nói như vậy. Với anh Thiệp đây là tư liệu theo dõi ngành robot, chưa phải việc để làm.",
-   "tao": 1796517000000,
+   "tao": 1796516700000,
    "baiId": "20261206-07h-14"
   },
   {
@@ -19010,7 +19010,7 @@ window.TNO = {
    "icon": "bell",
    "text": "Bản tin 07h 06/12: 14 bài mới",
    "link": "bai-viet.html?id=20261206-07h-00",
-   "thoiGian": "2026-12-06T07:30:00+07:00"
+   "thoiGian": "2026-12-06T07:25:00+07:00"
   },
   {
    "id": "n2",
@@ -19031,7 +19031,7 @@ window.TNO = {
    "icon": "target",
    "text": "Cơ hội “Đào tạo AI cho doanh nghiệp nhỏ chưa bắt đầu” vừa cập nhật",
    "link": "co-hoi.html#co-dao-tao-ai-sme",
-   "thoiGian": "2026-12-06T07:30:00+07:00"
+   "thoiGian": "2026-12-06T07:25:00+07:00"
   }
  ]
 };
