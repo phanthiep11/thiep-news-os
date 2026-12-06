@@ -246,7 +246,7 @@ window.TNO = {
       },
       {
        "t": "Theo bài, giá DRAM tăng khiến khách của SK Hynix không ra điện thoại RAM 24GB; Micron dồn sang SSD trung tâm dữ liệu vì mảng này tăng trưởng và biên lãi cao hơn.",
-       "id": "20261206-21h-08"
+       "id": "20261206-21h-07"
       },
       {
        "t": "Theo tác giả 战国财经, phong toả Hormuz chỉ đẩy dầu tăng khoảng 60% vì ba điều kiện của cú sốc 1973 không còn; Trung Quốc nhập ít đi vì \"mua không được\", không phải cầu sụp.",
@@ -258,7 +258,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Chuỗi cung ứng: Micron gần như rời NAND điện thoại, SK Hynix dừng LPDDR5X 24GB năm sau — điện thoại mất bớt nguồn bộ nhớ ở cả lưu trữ lẫn RAM khi chip nhớ dồn cho trung tâm dữ liệu.",
+       "t": "Chuỗi cung ứng: Micron gần như rời chip lưu trữ điện thoại để dồn cho trung tâm dữ liệu; SK Hynix dừng riêng LPDDR5X 24GB vì giá DRAM tăng — điện thoại bớt một nguồn chip lưu trữ và bớt cấu hình RAM cao.",
        "id": "20261206-21h-07"
       },
       {
@@ -266,7 +266,7 @@ window.TNO = {
        "id": "20261206-21h-05"
       },
       {
-       "t": "Dòng vốn: OECD cảnh báo công ty AI đầu tư, cho vay, mua hàng lẫn nhau; CoreWeave vừa vay 4,3 tỷ USD lấy chính GPU làm tài sản thế chấp — kịch bản AI đổ vỡ chạm vào tài sản bảo đảm này.",
+       "t": "Dòng vốn: OECD cảnh báo công ty AI đầu tư, cho vay, mua hàng lẫn nhau; CoreWeave vừa vay 4,3 tỷ USD thế chấp bằng GPU — nếu kịch bản AI đổ vỡ xảy ra, tài sản bảo đảm này có thể chịu sức ép.",
        "id": "20261206-21h-04"
       },
       {
@@ -283,7 +283,7 @@ window.TNO = {
        "id": "20261206-21h-10"
       },
       {
-       "t": "Cơ hội: TS. Châu Đình Linh ước lãi cho vay mới giảm 0,2–0,5%/năm, gói ưu đãi giảm 1,2–2%/năm cho ngành ưu tiên và doanh nghiệp nhỏ.",
+       "t": "Cơ hội: TS. Châu Đình Linh ước lãi cho vay mới giảm 0,2–0,5%/năm, các gói ưu đãi giảm 1,2–2%/năm; Sacombank giảm lãi vay 1,5–2%/năm cho ngành chủ lực, lĩnh vực ưu tiên.",
        "id": "20261206-21h-02"
       },
       {
@@ -308,8 +308,8 @@ window.TNO = {
        "id": "20261206-21h-03"
       },
       {
-       "t": "Làm video ngắn \"có kiến trúc ≠ được phép dùng\" từ ca xe L3: khi mua công cụ AI, hỏi tính năng đã mở cho tài khoản mình chưa, giới hạn ở đâu, ai chịu trách nhiệm.",
-       "id": "20261206-21h-15"
+       "t": "Lấy số DHL (88% người mua đã hoặc dự định dùng AI so giá) mở buổi học: cho học viên hỏi AI so giá sản phẩm của chính mình, xem AI có nhắc tên và đọc đúng giá không.",
+       "id": "20261206-21h-10"
       }
      ]
     }
@@ -347,7 +347,7 @@ window.TNO = {
    "tuBanTin": "tai-chinh",
    "anh": null,
    "dk": [
-    "Tuần 30/11–4/12 VN-Index tăng 0,34% lên 1.659,55 điểm, chấm dứt hai tuần giảm, giằng co trong vùng 1.630–1.690; khối ngoại bán ròng khoảng 3.185 tỷ (một số bài làm tròn khoảng 3.200 tỷ) (Báo Đầu tư 15:05 06/12)",
+    "Tuần 30/11–4/12 VN-Index tăng 0,34% lên 1.659,55 điểm, chấm dứt hai tuần giảm, giằng co trong vùng 1.630–1.690; khối ngoại bán ròng khoảng 3.185 tỷ (một số bài làm tròn khoảng 3.200 tỷ) (Báo Đầu tư 15:05 06/12, Tin nhanh CK 16:12 06/12)",
     "12 CTCK nhận định tuần 07–11/12 VN-Index đi ngang trong vùng 1.580–1.720 điểm; phần lớn coi 1.680–1.700 là vùng cản trên, 1.630–1.640 là vùng đỡ dưới — đây là nhận định của từng công ty, không phải khuyến nghị của Tổng Biên Tập (Tin nhanh CK 16:12 06/12)",
     "Yuanta Việt Nam khuyên giữ 80% tiền mặt, 20% cổ phiếu; Pinetree chỉ chuyển sang mua khi VN-Index đóng cửa trên 1.700 kèm thanh khoản vượt bình quân 20 phiên (FiLi ~19:30 06/12, giờ ước theo danh sách trang Vietstock)",
     "Giá trị khớp lệnh bình quân HOSE khoảng 9.000 tỷ/phiên (−14% so tuần trước) theo CafeF, hoặc gần 9.200 tỷ/phiên (−7,5%) theo Tin nhanh CK — hai báo ghi khác nhau (CafeF 19:19 06/12)",
@@ -436,9 +436,9 @@ window.TNO = {
    },
    "chuoi": [
     "12 CTCK nhận định VN-Index đi ngang tuần 07–11/12",
-    "Nhà đầu tư có thể giữ tiền mặt, chưa mua mới",
-    "Thanh khoản bình quân có thể tiếp tục thấp",
-    "Tâm lý thị trường có thể còn dè dặt ngắn hạn"
+    "Nhà đầu tư có thể chờ, hạn chế mua mới",
+    "Thanh khoản ngắn hạn có thể tiếp tục thấp",
+    "Chỉ số có thể dao động biên hẹp ngắn hạn"
    ],
    "phien": "2026-12-06-21h",
    "lq": [
@@ -695,7 +695,7 @@ window.TNO = {
     },
     {
      "id": "20261206-21h-07",
-     "ly": "Dòng vốn: OECD cảnh báo tài chính các công ty AI gắn chặt vì đầu tư, cho vay, mua hàng lẫn nhau; khoản vay 4,3 tỷ USD của CoreWeave lấy chính GPU làm tài sản thế chấp, nên kịch bản AI đổ vỡ sẽ chạm vào giá trị tài sản bảo đảm đó."
+     "ly": "Dòng vốn: OECD cảnh báo tài chính các công ty AI gắn chặt vì đầu tư, cho vay, mua hàng lẫn nhau; CoreWeave vay 4,3 tỷ USD thế chấp bằng GPU để phục vụ khách đã ký hợp đồng — nếu kịch bản AI đổ vỡ xảy ra, giá trị tài sản bảo đảm là GPU có thể chịu sức ép."
     },
     {
      "id": "20261206-21h-09",
@@ -806,11 +806,10 @@ window.TNO = {
     "coHoi": "Viết một bài fanpage hoặc một ví dụ trong buổi học marketing online: doanh số tụt chưa chắc vì khách hết nhu cầu, có thể khách bị tắc ở kênh mua (quảng cáo, thanh toán, giao hàng). Dạy chủ doanh nghiệp kiểm kênh mua trước khi kết luận thị trường yếu."
    },
    "chuoi": [
-    "Hormuz bị phong toả từ cuối tháng 2/2026",
-    "Nhà máy lọc gần vùng chiến sự có thể thiếu thành phẩm",
-    "Biên lọc dầu có thể ở mức rất cao",
-    "Nhà máy lọc dầu có thể chạy hết công suất",
-    "Nhu cầu dầu thô có thể vẫn cứng"
+    "Biên lọc dầu 3-2-1 ở phân vị 98,9% (tác giả tính)",
+    "Xăng, diesel có thể đắt hơn dầu thô kéo dài",
+    "Chi phí nhiên liệu vận tải có thể khó giảm",
+    "Giá cước vận chuyển có thể chậm hạ"
    ],
    "lienHe": [
     {
@@ -915,7 +914,7 @@ window.TNO = {
     "taiSao": "Theo nguồn tin ẩn danh, nguyên nhân là mô hình GPT-6.2 ra mắt kém sôi động; đà tăng gần như dừng từ sau 10/11 — chững chứ không giảm. Đây là lời nguồn tin, chưa được OpenAI xác nhận.",
     "kinhTe": "Theo bài, tin này khiến cổ phiếu công nghệ và chip AI toàn cầu giảm (bài không nêu số). Cam kết hạ tầng gấp khoảng 15 lần doanh thu quy năm đặt câu hỏi về sức ép tài chính. Nếu doanh thu chậm hơn cam kết, chi phí hạ tầng AI và cách các hãng định giá dịch vụ có thể bị xem lại.",
     "huongLoi": [
-     "Doanh nghiệp mua dịch vụ AI — vì cạnh tranh giữa các hãng có thể giữ giá dịch vụ ở mức dễ tiếp cận."
+     "Mảng quảng cáo trong sản phẩm AI — vì theo nguồn tin, quảng cáo mới của OpenAI đã khoảng 3 tỷ USD quy năm (khoảng 6%)."
     ],
     "batLoi": [
      "Nhóm chip AI và công nghệ — vì theo bài, cổ phiếu nhóm này toàn cầu giảm khi tin ra.",
@@ -1012,11 +1011,11 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261206-21h-08",
-     "ly": "Chuỗi cung ứng: Micron gần như rời NAND điện thoại để dồn cho SSD trung tâm dữ liệu, SK Hynix bỏ LPDDR5X 24GB vì giá DRAM tăng — điện thoại mất bớt nguồn bộ nhớ cả hai phía lưu trữ và RAM."
+     "ly": "Chuỗi cung ứng: Micron gần như rời NAND (chip lưu trữ) điện thoại để dồn cho SSD trung tâm dữ liệu nhưng vẫn giữ RAM điện thoại; SK Hynix chỉ dừng riêng loại LPDDR5X 24GB vì giá DRAM tăng — điện thoại bớt một nguồn chip lưu trữ và bớt cấu hình RAM cao."
     },
     {
      "id": "20261206-21h-04",
-     "ly": "Dòng vốn: khoản vay 4,3 tỷ USD thế chấp bằng GPU là dạng ràng buộc tài chính OECD cảnh báo — công ty AI đầu tư, cho vay, mua hàng lẫn nhau; kịch bản AI đổ vỡ sẽ chạm vào giá trị tài sản bảo đảm."
+     "ly": "Dòng vốn: khoản vay 4,3 tỷ USD của CoreWeave lấy GPU làm tài sản thế chấp; OECD dựng kịch bản thị trường AI đổ vỡ — nếu kịch bản đó xảy ra, giá trị tài sản bảo đảm này có thể chịu sức ép."
     },
     {
      "id": "20261205-07h-02",
@@ -1101,7 +1100,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261206-21h-07",
-     "ly": "Chuỗi cung ứng: SK Hynix dừng LPDDR5X 24GB năm sau vì giá DRAM tăng, điện thoại chính dùng 12–16GB — cùng chuyện bộ nhớ nghiêng về trung tâm dữ liệu, điện thoại chịu."
+     "ly": "Chuỗi cung ứng: Micron gần như rời NAND (chip lưu trữ) điện thoại để dồn cho SSD trung tâm dữ liệu nhưng vẫn giữ RAM điện thoại; SK Hynix chỉ dừng riêng loại LPDDR5X 24GB vì giá DRAM tăng — điện thoại bớt một nguồn chip lưu trữ và bớt cấu hình RAM cao."
     },
     {
      "id": "20261205-07h-02",
@@ -21599,7 +21598,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "12 CTCK nhận định VN-Index đi ngang 1.580–1.720 tuần 07–11/12; P/E HOSE 10,4 lần thấp nhất từ 3/2020",
    "tomTat": "VN-Index tuần qua tăng 0,34% lên 1.659,55; 12 CTCK nhận định tuần 07–11/12 đi ngang 1.580–1.720, Yuanta giữ 80% tiền mặt. P/E trượt (giá/lợi nhuận 4 quý) HOSE khoảng 10,4 lần, thấp nhất từ 3/2020 (Pinetree).",
-   "noiDung": "Dữ kiện:\n- Tuần 30/11–4/12 VN-Index tăng 0,34% lên 1.659,55 điểm, chấm dứt hai tuần giảm, giằng co trong vùng 1.630–1.690; khối ngoại bán ròng khoảng 3.185 tỷ (một số bài làm tròn khoảng 3.200 tỷ) (Báo Đầu tư 15:05 06/12)\n- 12 CTCK nhận định tuần 07–11/12 VN-Index đi ngang trong vùng 1.580–1.720 điểm; phần lớn coi 1.680–1.700 là vùng cản trên, 1.630–1.640 là vùng đỡ dưới — đây là nhận định của từng công ty, không phải khuyến nghị của Tổng Biên Tập (Tin nhanh CK 16:12 06/12)\n- Yuanta Việt Nam khuyên giữ 80% tiền mặt, 20% cổ phiếu; Pinetree chỉ chuyển sang mua khi VN-Index đóng cửa trên 1.700 kèm thanh khoản vượt bình quân 20 phiên (FiLi ~19:30 06/12, giờ ước theo danh sách trang Vietstock)\n- Giá trị khớp lệnh bình quân HOSE khoảng 9.000 tỷ/phiên (−14% so tuần trước) theo CafeF, hoặc gần 9.200 tỷ/phiên (−7,5%) theo Tin nhanh CK — hai báo ghi khác nhau (CafeF 19:19 06/12)\n- P/E trượt (giá/lợi nhuận 4 quý gần nhất) của HOSE cuối tháng 11 khoảng 10,4 lần, thấp nhất từ tháng 3/2020; lợi nhuận doanh nghiệp niêm yết ngoài nhóm Vingroup dự báo +19,6% năm 2026 nhưng −9% năm 2027 (Pinetree) (CafeF 17:13 06/12)\n\nGóc nhìn: Các CTCK không đồng thuận: có nơi giữ tiền mặt, có nơi mua chọn lọc, có nơi chỉ mua khi chỉ số vượt đỉnh gần nhất — nên đọc vùng 1.580–1.720 như biên độ chờ, không phải tín hiệu. Phần anh dùng được là ba sức ép năm 2027 để nói chuyện với chủ doanh nghiệp.",
+   "noiDung": "Dữ kiện:\n- Tuần 30/11–4/12 VN-Index tăng 0,34% lên 1.659,55 điểm, chấm dứt hai tuần giảm, giằng co trong vùng 1.630–1.690; khối ngoại bán ròng khoảng 3.185 tỷ (một số bài làm tròn khoảng 3.200 tỷ) (Báo Đầu tư 15:05 06/12, Tin nhanh CK 16:12 06/12)\n- 12 CTCK nhận định tuần 07–11/12 VN-Index đi ngang trong vùng 1.580–1.720 điểm; phần lớn coi 1.680–1.700 là vùng cản trên, 1.630–1.640 là vùng đỡ dưới — đây là nhận định của từng công ty, không phải khuyến nghị của Tổng Biên Tập (Tin nhanh CK 16:12 06/12)\n- Yuanta Việt Nam khuyên giữ 80% tiền mặt, 20% cổ phiếu; Pinetree chỉ chuyển sang mua khi VN-Index đóng cửa trên 1.700 kèm thanh khoản vượt bình quân 20 phiên (FiLi ~19:30 06/12, giờ ước theo danh sách trang Vietstock)\n- Giá trị khớp lệnh bình quân HOSE khoảng 9.000 tỷ/phiên (−14% so tuần trước) theo CafeF, hoặc gần 9.200 tỷ/phiên (−7,5%) theo Tin nhanh CK — hai báo ghi khác nhau (CafeF 19:19 06/12)\n- P/E trượt (giá/lợi nhuận 4 quý gần nhất) của HOSE cuối tháng 11 khoảng 10,4 lần, thấp nhất từ tháng 3/2020; lợi nhuận doanh nghiệp niêm yết ngoài nhóm Vingroup dự báo +19,6% năm 2026 nhưng −9% năm 2027 (Pinetree) (CafeF 17:13 06/12)\n\nGóc nhìn: Các CTCK không đồng thuận: có nơi giữ tiền mặt, có nơi mua chọn lọc, có nơi chỉ mua khi chỉ số vượt đỉnh gần nhất — nên đọc vùng 1.580–1.720 như biên độ chờ, không phải tín hiệu. Phần anh dùng được là ba sức ép năm 2027 để nói chuyện với chủ doanh nghiệp.",
    "tao": 1796567160000,
    "baiId": "20261206-21h-01"
   },
