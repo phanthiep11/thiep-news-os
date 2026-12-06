@@ -244,7 +244,7 @@ window.TNO = {
        "id": "20261206-14h-06"
       },
       {
-       "t": "Theo bài 字母AI trên 36Kr, doanh thu năm hoá OpenAI đi ngang quanh 50 tỷ USD vì GPT-6.2 bị chê và đối thủ rẻ hơn, như Gemini 4 Argon giá API chỉ bằng 1/5.",
+       "t": "Theo bài 字母AI trên 36Kr, doanh thu năm hoá OpenAI đi ngang quanh 50 tỷ USD; nguồn tin bài dẫn coi phản ứng nhạt với GPT-6.2 là một trong các nguyên nhân chính, bên cạnh đối thủ rẻ hơn.",
        "id": "20261206-14h-05"
       },
       {
@@ -257,7 +257,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Công nghệ: theo Vietstock, công bố ngày 5/12 của Anthropic và OpenAI về điểm yếu mật mã là lý do cho nỗi lo khi Bitcoin chạm 40.782 USD; hai công ty nói chưa phải đe dọa tức thời.",
+       "t": "Công nghệ: theo Vietstock, công bố của Anthropic và OpenAI về điểm yếu mật mã (Vietstock ghi 5/12, Huxiu và 36Kr ghi rạng sáng 6/12 giờ VN) là lý do cho nỗi lo khi Bitcoin chạm 40.782 USD.",
        "id": "20261206-14h-06"
       },
       {
@@ -265,7 +265,7 @@ window.TNO = {
        "id": "20261206-14h-05"
       },
       {
-       "t": "Chuỗi cung ứng: CEO TSMC nói không còn wafer chia thêm cho khách; cùng mức chia 15–25% doanh thu chip bán Trung Quốc, đó là hai giới hạn trên doanh thu chip của Nvidia, AMD.",
+       "t": "Chuỗi cung ứng: ông Wei Zhejia (TSMC) nói với khách không còn wafer chia thêm; cùng mức chia 15–25% doanh thu chip bán Trung Quốc, đó là hai giới hạn trên doanh thu chip của Nvidia, AMD.",
        "id": "20261206-14h-08"
       },
       {
@@ -583,7 +583,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261206-14h-07",
-     "ly": "Dòng vốn: cùng là tiền nhàn rỗi của người dân tính bằng đồng Việt Nam — bài 07 nêu nội địa hấp thụ 365.200 tỷ bán ròng qua kênh chứng khoán có giám sát, còn Nhật Nam huy động 9.113 tỷ qua hợp đồng hợp tác ngoài kênh đó (so sánh, nguồn không nói hai dòng tiền chuyển qua lại)."
+     "ly": "Dòng vốn: tiền nhàn rỗi của người dân tính bằng đồng Việt Nam — bài 07 nêu vốn nội địa đã hấp thụ 365.200 tỷ bán ròng qua kênh chứng khoán có giám sát; Nhật Nam huy động 9.113 tỷ qua hợp đồng hợp tác ngoài kênh đó."
     }
    ],
    "tk": [
@@ -611,10 +611,10 @@ window.TNO = {
    },
    "chuoi": [
     "Tòa dự kiến xử vụ Nhật Nam từ 16/12",
-    "Phương án thu hồi tài sản có thể được làm rõ",
-    "Tiền bị hại nhận lại có thể phụ thuộc thu hồi",
+    "Cách trả lãi bằng tiền người sau có thể được công khai",
     "Người dân có thể thận trọng hơn với lời hứa lãi cao",
-    "Lòng tin vào hợp đồng hợp tác kinh doanh có thể giảm"
+    "Huy động qua hợp đồng hợp tác có thể khó hơn",
+    "Tiền nhàn rỗi có thể dịch về kênh có giám sát"
    ],
    "phien": "2026-12-06-14h",
    "lq": [
@@ -905,7 +905,7 @@ window.TNO = {
    "coHoi": null,
    "cauHoi": {
     "xayRa": "Ngày 5/12 ông Robert Kiyosaki viết trên X rằng đã bán toàn bộ tiền số vì được cảnh báo tin tặc có thể dùng AI tấn công; ông không nêu thời điểm, số tiền hay ai cảnh báo. Bitcoin chạm 40.782 USD trên Bitstamp cùng ngày, sáng 6/12 dưới 42.000 USD và mất hơn 66% so với đỉnh 126.000 USD.",
-    "taiSao": "Vietstock nêu hai mốc: ngày 3/12 NIST kêu gọi chuyển sang mật mã chống máy tính lượng tử; ngày 5/12 Anthropic và OpenAI công bố mô hình AI thử nghiệm tìm ra điểm yếu ở một số hệ mật mã, nhưng nói chưa phải đe dọa tức thời và không nêu tên Bitcoin. Báo chưa nêu nguyên nhân khác cho mức giá chạm đáy.",
+    "taiSao": "Vietstock nêu hai mốc: ngày 3/12 NIST kêu gọi chuyển sang mật mã chống máy tính lượng tử; ngày 5/12 Anthropic và OpenAI công bố mô hình AI thử nghiệm tìm ra điểm yếu ở một số hệ mật mã, nhưng nói chưa phải đe dọa tức thời và không nêu tên Bitcoin. Bản tin AI Trung Quốc (36Kr) nêu thêm một lý do: các ví Bitcoin đời đầu dịch chuyển tập trung.",
     "kinhTe": "Biến động tiền số chủ yếu tác động tới tâm lý và thanh khoản của thị trường tài sản số; bài không nêu tác động trực tiếp lên kinh tế Việt Nam. Nếu mật mã chống lượng tử thành chuẩn, hệ thống thanh toán và lưu trữ dữ liệu số phải nâng cấp, kéo theo chi phí công nghệ.",
     "huongLoi": [
      "Doanh nghiệp an ninh mạng và mật mã hậu lượng tử — nhu cầu nâng cấp hệ thống được chú ý hơn"
@@ -1080,7 +1080,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261206-14h-01",
-     "ly": "Chuỗi cung ứng: CEO TSMC nói không còn wafer chia thêm, CEO AMD vẫn xin thêm; bài 01 nêu Nvidia, AMD bán chip sang Trung Quốc phải chia 15–25% doanh thu cho chính phủ Mỹ — nguồn cung wafer và điều kiện bán sang Trung Quốc cùng chặn doanh thu chip (USD) của hai hãng."
+     "ly": "Chuỗi cung ứng: Ông Wei Zhejia (TSMC) nói không còn wafer chia thêm, bà Su Zifeng (AMD) vẫn xin thêm; bài 01 nêu Nvidia, AMD bán chip sang Trung Quốc phải chia 15–25% doanh thu cho chính phủ Mỹ — nguồn cung wafer và điều kiện bán sang Trung Quốc cùng chặn doanh thu chip (USD) của hai hãng."
     }
    ],
    "tk": [
@@ -1114,8 +1114,8 @@ window.TNO = {
     "TSMC khởi công nhà máy Arizona thứ 5",
     "Tỷ trọng sản xuất ngoài Đài Loan có thể tăng",
     "Biên lãi gộp hợp nhất TSMC có thể chịu sức ép",
-    "Khách có thể bị đề nghị phụ phí theo địa điểm",
-    "Chi phí chip làm tại Mỹ của khách có thể tăng"
+    "TSMC có thể giữ chặt quyền phân bổ công suất",
+    "Khách có thể phải chốt hạn mức tối thiểu sớm hơn"
    ],
    "phien": "2026-12-06-14h",
    "lq": [
@@ -1214,8 +1214,8 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 45,
-      "ly": "Mới có dấu hiệu gián tiếp: mã mở dùng được ở Việt Nam, nhưng bản tin không có số liệu nhu cầu Việt Nam."
+      "gt": 35,
+      "ly": "Chưa có dấu hiệu: bản tin không có số liệu nhu cầu Việt Nam; mã mở dùng được không phải là dấu hiệu nhu cầu."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -1288,7 +1288,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261206-14h-13",
-     "ly": "Chuỗi cung ứng: theo tác giả bài 13, hãng xe Trung Quốc chuyển dần khâu lắp ráp ra nước ngoài vì thuế quan; VinFast cũng dự kiến lắp ráp CKD ở Philippines nhưng nguồn nêu lý do khác (Philippines muốn lắp ráp tại chỗ, giảm vốn ban đầu) — so sánh hai hướng đi, không phải quan hệ nhân quả."
+     "ly": "Chuỗi cung ứng: theo tác giả bài 13, hãng xe Trung Quốc dời khâu lắp ráp ra nước ngoài vì thuế quan; VinFast dự kiến lắp ráp CKD ở Philippines vì Philippines muốn lắp tại chỗ — hai hãng cùng đưa khâu lắp ráp ra nước ngoài, lý do khác nhau."
     }
    ],
    "tk": [
@@ -1316,9 +1316,9 @@ window.TNO = {
    },
    "chuoi": [
     "VinFast dự kiến lắp ráp xe điện ở Philippines từ 2028",
-    "Tỷ trọng sản xuất ngoài Việt Nam của VinFast có thể tăng",
-    "Một phần công suất trong nước có thể được giải phóng",
-    "Xuất khẩu xe điện từ Việt Nam có thể đổi cơ cấu"
+    "Xe bán ở Philippines có thể lắp tại chỗ thay nhập",
+    "Xe nguyên chiếc từ Việt Nam sang Philippines có thể giảm",
+    "Cơ cấu xuất khẩu xe điện của VinFast có thể đổi"
    ],
    "phien": "2026-12-06-14h",
    "lq": [
@@ -1380,8 +1380,8 @@ window.TNO = {
    "gn": "Tổng bộ lãi chưa chắc chủ cửa hàng lãi: bài nêu lời mời gọi hoàn vốn nhanh nhất 13 tháng, còn tác giả ước tính khoảng 33,7 tháng. Số 33,7 tháng và P/E chuẩn hoá là ước tính của tác giả, không phải số công bố.",
    "lienHe": [
     {
-     "id": "20261206-14h-03",
-     "ly": "Chi phí: so sánh hai lời hứa lợi nhuận — lời mời nhượng quyền Yuanji nói hoàn vốn nhanh nhất 13 tháng, tác giả ước tính khoảng 33,7 tháng; Nhật Nam hứa 7–8%/tháng (theo cáo trạng). Cả hai cần soi bằng dòng tiền thật; hai vụ không có quan hệ nhân quả."
+     "id": "20261204-14h-16",
+     "ly": "Chi phí: bài 04/12 nêu Kinh Diễm dự báo kiểu siêu thị sống bằng phí kệ bị đào thải; Yuanji cũng sống chủ yếu bằng bán nguyên liệu cho chủ cửa hàng (95% doanh thu) thay vì bán cho người ăn — cùng câu hỏi tổng bộ thu tiền từ ai."
     }
    ],
    "tk": [
@@ -1430,7 +1430,7 @@ window.TNO = {
    "chuoi": [],
    "phien": "2026-12-06-14h",
    "lq": [
-    "20261206-14h-03"
+    "20261204-14h-16"
    ]
   },
   {
@@ -1517,10 +1517,10 @@ window.TNO = {
     "coHoi": "Dùng chính ba bài giá vàng hôm nay làm bài mẫu trong buổi học AI: cho học viên dán cả ba bài vào AI và yêu cầu lập bảng mốc so sánh, để thấy vì sao số liệu khác nhau trước khi dùng vào báo cáo của doanh nghiệp."
    },
    "chuoi": [
-    "Vàng miếng giữ 134–138 triệu, chênh thế giới gần 18 triệu",
+    "Vàng miếng chênh thế giới gần 18 triệu đồng/lượng",
     "Người mua mới có thể cân nhắc kỹ hơn",
-    "Thanh khoản ngắn hạn của vàng miếng có thể giảm",
-    "Giá trong nước có thể ít biến động khi chờ tin Fed"
+    "Lượng mua vàng miếng ngắn hạn có thể chậm lại",
+    "Thanh khoản ngắn hạn của vàng miếng có thể giảm"
    ],
    "phien": "2026-12-06-14h",
    "lq": [
@@ -1583,12 +1583,8 @@ window.TNO = {
    "gn": "Doanh số tăng không bảo đảm lãi: chi phí của Zhongtie Tehuo phần lớn bị khoá theo giá ngành và khách lớn chiếm hơn 90% sản lượng nên biên bị ép. Phần «xuất khẩu nguyên chiếc nhiều khả năng chậm lại» là nhận định của tác giả, chưa phải số liệu.",
    "lienHe": [
     {
-     "id": "20261206-07h-08",
-     "ly": "Chuỗi cung ứng: cùng thị trường xe Trung Quốc tính bằng NDT — bài này nêu xe bán trong nước 10 tháng giảm 22,9% còn xe xuất khẩu tăng 65,1%; bài Seres 07h nêu doanh số tháng 11 giảm mạnh (so sánh, nguồn không nêu quan hệ nhân quả)."
-    },
-    {
      "id": "20261206-14h-10",
-     "ly": "Chuỗi cung ứng: theo tác giả bài này, hãng xe Trung Quốc chuyển dần sang lắp ráp ở nước ngoài vì thuế quan; bài 10 nêu VinFast cũng dự kiến lắp ráp CKD ở Philippines nhưng vì lý do khác — so sánh hai hướng đi, không phải nhân quả."
+     "ly": "Chuỗi cung ứng: tác giả bài này nhận định hãng xe Trung Quốc chuyển dần sang lắp ráp ở nước ngoài; bài 10 nêu VinFast dự kiến lắp ráp CKD ở Philippines — cùng xu hướng đưa khâu lắp ráp ra nước ngoài."
     }
    ],
    "tk": [
@@ -1622,7 +1618,6 @@ window.TNO = {
    ],
    "phien": "2026-12-06-14h",
    "lq": [
-    "20261206-07h-08",
     "20261206-14h-10"
    ]
   },
