@@ -269,9 +269,6 @@ window.TNO = {
       {
        "t": "Chuỗi cung ứng: TS. Cấn Văn Lực nêu đầu tư AI, trung tâm dữ liệu là một lý do nhập khẩu tăng; nếu đề xuất thuế Mỹ với Hàn Quốc đẩy giá chip nhớ, chi phí thiết bị này có thể tăng.",
        "id": "20261207-07h-06"
-      },
-      {
-       "t": "Lần chạy này chỉ có 2 sợi dây thật nối tin tài chính với tin AI; cặp kèm tìm việc – gia công phần mềm Ấn Độ chỉ là so sánh hai thị trường."
       }
      ]
     },
@@ -379,7 +376,7 @@ window.TNO = {
     "taiSao": "Bài nêu lãi trái phiếu thả nổi tham chiếu lãi tiết kiệm 12 tháng của Agribank, BIDV, VietinBank, Vietcombank nên tăng theo mặt bằng tiền gửi; SHB125010 và SHB125017 đã nâng lãi lên 8,2% và 8,9%/năm từ 7,675%. Bài chưa nêu lý do khối ngoại bán cổ phiếu ngân hàng.",
     "kinhTe": "Lãi trái phiếu thả nổi đi theo lãi tiết kiệm, nên khi lãi tiền gửi còn cao, ngân hàng phát hành phải trả lãi cao hơn. Bài cho biết chi phí vốn của HDB, SHB, Nam A Bank tăng hơn 100 điểm cơ bản so cuối 2025. Chi phí vốn cao có thể khiến lãi cho vay doanh nghiệp khó giảm nhanh.",
     "huongLoi": [
-     "Ngân hàng phát hành trái phiếu kỳ hạn dài, lãi thả nổi: vẫn có nguồn vốn trung - dài hạn từ khối ngoại"
+     "Nhà đầu tư nắm trái phiếu ngân hàng lãi thả nổi: lãi tăng theo lãi tiết kiệm 12 tháng, như hai mã SHB lên 8,2% và 8,9%/năm"
     ],
     "batLoi": [
      "Ngân hàng phát hành trái phiếu lãi thả nổi: chi phí vốn tăng, biên lãi ròng thu hẹp",
@@ -608,7 +605,7 @@ window.TNO = {
      {
       "ten": "Khả năng tự động hóa",
       "gt": 40,
-      "ly": "Chỉ tự động phần phụ, việc chính làm tay: mô hình chung mất 5 phút trở lên cho việc mô hình chuyên dụng làm dưới 30 giây."
+      "ly": "Chỉ tự động phần phụ, việc chính làm tay: mô hình đa năng mới điều khiển được robot trong mô phỏng và thí nghiệm; triển khai thật vẫn cần người thu dữ liệu, dựng robot."
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
@@ -706,7 +703,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261207-07h-06",
-     "ly": "Chi phí: bài 06 nêu nhập siêu xăng dầu đã tăng từ khoảng 7 lên 10 tỷ USD (theo TS. Cấn Văn Lực); nếu thuế nhập khẩu 0% hết hạn, xăng dầu nhập về có thể chịu lại mức 7% hoặc 10% trước khi giảm."
+     "ly": "Chi phí: bài 06 nêu nhập siêu xăng dầu đã tăng từ khoảng 7 lên 10 tỷ USD (theo TS. Cấn Văn Lực); nếu thuế nhập khẩu 0% hết hạn, xăng dầu nhập về có thể chịu thuế trở lại — bài không khẳng định mức áp dụng từ 2027, chỉ nói theo Biểu thuế ở Nghị định 26/2023."
     }
    ],
    "tk": [
@@ -820,8 +817,8 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 20,
-      "ly": "Chưa có dấu hiệu: bản tin không nêu số liệu hay ngành Việt Nam tương ứng."
+      "gt": 65,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: doanh nghiệp Việt đang triển khai chatbot chăm sóc khách hàng, tư vấn."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -943,8 +940,8 @@ window.TNO = {
    "id": "20261207-07h-08",
    "loai": "nghien-cuu",
    "noiBat": false,
-   "tieuDe": "Douyin thưởng tối đa 300.000 NDT đến 31/12; theo người trong cuộc, Xianyu chỉ báo thuế người bán kinh doanh",
-   "tieuDeNgan": "Douyin thưởng tối đa 300.000 NDT cho người bán mới",
+   "tieuDe": "Cập nhật: theo người trong cuộc, Xianyu chỉ báo thuế người bán kinh doanh; Douyin thưởng tối đa 300.000 NDT",
+   "tieuDeNgan": "Cập nhật: Xianyu báo thuế, Douyin thưởng người bán mới",
    "phuDe": "Gói hỗ trợ người bán mới của Douyin hết hạn 31/12/2026; mức 300.000 NDT là tối đa và tính theo phần GMV tăng thêm.",
    "tomTat": "Douyin E-commerce (抖音电商) hỗ trợ người bán vừa, nhỏ và mới từ 5/12 đến 31/12/2026, thưởng lưu lượng livestream tối đa 300.000 NDT theo GMV tăng thêm. Theo một người trong cuộc, Xianyu chỉ báo người bán kinh doanh.",
    "vung": "cn",
@@ -968,7 +965,7 @@ window.TNO = {
     "Phòng livestream: thưởng lưu lượng tối đa 300.000 NDT, tính theo GMV (tổng giá trị đơn hàng) tăng thêm so kỳ gốc; người bán lần đầu chạy quảng cáo nhận bao lì xì tối đa 300 NDT không điều kiện (Ebrun 05:29 07/12)",
     "Xianyu (闲鱼): ứng dụng thuế thu nhập cá nhân thêm mục “kinh doanh trên nền tảng” có dữ liệu sàn đồ cũ; theo một người trong cuộc, Xianyu chỉ báo người bán kinh doanh; đường dây thuế 12366 nói cá nhân bán rẻ đồ cũ không phải nộp thuế, chỉ bán cao hơn giá mua mới phải tự kê khai (Ebrun 05:29 07/12)"
    ],
-   "bc": "Điểm tin sáng của Ebrun có 12 mục; bài này lấy Douyin và Xianyu. Cùng điểm tin có Amazon Anh nhận người đứng đầu mới từ 1/1/2027 (Andrew Milliken) và EU miễn chỉ định đại diện bao bì cho người gửi dưới 1 tấn/năm, hiệu lực ngay khi công bố.",
+   "bc": "Điểm tin sáng của Ebrun có 12 mục; bài này lấy Douyin và Xianyu. Cùng điểm tin có Amazon Anh nhận người đứng đầu mới từ 1/1/2027 (Andrew Milliken) và EU miễn chỉ định đại diện bao bì cho người gửi dưới 1 tấn/năm, hiệu lực ngay khi công bố. Gói thưởng Douyin 5–31/12 đã đăng chiều 04/12; phần mới là chuyện báo thuế người bán trên Xianyu và chi tiết các khoản trợ giá nhỏ.",
    "cs": [
     {
      "ten": "Thưởng lưu lượng livestream (tối đa)",
@@ -1040,6 +1037,7 @@ window.TNO = {
      }
     ]
    },
+   "capNhat": true,
    "phien": "2026-12-07-07h",
    "lq": [
     "20261204-21h-04"
@@ -1633,8 +1631,8 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 20,
-      "ly": "Chưa có dấu hiệu: bản tin không có số liệu Việt Nam."
+      "gt": 65,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: dịch vụ đào tạo, coaching nghề ở Việt Nam."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -1652,9 +1650,8 @@ window.TNO = {
    "id": "20261207-07h-15",
    "loai": "nghien-cuu",
    "noiBat": false,
-   "capNhat": true,
-   "tieuDe": "Cập nhật: Luming Robotics gọi vốn A+ vài trăm triệu NDT; theo công ty, dữ liệu cấp triệu giờ, 99% một số việc",
-   "tieuDeNgan": "Cập nhật: Luming Robotics gọi vốn A+ vài trăm triệu NDT",
+   "tieuDe": "Luming Robotics gọi vốn A+ vài trăm triệu NDT; theo công ty, dữ liệu cấp triệu giờ, 99% một số việc",
+   "tieuDeNgan": "Luming Robotics gọi vốn A+ vài trăm triệu NDT",
    "phuDe": "Bản 13h 06/12 đã đưa vòng vốn; đây là phần mới từ bài dài: số liệu do công ty công bố và thử nghiệm với Mitsubishi Electric.",
    "tomTat": "Luming Robotics (鹿明机器人), công ty robot hiện thân hệ Thanh Hoa lập năm 2024, hoàn tất vòng A+ vài trăm triệu NDT. Theo công ty, có dữ liệu thao tác thật cấp triệu giờ; một số việc thử với Mitsubishi Electric đạt 99%.",
    "vung": "cn",
@@ -1677,7 +1674,7 @@ window.TNO = {
     "Theo số chính thức của công ty: dữ liệu thao tác thật tích lũy cấp triệu giờ; robot bên thứ ba được nối vào nền tảng trong 1 tuần (36Kr 07:00 06/12)",
     "Thử với Mitsubishi Electric (bê thùng hàng, kiểm tra chất lượng, vặn vít): một số việc đạt tỷ lệ thành công 99% sau huấn luyện liên tục (36Kr 07:00 06/12)",
     "Nhà sáng lập Dụ Siêu (喻超) thừa nhận cùng tên việc “bê thùng” nhưng kích thước, trọng lượng, cách xếp mỗi dây chuyền có thể khác hẳn, không thể chép một kỹ năng sang mọi nơi (36Kr 07:00 06/12)",
-    "Bài đọc trong Chrome, file lưu là trích đoạn; vòng vốn đã lên bản tin 13h 06/12 (36Kr 07:00 06/12)"
+    "Bài đọc trong Chrome, file lưu là trích đoạn (36Kr 07:00 06/12)"
    ],
    "bc": "Lõi của công ty là Lumos NexCore, “động cơ tiến hóa kỹ năng” nối chuỗi quản lý dữ liệu, hậu huấn luyện mô hình, đánh giá kỹ năng, triển khai trên robot thật, rồi dữ liệu vận hành chảy ngược về. Mục tiêu: biến kỹ năng robot thành “tài sản dùng lại được”, thay vì lập trình lại từ đầu cho mỗi dây chuyền như tự động hóa truyền thống.",
    "cs": [
@@ -1738,7 +1735,7 @@ window.TNO = {
      {
       "ten": "Khả năng tự động hóa",
       "gt": 40,
-      "ly": "Chỉ tự động phần phụ, việc chính làm tay: kỹ năng robot không chép được sang mọi dây chuyền theo lời nhà sáng lập."
+      "ly": "Chỉ tự động phần phụ, việc chính làm tay: thu dữ liệu thao tác, dựng dây chuyền thử với đối tác vẫn do người làm; nền tảng chỉ tự động khâu huấn luyện, đánh giá."
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
@@ -23237,7 +23234,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Douyin thưởng tối đa 300.000 NDT đến 31/12; theo người trong cuộc, Xianyu chỉ báo thuế người bán kinh doanh",
+   "tieuDe": "Cập nhật: theo người trong cuộc, Xianyu chỉ báo thuế người bán kinh doanh; Douyin thưởng tối đa 300.000 NDT",
    "tomTat": "Douyin E-commerce (抖音电商) hỗ trợ người bán vừa, nhỏ và mới từ 5/12 đến 31/12/2026, thưởng lưu lượng livestream tối đa 300.000 NDT theo GMV tăng thêm. Theo một người trong cuộc, Xianyu chỉ báo người bán kinh doanh.",
    "noiDung": "Dữ kiện:\n- Douyin E-commerce (抖音电商) hỗ trợ người bán vừa, nhỏ và mới mùa “cuối năm” 5/12–31/12/2026; một số ngành hàng chỉ định: 0 NDT vào sàn, 0 NDT vận hành thử (Ebrun 05:29 07/12)\n- Lên kệ hàng có tồn kho: trợ giá quảng cáo tối đa 200 NDT; trong 30 ngày 100 đơn bảo hiểm vận chuyển 0,01 NDT/đơn; đơn đầu tiên trong 7 ngày thêm tối đa 300 NDT (Ebrun 05:29 07/12)\n- Phòng livestream: thưởng lưu lượng tối đa 300.000 NDT, tính theo GMV (tổng giá trị đơn hàng) tăng thêm so kỳ gốc; người bán lần đầu chạy quảng cáo nhận bao lì xì tối đa 300 NDT không điều kiện (Ebrun 05:29 07/12)\n- Xianyu (闲鱼): ứng dụng thuế thu nhập cá nhân thêm mục “kinh doanh trên nền tảng” có dữ liệu sàn đồ cũ; theo một người trong cuộc, Xianyu chỉ báo người bán kinh doanh; đường dây thuế 12366 nói cá nhân bán rẻ đồ cũ không phải nộp thuế, chỉ bán cao hơn giá mua mới phải tự kê khai (Ebrun 05:29 07/12)\n\nGóc nhìn: 300.000 NDT là mức tối đa, không phải mức mọi người bán mới nhận được; thưởng tính theo phần GMV tăng thêm so kỳ gốc. Chuyện Xianyu chỉ báo người bán kinh doanh là lời một người trong cuộc; phía Xianyu chỉ nói các sàn phải báo thông tin người bán theo quy định.",
    "tao": 1796603040000,
@@ -23321,9 +23318,9 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: Luming Robotics gọi vốn A+ vài trăm triệu NDT; theo công ty, dữ liệu cấp triệu giờ, 99% một số việc",
+   "tieuDe": "Luming Robotics gọi vốn A+ vài trăm triệu NDT; theo công ty, dữ liệu cấp triệu giờ, 99% một số việc",
    "tomTat": "Luming Robotics (鹿明机器人), công ty robot hiện thân hệ Thanh Hoa lập năm 2024, hoàn tất vòng A+ vài trăm triệu NDT. Theo công ty, có dữ liệu thao tác thật cấp triệu giờ; một số việc thử với Mitsubishi Electric đạt 99%.",
-   "noiDung": "Dữ kiện:\n- Luming Robotics (鹿明机器人), công ty robot hiện thân hệ Thanh Hoa lập năm 2024, hoàn tất vòng A+ vài trăm triệu NDT (数亿元); nhà đầu tư gồm Zhongtai Capital (中泰资本), 锡洲国际, Keli Sensing (柯力传感), 盛堃投资, quỹ ngành tương lai Hùng An (雄安未来产业基金) (36Kr 07:00 06/12)\n- Theo số chính thức của công ty: dữ liệu thao tác thật tích lũy cấp triệu giờ; robot bên thứ ba được nối vào nền tảng trong 1 tuần (36Kr 07:00 06/12)\n- Thử với Mitsubishi Electric (bê thùng hàng, kiểm tra chất lượng, vặn vít): một số việc đạt tỷ lệ thành công 99% sau huấn luyện liên tục (36Kr 07:00 06/12)\n- Nhà sáng lập Dụ Siêu (喻超) thừa nhận cùng tên việc “bê thùng” nhưng kích thước, trọng lượng, cách xếp mỗi dây chuyền có thể khác hẳn, không thể chép một kỹ năng sang mọi nơi (36Kr 07:00 06/12)\n- Bài đọc trong Chrome, file lưu là trích đoạn; vòng vốn đã lên bản tin 13h 06/12 (36Kr 07:00 06/12)\n\nGóc nhìn: “Cấp triệu giờ” là số chính thức của công ty, và 99% chỉ ở “một số việc” thử với Mitsubishi Electric; trong phần trích đoạn không thấy bên kiểm chứng độc lập. Chính nhà sáng lập nói kỹ năng không chép được sang mọi dây chuyền.",
+   "noiDung": "Dữ kiện:\n- Luming Robotics (鹿明机器人), công ty robot hiện thân hệ Thanh Hoa lập năm 2024, hoàn tất vòng A+ vài trăm triệu NDT (数亿元); nhà đầu tư gồm Zhongtai Capital (中泰资本), 锡洲国际, Keli Sensing (柯力传感), 盛堃投资, quỹ ngành tương lai Hùng An (雄安未来产业基金) (36Kr 07:00 06/12)\n- Theo số chính thức của công ty: dữ liệu thao tác thật tích lũy cấp triệu giờ; robot bên thứ ba được nối vào nền tảng trong 1 tuần (36Kr 07:00 06/12)\n- Thử với Mitsubishi Electric (bê thùng hàng, kiểm tra chất lượng, vặn vít): một số việc đạt tỷ lệ thành công 99% sau huấn luyện liên tục (36Kr 07:00 06/12)\n- Nhà sáng lập Dụ Siêu (喻超) thừa nhận cùng tên việc “bê thùng” nhưng kích thước, trọng lượng, cách xếp mỗi dây chuyền có thể khác hẳn, không thể chép một kỹ năng sang mọi nơi (36Kr 07:00 06/12)\n- Bài đọc trong Chrome, file lưu là trích đoạn (36Kr 07:00 06/12)\n\nGóc nhìn: “Cấp triệu giờ” là số chính thức của công ty, và 99% chỉ ở “một số việc” thử với Mitsubishi Electric; trong phần trích đoạn không thấy bên kiểm chứng độc lập. Chính nhà sáng lập nói kỹ năng không chép được sang mọi dây chuyền.",
    "tao": 1796603040000,
    "baiId": "20261207-07h-15"
   },
