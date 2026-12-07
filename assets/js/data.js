@@ -453,7 +453,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "VN-Index đóng cửa 1.657,80 điểm, giảm 1,75 điểm, sau khi có lúc mất 12,88 điểm. HOSE khớp lệnh khoảng 8.016 tỷ, thấp nhất từ 10/4/2025. Khối ngoại mua ròng khoảng 97,4 tỷ, tự doanh HOSE bán ròng 806–809 tỷ.",
     "taiSao": "Báo chưa nêu nguyên nhân thanh khoản thấp. Chỉ số hồi về sát tham chiếu nhờ VIC, MCH, STB, GVR; VHM, BID, TCB, VPB kéo giảm. Bài không nêu bên mua thỏa thuận và lý do tự doanh bán KBC, BWE.",
-    "kinhTe": "Thanh khoản thấp cho thấy dòng tiền vào thị trường đang mỏng, và tiền tập trung ở nhóm vốn hóa lớn, gần như không vào cổ phiếu ngoài rổ. Tự doanh bán ròng lớn ở hai mã qua thỏa thuận có thể ảnh hưởng tâm lý ngắn hạn.",
+    "kinhTe": "Thanh khoản thấp cho thấy dòng tiền vào thị trường đang mỏng, và tiền tập trung ở nhóm vốn hóa lớn, gần như không vào cổ phiếu ngoài rổ. Tự doanh bán ròng lớn ở KBC (toàn bộ qua thỏa thuận) và BWE có thể ảnh hưởng tâm lý ngắn hạn.",
     "huongLoi": [
      "Tiêu dùng thiết yếu: nhóm tăng 1,62% trong phiên, góp lực đỡ cho chỉ số."
     ],
@@ -652,10 +652,10 @@ window.TNO = {
     "coHoi": "Làm một bài fanpage hoặc video AI ngắn: hãng lớn cũng chấp nhận chậm bản mới, nên doanh nghiệp nhỏ nên dùng mô hình có sẵn và đầu tư vào dữ liệu, quy trình riêng. Thêm vào buổi học AI cho chủ doanh nghiệp một mục chọn công cụ không phụ thuộc một hãng."
    },
    "chuoi": [
-    "ByteDance tiền huấn luyện Seed-OSS trên chip nội địa",
-    "Nhu cầu chip Ascend trong nước có thể tăng thêm",
-    "Nguồn chip vốn bị hạn chế có thể càng khan",
-    "Chi phí sức tính toán nội địa có thể khó giảm"
+    "Doubao 2.2 trễ hơn 3 tháng so với dự kiến",
+    "Khách doanh nghiệp có thể thử thêm mô hình đối thủ",
+    "Hãng mô hình khác có thể giành khách bằng giá",
+    "Chi phí gọi mô hình cho doanh nghiệp có thể giảm"
    ],
    "phien": "2026-12-07-21h",
    "lq": [
@@ -750,8 +750,7 @@ window.TNO = {
     "CII cần thêm gần 12.000 tỷ vốn chủ",
     "CII có thể phát hành thêm cổ phần",
     "Cổ phần hiện hữu có thể bị pha loãng",
-    "Cổ đông có thể ra điều kiện trước khi duyệt",
-    "Tiến độ huy động vốn có thể chậm lại"
+    "Giá cổ phiếu có thể chịu sức ép trong đợt phát hành"
    ],
    "phien": "2026-12-07-21h",
    "lq": [
@@ -1033,7 +1032,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "USD hồi gần 10% so với rổ tiền tệ từ tháng 1. Fed được dự báo tăng 0,25 điểm % lên 4–4,25% tuần này; thị trường hạ kỳ vọng số lần tăng năm 2027 từ 3 xuống 2.",
     "taiSao": "Theo Akshay Singal (Citi), nguyên nhân là Fed cứng rắn và câu chuyện AI; George Saravelos (Deutsche Bank) cho AI là yếu tố quan trọng nhất. Báo chưa nêu nguyên nhân hạ kỳ vọng 2027; cùng bài có việc làm mới bình quân 3 tháng 47.000/tháng và PCE tháng 10 ở 3,8%.",
-    "kinhTe": "USD mạnh và lãi suất Fed cao làm chi phí trả nợ của bên vay bằng USD tăng, theo bài chủ yếu ở các nền kinh tế mới nổi. Doanh nghiệp Việt nhập khẩu hoặc vay bằng USD có thể chịu chi phí cao hơn.",
+    "kinhTe": "USD mạnh và lãi suất Fed cao làm chi phí trả nợ của bên vay bằng USD tăng, theo bài chủ yếu ở các nền kinh tế mới nổi. Doanh nghiệp Việt nhập khẩu hoặc vay bằng USD có thể chịu chi phí cao hơn. Lưu ý: trong nước cùng ngày, giá bán USD Vietcombank giảm 140 đồng so cuối tuần, tỷ giá trung tâm −0,02% — áp lực chưa hiện lên tỷ giá VND.",
     "huongLoi": [
      "Doanh nghiệp xuất khẩu thu bằng USD: quy đổi sang đồng nội tệ có thể có lợi hơn."
     ],
@@ -1131,10 +1130,10 @@ window.TNO = {
     "taiSao": "Hội đồng đặc biệt của hai bên không đạt thỏa thuận về các điều khoản, trong đó có định giá. Báo chưa nêu mức giá hai bên đề xuất.",
     "kinhTe": "Việc dừng gác lại kịch bản hợp nhất AI, chip, robot mà Musk nêu hồi 20/10. Hai cổ phiếu phản ứng trái chiều: Tesla giảm, SpaceX tăng. Nếu thương vụ tiến hành, EU và Trung Quốc được dự đoán sẽ soi kỹ, nay rủi ro này không còn.",
     "huongLoi": [
-     "Cổ đông SpaceX: cổ phiếu tăng hơn 2% ngoài giờ, đây là phản ứng một phiên, chưa phải xu hướng."
+     "Ngành hàng không vũ trụ, vệ tinh: SpaceX nói sẽ đi theo chiến lược độc lập, không gắn với xe điện."
     ],
     "batLoi": [
-     "Cổ đông Tesla: cổ phiếu giảm hơn 9% hoặc hơn 10% tùy báo, sau khi kịch bản hợp nhất không còn."
+     "Nhóm xe điện gắn kịch bản hợp nhất AI, robot: kịch bản Musk nêu ngày 20/10 không còn."
     ],
     "dongTien": "Nếu hai công ty đi riêng, dòng tiền có thể tách thành hai luồng: một vào xe điện và robot hình người, một vào hàng không vũ trụ và vệ tinh. Nếu giá cổ phiếu về gần mức trước tin, phản ứng này chỉ là ngắn hạn.",
     "coHoi": "Làm một video AI hoặc bài fanpage ngắn: vì sao thương vụ lớn đổ vỡ vì định giá, chủ doanh nghiệp nhỏ rút ra gì khi gọi vốn hay hợp tác. Dùng ca này làm tình huống thảo luận trong buổi học AI: cho AI đóng vai hai bên đàm phán định giá."
@@ -1628,10 +1627,10 @@ window.TNO = {
     "coHoi": "Viết bài fanpage hoặc quay video AI giải thích Prime Board là gì, free-float là gì cho chủ doanh nghiệp và nhà đầu tư nhỏ. Thêm vào buổi học AI bài tập: cho AI đọc tiêu chí dự thảo và lập danh sách câu hỏi cần kiểm chứng."
    },
    "chuoi": [
-    "Maybank mô phỏng 160/711 mã đủ chuẩn Prime Board",
-    "Dòng tiền tổ chức có thể ưu tiên nhóm Prime Board",
-    "Doanh nghiệp chưa đạt chuẩn có thể chịu sức ép nâng vốn",
-    "Một số doanh nghiệp có thể phát hành thêm cổ phiếu"
+    "Nếu tiêu chí Prime Board dự thảo được duyệt",
+    "Sàn có thể chia hai bảng từ 28/12/2026",
+    "Quỹ tổ chức có thể ưu tiên mã Prime Board",
+    "Mã Standard Board có thể khó hút tiền hơn"
    ],
    "phien": "2026-12-07-21h",
    "lq": [
@@ -26514,7 +26513,7 @@ window.TNO = {
  "goiY": [
   {
    "id": "g1",
-   "text": "Tuần này, soạn buổi học \"AI vào chỗ đã có tiền\": mỗi học viên thử AI ở một khâu chăm sóc khách hoặc quảng cáo đang ra doanh thu."
+   "text": "Trong tháng này, soạn buổi học \"AI vào chỗ đã có tiền\": mỗi học viên thử AI ở một khâu chăm sóc khách hoặc quảng cáo đang ra doanh thu."
   },
   {
    "id": "g2",
