@@ -263,7 +263,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Chi phí: AI Hay nói tự vận hành hàng trăm GPU đặt tại Việt Nam giảm khoảng 90% chi phí; nếu giá thuê GPU tiếp tục giảm như tháng 11 (−10%), lợi thế tự vận hành có thể hẹp lại.",
+       "t": "Chi phí: AI Hay nói tự vận hành GPU tại Việt Nam giảm khoảng 90% chi phí (không nêu so với gì); giá thuê B300/GB300 quốc tế giảm 10% tháng 11 — nếu giảm tiếp, bài toán thuê hay tự vận hành có thể phải tính lại.",
        "id": "20261207-14h-07"
       },
       {
@@ -271,7 +271,7 @@ window.TNO = {
        "id": "20261207-14h-13"
       },
       {
-       "t": "Chi phí: Micron đã có cam kết đặt mua cho hơn 75% lượng giao năm tài chính 2027; Xiaomi giữ doanh thu điện thoại (−0,8%) nhưng biên gộp xuống 9,2% — theo tác giả bài, vì giá vốn bộ nhớ.",
+       "t": "Chi phí: Micron rời gần hết NAND điện thoại để dồn cho trung tâm dữ liệu (bài 06/12); theo tác giả bài trên Huxiu, bộ nhớ tăng giá khiến Xiaomi bỏ máy rẻ trước, biên gộp điện thoại còn 9,2%.",
        "id": "20261207-14h-08"
       }
      ]
@@ -379,7 +379,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261207-14h-11",
-     "ly": "Dòng vốn: bà Đỗ Minh Trang (ACBS) nêu vốn ngoại trên sàn đã hụt hơn 30 tỷ USD sau 4 năm; phiên sáng 7/12 khối ngoại vẫn bán ròng 82 tỷ đồng (lúc 10:30), chưa thấy dòng vốn này quay lại."
+     "ly": "Dòng vốn: bà Đỗ Minh Trang (ACBS) nêu vốn ngoại trên sàn đã hụt hơn 30 tỷ USD sau 4 năm; số bán ròng 82 tỷ đồng lúc 10:30 là một mốc trong phiên, chưa đủ nói chiều vốn ngoại."
     }
    ],
    "tk": [
@@ -400,12 +400,12 @@ window.TNO = {
     "taiSao": "Báo chưa nêu nguyên nhân chung cho cả phiên. Theo Vietstock lúc 10:30, VHM (−2,96 điểm), VIC (−1,59) và MCH (−1,15) là ba mã kéo VN-Index nhiều nhất. Ông Nguyễn Anh Khoa (Giám đốc phân tích Agriseco) cho rằng kịch bản cơ sở là dao động 1.600–1.700, biến động quanh lúc Fed công bố.",
     "kinhTe": "Giá trị khớp thấp hơn 15,3% cho thấy dòng tiền sáng nay thận trọng hơn phiên trước. Chỉ số giảm nhẹ nhưng số mã giảm (180) nhiều hơn số mã tăng (110), nên mức giảm khá rộng chứ không chỉ do vài cổ phiếu lớn. HNX tăng ngược chiều chủ yếu nhờ một cổ phiếu đóng góp hơn 2 điểm.",
     "huongLoi": [
-     "Ngân hàng: chiếm 33,2% giá trị khớp HOSE lúc 10:30, giữ vai trò đỡ chỉ số khi nhóm khác giảm",
-     "Sàn HNX: tăng 1,22%, nhưng 44 mã tăng so với 70 mã giảm nên độ lan tỏa còn hạn chế"
+     "Ngân hàng (phân hóa): chiếm 33,2% giá trị khớp HOSE lúc 10:30; STB +2,40%, VCB +0,30% đỡ chỉ số, nhưng TCB −0,93%, HDB −0,71%",
+     "Thực phẩm – đồ uống: VNM +1,10%, nằm trong nhóm đỡ VN-Index lúc 10:30"
     ],
     "batLoi": [
-     "Bất động sản: các cổ phiếu đầu ngành giảm hơn 3% lúc 10:30 và kéo chỉ số nhiều nhất",
-     "Dịch vụ tài chính (chứng khoán): giảm dưới 1% lúc 10:30 khi thanh khoản mỏng đi"
+     "Bất động sản (phân hóa): VHM −3,27%, NVL −3,25% lúc 10:30, VIC chỉ −0,38%; VHM kéo chỉ số nhiều nhất",
+     "Dịch vụ tài chính (chứng khoán): SSI −0,53%, VND −0,74%, VIX −0,42% lúc 10:30"
     ],
     "dongTien": "Nếu khối ngoại tiếp tục bán ròng như lúc 10:30 thì dòng tiền trong nước phải gánh phần cầu nhiều hơn; nếu thanh khoản phiên chiều vẫn thấp, nhịp hồi dễ yếu. Nếu thông tin từ Fed rõ hơn, dòng tiền có thể quay lại giao dịch mạnh hơn.",
     "coHoi": "Dựng một mẫu câu lệnh (prompt) để chủ doanh nghiệp dùng AI tóm tắt bản tin phiên sáng thành 5 dòng, bắt buộc ghi giờ nguồn của từng con số; đưa vào buổi học AI như bài thực hành đọc số liệu."
@@ -680,7 +680,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261207-14h-07",
-     "ly": "Chi phí: giá thuê GPU là chi phí của bên đi thuê; AI Hay nói tự vận hành GPU đặt tại Việt Nam giúp giảm khoảng 90% chi phí — nếu giá thuê tiếp tục giảm, chênh lệch giữa thuê và tự vận hành có thể hẹp lại."
+     "ly": "Chi phí: giá thuê GPU là chi phí của bên đi thuê; AI Hay nói tự vận hành hàng trăm GPU đặt tại Việt Nam giúp giảm khoảng 90% chi phí (bài không nêu so với cách nào) — giá thuê là biến cần theo dõi khi doanh nghiệp Việt chọn thuê hay tự vận hành."
     },
     {
      "id": "20261207-14h-10",
@@ -1004,7 +1004,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261207-14h-04",
-     "ly": "Chi phí: AI Hay nói tự vận hành hàng trăm GPU tại Việt Nam giảm khoảng 90% chi phí; giá thuê B300/GB300 giảm 10% tháng 11 — nếu giá thuê tiếp tục giảm, lợi thế tự vận hành có thể hẹp lại."
+     "ly": "Chi phí: AI Hay chọn tự vận hành GPU tại Việt Nam (theo công ty giảm khoảng 90% chi phí, bài không nêu mốc so); giá thuê B300/GB300 quốc tế giảm 10% tháng 11 — nếu giá thuê tiếp tục giảm, bài toán thuê hay tự vận hành có thể phải tính lại."
     }
    ],
    "tk": [
@@ -1434,7 +1434,7 @@ window.TNO = {
     },
     {
      "id": "20261207-14h-01",
-     "ly": "Dòng vốn: vốn ngoại trên sàn hụt hơn 30 tỷ USD sau 4 năm (ACBS); phiên sáng 7/12 khối ngoại vẫn bán ròng 82 tỷ đồng lúc 10:30, tức chiều rút vốn chưa đổi."
+     "ly": "Dòng vốn: bài này nêu vốn ngoại trên sàn hụt hơn 30 tỷ USD sau 4 năm (ACBS); bài 01 có số khối ngoại trong phiên sáng 7/12 (bán ròng 82 tỷ đồng lúc 10:30) để theo dõi tiếp."
     }
    ],
    "tk": [
