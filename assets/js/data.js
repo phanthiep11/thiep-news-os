@@ -278,7 +278,7 @@ window.TNO = {
      "q": "Nó tạo ra cơ hội và rủi ro gì?",
      "y": [
       {
-       "t": "Cơ hội: Tô Châu trợ giá token AI 20–100%, Hàng Châu 60% cho \"công ty một người\" — mô hình một người cộng AI đang được 23 thành phố Trung Quốc hỗ trợ.",
+       "t": "Cơ hội: Tô Châu trợ giá token AI 20–100%, Hàng Châu 60% cho \"công ty một người\" — ca mẫu để dạy chủ doanh nghiệp nhỏ Việt Nam mô hình một người cộng AI.",
        "id": "20261208-21h-11"
       },
       {
@@ -1135,9 +1135,10 @@ window.TNO = {
    },
    "chuoi": [
     "TPS dự báo giá bán USD ngân hàng tháng 12 ở 26.200–26.600",
-    "Nếu tỷ giá theo DXY, chi phí nhập hàng có thể tăng",
-    "Dư địa giảm lãi suất của NHNN có thể hẹp lại",
-    "Chi phí vốn của doanh nghiệp có thể khó giảm"
+    "Nếu tỷ giá theo DXY, giá hàng nhập có thể tăng",
+    "Lạm phát có thể chịu thêm sức ép",
+    "NHNN có thể khó giảm lãi suất điều hành",
+    "Chi phí vốn doanh nghiệp có thể khó giảm"
    ],
    "phien": "2026-12-08-21h",
    "lq": [
@@ -1431,13 +1432,13 @@ window.TNO = {
      "Bán video AI theo phút",
      "Livestream kiếm thêm"
     ],
-    "vietNam": "Nhóm khách tương ứng ở Việt Nam là chủ doanh nghiệp nhỏ, người làm nội dung, video và fanpage — đúng nhóm anh Thiệp đang đào tạo; họ có thể học mô hình 'một người cộng AI'. Nguồn chưa có số liệu Việt Nam, và Việt Nam chưa có trợ giá token tương tự.",
+    "vietNam": "Nhóm khách tương ứng ở Việt Nam là chủ doanh nghiệp nhỏ, người làm nội dung, video và fanpage — đúng nhóm anh Thiệp đang đào tạo; họ có thể học mô hình 'một người cộng AI'. Nguồn chưa có số liệu Việt Nam; nguồn không nói về Việt Nam.",
     "ruiRo": "Thu nhập bấp bênh: người làm phim AI nhận 1.200 nhân dân tệ (180 USD) mỗi phút video nhưng vẫn phải livestream thêm 14 USD/buổi; theo tiêu đề bài, chưa tới 10% kiếm hơn 1.483 USD/tháng. Giáo sư Huang Weiping (Đại học Nhân dân Trung Quốc) nói nhóm này không có phúc lợi như lao động làm công.",
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 65,
-      "ly": "Dùng làm tư liệu: trợ giá token là chính sách địa phương Trung Quốc, anh không có nguồn tương đương; mô hình 'một người cộng AI' làm được trong 1 tháng, cần học thêm một phần."
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: mô hình 'một người cộng AI' làm bằng công cụ sẵn có; trợ giá token là chính sách địa phương Trung Quốc, chỉ dùng làm tư liệu."
      },
      {
       "ten": "Khả năng tự động hóa",
