@@ -190,7 +190,7 @@ window.TNO = {
    "id": "20261208-07h-00",
    "loai": "tong-hop",
    "noiBat": true,
-   "tieuDe": "Bản tin 07h 08/12: lập Khu kinh tế đặc biệt Long Thành; vốn hóa Vinhomes mất khoảng 214.000 tỷ",
+   "tieuDe": "Bản tin 07h 08/12: chủ trương lập Khu kinh tế đặc biệt Long Thành; vốn hóa Vinhomes mất 214.000 tỷ",
    "tieuDeNgan": "Bản tin 07h · 08/12",
    "phuDe": "Tổng Biên Tập tổng hợp 15 bài từ Bản tin tài chính và Bản tin AI Trung Quốc khung 06h ngày 08/12 (thứ Ba).",
    "tomTat": "Bộ Chính trị đồng ý lập Khu kinh tế đặc biệt Long Thành, Chính phủ công nhận trước 31/12. Vốn hóa Vinhomes mất khoảng 214.000 tỷ sau 7 tháng. Qwen4-35B-A3B của Alibaba chạy được trên Mac 32GB RAM.",
@@ -217,7 +217,7 @@ window.TNO = {
      "q": "Thế giới đang xảy ra chuyện gì?",
      "y": [
       {
-       "t": "Ngày 5/12, Bộ Chính trị ký Kết luận 138-KL/TW đồng ý lập Khu kinh tế đặc biệt Long Thành, hướng bán dẫn, AI, hàng không vũ trụ; Chính phủ phải công nhận trước 31/12.",
+       "t": "Ngày 5/12, Bộ Chính trị ký Kết luận 138-KL/TW đồng ý chủ trương lập Khu kinh tế đặc biệt Long Thành, hướng bán dẫn, AI, hàng không vũ trụ; Chính phủ phải công nhận trước 31/12.",
        "id": "20261208-07h-01"
       },
       {
@@ -333,7 +333,7 @@ window.TNO = {
    "id": "20261208-07h-01",
    "loai": "phan-tich",
    "noiBat": true,
-   "tieuDe": "Kết luận 138-KL/TW: lập Khu kinh tế đặc biệt Long Thành, Chính phủ công nhận trước 31/12",
+   "tieuDe": "Kết luận 138-KL/TW: đồng ý chủ trương lập Khu kinh tế đặc biệt Long Thành, Chính phủ công nhận trước 31/12",
    "tieuDeNgan": "Long Thành: Bộ Chính trị đồng ý lập khu kinh tế đặc biệt",
    "phuDe": "Khu gắn sân bay Long Thành hướng tới bán dẫn, AI, logistics; bài chưa nêu vốn hay ưu đãi cụ thể, chủ doanh nghiệp cần theo dõi cơ chế khi có văn bản hướng dẫn.",
    "tomTat": "Ngày 5/12, Bộ Chính trị ký Kết luận 138-KL/TW đồng ý chủ trương lập Khu kinh tế đặc biệt Long Thành. Quốc hội phải xong hồ sơ lập phường Long Thành trước 25/12, Chính phủ công nhận khu trước 31/12.",
@@ -408,8 +408,8 @@ window.TNO = {
     "coHoi": "Viết một bài fanpage giải thích cho chủ doanh nghiệp sản xuất, logistics vì sao khu kinh tế đặc biệt gắn sân bay đáng theo dõi, và hướng dẫn dùng AI tra cứu cơ chế khi có nghị định hướng dẫn."
    },
    "chuoi": [
-    "Nếu Chính phủ công nhận khu Long Thành trước 31/12",
-    "Nhà đầu tư bán dẫn, logistics có thể cân nhắc vào khu",
+    "Bộ Chính trị đồng ý chủ trương lập khu Long Thành",
+    "Nếu được công nhận, nhà đầu tư có thể cân nhắc vào khu",
     "Nhu cầu đất và nhân lực quanh sân bay có thể tăng",
     "Chi phí đất và thuê mặt bằng quanh khu có thể tăng"
    ],
@@ -448,7 +448,7 @@ window.TNO = {
     "Theo Reuters (19/11, bài Huxiu dẫn lại), TSMC dừng nhận đơn từ 16 nm trở xuống của một số hãng thiết kế Trung Quốc nếu không có phép của Mỹ; một số khách có thể bị giới hạn ở 28 nm, 40 nm (Huxiu 17:56 07/12)",
     "ASEAN chiếm 23% xuất khẩu bán dẫn toàn cầu giai đoạn 2020–2023; năm 2024 công bố khoảng 11,8 tỷ USD vốn đầu tư xây mới, +77% so cùng kỳ năm trước; làm hơn 20% khâu sau (đóng gói, kiểm thử) nhưng dưới 10% khâu chế tạo wafer (Huxiu 17:56 07/12)",
     "Việt Nam (chiến lược công bố 2024): đến 2030 có ít nhất 100 công ty thiết kế chip, 1 nhà máy chế tạo quy mô nhỏ, 10 cơ sở đóng gói–kiểm thử, 50.000 nhân lực; theo bài, đầu tư hiện chủ yếu ở đóng gói và điện tử (Amkor, Intel, Samsung) (Huxiu 17:56 07/12)",
-    "Theo ước tính ngành mà OECD dẫn, Nvidia chiếm hơn 80% thị phần GPU cho AI; năm 2025 các công ty internet chiếm 55% quy mô sức tính toán AI trong nước (Huxiu 17:56 07/12)"
+    "Theo ước tính ngành mà OECD dẫn, Nvidia chiếm hơn 80% thị phần GPU cho AI; theo CAICT và IDC, năm 2025 các công ty internet chiếm 55% quy mô sức tính toán AI trong nước (Huxiu 17:56 07/12)"
    ],
    "bc": "Bài Huxiu đăng lại từ tài khoản WeChat Xiaguang She (霞光社), viết sau khi CEO Nvidia Jensen Huang (黄仁勋) từ chức ngày 12/11, được phục chức 11 ngày sau, rồi bị thượng nghị sĩ Mỹ chất vấn ngày 3/12. Ngày 19/11 Cục Công nghiệp và An ninh Mỹ (BIS) ra quy tắc hạn chế truy cập từ xa vào chip tiên tiến. Bài chia chuỗi chip AI thành 5 khâu: thiết kế, chế tạo, HBM (bộ nhớ băng thông cao), đóng gói và kết nối, phần mềm.",
    "cs": [
@@ -485,7 +485,11 @@ window.TNO = {
     },
     {
      "id": "20261208-07h-13",
-     "ly": "Công nghệ: quy tắc BIS 19/11 hạn chế thuê chip từ xa, mà doanh nghiệp Trung Quốc từng thuê GPU ở trung tâm dữ liệu Đông Nam Á; vì thế nước có trung tâm dữ liệu bị kéo vào lựa chọn WAICO hay Silicon Peace mà ORF phân tích."
+     "ly": "Công nghệ: quy tắc BIS 19/11 hạn chế thuê chip từ xa, trong khi doanh nghiệp Trung Quốc từng thuê GPU ở trung tâm dữ liệu Đông Nam Á; nếu siết tiếp, nước có trung tâm dữ liệu có thể phải tính tới lựa chọn WAICO hay Silicon Peace mà ORF phân tích."
+    },
+    {
+     "id": "20261207-21h-16",
+     "ly": "Chuỗi cung ứng: bài Huxiu nói vốn bán dẫn vào ASEAN chủ yếu ở khâu sau (đóng gói, kiểm thử); UMS mua hai nhà máy ở Bình Dương làm linh kiện bán dẫn là một ví dụ ở Việt Nam cùng nhóm khâu này."
     }
    ],
    "tk": [
@@ -522,7 +526,8 @@ window.TNO = {
    "lq": [
     "20261208-07h-01",
     "20261208-07h-07",
-    "20261208-07h-13"
+    "20261208-07h-13",
+    "20261207-21h-16"
    ]
   },
   {
@@ -608,11 +613,10 @@ window.TNO = {
     "coHoi": "Làm một buổi học ngắn cho chủ doanh nghiệp sản xuất: dùng AI đọc văn bản kiến nghị, hồ sơ chính sách và tóm tắt các bước thủ tục đầu tư, lấy ví dụ dự án Thung lũng Silicon."
    },
    "chuoi": [
-    "Nếu Hà Nội hướng dẫn xong thủ tục cho dự án Vingroup",
-    "Vingroup có thể bắt đầu triển khai khu công nghệ cao",
+    "Vingroup kiến nghị Hà Nội gỡ vướng khu khoảng 6.000 ha",
+    "Nếu được hướng dẫn, khu công nghệ cao có thể khởi động",
     "Nhu cầu kỹ sư pin, bán dẫn, robot có thể tăng",
-    "Cạnh tranh tuyển kỹ sư giữa các doanh nghiệp có thể tăng",
-    "Chi phí nhân sự kỹ thuật có thể nhích lên"
+    "Chi phí tuyển kỹ sư kỹ thuật có thể nhích lên"
    ],
    "phien": "2026-12-08-07h",
    "lq": [
@@ -679,7 +683,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261208-07h-02",
-     "ly": "Chi phí: HBM nội được cho là chỉ đạt chuẩn 20–30% (Reuters), nên MiniMax dời bộ nhớ đệm KV sang ổ SSD rẻ để mô hình chạy được trên chip có ít bộ nhớ băng thông cao."
+     "ly": "Chi phí: MiniMax dời bộ nhớ đệm KV sang ổ SSD rẻ để tránh nút thắt bộ nhớ HBM; nếu HBM nội vẫn đạt chuẩn thấp như Reuters dẫn ở bài -02, cách viết lại phần mềm này có thể là đường chính để chạy mô hình lớn trên chip Trung Quốc."
     },
     {
      "id": "20261208-07h-10",
@@ -819,10 +823,10 @@ window.TNO = {
     "coHoi": "Viết một bài fanpage giải thích carry trade (vay yen rẻ đầu tư nơi khác) bằng ví dụ đời thường cho chủ doanh nghiệp, đăng trước ngày 17/12 khi BOJ họp."
    },
    "chuoi": [
-    "Nếu BOJ lên 1,5%, giao dịch vay yen rẻ phải tính lại",
+    "BOJ được cho là sẽ nâng lãi suất lên 1,5%",
+    "Nếu thông qua, vay yen rẻ có thể phải tính lại",
     "Một phần vốn có thể rút khỏi tài sản nơi khác",
-    "Dòng vốn vào thị trường mới nổi có thể giảm",
-    "Áp lực tỷ giá lên VND có thể tăng"
+    "Dòng vốn vào thị trường mới nổi có thể giảm"
    ],
    "phien": "2026-12-08-07h",
    "lq": [
@@ -1012,8 +1016,8 @@ window.TNO = {
     "coHoi": "Làm một video AI ngắn giải thích luật mới cho chủ doanh nghiệp sản xuất: ưu đãi dành cho nhóm nào, dự án xanh khấu hao nhanh tối đa 2 lần nghĩa là gì."
    },
    "chuoi": [
-    "Nếu luật và nghị định hướng dẫn kịp áp dụng",
-    "Nhà đầu tư nước ngoài có thể đăng ký thêm dự án",
+    "Luật Đầu tư sửa đổi ưu đãi bán dẫn, AI, dữ liệu",
+    "Nếu nghị định kịp ban hành, FDI có thể đăng ký thêm",
     "Nhu cầu kỹ sư bán dẫn, AI có thể tăng",
     "Chi phí tuyển nhân sự kỹ thuật có thể tăng"
    ],
@@ -1169,7 +1173,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261208-07h-07",
-     "ly": "Chuỗi cung ứng: cước hàng không tháng 11 là 3,50 USD/kg (+32% so cùng kỳ năm trước); nếu chi phí vận chuyển xuyên biên giới còn cao, thì nhóm logistics quốc tế mà Luật Đầu tư sửa đổi (hiệu lực 31/3/2027) ưu đãi có thể được quan tâm hơn."
+     "ly": "Chuỗi cung ứng: cước hàng không tháng 11 là 3,50 USD/kg (+32% so cùng kỳ); nếu chi phí vận chuyển xuyên biên giới còn cao, nhóm logistics quốc tế mà Luật Đầu tư sửa đổi ưu đãi có thể được nhà đầu tư quan tâm hơn."
     }
    ],
    "tk": [
@@ -1319,10 +1323,10 @@ window.TNO = {
    "tomTat": "Ngày 7/12, Tensor Auto công bố Tensor Robocar đã sản xuất hàng loạt tại tổ hợp VinFast ở Cát Hải, Hải Phòng từ 28/11/2026, hơn 8.000 lượt đặt trước và thư ý định mua. Bàn giao từ đầu 2027, đầu tiên ở UAE.",
    "vung": "vn",
    "chuDe": [
-    "kinh-doanh",
+    "thuong-mai",
     "cong-nghe"
    ],
-   "nhan": "Mô hình kinh doanh",
+   "nhan": "Thương mại & tiêu dùng",
    "the": [
     "Tensor Robocar",
     "VinFast",
@@ -1477,14 +1481,14 @@ window.TNO = {
     "batLoi": [
      "Nhà bán lẻ vàng, trang sức có doanh thu vàng 24K giảm mạnh: lợi nhuận chịu sức ép"
     ],
-    "dongTien": "Nếu giá vàng nhẫn của PNJ tiếp tục thấp hơn đối thủ, người mua vàng tích trữ có thể dịch về PNJ; nếu nhu cầu thương hiệu yếu đi như một giả thuyết của bài, dòng tiền có thể không quay lại.",
+    "dongTien": "Nếu giá vàng nhẫn thương hiệu này tiếp tục thấp hơn nhóm đối thủ, nhu cầu vàng tích trữ có thể dịch giữa các thương hiệu theo giá; nếu nhu cầu thương hiệu yếu đi như một giả thuyết của bài, dòng tiền có thể không quay lại.",
     "coHoi": "Thêm một bài tập vào buổi học AI cho chủ doanh nghiệp: cho học viên dùng AI tách số liệu với giả thuyết trong bài PNJ, và bắt lỗi lệch giữa 146 − 133,6 = 12,4 triệu với “gần 13 triệu”."
    },
    "chuoi": [
     "Giá vàng nhẫn PNJ giảm khoảng 9%, nhanh hơn đối thủ",
     "Người mua vàng tích trữ có thể so giá kỹ hơn",
-    "Biên lợi nhuận của nhóm bán lẻ vàng có thể bị ép",
-    "Hãng khác có thể cân nhắc lại giá bán"
+    "Hãng khác có thể cân nhắc lại giá bán",
+    "Biên lợi nhuận nhóm bán lẻ vàng có thể bị ép"
    ],
    "phien": "2026-12-08-07h",
    "lq": [
@@ -1589,7 +1593,7 @@ window.TNO = {
    "id": "20261208-07h-14",
    "loai": "nghien-cuu",
    "noiBat": false,
-   "tieuDe": "PICO Space Pro giá 15.999 NDT khi xuất xưởng MR giảm khoảng 20%; hãng nói Seedance Space dựng video tốn 1/15",
+   "tieuDe": "PICO Space Pro giá 15.999 NDT; theo số liệu ngành bài dẫn, xuất xưởng MR giảm khoảng 20%",
    "tieuDeNgan": "PICO Space Pro 15.999 NDT giữa lúc thị trường MR giảm",
    "phuDe": "Huxiu hỏi liệu kính MR của ByteDance có rơi vào cái hố nội dung và giá đã làm Apple Vision Pro thất bại không; số 1/15 chi phí là số chính thức của hãng.",
    "tomTat": "PICO (ByteDance) ra kính MR PICO Space Pro ngày 2/12/2026, giá 15.999 NDT. Theo số chính thức, Seedance Space dựng video 20 phút bằng khoảng 1/15 chi phí quay; theo 'số liệu ngành' bài dẫn, xuất xưởng MR giảm khoảng 20%.",
@@ -27677,7 +27681,7 @@ window.TNO = {
   {
    "id": "co-dao-tao-ai-sme",
    "ten": "Đào tạo AI cho doanh nghiệp nhỏ chưa bắt đầu",
-   "trangThai": "Đang lên",
+   "trangThai": "Có tiềm năng",
    "icon": "graduation",
    "anh": null,
    "the": [
@@ -28172,7 +28176,7 @@ window.TNO = {
    "nguon": "Tổng Biên Tập AI",
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 07h 08/12: lập Khu kinh tế đặc biệt Long Thành; vốn hóa Vinhomes mất khoảng 214.000 tỷ",
+   "tieuDe": "Bản tin 07h 08/12: chủ trương lập Khu kinh tế đặc biệt Long Thành; vốn hóa Vinhomes mất 214.000 tỷ",
    "tomTat": "Bộ Chính trị đồng ý lập Khu kinh tế đặc biệt Long Thành, Chính phủ công nhận trước 31/12. Vốn hóa Vinhomes mất khoảng 214.000 tỷ sau 7 tháng. Qwen4-35B-A3B của Alibaba chạy được trên Mac 32GB RAM.",
    "noiDung": "",
    "tao": 1796689408000,
@@ -28184,7 +28188,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Kết luận 138-KL/TW: lập Khu kinh tế đặc biệt Long Thành, Chính phủ công nhận trước 31/12",
+   "tieuDe": "Kết luận 138-KL/TW: đồng ý chủ trương lập Khu kinh tế đặc biệt Long Thành, Chính phủ công nhận trước 31/12",
    "tomTat": "Ngày 5/12, Bộ Chính trị ký Kết luận 138-KL/TW đồng ý chủ trương lập Khu kinh tế đặc biệt Long Thành. Quốc hội phải xong hồ sơ lập phường Long Thành trước 25/12, Chính phủ công nhận khu trước 31/12.",
    "noiDung": "Dữ kiện:\n- Ngày 5/12, Thường trực Ban Bí thư Trần Cẩm Tú thay mặt Bộ Chính trị ký Kết luận 138-KL/TW, đồng ý chủ trương lập Khu kinh tế đặc biệt Long Thành (TP Đồng Nai) gắn với Cảng hàng không quốc tế Long Thành (VietnamBiz 20:09 07/12)\n- Định hướng: trung tâm khoa học công nghệ, đổi mới sáng tạo; công nghiệp công nghệ cao (hàng không vũ trụ, bán dẫn, AI); trung tâm tài chính hàng không, logistics, đô thị, y tế, giáo dục (VietnamBiz 20:09 07/12)\n- Đảng ủy Quốc hội hoàn tất hồ sơ để Ủy ban Thường vụ Quốc hội lập phường Long Thành trước 25/12 (VietnamBiz 20:09 07/12)\n- Đảng ủy Chính phủ hoàn tất hồ sơ để Chính phủ công nhận phường Long Thành là Khu kinh tế đặc biệt trước 31/12 (VietnamBiz 20:09 07/12)\n- Khu được áp dụng cơ chế đặc thù, vượt trội; bài không nêu số vốn, diện tích hay cơ chế ưu đãi cụ thể (VietnamBiz 20:09 07/12)\n\nGóc nhìn: Mới là chủ trương và hạn hồ sơ; chưa có vốn, diện tích hay ưu đãi. Chủ doanh nghiệp nên chờ văn bản cụ thể trước khi tính chuyện đặt chân vào khu.",
    "tao": 1796689408000,
@@ -28198,7 +28202,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Theo Reuters, HBM3E của CXMT được cho là chỉ đạt chuẩn 20–30%; vốn bán dẫn ASEAN chủ yếu ở đóng gói",
    "tomTat": "Theo Reuters (28/10, dẫn nguồn ẩn danh, CXMT không xác nhận), tỷ lệ HBM3E đạt chuẩn của CXMT được cho là 20–30%, SK Hynix khoảng 70%. ASEAN làm hơn 20% khâu đóng gói, kiểm thử nhưng dưới 10% khâu chế tạo wafer.",
-   "noiDung": "Dữ kiện:\n- Theo Reuters (28/10, bài Huxiu dẫn lại, nguồn ẩn danh), CXMT (长鑫) được cho là chuẩn bị sản xuất số lượng nhỏ HBM3E với tỷ lệ chip đạt chuẩn 20–30%, SK Hynix khoảng 70%; CXMT không xác nhận các số này (Huxiu 17:56 07/12)\n- Theo Reuters (19/11, bài Huxiu dẫn lại), TSMC dừng nhận đơn từ 16 nm trở xuống của một số hãng thiết kế Trung Quốc nếu không có phép của Mỹ; một số khách có thể bị giới hạn ở 28 nm, 40 nm (Huxiu 17:56 07/12)\n- ASEAN chiếm 23% xuất khẩu bán dẫn toàn cầu giai đoạn 2020–2023; năm 2024 công bố khoảng 11,8 tỷ USD vốn đầu tư xây mới, +77% so cùng kỳ năm trước; làm hơn 20% khâu sau (đóng gói, kiểm thử) nhưng dưới 10% khâu chế tạo wafer (Huxiu 17:56 07/12)\n- Việt Nam (chiến lược công bố 2024): đến 2030 có ít nhất 100 công ty thiết kế chip, 1 nhà máy chế tạo quy mô nhỏ, 10 cơ sở đóng gói–kiểm thử, 50.000 nhân lực; theo bài, đầu tư hiện chủ yếu ở đóng gói và điện tử (Amkor, Intel, Samsung) (Huxiu 17:56 07/12)\n- Theo ước tính ngành mà OECD dẫn, Nvidia chiếm hơn 80% thị phần GPU cho AI; năm 2025 các công ty internet chiếm 55% quy mô sức tính toán AI trong nước (Huxiu 17:56 07/12)\n\nGóc nhìn: Số của CXMT và TSMC đều là Reuters dẫn nguồn ẩn danh, nên khi trích phải giữ chữ 'được cho là'. Phần đáng để ý với doanh nghiệp Việt là khâu đóng gói, kiểm thử: bài nói đầu tư hiện nay vào Việt Nam chủ yếu ở khâu này.",
+   "noiDung": "Dữ kiện:\n- Theo Reuters (28/10, bài Huxiu dẫn lại, nguồn ẩn danh), CXMT (长鑫) được cho là chuẩn bị sản xuất số lượng nhỏ HBM3E với tỷ lệ chip đạt chuẩn 20–30%, SK Hynix khoảng 70%; CXMT không xác nhận các số này (Huxiu 17:56 07/12)\n- Theo Reuters (19/11, bài Huxiu dẫn lại), TSMC dừng nhận đơn từ 16 nm trở xuống của một số hãng thiết kế Trung Quốc nếu không có phép của Mỹ; một số khách có thể bị giới hạn ở 28 nm, 40 nm (Huxiu 17:56 07/12)\n- ASEAN chiếm 23% xuất khẩu bán dẫn toàn cầu giai đoạn 2020–2023; năm 2024 công bố khoảng 11,8 tỷ USD vốn đầu tư xây mới, +77% so cùng kỳ năm trước; làm hơn 20% khâu sau (đóng gói, kiểm thử) nhưng dưới 10% khâu chế tạo wafer (Huxiu 17:56 07/12)\n- Việt Nam (chiến lược công bố 2024): đến 2030 có ít nhất 100 công ty thiết kế chip, 1 nhà máy chế tạo quy mô nhỏ, 10 cơ sở đóng gói–kiểm thử, 50.000 nhân lực; theo bài, đầu tư hiện chủ yếu ở đóng gói và điện tử (Amkor, Intel, Samsung) (Huxiu 17:56 07/12)\n- Theo ước tính ngành mà OECD dẫn, Nvidia chiếm hơn 80% thị phần GPU cho AI; theo CAICT và IDC, năm 2025 các công ty internet chiếm 55% quy mô sức tính toán AI trong nước (Huxiu 17:56 07/12)\n\nGóc nhìn: Số của CXMT và TSMC đều là Reuters dẫn nguồn ẩn danh, nên khi trích phải giữ chữ 'được cho là'. Phần đáng để ý với doanh nghiệp Việt là khâu đóng gói, kiểm thử: bài nói đầu tư hiện nay vào Việt Nam chủ yếu ở khâu này.",
    "tao": 1796689408000,
    "baiId": "20261208-07h-02"
   },
@@ -28340,7 +28344,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "PICO Space Pro giá 15.999 NDT khi xuất xưởng MR giảm khoảng 20%; hãng nói Seedance Space dựng video tốn 1/15",
+   "tieuDe": "PICO Space Pro giá 15.999 NDT; theo số liệu ngành bài dẫn, xuất xưởng MR giảm khoảng 20%",
    "tomTat": "PICO (ByteDance) ra kính MR PICO Space Pro ngày 2/12/2026, giá 15.999 NDT. Theo số chính thức, Seedance Space dựng video 20 phút bằng khoảng 1/15 chi phí quay; theo 'số liệu ngành' bài dẫn, xuất xưởng MR giảm khoảng 20%.",
    "noiDung": "Dữ kiện:\n- PICO Space Pro (ra mắt 2/12/2026): bản 16GB+256GB giá 15.999 NDT, hơn 3 lần giá PICO 4 Ultra đời trước; bản doanh nghiệp 24.999 NDT; kính VR tiêu dùng phổ biến trong nước giá 3.000–5.000 NDT (Huxiu 06:07 07/12)\n- Phần kính nặng 264 g; độ trễ từ camera đến màn hình 10 ms; theo thử nghiệm SGS mà bài dẫn, đeo thoải mái liên tục hơn 2 giờ, so với mức phổ biến của ngành 30 phút (Huxiu 06:07 07/12)\n- Seedance Space tạo video 3D 180 độ; theo số chính thức, một video 20 phút tốn khoảng 1/15 chi phí quay truyền thống, thời gian bằng 1/5 (Huxiu 06:07 07/12)\n- Nội dung lúc ra mắt 3.000 phút, cập nhật 60 phút mỗi ngày; theo người phụ trách PICO Lý Hiểu Khải (李晓凯), PICO có khoảng 13.000 khách doanh nghiệp (Huxiu 06:07 07/12)\n- Theo 'số liệu ngành' bài dẫn, lượng xuất xưởng thiết bị MR giảm khoảng 20% so cùng kỳ năm trước (Huxiu 06:07 07/12)\n\nGóc nhìn: Với anh, đây chỉ là tư liệu về xu hướng video AI, không phải việc để làm ngay: kính 15.999 NDT và dựng video 180 độ cần thiết bị riêng. Phần đáng học là câu hỏi tác giả Huxiu nêu: AI tăng lượng nội dung nhưng chưa trả lời được 'vì sao người dùng cần thiết bị này'.",
    "tao": 1796689408000,
