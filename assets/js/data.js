@@ -190,7 +190,7 @@ window.TNO = {
    "id": "20261208-07h-00",
    "loai": "tong-hop",
    "noiBat": true,
-   "tieuDe": "Bản tin 07h 08/12: chủ trương lập Khu kinh tế đặc biệt Long Thành; vốn hóa Vinhomes mất 214.000 tỷ",
+   "tieuDe": "Bản tin 07h 08/12: chủ trương lập Khu kinh tế đặc biệt Long Thành; vốn hóa Vinhomes mất khoảng 214.000 tỷ",
    "tieuDeNgan": "Bản tin 07h · 08/12",
    "phuDe": "Tổng Biên Tập tổng hợp 15 bài từ Bản tin tài chính và Bản tin AI Trung Quốc khung 06h ngày 08/12 (thứ Ba).",
    "tomTat": "Bộ Chính trị đồng ý lập Khu kinh tế đặc biệt Long Thành, Chính phủ công nhận trước 31/12. Vốn hóa Vinhomes mất khoảng 214.000 tỷ sau 7 tháng. Qwen4-35B-A3B của Alibaba chạy được trên Mac 32GB RAM.",
@@ -409,7 +409,7 @@ window.TNO = {
    },
    "chuoi": [
     "Bộ Chính trị đồng ý chủ trương lập khu Long Thành",
-    "Nếu được công nhận, nhà đầu tư có thể cân nhắc vào khu",
+    "Nếu được công nhận, nhà đầu tư có thể vào khu",
     "Nhu cầu đất và nhân lực quanh sân bay có thể tăng",
     "Chi phí đất và thuê mặt bằng quanh khu có thể tăng"
    ],
@@ -28176,7 +28176,7 @@ window.TNO = {
    "nguon": "Tổng Biên Tập AI",
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 07h 08/12: chủ trương lập Khu kinh tế đặc biệt Long Thành; vốn hóa Vinhomes mất 214.000 tỷ",
+   "tieuDe": "Bản tin 07h 08/12: chủ trương lập Khu kinh tế đặc biệt Long Thành; vốn hóa Vinhomes mất khoảng 214.000 tỷ",
    "tomTat": "Bộ Chính trị đồng ý lập Khu kinh tế đặc biệt Long Thành, Chính phủ công nhận trước 31/12. Vốn hóa Vinhomes mất khoảng 214.000 tỷ sau 7 tháng. Qwen4-35B-A3B của Alibaba chạy được trên Mac 32GB RAM.",
    "noiDung": "",
    "tao": 1796689408000,
