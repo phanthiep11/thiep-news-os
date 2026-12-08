@@ -353,7 +353,7 @@ window.TNO = {
     "MCH −6% (131.900 đồng), VHM −3,02%, VCB −2,11% kéo chỉ số; FPT +3% (48.650 đồng), khớp 725,1 tỷ, cao nhất thị trường (Tin nhanh Chứng khoán 10:41 08/12; VnEconomy 12:13 08/12)",
     "FPT hồi hơn 13% từ đáy cuối tháng 11; khối ngoại mua ròng gần 470 tỷ từ 23/11 đến 4/12 nhưng từ đầu năm đến hết 7/12 vẫn bán ròng hơn 18.000 tỷ; Chứng khoán Vietcap dự báo lợi nhuận sau thuế của cổ đông FPT tăng kép 12%/năm giai đoạn 2026–2029 (CafeF 10:52 08/12)"
    ],
-   "bc": "Đây là số của phiên sáng 8/12, chưa phải cả ngày. Khoản thỏa thuận ở MCH chiếm gần hết mức bán ròng của khối ngoại. Số 12.599 tỷ (Tin nhanh CK) lệch với \"gần 9.000 tỷ\" của Vietstock; bản tin nguồn cho rằng số này có thể đã gồm thỏa thuận (suy luận), chưa có báo thứ ba phân xử. Chứng khoán Vietcap lưu ý việc FPT chuyển mô hình sang AI có thể làm chậm tăng trưởng ngắn hạn.",
+   "bc": "Đây là số của phiên sáng 8/12, chưa phải cả ngày. Khoản thỏa thuận ở MCH chiếm gần hết mức bán ròng của khối ngoại. Số 12.599 tỷ (Tin nhanh CK) lệch với \"gần 9.000 tỷ\" của Vietstock; bản tin nguồn cho rằng số này có thể đã gồm thỏa thuận, chưa có báo thứ ba phân xử. Chứng khoán Vietcap lưu ý việc FPT chuyển mô hình sang AI có thể làm chậm tăng trưởng ngắn hạn.",
    "cs": [
     {
      "ten": "VN-Index (phiên sáng)",
@@ -1564,7 +1564,7 @@ window.TNO = {
    },
    "chuoi": [
     "Sáng 8/12 giá vàng trong nước giảm 0,2–1,2 triệu",
-    "Người giữ vàng ngắn hạn có thể bán ra chốt lời ít hơn",
+    "Người mua có thể chờ giá thấp hơn",
     "Cầu vàng vật chất cuối năm có thể chững lại",
     "Doanh thu của cửa hàng vàng có thể giảm theo"
    ],
