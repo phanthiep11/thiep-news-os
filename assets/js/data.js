@@ -353,7 +353,7 @@ window.TNO = {
     "MCH −6% (131.900 đồng), VHM −3,02%, VCB −2,11% kéo chỉ số; FPT +3% (48.650 đồng), khớp 725,1 tỷ, cao nhất thị trường (Tin nhanh Chứng khoán 10:41 08/12; VnEconomy 12:13 08/12)",
     "FPT hồi hơn 13% từ đáy cuối tháng 11; khối ngoại mua ròng gần 470 tỷ từ 23/11 đến 4/12 nhưng từ đầu năm đến hết 7/12 vẫn bán ròng hơn 18.000 tỷ; Chứng khoán Vietcap dự báo lợi nhuận sau thuế của cổ đông FPT tăng kép 12%/năm giai đoạn 2026–2029 (CafeF 10:52 08/12)"
    ],
-   "bc": "Đây là số của phiên sáng 8/12, chưa phải cả ngày. Khoản thỏa thuận ở MCH chiếm gần hết mức bán ròng của khối ngoại và làm giá trị giao dịch phiên sáng phình lên, nên số 12.599 tỷ cần đọc kèm cảnh báo lệch với Vietstock. Chứng khoán Vietcap lưu ý việc FPT chuyển mô hình sang AI có thể làm chậm tăng trưởng ngắn hạn.",
+   "bc": "Đây là số của phiên sáng 8/12, chưa phải cả ngày. Khoản thỏa thuận ở MCH chiếm gần hết mức bán ròng của khối ngoại. Số 12.599 tỷ (Tin nhanh CK) lệch với \"gần 9.000 tỷ\" của Vietstock; bản tin nguồn cho rằng số này có thể đã gồm thỏa thuận (suy luận), chưa có báo thứ ba phân xử. Chứng khoán Vietcap lưu ý việc FPT chuyển mô hình sang AI có thể làm chậm tăng trưởng ngắn hạn.",
    "cs": [
     {
      "ten": "VN-Index (phiên sáng)",
@@ -520,7 +520,7 @@ window.TNO = {
     ],
     "batLoi": [
      "Chủ đầu tư các dự án giải ngân dưới 60%: bị thúc tiến độ trong thời gian ngắn",
-     "Ngân hàng: bị yêu cầu không để lãi suất tăng đột biến khi dư địa điều hành không còn nhiều"
+     "Doanh nghiệp vay vốn: Chính phủ đánh giá kiểm soát lãi suất và thanh khoản ngân hàng còn nhiều thách thức, chi phí vốn khó giảm nhanh"
     ],
     "dongTien": "Nếu giải ngân tăng tốc trong tháng 12, tiền ngân sách có thể chảy mạnh hơn về xây dựng, vật liệu và hạ tầng. Nếu kịch bản vốn tín dụng 2027 dành phần lớn cho đầu tư, tín dụng ngân hàng có thể dịch theo hướng đó; chi tiết kịch bản chưa công bố.",
     "coHoi": "Viết một bài fanpage giải thích giải ngân đầu tư công qua dòng tiền của một nhà thầu nhỏ, cho chủ doanh nghiệp ngành xây dựng và vật liệu. Dùng nghị quyết này làm bài thực hành trong buổi học AI: nhờ AI trích số liệu, mốc ngày và việc phải làm trong 10 phút."
@@ -544,7 +544,7 @@ window.TNO = {
    "noiBat": true,
    "tieuDe": "Cập nhật: Nasdaq −1,49%, Tesla −10,3%; Nvidia về gần 130 USD, Citigroup hạ mục tiêu xuống 190 USD",
    "tieuDeNgan": "Phố Wall 7/12: Nasdaq −1,49%, Nvidia về gần 130 USD",
-   "phuDe": "Cổ phiếu AI Mỹ bị bán trước kỳ họp Fed 9/12 giờ Mỹ; Nvidia còn thừa nhận điểm yếu trong kiểm soát nội bộ — nhịp này đo tâm lý với hạ tầng AI, chưa phải kết quả kinh doanh.",
+   "phuDe": "Đợt bán cổ phiếu AI Mỹ từ 4/12 kéo sang phiên 7/12; Nvidia còn thừa nhận điểm yếu trong kiểm soát nội bộ — nhịp này đo tâm lý với hạ tầng AI, chưa phải kết quả kinh doanh.",
    "tomTat": "Phiên 7/12 Dow Jones −340,18 điểm, S&P 500 −1,02%, Nasdaq −1,49%; Tesla −10,3%. Nvidia giảm 5% (Vietstock) hoặc khoảng 6% (VietnamNet) về gần 130 USD; Citigroup hạ mục tiêu từ 240 xuống 190 USD.",
    "vung": "qt",
    "chuDe": [
@@ -627,7 +627,7 @@ window.TNO = {
     "taiSao": "Nguồn nêu hai lực: đợt bán cổ phiếu AI từ 4/12 sau khi Nvidia hoãn nộp báo cáo quý, và số việc làm Mỹ tháng 11 yếu. Với Tesla, định giá là điểm vướng chính của thương vụ với SpaceX. Nvidia còn thừa nhận điểm yếu nghiêm trọng trong kiểm soát nội bộ.",
     "kinhTe": "Cổ phiếu AI giảm làm tâm lý với hạ tầng AI thận trọng hơn; đây là phản ứng của thị trường, chưa phải kết quả kinh doanh của các hãng. Kỳ họp Fed 9/12 giờ Mỹ có thể làm USD và lãi suất toàn cầu dao động, tác động gián tiếp tới dòng vốn vào các thị trường mới nổi.",
     "huongLoi": [
-     "Nhóm chip và phần mềm tối ưu cho chip nội của Trung Quốc: nếu đề xuất siết xuất khẩu chip của JD Vance được Quốc hội thông qua, cầu có thể tăng"
+     "Nhóm chip và phần mềm tối ưu cho chip nội của Trung Quốc: nếu Quốc hội siết xuất khẩu chip như JD Vance muốn, cầu có thể tăng"
     ],
     "batLoi": [
      "Nhóm công nghệ và hạ tầng AI Mỹ: bị bán từ 4/12, riêng Nvidia thêm cảnh báo kiểm soát nội bộ",
@@ -746,7 +746,7 @@ window.TNO = {
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 40,
-      "ly": "Cần vốn, đội ngũ hoặc đối tác mới: đây là hạ tầng suy luận cho kỹ sư; anh chỉ dùng làm tư liệu giảng cho chủ doanh nghiệp về chi phí chạy tác tử."
+      "ly": "Cần vốn, đội ngũ hoặc đối tác mới: đây là hạ tầng suy luận cho kỹ sư."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1075,8 +1075,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 30,
-      "ly": "Chủ yếu để theo dõi, chưa nên làm: bài chưa nêu tên chuẩn hay mốc nên chưa có gì cụ thể để thử."
+      "gt": 65,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: rà kỹ năng, lời nhắc đang có sang tệp văn bản chuẩn (SKILL.md, AGENTS.md); tên chuẩn của liên minh chưa công bố."
      }
     ]
    },
@@ -1443,7 +1443,7 @@ window.TNO = {
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 40,
-      "ly": "Cần vốn, đội ngũ hoặc đối tác mới: tự làm CPS trên Douyin cần tài khoản bán hàng và đối tác Trung Quốc; anh chỉ dùng làm tư liệu giảng về chia hoa hồng theo kết quả."
+      "ly": "Cần vốn, đội ngũ hoặc đối tác mới: tự làm CPS trên Douyin cần tài khoản bán hàng và đối tác Trung Quốc."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1564,9 +1564,9 @@ window.TNO = {
    },
    "chuoi": [
     "Sáng 8/12 giá vàng trong nước giảm 0,2–1,2 triệu",
-    "Tâm lý người mua vàng ngắn hạn có thể thận trọng hơn",
-    "Thanh khoản và chênh lệch mua – bán có thể đổi nhanh",
-    "Giá giữa các hãng có thể chênh theo giờ khảo sát"
+    "Người giữ vàng ngắn hạn có thể bán ra chốt lời ít hơn",
+    "Cầu vàng vật chất cuối năm có thể chững lại",
+    "Doanh thu của cửa hàng vàng có thể giảm theo"
    ],
    "capNhat": true,
    "phien": "2026-12-08-14h",
