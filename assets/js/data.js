@@ -429,11 +429,11 @@ window.TNO = {
     "taiSao": "Nguồn nêu chất xúc tác là tin Thủ tướng cho biết Việt Nam đã hoàn tất đàm phán hiệp định thương mại đối ứng với Mỹ; chỉ số đảo chiều ngay sau tin này lan ra. Nội dung và ngày ký hiệp định chưa công bố. VIC và VHM góp khoảng 16 điểm vào mức tăng.",
     "kinhTe": "Một phiên tăng chưa đổi được bức tranh cả năm: tính đến 4/12 VN-Index −7% từ đầu năm, và lũy kế khối ngoại bán ròng trên HOSE hơn 137.000 tỷ, chưa tháng nào ngừng bán ròng. Giá trị giao dịch phiên này còn giảm khoảng 30–32% so phiên trước dù chỉ số tăng, tức cú tăng chưa kèm dòng tiền lớn.",
     "huongLoi": [
-     "Bất động sản: ngành tăng mạnh nhất phiên, +3,11%",
-     "Công ty chứng khoán: nhiều mã trong nhóm tăng trần hoặc tăng từ 4,9% trở lên khi thị trường đảo chiều"
+     "Công ty chứng khoán: nếu thanh khoản hồi như phiên chiều 9/12, doanh thu môi giới và cho vay ký quỹ có thể tăng — nhóm này có nhiều mã trần trong phiên",
+     "Doanh nghiệp xuất khẩu sang Mỹ: tin hoàn tất đàm phán là chất xúc tác nguồn nêu, nhưng mức thuế mới chưa công bố"
     ],
     "batLoi": [
-     "Năng lượng, dầu khí: các mã nguồn nêu đều giảm trong phiên, từ −0,67% đến −2,33%"
+     "Năng lượng, dầu khí: các mã nguồn nêu đều giảm trong phiên (−0,67% đến −2,33%), khối ngoại bán ròng BSR 35 tỷ"
     ],
     "dongTien": "Nếu khối ngoại và tự doanh giữ mua ròng thêm vài phiên, dòng tiền có thể nghiêng về bất động sản, tiêu dùng không thiết yếu và chứng khoán. Nếu quay lại bán ròng như phiên 8/12 thì lũy kế bán ròng hơn 137.000 tỷ vẫn là sức ép lên thị trường.",
     "coHoi": "Viết một bài fanpage cho chủ doanh nghiệp: cùng một phiên mà khối ngoại HOSE được ghi 404,75 / 405 / 414 tỷ tùy báo, tự doanh 160 / 159 tỷ. Dùng AI đối chiếu số giữa các báo làm bài thực hành, để học viên thấy vì sao phải ghi nguồn và giờ."
@@ -835,7 +835,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261209-21h-10",
-     "ly": "Dòng vốn: Tencent đã sang nợ ròng 13,7 tỷ NDT để chi AI; IIF nói nợ toàn cầu phải tái cấp vốn ở lãi suất cao hơn — nếu lãi suất cao kéo dài, các hãng vay nợ để chi AI có thể phải ưu tiên sản phẩm có doanh thu rõ."
+     "ly": "Dòng vốn: IIF ước vốn cho AI có thể tới 1.000 tỷ USD năm tới; Tencent (nợ ròng 13,7 tỷ NDT) và Alibaba (phát hành 80 tỷ HKD) là ví dụ nhu cầu vốn đó ở Trung Quốc — nguồn không nói chi phí vay của Tencent."
     }
    ],
    "tk": [
@@ -854,7 +854,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Theo bài bình luận của Sleepy (动察Beating), Tencent chi đầu tư vốn 81,4 tỷ NDT trong một quý, vượt cả năm 2025; tiền ròng 146,9 tỷ NDT cuối tháng 3 thành nợ ròng 13,7 tỷ NDT cuối tháng 9. Số do bài dẫn lại từ báo cáo và báo khác.",
     "taiSao": "Theo bài: thời AI, một ý tưởng cần hàng chục nghìn GPU, hơn 10 tỷ NDT và nhiều năm, nên phân quyền sinh ra “núi riêng” giữ GPU; Mã Hoá Đằng năm nay thừa nhận Tencent chậm 9 tháng đến 1 năm về AI. Lưu Xí Bình (刘炽平, Tổng giám đốc Tencent) ví đầu tư AI như “xây nhà máy”.",
-    "kinhTe": "Theo bài, Tencent và Alibaba đang từ bên có tiền mặt thành bên cần vay hoặc phát hành vốn để đuổi kịp; Alibaba đã phát hành thêm 80 tỷ HKD tháng 8. Nếu nguồn vốn nội bộ không đủ, chi phí vốn có thể thành biến số mới của cuộc đua AI. Bài nói ba hãng Trung Quốc cộng lại chi chưa bằng 1/5 bốn hãng đám mây Mỹ.",
+    "kinhTe": "Số bài dẫn cho thấy Tencent đã sang nợ ròng 13,7 tỷ NDT và Alibaba phát hành thêm 80 tỷ HKD tháng 8 để chi AI. Nếu nguồn vốn nội bộ không đủ, chi phí vốn có thể thành biến số mới của cuộc đua AI. Bài nói ba hãng Trung Quốc cộng lại chi chưa bằng 1/5 bốn hãng đám mây Mỹ.",
     "huongLoi": [
      "Nhà cung cấp chip, máy chủ và trung tâm dữ liệu — vốn chi cho hạ tầng AI vẫn rất lớn (bốn hãng đám mây Mỹ dự kiến chi hơn 720 tỷ USD năm nay)",
      "Phần mềm AI cho doanh nghiệp có doanh thu rõ — bài nêu WorkBuddy của Tencent có DAU vượt 10 triệu tháng 11, doanh thu quy năm theo 7 ngày gần nhất hơn 500 triệu USD"
@@ -936,10 +936,6 @@ window.TNO = {
     {
      "id": "20261209-21h-07",
      "ly": "Chuỗi cung ứng: trung tâm dữ liệu Mỹ nhập chip AI kéo nhập khẩu tháng 10 lên kỷ lục; nếu số trung tâm dữ liệu mới tiếp tục tăng, cầu thiết bị làm mát như của Modexus (doanh thu trung tâm dữ liệu +95% so cùng kỳ, tính bằng USD) có thể tăng theo."
-    },
-    {
-     "id": "20261209-21h-09",
-     "ly": "Chuỗi cung ứng: nhu cầu chip, máy chủ AI ở Mỹ là đầu ra của nhóm máy tính – điện tử Việt Nam (xuất 178,4 tỷ USD, +83,9%); nếu đơn Mỹ còn cao, nhập linh kiện của Việt Nam có thể tiếp tục tăng."
     }
    ],
    "tk": [
@@ -971,8 +967,7 @@ window.TNO = {
    ],
    "phien": "2026-12-09-21h",
    "lq": [
-    "20261209-21h-07",
-    "20261209-21h-09"
+    "20261209-21h-07"
    ]
   },
   {
@@ -1065,8 +1060,8 @@ window.TNO = {
    },
    "chuoi": [
     "Báo chí: Samsung ký thoả thuận mua Modexus 14,5 tỷ USD",
-    "Định giá hãng làm mát khác có thể so theo mức này",
-    "Các hãng làm mát có thể đẩy vốn mở rộng dây chuyền",
+    "Hãng làm mát khác có thể dễ gọi vốn hoặc được mua lại hơn",
+    "Vốn mới có thể đổ vào mở rộng dây chuyền làm mát",
     "Thời gian chờ thiết bị làm mát có thể rút ngắn"
    ],
    "phien": "2026-12-09-21h",
@@ -1229,10 +1224,6 @@ window.TNO = {
     {
      "id": "20261209-21h-07",
      "ly": "Chi phí: VIOIT dự báo giá bộ nhớ khó giảm nhanh năm 2027; IDC ghi chi phí bộ nhớ của hãng điện thoại tăng khoảng 350% so cùng kỳ, góp phần khiến Samsung tìm lối ra cho mảng điện tử tiêu dùng — nếu giá giữ cao, nhà máy lắp ráp điện tử ở Việt Nam có thể chịu giá linh kiện cao hơn."
-    },
-    {
-     "id": "20261209-21h-06",
-     "ly": "Chuỗi cung ứng: nhóm máy tính – điện tử Việt Nam xuất 178,4 tỷ USD trong 11 tháng; Mỹ nhập chip, máy chủ AI kỷ lục tháng 10 — nếu cầu của Mỹ còn cao, nhập linh kiện của Việt Nam có thể tiếp tục tăng."
     }
    ],
    "tk": [
@@ -1269,8 +1260,7 @@ window.TNO = {
    ],
    "phien": "2026-12-09-21h",
    "lq": [
-    "20261209-21h-07",
-    "20261209-21h-06"
+    "20261209-21h-07"
    ]
   },
   {
@@ -1331,10 +1321,6 @@ window.TNO = {
    "gn": "Tin nhanh CK không nêu nguyên nhân khiến nợ tăng; nó chỉ nêu lý do IIF lo ngại là tái cấp vốn ở lãi suất cao hơn. Số 'vốn cho AI có thể tới 1.000 tỷ USD' là ước tính 'có thể', em không coi là số đã chi.",
    "lienHe": [
     {
-     "id": "20261209-21h-05",
-     "ly": "Dòng vốn: IIF nói nợ phải tái cấp vốn ở lãi suất cao hơn và vốn cho AI có thể tới 1.000 tỷ USD năm tới; theo bài bình luận, Tencent đã từ tiền ròng sang nợ ròng 13,7 tỷ NDT khi chi đầu tư vốn cho AI — nếu lãi suất cao kéo dài, chi phí vốn của các khoản chi AI vay nợ có thể tăng."
-    },
-    {
      "id": "20261209-21h-11",
      "ly": "Dòng vốn: IIF nói lợi suất trái phiếu Mỹ 10 năm gần 5% và nợ phải tái cấp vốn ở lãi suất cao hơn; nếu lãi suất USD cao kéo dài, chi phí tái cấp vốn 229 nghìn tỷ trái phiếu doanh nghiệp Việt Nam đáo hạn có thể chịu thêm sức ép qua tỷ giá."
     }
@@ -1368,7 +1354,6 @@ window.TNO = {
    ],
    "phien": "2026-12-09-21h",
    "lq": [
-    "20261209-21h-05",
     "20261209-21h-11"
    ]
   },
