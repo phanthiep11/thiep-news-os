@@ -302,7 +302,7 @@ window.TNO = {
        "id": "20261209-14h-10"
       },
       {
-       "t": "Tuần này thử Nano Banana 3 trong Google Flow: đổi màu sản phẩm theo mã HEX, thay chữ trên ảnh quảng cáo trước khi dựng video.",
+       "t": "Trong tháng thử Nano Banana 3 trong Google Flow khi tài khoản có bản mới: đổi màu sản phẩm theo mã HEX, thay chữ trên ảnh quảng cáo trước khi dựng video.",
        "id": "20261209-14h-13"
       },
       {
@@ -711,10 +711,10 @@ window.TNO = {
     "coHoi": "Làm tài liệu mẫu (template) nhờ AI dựng bảng theo dõi tỷ giá và giá vốn hàng nhập, tặng kèm khi bán khóa học AI cho chủ doanh nghiệp có hàng nhập khẩu."
    },
    "chuoi": [
-    "USD tự do Hà Nội giảm 250–260 đồng/USD",
-    "Cầu mua USD tích trữ có thể chững lại",
-    "Doanh nghiệp có thể hoãn mua USD ngoài ngân hàng",
-    "Sức ép tỷ giá ngắn hạn có thể dịu"
+    "Vàng miếng giảm về 132–136 triệu đồng/lượng khi chờ Fed",
+    "Nếu Fed tăng lãi suất, vàng thế giới có thể giảm",
+    "Giá vàng miếng trong nước có thể giảm tiếp",
+    "Cửa hàng vàng có thể thu hẹp chênh mua – bán"
    ],
    "phien": "2026-12-09-14h",
    "lq": [
@@ -830,7 +830,7 @@ window.TNO = {
    "anh": null,
    "coHoi": null,
    "id": "20261209-14h-06",
-   "noiBat": true,
+   "noiBat": false,
    "tieuDe": "Phố Wall 8/12: Dow +318,19 điểm, Microsoft +4%; ông Trump phản đối tăng lãi suất trước giờ Fed công bố 10/12",
    "tieuDeNgan": "Phố Wall 8/12: Dow +318,19 điểm; ông Trump phản đối Fed",
    "phuDe": "Cổ phiếu phần mềm kéo Dow thoát chuỗi 3 phiên giảm, còn quyết định lãi suất của Fed sẽ công bố sáng 10/12 giờ Việt Nam, chưa có kết quả.",
@@ -906,7 +906,7 @@ window.TNO = {
      "Dầu khí: giá Brent tăng nhờ rủi ro Vùng Vịnh"
     ],
     "batLoi": [
-     "Xe điện, chip AI Mỹ: giảm nhẹ trong khi phần mềm tăng",
+     "Xe điện, chip AI Mỹ: Tesla −khoảng 1%, Nvidia −gần 0,8% trong khi phần mềm tăng — chưa đủ để kết luận cả ngành",
      "Người vay bằng USD: chi phí vay có thể tăng nếu Fed tăng lãi suất"
     ],
     "dongTien": "Nếu Fed tăng đúng 0,25 điểm % như kỳ vọng thì thị trường có thể đã tính trước. Nếu Fed không tăng hoặc tăng mạnh hơn kỳ vọng thì USD, lợi suất trái phiếu và cổ phiếu công nghệ có thể biến động mạnh hơn. Kết quả sẽ có sáng 10/12 giờ Việt Nam.",
@@ -1005,7 +1005,7 @@ window.TNO = {
     "taiSao": "GenK nêu giá bộ nhớ đắt lên do trung tâm dữ liệu AI; Counterpoint ghi chi phí linh kiện máy giá rẻ tăng khoảng 25%, tầm trung 15%, cao cấp 10%.",
     "kinhTe": "Chi phí linh kiện tăng đẩy hãng điện thoại cắt sản lượng và có thể tăng giá: Galaxy A có thể tăng gần 19% từ 1/1/2027 theo SEDaily, chưa được Samsung công bố. Thị trường điện thoại 2027 được dự báo giảm 5–10%. Nếu Bernstein đúng, áp lực chi phí này có thể dịu đi sau khi giá chip nhớ đạt đỉnh.",
     "huongLoi": [
-     "Dòng điện thoại cao cấp: kế hoạch được cho là giữ 63 triệu máy, chi phí linh kiện tăng ít hơn (khoảng 10%)"
+     "Dòng điện thoại cao cấp: ít bị ảnh hưởng hơn — kế hoạch được cho là giữ 63 triệu máy, chi phí linh kiện tăng khoảng 10% so 25% ở máy giá rẻ"
     ],
     "batLoi": [
      "Hãng điện thoại tầm trung và giá rẻ: chi phí linh kiện tăng nhiều hơn dòng cao cấp",
@@ -1015,10 +1015,10 @@ window.TNO = {
     "coHoi": "Khi tư vấn chủ doanh nghiệp dựng đội làm video AI, nhắc họ cân nhắc giá linh kiện bộ nhớ đang tăng và ưu tiên công cụ AI chạy trên đám mây thay vì mua máy cấu hình cao."
    },
    "chuoi": [
-    "Samsung được cho là cắt kế hoạch điện thoại 2027",
-    "Nếu giá Galaxy A tăng, người mua có thể hoãn đổi máy",
-    "Nhà bán lẻ có thể giảm đơn nhập máy giá rẻ",
-    "Nhà gia công máy giá rẻ có thể nhận ít đơn hơn"
+    "Samsung được cho là cắt Galaxy A xuống 167 triệu máy",
+    "Đơn giao gia công máy giá rẻ có thể giảm theo",
+    "Nhà cung cấp linh kiện giá rẻ có thể mất đơn",
+    "Giá linh kiện phổ thông có thể bớt căng"
    ],
    "phien": "2026-12-09-14h",
    "lq": [
@@ -1452,7 +1452,7 @@ window.TNO = {
   {
    "id": "20261209-14h-13",
    "loai": "nghien-cuu",
-   "noiBat": true,
+   "noiBat": false,
    "tieuDe": "Google ra Nano Banana 3: sửa riêng từng vật, tách lớp, xuất SVG qua Gemini API/Google Flow, phóng to 8K",
    "tieuDeNgan": "Google ra Nano Banana 3: sửa từng vật, tách lớp, xuất SVG",
    "phuDe": "Google chuyển ảnh AI từ “gõ câu lệnh rồi bốc thăm” sang “bấm vào ảnh rồi sửa”; bài nêu hai hạn chế về bóng đổ và khâu tạo ảnh mới.",
@@ -1521,8 +1521,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 90,
-      "ly": "Anh đang dùng Google Flow cho video: làm được ngay tuần này bằng thứ anh đang có, nếu tài khoản đã có Nano Banana 3."
+      "gt": 80,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: anh đang dùng Google Flow, nhưng Nano Banana 3 đang đưa dần vào Flow nên tài khoản có thể chưa có ngay."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1536,8 +1536,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 85,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: thử một ảnh sản phẩm trong Flow; chỉ cần chờ tài khoản được cấp bản mới."
+      "gt": 80,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: thử một ảnh sản phẩm trong Flow khi bản mới được mở cho tài khoản."
      }
     ]
    },
@@ -1726,7 +1726,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Theo thầy Xương, khách mời một podcast ngày 4/12, chuỗi vốn nuôi đầu tư AI ở Mỹ có nét giống chuỗi vốn địa ốc Trung Quốc: Nvidia bảo lãnh tối đa 105 tỷ USD cho một dự án SB Energy, còn bảo hiểm nhân thọ Mỹ nắm khoảng 85,2 tỷ USD tín dụng tư nhân liên quan AI (Moody's). Đây là ý kiến và ví von cá nhân, không phải nhận định tín dụng.",
     "taiSao": "Theo khách mời và người dẫn, khi định giá không còn dùng được thì nên đếm xem còn bao nhiêu “ví” tiền để rót. Họ chỉ ra các mắt xích: thuê đầu vào dài (12–15 năm) cho khách ngắn (4–5 năm) ở CoreWeave, bảo lãnh ngoài bảng cân đối, Nvidia cho khách chậm trả và bảo lãnh vay.",
-    "kinhTe": "Nếu lập luận của khách mời đúng một phần, tiền xây trung tâm dữ liệu AI Mỹ phụ thuộc vào vài bên bảo lãnh lớn và vào các tổ chức giữ tiền dài hạn. Thầy Xương cho rằng lỗ, nếu có, nhiều khả năng rơi vào “tiền thật” như quỹ đại học, quỹ hưu trí, nhà bảo hiểm, chứ không trực tiếp vào vốn ngân hàng. Hai người cũng nói nếu có sự cố năm 2027, nhiều khả năng là chu kỳ ngành hơn là khủng hoảng tài chính kiểu 2007.",
+    "kinhTe": "Nếu lập luận của khách mời đúng một phần, tiền xây trung tâm dữ liệu AI Mỹ phụ thuộc vào vài bên bảo lãnh lớn và vào các tổ chức giữ tiền dài hạn. Thầy Xương cho rằng lỗ, nếu có, nhiều khả năng rơi vào “tiền thật” như quỹ đại học, quỹ hưu trí, nhà bảo hiểm, chứ không trực tiếp vào vốn ngân hàng. Khách mời cũng cho rằng nếu có sự cố năm 2027, nhiều khả năng là chu kỳ ngành hơn là khủng hoảng tài chính kiểu 2007.",
     "huongLoi": [
      "Hãng có hợp đồng thuê dài hạn với khách chắc chắn: dễ huy động vốn hơn khi người cho vay kén chọn"
     ],
@@ -1739,9 +1739,9 @@ window.TNO = {
     "coHoi": "Soạn một bảng kiểm “phụ thuộc nhà cung cấp AI” để dùng trong buổi tư vấn chủ doanh nghiệp: công ty đang trả tiền cho công cụ AI nào, nhà cung cấp là ai, nếu giá hoặc dịch vụ đổi thì có công cụ thay thế không. Bảng này dùng chung cho cả buổi học AI và khách tư vấn một-một."
    },
    "chuoi": [
-    "Khách mời lo các kênh vốn nuôi AI Mỹ sắp cạn",
-    "Nếu cạn, dự án trung tâm dữ liệu có thể khó vay",
-    "Dự án mới có thể xây chậm hơn",
+    "Khách mời đề nghị đếm xem dòng vốn AI còn mấy “ví”",
+    "Nếu các kênh vốn dùng hết, dự án có thể khó vay",
+    "Trung tâm dữ liệu mới có thể xây chậm hơn",
     "Đơn chip, bộ nhớ, điện có thể giảm"
    ],
    "phien": "2026-12-09-14h",
@@ -32505,7 +32505,7 @@ window.TNO = {
   {
    "id": "co-sua-anh-tung-vat-flow",
    "ten": "Sửa ảnh sản phẩm từng vật bằng Nano Banana 3",
-   "trangThai": "Đang lên",
+   "trangThai": "Có tiềm năng",
    "icon": "tvPlay",
    "anh": null,
    "the": [
@@ -32905,7 +32905,7 @@ window.TNO = {
  "goiY": [
   {
    "id": "g1",
-   "text": "Tuần này thử Nano Banana 3 trong Google Flow trên 3 ảnh sản phẩm, ghi lại lỗi bóng đổ."
+   "text": "Trong tháng, khi Google Flow mở Nano Banana 3 cho tài khoản, thử trên 3 ảnh sản phẩm và ghi lại lỗi bóng đổ."
   },
   {
    "id": "g2",
@@ -33529,10 +33529,10 @@ window.TNO = {
   },
   {
    "id": "n3",
-   "icon": "bars",
-   "text": "Phố Wall 8/12: Dow +318,19 điểm; ông Trump phản đối Fed",
-   "link": "bai-viet.html?id=20261209-14h-06",
-   "thoiGian": "2026-12-09T10:35:00+07:00"
+   "icon": "cpu",
+   "text": "Samsung được cho là cắt kế hoạch điện thoại 2027 xuống 230 triệu",
+   "link": "bai-viet.html?id=20261209-14h-07",
+   "thoiGian": "2026-12-09T11:32:00+07:00"
   },
   {
    "id": "n4",
