@@ -1060,7 +1060,7 @@ window.TNO = {
    },
    "chuoi": [
     "Báo chí: Samsung ký thoả thuận mua Modexus 14,5 tỷ USD",
-    "Hãng làm mát khác có thể dễ gọi vốn hoặc được mua lại hơn",
+    "Hãng làm mát khác có thể dễ gọi vốn hơn",
     "Vốn mới có thể đổ vào mở rộng dây chuyền làm mát",
     "Thời gian chờ thiết bị làm mát có thể rút ngắn"
    ],
