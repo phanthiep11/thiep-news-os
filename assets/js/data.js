@@ -229,11 +229,12 @@ window.TNO = {
        "id": "20261209-07h-03"
       },
       {
-       "t": "SoftBank lỗ ròng khoảng 1.120 tỷ yên quý 7–9/2026; trái phiếu USD hạn 2032 xuống 90,75 ngày 4/12. Mỹ đóng cửa United Fidelity Bank (5,9 tỷ USD tài sản).",
+       "t": "SoftBank lỗ ròng khoảng 1.120 tỷ yên quý 7–9/2026; trái phiếu USD hạn 2032 xuống 90,75 ngày 4/12.",
        "id": "20261209-07h-06"
       },
       {
-       "t": "Nhà toán học Anthropic Levent Alpöge công bố 8 kết quả lý thuyết số làm cùng Claude, nhưng mới nộp 41 tệp phát biểu Lean, chỗ chứng minh then chốt còn để trống (36Kr)."
+       "t": "Mỹ đóng cửa United Fidelity Bank (5,9 tỷ USD tài sản) vì cho vay chung cư cho thuê — vụ đổ vỡ ngân hàng lớn nhất Mỹ từ 2024.",
+       "id": "20261209-07h-05"
       }
      ]
     },
@@ -283,7 +284,7 @@ window.TNO = {
        "id": "20261209-07h-04"
       },
       {
-       "t": "Rủi ro: phim AI rẻ cho mọi hãng cùng lúc — một nhà làm phim trên TikTok thu mỗi 10.000 lượt xem từ 14 USD xuống 1,33 USD.",
+       "t": "Rủi ro: một nhà làm phim trên TikTok (Jiangyou Culture) thu mỗi 10.000 lượt xem từ 14 USD xuống 1,33 USD; một người trong ngành ước ROI app đầu bảng còn 1,01–1,05.",
        "id": "20261209-07h-03"
       },
       {
@@ -308,7 +309,7 @@ window.TNO = {
        "id": "20261209-07h-04"
       },
       {
-       "t": "Viết bài fanpage cho học viên làm video AI: giá làm phim giảm khoảng 10 lần cho mọi hãng nhưng ROI về sát 1 — lợi thế còn lại là kênh phân phối và khách quen.",
+       "t": "Viết bài fanpage cho học viên làm video AI: theo chủ tịch Kunlun Tech, phim AI giá 150.000–200.000 NDT so với 2 triệu NDT, nhưng một người trong ngành ước ROI app đầu bảng chỉ 1,01–1,05.",
        "id": "20261209-07h-03"
       }
      ]
@@ -430,10 +431,10 @@ window.TNO = {
    "tomTat": "Hải quan Trung Quốc: xuất khẩu tháng 11 là 429,7 tỷ USD (+30,2%), nhập khẩu 312,2 tỷ USD (+41,8%), nhanh nhất từ 5/2021. Thặng dư tháng 11 là 117,5 tỷ USD, lũy kế 11 tháng 1,16 nghìn tỷ USD.",
    "vung": "cn",
    "chuDe": [
-    "thuong-mai",
-    "vi-mo"
+    "vi-mo",
+    "thuong-mai"
    ],
-   "nhan": "Thương mại & tiêu dùng",
+   "nhan": "Kinh tế vĩ mô",
    "the": [
     "Xuất nhập khẩu",
     "Thặng dư",
@@ -581,7 +582,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261209-07h-04",
-     "ly": "Chi phí: phim ngắn AI cho thấy chỉ tăng chi quảng cáo kéo khách mới thì ROI về sát 1 (1,01–1,05 theo một người trong ngành); Eleven Oasis cũng nói tỷ suất hoàn vốn giảm khi chỉ tăng ngân sách tìm khách mới, nên dồn sức vào khách quay lại."
+     "ly": "Chi phí: kéo một người dùng Bắc Mỹ tốn 5–15 USD và hoà vốn ở Mỹ cần ROI khoảng 1,8 trong ngành phim ngắn; Eleven Oasis, cũng bán sang Mỹ, nói chỉ tăng ngân sách tìm khách mới thì tỷ suất hoàn vốn giảm nên dồn sức vào khách quay lại."
     }
    ],
    "tk": [
@@ -617,8 +618,8 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 65,
-      "ly": "Có nhóm khách Việt Nam tương ứng (xưởng video, chủ kênh phim ngắn), chưa có số; nguồn chỉ nhắc Việt Nam ở danh sách nước bị Meta hạn chế quảng cáo ByteDance."
+      "gt": 50,
+      "ly": "Mới có dấu hiệu gián tiếp: nguồn chỉ nhắc Việt Nam trong danh sách 7 nước Meta hạn chế quảng cáo ByteDance, chưa có số hay nhóm khách Việt Nam."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -912,7 +913,7 @@ window.TNO = {
      "Mảng viễn thông của tập đoàn: dòng tiền là đệm trả nợ theo bài"
     ],
     "batLoi": [
-     "Nhóm doanh nghiệp AI phụ thuộc vốn vay của quỹ đầu tư công nghệ: triển vọng niêm yết của SB Energy bị thử thách khi OpenAI vừa là khách hàng lớn",
+     "Mảng năng lượng, trung tâm dữ liệu của tập đoàn: triển vọng niêm yết của SB Energy bị thử thách khi OpenAI vừa là khách hàng lớn",
      "Nhà đầu tư nắm cổ phiếu, trái phiếu của tập đoàn đầu tư công nghệ vay nợ: giá giảm, CDS tăng"
     ],
     "dongTien": "Nếu giá trái phiếu của bên đầu tư AI còn giảm, vốn có thể nghiêng về bên có dòng tiền ổn định hơn bên vay dài hạn để rót vào AI. Nếu OpenAI lên sàn kịp và thành công, theo Mark Chapman xếp hạng vẫn có thể được nâng, khi đó vốn có thể quay lại; bài không nêu ngày niêm yết.",
@@ -996,7 +997,7 @@ window.TNO = {
     "taiSao": "Báo chưa nêu nguyên nhân; nhiều khả năng mục tiêu là sắp xếp lại bộ máy theo vị trí việc làm, vì thông báo yêu cầu phân bổ biên chế theo nhu cầu công việc đã thẩm định (suy luận).",
     "kinhTe": "Nguồn không nêu số người hay khoản tiết kiệm ngân sách nên chưa đo được tác động lên chi ngân sách. Khối đơn vị sự nghiệp công lập, trọng tâm giáo dục, y tế, phải sắp xếp lại; vùng sâu, vùng xa vẫn phải đủ giáo viên và nhân viên y tế. Doanh nghiệp làm việc với cơ quan nhà nước có thể gặp thay đổi đầu mối trong 2027–2031.",
     "huongLoi": [
-     "Nhóm làm phần mềm quản lý nhân sự và dữ liệu — cơ sở dữ liệu vị trí việc làm thống nhất phải xong trước 31/12/2026 nên có thể phát sinh nhu cầu"
+     "Ngân sách cho đầu tư công — nếu chi thường xuyên giảm, phần dư có thể dịch sang đầu tư"
     ],
     "batLoi": [
      "Cán bộ, nhân viên khu vực công thuộc diện sắp xếp — mục tiêu tinh giản khoảng 5–10% biên chế",
@@ -1007,8 +1008,8 @@ window.TNO = {
    },
    "chuoi": [
     "Thông báo 238-TB/VPTW yêu cầu tinh giản khoảng 5–10% biên chế",
-    "Đơn vị có thể phải sắp xếp lại vị trí việc làm",
-    "Chi thường xuyên của khu vực công có thể giảm",
+    "Quỹ lương khu vực công có thể giảm từ 2027",
+    "Chi thường xuyên của ngân sách có thể giảm",
     "Dư địa ngân sách cho đầu tư có thể rộng hơn"
    ],
    "phien": "2026-12-09-07h",
@@ -31870,7 +31871,7 @@ window.TNO = {
   },
   {
    "id": "n3",
-   "icon": "cart",
+   "icon": "globe",
    "text": "Cập nhật: XK Trung Quốc tháng 11 +30,2%, NK +41,8%",
    "link": "bai-viet.html?id=20261209-07h-02",
    "thoiGian": "2026-12-08T16:24:00+07:00"
