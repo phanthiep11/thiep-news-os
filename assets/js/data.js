@@ -1453,7 +1453,7 @@ window.TNO = {
    },
    "chuoi": [
     "Nvidia nộp báo cáo trễ 5 ngày, ghi giảm 1,8 tỷ USD",
-    "Nhà đầu tư có thể đòi thêm thông tin về quản trị Nvidia",
+    "Nhà đầu tư có thể đòi Nvidia giải trình quản trị",
     "Chi phí kiểm toán, pháp lý của Nvidia có thể tăng",
     "Biến động giá cổ phiếu Nvidia có thể lớn hơn"
    ],
