@@ -307,8 +307,8 @@ window.TNO = {
        "id": "20261210-14h-08"
       },
       {
-       "t": "Checklist cho học viên bán trên sàn: ưu tiên kết nối API/MCP chính thức thay cho tác tử điều khiển trình duyệt.",
-       "id": "20261210-14h-13"
+       "t": "Video AI ngắn cho chủ doanh nghiệp xuất khẩu: C/O là gì, ba trường hợp vướng AmCham nêu, vì sao hàng nằm ở cảng tốn 1,94–2,66 triệu USD/tháng.",
+       "id": "20261210-14h-06"
       }
      ]
     }
@@ -327,7 +327,7 @@ window.TNO = {
    "noiBat": true,
    "tieuDe": "Sáng 10/12: VN-Index mất 7,74 điểm, HOSE khớp lệnh khoảng 2.932 tỷ — thấp nhất gần 5 năm",
    "tieuDeNgan": "Phiên sáng 10/12: VN-Index −7,74 điểm về 1.664,24",
-   "phuDe": "Thanh khoản phiên sáng thấp nhất gần 5 năm và khối ngoại bán ròng cho thấy dòng tiền đang đứng ngoài sau quyết định của Fed.",
+   "phuDe": "Phiên sáng mở cửa đỏ sau quyết định tăng lãi suất của Fed, khớp lệnh HOSE dưới 3.000 tỷ — mức thấp nhất gần 5 năm theo VnEconomy.",
    "tomTat": "VN-Index −0,46% về 1.664,24; HOSE 94 mã tăng, 185 mã giảm, khớp lệnh khoảng 2.932 tỷ. Khối ngoại bán ròng 146,2 tỷ trên HOSE; VCB một mình lấy đi 1,37 điểm.",
    "vung": "vn",
    "chuDe": [
@@ -826,9 +826,9 @@ window.TNO = {
    },
    "chuoi": [
     "Lịch chuyển 299 mã HNX sang HOSE được công bố",
-    "Nếu phiên 28/12 chỉ khớp lô chẵn, giao dịch chậm lại",
-    "Nhà đầu tư lô lẻ có thể chờ đến 29/12",
-    "Thanh khoản các mã chuyển sàn có thể hồi dần sau 29/12"
+    "Nếu phiên 28/12 chỉ khớp lô chẵn, giao dịch có thể chậm",
+    "Thanh khoản các mã chuyển sàn có thể thấp trong phiên đầu",
+    "Biến động giá phiên đầu có thể lớn hơn bình thường"
    ],
    "phien": "2026-12-10-14h",
    "lq": [
@@ -889,7 +889,7 @@ window.TNO = {
      "huong": "tang"
     }
    ],
-   "gn": "Các số 14,4 triệu USD và 1,94–2,66 triệu USD là ước tính của AmCham đến 17/11, chưa phải số thống kê của cơ quan nhà nước; nguồn chưa có ý kiến phía Bộ Công Thương. Em giữ nguyên chữ 'một số nhóm hồ sơ' vì bài không nêu tổng số hồ sơ bị từ chối.",
+   "gn": "Các số 14,4 triệu USD và 1,94–2,66 triệu USD là ước tính của AmCham đến 17/11, chưa phải số thống kê của cơ quan nhà nước; nguồn chưa có ý kiến phía Bộ Công Thương. Bài gốc chỉ nói 'một số nhóm hồ sơ', không nêu tổng số hồ sơ bị từ chối.",
    "lienHe": [
     {
      "id": "20261209-21h-02",
@@ -939,10 +939,10 @@ window.TNO = {
    "tomTat": "Taiwan Microloops tăng vốn Microloops Vietnam lên 10 triệu USD (từ 5,9 triệu); doanh thu tháng 11 là 346 triệu Đài tệ, +9,62% so cùng kỳ, vì nhu cầu tản nhiệt máy chủ AI và để đa dạng chuỗi cung ứng.",
    "vung": "vn",
    "chuDe": [
-    "cong-nghe",
-    "thuong-mai"
+    "thuong-mai",
+    "cong-nghe"
    ],
-   "nhan": "Công nghệ AI",
+   "nhan": "Thương mại & tiêu dùng",
    "the": [
     "Microloops",
     "Hưng Yên",
@@ -1243,7 +1243,7 @@ window.TNO = {
    "chuoi": [
     "Lợi suất Mỹ 10 năm xuống thấp nhất hơn một tuần",
     "Chi phí cơ hội giữ vàng có thể thấp hơn",
-    "Quỹ, ngân hàng trung ương có thể giữ thêm vàng",
+    "Nhu cầu mua vàng vật chất có thể nhích lên",
     "Giá vàng trong nước có thể giữ mặt bằng cao"
    ],
    "phien": "2026-12-10-14h",
@@ -1453,9 +1453,9 @@ window.TNO = {
    },
    "chuoi": [
     "Nvidia nộp báo cáo trễ 5 ngày, ghi giảm 1,8 tỷ USD",
-    "Nhà đầu tư có thể đòi thêm thông tin về quản trị",
-    "Dòng vốn vào cổ phiếu hãng chip có thể chậm lại",
-    "Giá cổ phiếu có thể biến động mạnh hơn"
+    "Nhà đầu tư có thể đòi thêm thông tin về quản trị Nvidia",
+    "Chi phí kiểm toán, pháp lý của Nvidia có thể tăng",
+    "Biến động giá cổ phiếu Nvidia có thể lớn hơn"
    ],
    "phien": "2026-12-10-14h",
    "lq": [
@@ -1949,8 +1949,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 65,
-      "ly": "Dùng làm tư liệu: làm được trong 1 tháng, cần học thêm một phần (đặt giới hạn và kiểm kết quả khi giao việc cho AI)."
+      "gt": 85,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: viết bài fanpage về cách giao việc cho AI từ ca này."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1964,8 +1964,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 65,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: thử giao một việc phân tích dữ liệu cho AI với giới hạn rõ."
+      "gt": 85,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: một bài fanpage, không cần công cụ mới."
      }
     ]
    },
@@ -32958,7 +32958,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "AmCham: khoảng 14,4 triệu USD hàng/tháng đình trệ vì 7 Sở Công Thương từ chối một số hồ sơ C/O",
    "tomTat": "Theo AmCham, từ 3/11 Sở Công Thương 7 địa phương từ chối một số hồ sơ C/O; hàng đình trệ ước 14,4 triệu USD/tháng, phí phát sinh 1,94–2,66 triệu USD/tháng. Bộ Công Thương báo cáo Chính phủ trước 12/12.",
-   "noiDung": "Dữ kiện:\n- Ngày 3/12, AmCham gửi công văn lên Thủ tướng và các bộ, đề nghị cấp hồi tố C/O cho lô hàng bị từ chối, bãi bỏ khoản 5, 6, 7 điểm Đ mục I Phụ lục III Nghị quyết 19/2026/NQ-CP (ban hành 29/4) theo thủ tục rút gọn (Báo Đầu tư 10:56 10/12)\n- Từ 3/11, Sở Công Thương 7 địa phương (TP HCM, Đồng Nai, Ninh Bình, Nghệ An, Hà Nội, Thanh Hóa, Hải Phòng) từ chối một số nhóm hồ sơ; đến 17/11 hàng đình trệ ước 14,4 triệu USD/tháng (Báo Đầu tư 10:56 10/12)\n- Chi phí phát sinh 1,94–2,66 triệu USD/tháng (phí lưu container, lưu bãi); có doanh nghiệp nộp đủ hơn 500.000 USD/tháng thuế nhập khẩu để thông hàng; có lô nằm ở cảng hơn 3 tuần (Báo Đầu tư 10:56 10/12)\n- Vướng ở 3 trường hợp: hàng từ nhà máy vào kho ngoại quan để xuất, C/O cấp sau khi hàng đã xuất, mua bán giữa doanh nghiệp chế xuất và nội địa; hàng đi Indonesia, Thái Lan, Philippines, Hàn Quốc, châu Âu, Mexico, Australia bị ảnh hưởng (Báo Đầu tư 10:56 10/12)\n- Phó Thủ tướng thường trực Phạm Gia Túc giao Bộ Công Thương chủ trì cùng Bộ Tư pháp, Bộ Tài chính xử lý dứt điểm khi soạn nghị định thay Nghị định 31/2018, báo cáo Chính phủ trước 12/12 (Báo Đầu tư 10:56 10/12)\n\nGóc nhìn: Các số 14,4 triệu USD và 1,94–2,66 triệu USD là ước tính của AmCham đến 17/11, chưa phải số thống kê của cơ quan nhà nước; nguồn chưa có ý kiến phía Bộ Công Thương. Em giữ nguyên chữ 'một số nhóm hồ sơ' vì bài không nêu tổng số hồ sơ bị từ chối.",
+   "noiDung": "Dữ kiện:\n- Ngày 3/12, AmCham gửi công văn lên Thủ tướng và các bộ, đề nghị cấp hồi tố C/O cho lô hàng bị từ chối, bãi bỏ khoản 5, 6, 7 điểm Đ mục I Phụ lục III Nghị quyết 19/2026/NQ-CP (ban hành 29/4) theo thủ tục rút gọn (Báo Đầu tư 10:56 10/12)\n- Từ 3/11, Sở Công Thương 7 địa phương (TP HCM, Đồng Nai, Ninh Bình, Nghệ An, Hà Nội, Thanh Hóa, Hải Phòng) từ chối một số nhóm hồ sơ; đến 17/11 hàng đình trệ ước 14,4 triệu USD/tháng (Báo Đầu tư 10:56 10/12)\n- Chi phí phát sinh 1,94–2,66 triệu USD/tháng (phí lưu container, lưu bãi); có doanh nghiệp nộp đủ hơn 500.000 USD/tháng thuế nhập khẩu để thông hàng; có lô nằm ở cảng hơn 3 tuần (Báo Đầu tư 10:56 10/12)\n- Vướng ở 3 trường hợp: hàng từ nhà máy vào kho ngoại quan để xuất, C/O cấp sau khi hàng đã xuất, mua bán giữa doanh nghiệp chế xuất và nội địa; hàng đi Indonesia, Thái Lan, Philippines, Hàn Quốc, châu Âu, Mexico, Australia bị ảnh hưởng (Báo Đầu tư 10:56 10/12)\n- Phó Thủ tướng thường trực Phạm Gia Túc giao Bộ Công Thương chủ trì cùng Bộ Tư pháp, Bộ Tài chính xử lý dứt điểm khi soạn nghị định thay Nghị định 31/2018, báo cáo Chính phủ trước 12/12 (Báo Đầu tư 10:56 10/12)\n\nGóc nhìn: Các số 14,4 triệu USD và 1,94–2,66 triệu USD là ước tính của AmCham đến 17/11, chưa phải số thống kê của cơ quan nhà nước; nguồn chưa có ý kiến phía Bộ Công Thương. Bài gốc chỉ nói 'một số nhóm hồ sơ', không nêu tổng số hồ sơ bị từ chối.",
    "tao": 1796887440000,
    "baiId": "20261210-14h-06"
   },
