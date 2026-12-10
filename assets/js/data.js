@@ -346,7 +346,7 @@ window.TNO = {
     "Vàng"
    ],
    "nguon": "vnexpress",
-   "thoiGian": "2026-12-10T03:11:00+07:00",
+   "thoiGian": "2026-12-10T06:02:00+07:00",
    "dk": [
     "Ủy ban Thị trường Mở Liên bang (FOMC) nâng lãi suất tham chiếu thêm 25 điểm cơ bản lên 4–4,25% sau cuộc họp 2 ngày kết thúc 9/12 (giờ Mỹ); cả 12 thành viên có quyền biểu quyết đồng ý, 0 phiếu chống (Vietstock 03:11 10/12; 36Kr ~06:02 10/12)",
     "Dot plot (biểu đồ chấm dự báo lãi suất): 10/18 người nghiêng về 2 lần tăng nữa trong 2027, chỉ cần thêm 1 người là thành 3 lần; lãi suất dài hạn khoảng 3,4%, +0,2 điểm so dự báo tháng 9; GDP Mỹ 2026 dự báo 2,9% (trước 2,3%) (Vietstock 03:11 10/12)",
@@ -637,8 +637,8 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 50,
-      "ly": "Mới có dấu hiệu gián tiếp: dùng được qua API quốc tế; nguồn không nói về Việt Nam."
+      "gt": 40,
+      "ly": "Mới có dấu hiệu gián tiếp: nguồn không nói về Việt Nam, chỉ nêu loại việc (gọi công cụ, rút thông tin từ tài liệu dài) mà doanh nghiệp nào cũng có."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -945,8 +945,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 65,
-      "ly": "Dùng làm tư liệu: làm được trong 1 tháng, cần học thêm một phần; là xu hướng để phân tích cho chủ doanh nghiệp, không phải mô hình anh tự làm."
+      "gt": 80,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: giao việc kiểu người mới vào nghề cho tác tử AI viết code, cần học cách duyệt code."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -955,13 +955,13 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 35,
-      "ly": "Chưa có dấu hiệu trong nguồn: nguồn không nói về Việt Nam."
+      "gt": 65,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ doanh nghiệp có đội làm phần mềm hoặc thuê gia công; nguồn không nói về Việt Nam."
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 85,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: giao một việc kiểu người mới vào nghề (bảng theo dõi khách) cho tác tử AI viết code rồi tự duyệt."
+      "gt": 80,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: chọn một việc lặp (bảng theo dõi khách), giao tác tử AI viết code rồi tự duyệt."
      }
     ]
    },
@@ -1263,8 +1263,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 85,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: mở bảng AA và lập bảng so điểm với chi phí mỗi việc."
+      "gt": 65,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: lập bảng so điểm và chi phí mỗi việc cho 3–4 mô hình trên một việc thật."
      }
     ]
    },
@@ -1289,10 +1289,10 @@ window.TNO = {
    "tomTat": "Nvidia xin gia hạn thêm 5 ngày nộp báo cáo quý và cảnh báo sai sót nghiêm trọng trong kiểm soát nội bộ. WSJ đặt câu hỏi PwC (phí 10,2 triệu USD/năm) có tiếp tục xác nhận báo cáo hay không; PwC chưa quyết định gì.",
    "vung": "qt",
    "chuDe": [
-    "cong-nghe",
-    "chung-khoan"
+    "chung-khoan",
+    "cong-nghe"
    ],
-   "nhan": "Công nghệ AI",
+   "nhan": "Chứng khoán",
    "the": [
     "Nvidia",
     "PwC",
@@ -1456,8 +1456,8 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 35,
-      "ly": "Chưa có dấu hiệu trong nguồn: nguồn không nói về Việt Nam."
+      "gt": 65,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ doanh nghiệp bán hàng cần có mặt ở nơi trợ lý AI tìm hàng; nguồn không nói về Việt Nam."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -31670,7 +31670,7 @@ window.TNO = {
    "icon": "bars",
    "text": "Fed tăng lãi suất 0,25 điểm % lên 4–4,25%",
    "link": "bai-viet.html?id=20261210-07h-01",
-   "thoiGian": "2026-12-10T03:11:00+07:00"
+   "thoiGian": "2026-12-10T06:02:00+07:00"
   },
   {
    "id": "n3",
