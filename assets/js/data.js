@@ -257,7 +257,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Tỷ giá: theo EBC, Việt Nam nhập từ Trung Quốc 240,05 tỷ USD (gần 42% tổng nhập khẩu); nếu nhân dân tệ tiếp tục tăng giá như tin nhanh Huxiu nêu, hàng nhập tính bằng USD có thể đắt hơn.",
+       "t": "Tỷ giá: theo EBC, Việt Nam nhập từ Trung Quốc 240,05 tỷ USD (gần 42% tổng nhập khẩu); nếu nhân dân tệ tiếp tục tăng giá như tin nhanh Huxiu nêu, hàng định giá bằng NDT có thể đắt hơn khi quy ra đồng.",
        "id": "20261210-21h-05"
       },
       {
@@ -434,8 +434,8 @@ window.TNO = {
    "chuoi": [
     "Khớp lệnh HOSE thấp nhất năm, VN-Index +0,05 điểm",
     "Lệnh lớn có thể khó khớp, giá dễ lệch",
-    "Vài mã vốn hóa lớn có thể kéo chỉ số",
-    "Dòng tiền ngắn hạn có thể dồn vào nhóm được mua ròng"
+    "Quỹ lớn có thể chia nhỏ lệnh, giải ngân chậm",
+    "Chi phí giao dịch của quỹ lớn có thể tăng"
    ],
    "phien": "2026-12-10-21h",
    "lq": [
@@ -601,7 +601,7 @@ window.TNO = {
      "huong": "giam"
     }
    ],
-   "gn": "Hai chi tiết cần đọc cùng nhau: giá chào cao hơn vốn hóa khoảng 10,88 tỷ USD, và thương vụ chưa qua cổ đông Modexus, thẩm định chống độc quyền, CFIUS. Nguồn dùng chữ “chào mua”, nên đây chưa phải thương vụ đã chốt.",
+   "gn": "Hai chi tiết cần đọc cùng nhau: giá chào tổng 14,5 tỷ USD so với vốn hóa Modexus khoảng 10,88 tỷ USD, và thương vụ chưa qua cổ đông Modexus, thẩm định chống độc quyền, CFIUS. Nguồn dùng chữ “chào mua”, nên đây chưa phải thương vụ đã chốt.",
    "lienHe": [
     {
      "id": "20261210-14h-07",
@@ -623,7 +623,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Samsung Electronics đề xuất mua 100% Modexus Solutions, nhà sản xuất hệ thống làm mát ở Mỹ, giá 267,35 USD/cp, tổng 14,5 tỷ USD bằng tiền mặt. Cổ phiếu Modexus +23,67% lên 253 USD ngoài giờ, Samsung −2,46% tại Hàn Quốc. Thương vụ chưa hoàn tất.",
     "taiSao": "Theo nguồn, thương vụ nhắm làm mát trung tâm dữ liệu AI; Dell'Oro ghi doanh thu quản lý nhiệt trung tâm dữ liệu quý II/2026 tăng hơn 40%. Ông Zavier Wong (eToro) cho rằng thương vụ đưa Samsung vào hạ tầng AI nhưng giá mua đáng đặt câu hỏi.",
-    "kinhTe": "Giá chào cao hơn vốn hóa Modexus khoảng 10,88 tỷ USD (LSEG, 8/12), trả bằng tiền mặt. Nếu thương vụ được duyệt, mức giá này có thể thành mốc tham chiếu khi định giá các hãng làm mát trung tâm dữ liệu khác.",
+    "kinhTe": "Giá chào tổng 14,5 tỷ USD trả bằng tiền mặt, trong khi vốn hóa Modexus khoảng 10,88 tỷ USD (LSEG, 8/12). Nếu thương vụ được duyệt, mức giá này có thể thành mốc tham chiếu khi định giá các hãng làm mát trung tâm dữ liệu khác.",
     "huongLoi": [
      "Hãng thiết bị làm mát, quản lý nhiệt cho trung tâm dữ liệu: được định giá cao, cổ phiếu hãng bị chào mua +23,67% ngoài giờ"
     ],
@@ -792,7 +792,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261210-21h-02",
-     "ly": "Tỷ giá: Việt Nam nhập từ Trung Quốc 240,05 tỷ USD (gần 42% tổng nhập khẩu); nếu NDT tiếp tục tăng giá như tin nhanh Huxiu nêu, hàng nhập tính bằng USD có thể đắt hơn."
+     "ly": "Tỷ giá: Việt Nam nhập từ Trung Quốc 240,05 tỷ USD (gần 42% tổng nhập khẩu, theo EBC); nếu nhân dân tệ tiếp tục tăng giá như tin nhanh Huxiu nêu, hàng định giá bằng NDT có thể đắt hơn khi quy ra USD hoặc đồng."
     },
     {
      "id": "20261210-07h-01",
@@ -1323,7 +1323,7 @@ window.TNO = {
      "Thị trường vàng: giảm gần 35% từ đỉnh, kịch bản chỉ xuất hiện 3 lần từ thập niên 1970"
     ],
     "dongTien": "Nếu Fed nới lỏng, WGC nêu vàng có thể tăng 10–20% và dòng vốn quay lại; nếu lạm phát buộc Fed đưa lãi suất vượt 5%, WGC cho rằng vàng có thể giảm thêm 10% nhưng khó quá 15%.",
-    "coHoi": "Viết một bài fanpage giải thích cho chủ doanh nghiệp vì sao hai báo ghi hai mức đổi khác nhau cho cùng giá SJC, kèm mẹo dùng AI đối chiếu số liệu giá vàng trước khi đăng nội dung."
+    "coHoi": "Dựng một infographic bằng AI so hai năm vàng giảm mạnh (2013: −27%; 2026: −16,4% sau 11 tháng) kèm nguyên nhân WGC nêu, dùng cho fanpage và làm ví dụ trong buổi học AI làm hình minh hoạ số liệu."
    },
    "chuoi": [
     "Vàng giảm gần 35% từ đỉnh (WGC)",
@@ -1513,7 +1513,7 @@ window.TNO = {
      "Nhà sản xuất SSD doanh nghiệp: đơn từ đám mây Trung Quốc được cho là bị cắt"
     ],
     "dongTien": "Nếu nhà buôn tiếp tục xả hàng và nhu cầu cuối còn yếu, giá giao ngay có thể giảm thêm; nếu hãng giữ giá theo hợp đồng dài hạn, giá bán lẻ và giá hợp đồng có thể chậm điều chỉnh.",
-    "coHoi": "Soạn bộ mẫu prompt cho chủ doanh nghiệp dùng AI đọc báo giá linh kiện, tách giá giao ngay và giá hợp đồng trước khi quyết định mua máy chủ, SSD, để đưa vào thư viện prompt của khóa AI."
+    "coHoi": "Làm một video AI khoảng 45 giây giải thích «giá giao ngay khác giá hợp đồng thế nào» bằng ví dụ NAND giảm 20,46% mà SSD bán lẻ chưa chắc giảm, dùng cho kênh nội dung về AI và công nghệ."
    },
    "chuoi": [
     "Giá giao ngay NAND TLC 512Gb giảm 20,46%/tuần",
@@ -1701,7 +1701,7 @@ window.TNO = {
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 70,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: giáo trình và phim mẫu anh làm được, phần công cụ bán riêng cần đội kỹ thuật."
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: giáo trình và phim mẫu anh làm được; bước thử chưa cần tự làm công cụ riêng."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1781,7 +1781,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261210-21h-01",
-     "ly": "Dòng vốn: nếu khối ngoại và tự doanh còn rút ròng như hơn 6.000 tỷ đồng từ đầu tháng 12, lô hơn 8.509 tỷ đồng có thể khó tìm người đăng ký ở phiên 28/12."
+     "ly": "Dòng vốn: lô Seaprodex cần một nhà đầu tư mua nguyên lô hơn 8.509 tỷ đồng — khác nhóm khối ngoại, tự doanh giao dịch trên sàn ở bài phiên 10/12; nguồn không nối hai chuyện này."
     }
    ],
    "tk": [
@@ -1803,13 +1803,13 @@ window.TNO = {
      "SCIC: nếu phiên lần ba còn thất bại, tiến độ thoái vốn theo Quyết định 40/2026/QĐ-TTg bị chậm"
     ],
     "dongTien": "Nếu phiên 28/12 có nhà đầu tư đăng ký, một lượng vốn lớn có thể được rút từ nhà đầu tư tổ chức để mua cả lô; nếu thất bại lần ba, SCIC có thể phải xem lại giá hoặc cách bán.",
-    "coHoi": "Dùng tình huống đấu giá thất bại hai lần này làm bài tập trong buổi học AI cho chủ doanh nghiệp: cho AI đọc thông báo đấu giá, tách các con số cần kiểm (giá khởi điểm, thị giá, số kế hoạch lệch) trước khi đưa vào báo cáo."
+    "coHoi": "Viết bài fanpage cho chủ doanh nghiệp: «Vì sao một lô cổ phần định giá gấp 2,3 lần thị giá đã hai lần không ai đăng ký» — bài học về định giá khi gọi vốn hoặc bán bớt công ty."
    },
    "chuoi": [
     "SCIC giữ giá khởi điểm gấp khoảng 2,3 lần thị giá",
-    "Nếu phiên 28/12 lại ế, SCIC có thể xem lại giá",
-    "Tiến độ thoái vốn có thể chậm thêm",
-    "Lô vốn nhà nước khác có thể phải hạ giá khởi điểm"
+    "Nhà đầu tư có thể tiếp tục đứng ngoài phiên 28/12",
+    "Nếu phiên lại ế, SCIC có thể phải hạ giá",
+    "Số thu thoái vốn có thể thấp hơn kỳ vọng"
    ],
    "phien": "2026-12-10-21h",
    "lq": [
@@ -1826,6 +1826,7 @@ window.TNO = {
    "tomTat": "Theo Bộ Giáo dục, 2018–2022 có 109 trường bỏ 28 điểm ngành ngoại ngữ. Trưởng khoa tiếng Ý ĐH Ngoại ngữ Tứ Xuyên: AI dịch tốt văn bản chuẩn hoá, nhưng hiểu sai hàm ý văn chương.",
    "vung": "cn",
    "chuDe": [
+    "cong-nghe",
     "kinh-doanh"
    ],
    "nhan": "Báo cáo nghiên cứu",
@@ -34654,7 +34655,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: Samsung chào mua Modexus 267,35 USD/cp, tổng 14,5 tỷ USD tiền mặt; cổ phiếu Modexus +23,67%",
    "tomTat": "Samsung đề xuất mua 100% Modexus Solutions giá 267,35 USD/cp, tổng 14,5 tỷ USD tiền mặt; cổ phiếu Modexus +23,67% lên 253 USD ngoài giờ, Samsung −2,46%. Thương vụ chưa hoàn tất, cần 2/3 cổ đông và CFIUS duyệt.",
-   "noiDung": "Dữ kiện:\n- Samsung Electronics đề xuất mua 100% Modexus Solutions (Mỹ, hệ thống làm mát) giá 267,35 USD/cp, tổng 14,5 tỷ USD, trả tiền mặt; vốn hóa Modexus khoảng 10,88 tỷ USD (LSEG, 8/12) (CafeBiz 17:12 10/12)\n- Cổ phiếu Modexus +23,67% lên 253 USD ngoài giờ; Samsung −2,46% tại Hàn Quốc; kỷ lục M&A cũ của Samsung là Harman 8 tỷ USD năm 2017 (CafeBiz 17:12 10/12)\n- Modexus có 29 nhà máy ở 10 nước; theo Dell'Oro, doanh thu quản lý nhiệt trung tâm dữ liệu quý II/2026 tăng hơn 40%, làm mát bằng chất lỏng có thể gần 30 tỷ USD năm 2030 (CafeBiz 17:12 10/12)\n- Dự kiến hoàn tất giữa 2027; cần 2/3 cổ đông có quyền biểu quyết của Modexus thông qua, qua thẩm định chống độc quyền Mỹ và Ủy ban Đầu tư nước ngoài Mỹ (CFIUS); ông Zavier Wong (eToro) cho rằng giá mua đáng đặt câu hỏi (CafeBiz 17:12 10/12)\n\nGóc nhìn: Hai chi tiết cần đọc cùng nhau: giá chào cao hơn vốn hóa khoảng 10,88 tỷ USD, và thương vụ chưa qua cổ đông Modexus, thẩm định chống độc quyền, CFIUS. Nguồn dùng chữ “chào mua”, nên đây chưa phải thương vụ đã chốt.",
+   "noiDung": "Dữ kiện:\n- Samsung Electronics đề xuất mua 100% Modexus Solutions (Mỹ, hệ thống làm mát) giá 267,35 USD/cp, tổng 14,5 tỷ USD, trả tiền mặt; vốn hóa Modexus khoảng 10,88 tỷ USD (LSEG, 8/12) (CafeBiz 17:12 10/12)\n- Cổ phiếu Modexus +23,67% lên 253 USD ngoài giờ; Samsung −2,46% tại Hàn Quốc; kỷ lục M&A cũ của Samsung là Harman 8 tỷ USD năm 2017 (CafeBiz 17:12 10/12)\n- Modexus có 29 nhà máy ở 10 nước; theo Dell'Oro, doanh thu quản lý nhiệt trung tâm dữ liệu quý II/2026 tăng hơn 40%, làm mát bằng chất lỏng có thể gần 30 tỷ USD năm 2030 (CafeBiz 17:12 10/12)\n- Dự kiến hoàn tất giữa 2027; cần 2/3 cổ đông có quyền biểu quyết của Modexus thông qua, qua thẩm định chống độc quyền Mỹ và Ủy ban Đầu tư nước ngoài Mỹ (CFIUS); ông Zavier Wong (eToro) cho rằng giá mua đáng đặt câu hỏi (CafeBiz 17:12 10/12)\n\nGóc nhìn: Hai chi tiết cần đọc cùng nhau: giá chào tổng 14,5 tỷ USD so với vốn hóa Modexus khoảng 10,88 tỷ USD, và thương vụ chưa qua cổ đông Modexus, thẩm định chống độc quyền, CFIUS. Nguồn dùng chữ “chào mua”, nên đây chưa phải thương vụ đã chốt.",
    "tao": 1796912640000,
    "baiId": "20261210-21h-03"
   },
