@@ -190,10 +190,10 @@ window.TNO = {
    "id": "20261211-14h-00",
    "loai": "tong-hop",
    "noiBat": true,
-   "tieuDe": "Bản tin 14h 11/12: Dow −3,13% sau tin Nscale thiếu vốn; khối ngoại bán ròng 120,68 tỷ; vàng SJC −1,2 triệu",
+   "tieuDe": "Bản tin 14h 11/12: Nvidia −hơn 5% sau tin Nscale thiếu vốn, Dow −3,13%; vàng SJC giảm 1,2 triệu",
    "tieuDeNgan": "Bản tin 14h · 11/12",
    "phuDe": "Tổng Biên Tập tổng hợp 15 bài từ Bản tin tài chính và Bản tin AI Trung Quốc khung 13h ngày 11/12 (thứ Sáu).",
-   "tomTat": "Dow −3,13% phiên 10/12 sau tin Nscale thiếu vốn; phiên sáng 11/12 VN-Index −5,24 điểm, khối ngoại bán ròng 120,68 tỷ. Vàng SJC −1,2 triệu còn 131,3–135,3 triệu. Theo Reuters, DeepSeek nhắm định giá khoảng 250 tỷ USD.",
+   "tomTat": "Phố Wall 10/12: Dow −3,13%, Nvidia −hơn 5% sau tin Nscale thiếu vốn, thị trường còn lo Fed tăng lãi suất. Phiên sáng 11/12 khối ngoại bán ròng 120,68 tỷ. Vàng SJC −1,2 triệu. Theo Reuters, DeepSeek nhắm định giá khoảng 250 tỷ USD.",
    "vung": "vn",
    "chuDe": [
     "chung-khoan",
@@ -217,7 +217,7 @@ window.TNO = {
      "q": "Thế giới đang xảy ra chuyện gì?",
      "y": [
       {
-       "t": "Phố Wall chốt 10/12: Dow −1.586,58 điểm (−3,13%), tệ nhất từ 5/11; Nvidia −hơn 5% sau tin Nscale dừng xây trung tâm dữ liệu vì thiếu vốn.",
+       "t": "Phố Wall chốt 10/12: Dow −1.586,58 điểm (−3,13%), tệ nhất từ 5/11; Nvidia −hơn 5%, Nebius −gần 10% sau tin Nscale dừng xây trung tâm dữ liệu vì thiếu vốn.",
        "id": "20261211-14h-02"
       },
       {
@@ -242,7 +242,7 @@ window.TNO = {
      "q": "Tại sao vấn đề này lại xảy ra?",
      "y": [
       {
-       "t": "Ông Steve Sosnick (Interactive Brokers) cho rằng việc Nscale thừa nhận không huy động đủ vốn là tin xấu với người đặt cược vào hạ tầng AI.",
+       "t": "Ông Steve Sosnick (Interactive Brokers): Nscale không huy động đủ vốn là tin xấu với người đặt cược vào hạ tầng AI; ông Shawn Snyder nói thị trường lo Fed tăng lãi suất.",
        "id": "20261211-14h-02"
       },
       {
@@ -349,7 +349,7 @@ window.TNO = {
    "dk": [
     "VN-Index −5,24 điểm (−0,31%) về 1.666,79 sau khi có lúc xuống 1.657,89; HNX-Index −1,1%; HOSE 103 mã tăng, 199 mã giảm (Tin nhanh CK 10:59 11/12; Vietstock 12:46 11/12)",
     "Mở cửa chịu áp lực bán sau khi chứng khoán Mỹ mất gần 3% và vàng thế giới mất khoảng 3,5%; 9:30 VN-Index 1.660,08, chỉ 50 mã tăng, 168 mã giảm; 10:30 hồi lên 1.672,89 nhờ bất động sản và chứng khoán (Vietstock 12:46 11/12)",
-    "Khối ngoại bán ròng 120,68 tỷ trên ba sàn (chốt sáng); lúc 10:30 bán ròng nhiều nhất PNJ 80,04 tỷ, STB 23,48 tỷ, MCH 7,10 tỷ, trong khi VIC được mua ròng 32 tỷ (chốt sáng) (Vietstock 12:46 11/12)",
+    "Khối ngoại bán ròng 120,68 tỷ trên ba sàn (chốt sáng); lúc 10:30 bán ròng nhiều nhất PNJ 80,04 tỷ, STB 23,48 tỷ, VPL 22,63 tỷ, MBB 9,71 tỷ, MCH 7,10 tỷ; VIC được mua ròng 32 tỷ (chốt sáng) (Vietstock 12:46 11/12)",
     "HOSE giá trị gần 8.096 tỷ, trong đó thỏa thuận 4.763 tỷ, riêng LPB khoảng 3.257 tỷ; Vietstock ghi khoảng 8.000 tỷ, nhiều khả năng đã gồm thỏa thuận ⚠️ (Tin nhanh CK 10:59 11/12; Vietstock 12:46 11/12)",
     "PNJ mở cửa +1,35% lên 11.350 đồng, chạm trần 11.950 lúc 9:19, lần đóng cửa trần gần nhất là phiên 20/10; khớp hơn 15 triệu cp; quý III lỗ sau thuế 258 tỷ, dòng tiền kinh doanh âm gần 900 tỷ (CafeF 10:39 11/12)"
    ],
@@ -394,9 +394,9 @@ window.TNO = {
    },
    "chuoi": [
     "Khối ngoại bán ròng 120,68 tỷ phiên sáng 11/12",
-    "Cầu trong nước có thể phải đỡ phần bán ra",
-    "Thanh khoản khớp lệnh ở mã lớn có thể mỏng đi",
-    "VN-Index có thể dao động mạnh hơn trong ngắn hạn"
+    "Nhà đầu tư trong nước có thể phải nhận phần bán ra",
+    "Giá các mã lớn bị bán có thể chịu sức ép",
+    "VN-Index có thể dao động mạnh hơn ngắn hạn"
    ],
    "lienHe": [
     {
@@ -447,7 +447,7 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": true,
    "capNhat": true,
-   "tieuDe": "Cập nhật: Phố Wall chốt 10/12 Dow −1.586,58 điểm (−3,13%), tệ nhất từ 5/11; Nebius −gần 10%, Nvidia −hơn 5%",
+   "tieuDe": "Cập nhật: Phố Wall chốt 10/12 VIX vượt 26, cả 11 nhóm ngành giảm, Nebius −gần 10%; Dow −1.586,58 điểm (−3,13%)",
    "tieuDeNgan": "Cập nhật: Dow −3,13%, cổ phiếu hạ tầng AI giảm mạnh",
    "phuDe": "Dow mất 3,13%, VIX vượt 26, cổ phiếu hạ tầng AI giảm mạnh sau tin Nscale dừng xây trung tâm dữ liệu vì thiếu vốn.",
    "tomTat": "Phần mới là số đóng cửa phiên 10/12: Dow Jones 49.148,59 (−3,13%), S&P 500 −2,91%, Nasdaq −3,03%, cả 11 nhóm ngành giảm. Nebius −gần 10%, Nvidia −hơn 5% sau tin Nscale thiếu vốn.",
@@ -741,10 +741,9 @@ window.TNO = {
    },
    "chuoi": [
     "Giá USD tại ngân hàng tăng 30–150 đồng",
-    "Giá hàng nhập khẩu quy ra đồng có thể tăng",
-    "Giá bán lẻ và lạm phát có thể chịu áp lực",
-    "NHNN có thể cân nhắc điều chỉnh chính sách tiền tệ",
-    "Lãi suất và chi phí vốn có thể tăng"
+    "Nếu USD còn tăng, giá hàng nhập có thể đắt hơn",
+    "Doanh nghiệp nhập khẩu có thể nâng giá bán",
+    "Áp lực lạm phát có thể nhích lên"
    ],
    "lienHe": [
     {
@@ -1189,10 +1188,10 @@ window.TNO = {
    "tomTat": "Masan công bố Mitsubishi Corporation mua cổ phần Masan Consumer từ cổ đông hiện hữu và ký MoU hợp tác chiến lược ngày 27/11. MCH 9 tháng doanh thu thuần 24.380 tỷ (+gần 15%), lãi sau thuế hơn 5.222 tỷ.",
    "vung": "vn",
    "chuDe": [
-    "kinh-doanh",
-    "thuong-mai"
+    "thuong-mai",
+    "kinh-doanh"
    ],
-   "nhan": "Mô hình kinh doanh",
+   "nhan": "Thương mại & tiêu dùng",
    "the": [
     "Masan",
     "Mitsubishi",
@@ -1782,8 +1781,8 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 30,
-      "ly": "Chưa có dấu hiệu: nguồn không nêu số liệu hay thị trường Việt Nam."
+      "gt": 65,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: 36Kr ghi Duet mở cho hơn 150 quốc gia và vùng lãnh thổ; nhóm chủ doanh nghiệp, người làm văn phòng đang dùng gói trả phí."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -33035,8 +33034,8 @@ window.TNO = {
    "nguon": "Tổng Biên Tập AI",
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 14h 11/12: Dow −3,13% sau tin Nscale thiếu vốn; khối ngoại bán ròng 120,68 tỷ; vàng SJC −1,2 triệu",
-   "tomTat": "Dow −3,13% phiên 10/12 sau tin Nscale thiếu vốn; phiên sáng 11/12 VN-Index −5,24 điểm, khối ngoại bán ròng 120,68 tỷ. Vàng SJC −1,2 triệu còn 131,3–135,3 triệu. Theo Reuters, DeepSeek nhắm định giá khoảng 250 tỷ USD.",
+   "tieuDe": "Bản tin 14h 11/12: Nvidia −hơn 5% sau tin Nscale thiếu vốn, Dow −3,13%; vàng SJC giảm 1,2 triệu",
+   "tomTat": "Phố Wall 10/12: Dow −3,13%, Nvidia −hơn 5% sau tin Nscale thiếu vốn, thị trường còn lo Fed tăng lãi suất. Phiên sáng 11/12 khối ngoại bán ròng 120,68 tỷ. Vàng SJC −1,2 triệu. Theo Reuters, DeepSeek nhắm định giá khoảng 250 tỷ USD.",
    "noiDung": "",
    "tao": 1796974020000,
    "baiId": "20261211-14h-00"
@@ -33049,7 +33048,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Sáng 11/12: VN-Index mất 5,24 điểm còn 1.666,79; PNJ tăng trần nhưng nhà đầu tư ngoại bán ròng 80,04 tỷ",
    "tomTat": "VN-Index chốt phiên sáng 1.666,79 (−0,31%), có lúc xuống 1.657,89. Khối ngoại bán ròng 120,68 tỷ. PNJ tăng trần 11.950 đồng nhưng bị bán ròng khoảng 80 tỷ. HOSE giao dịch gần 8.096 tỷ, trong đó thỏa thuận 4.763 tỷ.",
-   "noiDung": "Dữ kiện:\n- VN-Index −5,24 điểm (−0,31%) về 1.666,79 sau khi có lúc xuống 1.657,89; HNX-Index −1,1%; HOSE 103 mã tăng, 199 mã giảm (Tin nhanh CK 10:59 11/12; Vietstock 12:46 11/12)\n- Mở cửa chịu áp lực bán sau khi chứng khoán Mỹ mất gần 3% và vàng thế giới mất khoảng 3,5%; 9:30 VN-Index 1.660,08, chỉ 50 mã tăng, 168 mã giảm; 10:30 hồi lên 1.672,89 nhờ bất động sản và chứng khoán (Vietstock 12:46 11/12)\n- Khối ngoại bán ròng 120,68 tỷ trên ba sàn (chốt sáng); lúc 10:30 bán ròng nhiều nhất PNJ 80,04 tỷ, STB 23,48 tỷ, MCH 7,10 tỷ, trong khi VIC được mua ròng 32 tỷ (chốt sáng) (Vietstock 12:46 11/12)\n- HOSE giá trị gần 8.096 tỷ, trong đó thỏa thuận 4.763 tỷ, riêng LPB khoảng 3.257 tỷ; Vietstock ghi khoảng 8.000 tỷ, nhiều khả năng đã gồm thỏa thuận ⚠️ (Tin nhanh CK 10:59 11/12; Vietstock 12:46 11/12)\n- PNJ mở cửa +1,35% lên 11.350 đồng, chạm trần 11.950 lúc 9:19, lần đóng cửa trần gần nhất là phiên 20/10; khớp hơn 15 triệu cp; quý III lỗ sau thuế 258 tỷ, dòng tiền kinh doanh âm gần 900 tỷ (CafeF 10:39 11/12)\n\nGóc nhìn: Đọc giá trị giao dịch phải tách khớp lệnh khỏi thỏa thuận: 4.763 tỷ trong gần 8.096 tỷ của HOSE là thỏa thuận, riêng LPB khoảng 3.257 tỷ. PNJ tăng trần chưa đồng nghĩa dòng vốn ngoại ủng hộ vì khối ngoại bán ròng khoảng 80 tỷ.",
+   "noiDung": "Dữ kiện:\n- VN-Index −5,24 điểm (−0,31%) về 1.666,79 sau khi có lúc xuống 1.657,89; HNX-Index −1,1%; HOSE 103 mã tăng, 199 mã giảm (Tin nhanh CK 10:59 11/12; Vietstock 12:46 11/12)\n- Mở cửa chịu áp lực bán sau khi chứng khoán Mỹ mất gần 3% và vàng thế giới mất khoảng 3,5%; 9:30 VN-Index 1.660,08, chỉ 50 mã tăng, 168 mã giảm; 10:30 hồi lên 1.672,89 nhờ bất động sản và chứng khoán (Vietstock 12:46 11/12)\n- Khối ngoại bán ròng 120,68 tỷ trên ba sàn (chốt sáng); lúc 10:30 bán ròng nhiều nhất PNJ 80,04 tỷ, STB 23,48 tỷ, VPL 22,63 tỷ, MBB 9,71 tỷ, MCH 7,10 tỷ; VIC được mua ròng 32 tỷ (chốt sáng) (Vietstock 12:46 11/12)\n- HOSE giá trị gần 8.096 tỷ, trong đó thỏa thuận 4.763 tỷ, riêng LPB khoảng 3.257 tỷ; Vietstock ghi khoảng 8.000 tỷ, nhiều khả năng đã gồm thỏa thuận ⚠️ (Tin nhanh CK 10:59 11/12; Vietstock 12:46 11/12)\n- PNJ mở cửa +1,35% lên 11.350 đồng, chạm trần 11.950 lúc 9:19, lần đóng cửa trần gần nhất là phiên 20/10; khớp hơn 15 triệu cp; quý III lỗ sau thuế 258 tỷ, dòng tiền kinh doanh âm gần 900 tỷ (CafeF 10:39 11/12)\n\nGóc nhìn: Đọc giá trị giao dịch phải tách khớp lệnh khỏi thỏa thuận: 4.763 tỷ trong gần 8.096 tỷ của HOSE là thỏa thuận, riêng LPB khoảng 3.257 tỷ. PNJ tăng trần chưa đồng nghĩa dòng vốn ngoại ủng hộ vì khối ngoại bán ròng khoảng 80 tỷ.",
    "tao": 1796974020000,
    "baiId": "20261211-14h-01"
   },
@@ -33059,7 +33058,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: Phố Wall chốt 10/12 Dow −1.586,58 điểm (−3,13%), tệ nhất từ 5/11; Nebius −gần 10%, Nvidia −hơn 5%",
+   "tieuDe": "Cập nhật: Phố Wall chốt 10/12 VIX vượt 26, cả 11 nhóm ngành giảm, Nebius −gần 10%; Dow −1.586,58 điểm (−3,13%)",
    "tomTat": "Phần mới là số đóng cửa phiên 10/12: Dow Jones 49.148,59 (−3,13%), S&P 500 −2,91%, Nasdaq −3,03%, cả 11 nhóm ngành giảm. Nebius −gần 10%, Nvidia −hơn 5% sau tin Nscale thiếu vốn.",
    "noiDung": "Dữ kiện:\n- Dow Jones 49.148,59 (−1.586,58, −3,13%), phiên tệ nhất từ 5/11; S&P 500 7.046,57 (−2,91%); Nasdaq 23.334,34 (−3,03%) (VnEconomy 08:24 11/12)\n- Cả 11 nhóm ngành giảm; VIX vượt 26; quỹ ETF ngân hàng KBWB −3%, thấp hơn đỉnh gần đây hơn 20% (VnEconomy 08:24 11/12)\n- Nebius −gần 10%, Caterpillar −gần 8%, AMD và Intel −khoảng 7%, CoreWeave −6%, Nvidia −hơn 5% về gần đáy năm (VnEconomy 08:24 11/12)\n- Ông Steve Sosnick (chiến lược gia trưởng, Interactive Brokers) cho rằng việc Nscale thừa nhận không huy động đủ vốn là tin xấu với người đặt cược vào hạ tầng AI, S&P 500 có thể kiểm định lại mốc 7.000 (VnEconomy 08:24 11/12)\n- Brent 90,18 USD/thùng (+0,5%), WTI 81,91 USD (+0,12%), đỡ bởi các vụ Iran tấn công tàu chở dầu ở eo Hormuz; IEA dự báo dư cung trở lại trong quý IV/2026 (VnEconomy 08:24 11/12)\n\nGóc nhìn: Chưa cần đổi công cụ AI đang dùng; điều đáng làm là biết công cụ của mình chạy trên nhà cung cấp nào và có phương án thay thế nếu nhà cung cấp gặp khó về vốn.",
    "tao": 1796974020000,
