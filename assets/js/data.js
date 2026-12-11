@@ -269,7 +269,7 @@ window.TNO = {
        "id": "20261211-07h-02"
       },
       {
-       "t": "Lãi suất: FedWatch khoảng 80% Fed tăng tiếp là phần kỳ vọng lãi suất Mỹ tăng mà Vietstock nêu làm lý do USD cao nhất 21 tháng.",
+       "t": "Lãi suất: bài Vietstock 14:51 10/12 nêu kỳ vọng lãi suất Mỹ tăng làm USD lên cao nhất 21 tháng; sau CPI tối 10/12, FedWatch định giá khoảng 80% khả năng Fed tăng tiếp, cùng chiều kỳ vọng đó.",
        "id": "20261211-07h-11"
       }
      ]
@@ -384,7 +384,7 @@ window.TNO = {
     },
     {
      "id": "20261211-07h-11",
-     "ly": "Lãi suất: FedWatch khoảng 80% khả năng Fed tăng tiếp là phần kỳ vọng lãi suất Mỹ tăng mà Vietstock nêu làm lý do USD lên cao nhất 21 tháng (bài 11)."
+     "ly": "Lãi suất: bài 11 (Vietstock 14:51 10/12) nêu kỳ vọng lãi suất Mỹ tăng làm USD lên cao nhất 21 tháng; mức FedWatch khoảng 80% sau CPI tối 10/12 cùng chiều kỳ vọng đó."
     },
     {
      "id": "20261210-07h-01",
@@ -526,7 +526,7 @@ window.TNO = {
     "taiSao": "36Kr không nêu nguyên nhân. Nguồn tài chính ghi cổ phiếu công nghệ dẫn đầu chiều giảm sau tin Nscale (được Nvidia hậu thuẫn) hoãn xây trung tâm dữ liệu ở West Virginia. Báo chưa nêu nguyên nhân cho cả mức −3%, và không nguồn nào nối mức giảm với CPI.",
     "kinhTe": "Nếu số −3% được các nguồn khác xác nhận, đây là phiên giảm mạnh của cổ phiếu Mỹ, tập trung ở chip nhớ và công nghệ. Chỉ số ngân hàng KBW có lúc −1,7% cho thấy áp lực không chỉ ở công nghệ. Việt Nam có thể cảm nhận qua tâm lý và dòng vốn ngắn hạn.",
     "huongLoi": [
-     "Cổ phiếu xe điện, nội dung số Trung Quốc niêm yết ở Mỹ — 36Kr ghi tăng 7% ngược chiều, không nêu lý do"
+     "Bên mua cổ phiếu chip, công nghệ cần mua vào — nếu số −3% được xác nhận, mặt bằng giá thấp hơn trước phiên"
     ],
     "batLoi": [
      "Nhóm chip nhớ — giảm sâu nhất phiên theo 36Kr",
@@ -537,9 +537,9 @@ window.TNO = {
    },
    "chuoi": [
     "36Kr ghi Nasdaq −3,03%, chip nhớ giảm sâu nhất",
-    "Nhà đầu tư có thể giảm tỷ trọng cổ phiếu công nghệ",
-    "Tâm lý cổ phiếu châu Á có thể thận trọng hơn",
-    "Dòng vốn ngắn hạn vào cổ phiếu có thể chậm lại"
+    "Quỹ ngoại có thể bán bớt cổ phiếu ở thị trường mới nổi",
+    "Khối ngoại có thể bán ròng thêm trên HOSE",
+    "Thanh khoản cổ phiếu Việt Nam có thể yếu thêm"
    ],
    "phien": "2026-12-11-07h",
    "lq": [
@@ -602,7 +602,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261210-21h-09",
-     "ly": "Công nghệ: bài 21h 10/12 nêu Chủ tịch Anthropic nói 90% mã nội bộ do Claude viết; bài này nêu các kiểu hỏng khi nhiều tác tử Claude nội bộ chạy chung, cùng hệ đội tác tử của một hãng."
+     "ly": "Công nghệ: bài 21h-09 nêu Chủ tịch Anthropic nói 90% mã nội bộ do Claude viết; khi phần lớn việc giao cho tác tử, các kiểu hỏng tập thể bài này đo (quy tắc phình, hạn mức dùng chung bị cạn) có thể lan rộng hơn."
     }
    ],
    "tk": [
@@ -713,8 +713,8 @@ window.TNO = {
    ],
    "cauHoi": {
     "xayRa": "Ông Trump nói hôm 10/12 Mỹ và Trung Quốc sẽ gia hạn thỏa thuận đình chiến thương mại, trước cuộc gặp thứ 4 trong năm với ông Tập tại G20 Miami tuần tới. Ông nói Trung Quốc đã tăng đáng kể hạn ngạch mua đậu nành và một số nông sản Mỹ.",
-    "taiSao": "Báo chưa nêu nguyên nhân; theo lời ông Trump, Trung Quốc đã nâng hạn ngạch mua nông sản Mỹ và quan hệ thương mại hai nước 'rất lớn'. Nhiều khả năng hai bên muốn giữ ổn định trước cuộc gặp G20.",
-    "kinhTe": "Nếu đình chiến được gia hạn, rủi ro thuế quan mới giữa hai nền kinh tế lớn nhất có thể giảm, đơn hàng và chuỗi cung ứng qua Thái Bình Dương ổn định hơn, và Việt Nam nằm trong chuỗi này. Nhưng chưa có văn bản gia hạn và mốc hết hạn còn mâu thuẫn.",
+    "taiSao": "Báo chưa nêu nguyên nhân; theo lời ông Trump, Trung Quốc đã nâng hạn ngạch mua nông sản Mỹ và quan hệ thương mại hai nước 'rất lớn'.",
+    "kinhTe": "Nếu đình chiến được gia hạn, rủi ro thuế quan mới giữa Mỹ và Trung Quốc có thể giảm, nhà nhập khẩu Mỹ ít phải dời đơn khỏi Trung Quốc. Với Việt Nam, điều này có thể làm sức ép cạnh tranh của hàng Trung Quốc trên thị trường Mỹ giữ nguyên hoặc tăng. Hiện chưa có văn bản gia hạn và mốc hết hạn còn mâu thuẫn.",
     "huongLoi": [
      "Nhà xuất khẩu nông sản Mỹ — hạn ngạch đậu nành tăng theo lời ông Trump",
      "Doanh nghiệp xuất nhập khẩu phụ thuộc thương mại Mỹ – Trung — ít rủi ro thuế mới hơn nếu đình chiến được giữ"
@@ -1310,7 +1310,7 @@ window.TNO = {
     },
     {
      "id": "20261210-21h-01",
-     "ly": "Dòng vốn: phiên đầu sau quyết định Fed (bài 21h-01) có khớp lệnh HOSE thấp nhất năm và khối ngoại bán ròng — dạng phản ứng ngắn hạn mà thống kê của ông Minh ghi cho nhóm nhạy lãi suất."
+     "ly": "Dòng vốn: phiên đầu sau quyết định Fed (bài 21h-01) có khớp lệnh HOSE thấp nhất năm; thống kê của ông Minh chỉ đo giá theo ngành, nên đây là dữ kiện bổ sung về thanh khoản cho cùng lần tăng lãi suất."
     },
     {
      "id": "20261211-07h-01",
@@ -1417,7 +1417,7 @@ window.TNO = {
     },
     {
      "id": "20261211-07h-01",
-     "ly": "Lãi suất: FedWatch khoảng 80% khả năng Fed tăng tiếp tháng 1 ở bài 01 là phần kỳ vọng lãi suất Mỹ mà bài này nêu làm nguyên nhân."
+     "ly": "Lãi suất: bài này (14:51 10/12) nêu kỳ vọng lãi suất Mỹ tăng là lý do USD mạnh; sau CPI tối 10/12, FedWatch định giá khoảng 80% khả năng Fed tăng tiếp vào tháng 1 (bài 01)."
     }
    ],
    "tk": [
