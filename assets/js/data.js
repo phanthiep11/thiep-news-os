@@ -304,8 +304,8 @@ window.TNO = {
        "id": "20261211-21h-12"
       },
       {
-       "t": "Trong tháng: soạn tài liệu hỏi–đáp một trang về các mốc 1/1, 31/3 và 1/7/2027 cho chủ doanh nghiệp nhỏ; để trống điều kiện miễn thuế, chờ hướng dẫn.",
-       "id": "20261211-21h-04"
+       "t": "Trong tháng: thêm ca thực hành AI vào buổi học cho chủ doanh nghiệp xuất nhập khẩu — dán tin giá dầu và cước chở dầu thô, yêu cầu AI tách hai phần.",
+       "id": "20261211-21h-03"
       },
       {
        "t": "Trong tháng: làm video cho phụ huynh lớp 2–4 (dự án lavicon) giải thích thẻ hiếm xác suất 1/216 và cách khoá thanh toán trên điện thoại con.",
@@ -422,7 +422,7 @@ window.TNO = {
     "taiSao": "Báo chưa nêu nguyên nhân khối ngoại bán HDB, tự doanh bán KBC, cũng không nêu bên mua. Về diễn biến phiên, báo ghi phiên chiều bên bán áp đảo, 123 mã trên HOSE giảm quá 1%, nhóm năng lượng giảm 3,12%; VnEconomy đặt tựa 'Thiếu tiền đỡ, thị trường quay đầu giảm'.",
     "kinhTe": "Một phiên giảm chủ yếu tác động tới tâm lý ngắn hạn. Khối ngoại bán ròng khoảng 743 tỷ ngay trước cuối tuần có thể làm nhà đầu tư thận trọng hơn ở phiên 14/12; cả tuần VN-Index gần như đi ngang (+0,03%).",
     "huongLoi": [
-     "Nhóm công nghiệp: là nhóm duy nhất tăng trong phiên (+0,52%)"
+     "Nhóm đầu tư công, xây dựng hạ tầng: là nơi dòng tiền còn tìm đến khi cả thị trường giảm (công nghiệp duy nhất tăng +0,52%)"
     ],
     "batLoi": [
      "Nhóm năng lượng: giảm 3,12% trong phiên",
@@ -432,9 +432,9 @@ window.TNO = {
     "coHoi": "Viết một bài fanpage giải thích 'giao dịch thỏa thuận' khác 'khớp lệnh' bằng ví dụ HDB: khoảng 510 tỷ đổi chủ qua thỏa thuận, giá bình quân 20.308 đồng thấp hơn giá đóng cửa khoảng 2,4% — để người đọc không hiểu nhầm số 'bán ròng' lớn là lực bán khớp lệnh."
    },
    "chuoi": [
-    "VN-Index −0,71%, khối ngoại bán ròng khoảng 743 tỷ",
-    "Bên mua khớp lệnh có thể chờ thêm đầu tuần",
-    "Thanh khoản khớp lệnh có thể còn thấp",
+    "Khối ngoại bán ròng khoảng 743 tỷ, HDB qua thỏa thuận",
+    "Nếu bán ròng còn kéo dài, cầu cổ phiếu lớn có thể yếu",
+    "Nhóm vốn hóa lớn có thể khó hồi đầu tuần",
     "Chỉ số có thể đi ngang biên độ hẹp"
    ],
    "phien": "2026-12-11-21h",
@@ -907,7 +907,7 @@ window.TNO = {
     "taiSao": "Theo bài, chậm tiến độ do Trung Quốc siết xuất khẩu vật tư bọc lót chống ăn mòn, vật liệu titan (xin phép 3–6 tháng), buộc chuyển vận tải sang đường biển. Mở rộng công suất vì nhu cầu hóa chất gốc clo và sản phẩm từ phốt pho vàng tăng.",
     "kinhTe": "Vật tư nhập từ Trung Quốc bị siết làm một dự án sản xuất trong nước lùi hai lần, vốn vay tăng từ 1.440 lên 1.940 tỷ. Nếu tình trạng này kéo dài, các nhà máy khác dùng vật tư tương tự có thể gặp chậm tiến độ và chi phí đầu tư tăng.",
     "huongLoi": [
-     "Vận tải đường biển: dự án này phải chuyển vận chuyển vật tư sang đường biển"
+     "Đơn vị vận tải biển, giao nhận nhận vật tư Trung Quốc: có thêm đơn khi doanh nghiệp chuyển từ đường bộ sang đường biển như DGC"
     ],
     "batLoi": [
      "Chủ đầu tư dự án hóa chất: vốn tăng từ 2.400 lên 2.900 tỷ, vận hành lùi hai lần",
@@ -1612,7 +1612,7 @@ window.TNO = {
      "Trò đặt cược phụ cộng tiền"
     ],
     "vietNam": "Nguồn không nói về Việt Nam. Nhóm khách tương ứng là phụ huynh lớp 2–4 (dự án lavicon); chưa có số về thẻ bài ở Việt Nam. Việc làm được: một video giải thích cho phụ huynh về cơ chế 1/216 và giá 9,9 NDT một cân, kèm cách khoá thanh toán trên điện thoại con.",
-    "ruiRo": "Bài không xác minh tuổi lúc thanh toán và người bán từ chối hoàn tiền vì đã ghi cảnh báo; hội bảo vệ người tiêu dùng Phố Đông ghi nhận một bé gái bóc hơn 100 lần trong hơn một tháng, gần 5.000 NDT. Đây là mô hình có rủi ro đạo đức và pháp lý với trẻ em, không phù hợp để kinh doanh hay quảng bá.",
+    "ruiRo": "Trang bán hàng không có bước xác minh tuổi lúc thanh toán; Hội bảo vệ người tiêu dùng Phố Đông ghi nhận một ca người bán từ chối hoàn tiền vì đã ghi cảnh báo; hội bảo vệ người tiêu dùng Phố Đông ghi nhận một bé gái bóc hơn 100 lần trong hơn một tháng, gần 5.000 NDT. Đây là mô hình có rủi ro đạo đức và pháp lý với trẻ em, không phù hợp để kinh doanh hay quảng bá.",
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
@@ -1835,7 +1835,7 @@ window.TNO = {
     "kinhTe": "Tàu chờ lâu thì lịch xuất hàng trước Tết có thể trễ và chủ hàng khó chắc ngày giao. Theo Drewry, khi bến chạy ở 90% công suất, một ngày gián đoạn cần khoảng một tuần để tiêu hóa; ở 75% chỉ khoảng hai ngày. Nguồn không nói về cảng Việt Nam.",
     "huongLoi": [
      "Hãng tàu có cổ phần bến — được ưu tiên cập bến, bốc dỡ (10 hãng lớn nhất có hơn 15 giao dịch mua cổ phần cảng)",
-     "Đơn vị giao nhận tư vấn lịch chắc chắn — khách sẵn sàng cân cả giá lẫn độ chắc chắn"
+     "Đơn vị giao nhận tư vấn lịch chắc chắn — Yunqunar khuyên hàng cần đúng hạn thì cân cả giá lẫn độ chắc chắn"
     ],
     "batLoi": [
      "Người nhập, xuất hàng cần đúng hạn dịp Tết — tàu bỏ cảng, lịch trễ",
@@ -34756,7 +34756,7 @@ window.TNO = {
   },
   {
    "id": "g2",
-   "text": "Trong tháng: soạn tài liệu hỏi–đáp một trang về các mốc luật thuế 1/1, 31/3, 1/7/2027 cho chủ doanh nghiệp nhỏ."
+   "text": "Trong tháng: thêm ca thực hành AI vào buổi học cho chủ doanh nghiệp xuất nhập khẩu — cho AI tách giá dầu và cước chở dầu thô."
   },
   {
    "id": "g3",
