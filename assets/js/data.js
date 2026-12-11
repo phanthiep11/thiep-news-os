@@ -537,7 +537,7 @@ window.TNO = {
    },
    "chuoi": [
     "36Kr ghi Nasdaq −3,03%, chip nhớ giảm sâu nhất",
-    "Quỹ ngoại có thể bán bớt cổ phiếu ở thị trường mới nổi",
+    "Quỹ ngoại có thể bán bớt cổ phiếu mới nổi",
     "Khối ngoại có thể bán ròng thêm trên HOSE",
     "Thanh khoản cổ phiếu Việt Nam có thể yếu thêm"
    ],
