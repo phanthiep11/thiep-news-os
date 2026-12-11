@@ -433,7 +433,7 @@ window.TNO = {
    },
    "chuoi": [
     "Khối ngoại bán ròng khoảng 743 tỷ, HDB qua thỏa thuận",
-    "Nếu bán ròng còn kéo dài, cầu cổ phiếu lớn có thể yếu",
+    "Nếu bán ròng kéo dài, cầu cổ phiếu lớn có thể yếu",
     "Nhóm vốn hóa lớn có thể khó hồi đầu tuần",
     "Chỉ số có thể đi ngang biên độ hẹp"
    ],
@@ -1612,7 +1612,7 @@ window.TNO = {
      "Trò đặt cược phụ cộng tiền"
     ],
     "vietNam": "Nguồn không nói về Việt Nam. Nhóm khách tương ứng là phụ huynh lớp 2–4 (dự án lavicon); chưa có số về thẻ bài ở Việt Nam. Việc làm được: một video giải thích cho phụ huynh về cơ chế 1/216 và giá 9,9 NDT một cân, kèm cách khoá thanh toán trên điện thoại con.",
-    "ruiRo": "Trang bán hàng không có bước xác minh tuổi lúc thanh toán; Hội bảo vệ người tiêu dùng Phố Đông ghi nhận một ca người bán từ chối hoàn tiền vì đã ghi cảnh báo; hội bảo vệ người tiêu dùng Phố Đông ghi nhận một bé gái bóc hơn 100 lần trong hơn một tháng, gần 5.000 NDT. Đây là mô hình có rủi ro đạo đức và pháp lý với trẻ em, không phù hợp để kinh doanh hay quảng bá.",
+    "ruiRo": "Trang bán hàng không có bước xác minh tuổi lúc thanh toán; Hội bảo vệ người tiêu dùng Phố Đông ghi nhận một bé gái bóc hơn 100 lần trong hơn một tháng, gần 5.000 NDT, người bán từ chối hoàn vì \"đã ghi cảnh báo\". Đây là mô hình có rủi ro đạo đức và pháp lý với trẻ em, không phù hợp để kinh doanh hay quảng bá.",
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
