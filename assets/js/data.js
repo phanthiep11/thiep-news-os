@@ -764,7 +764,7 @@ window.TNO = {
    },
    "chuoi": [
     "Gia đình sáng lập nắm khoảng 51,5% Vinasun",
-    "Nếu ông Lê Hải Đoàn trên 32%, quyền chi phối chia hai",
+    "Nếu ông Đoàn trên 32%, quyền chi phối có thể chia hai",
     "Dự án kinh doanh mới có thể cần hai nhóm đồng thuận",
     "Tái cơ cấu kinh doanh có thể chậm hơn"
    ],
