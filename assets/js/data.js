@@ -294,7 +294,7 @@ window.TNO = {
        "id": "20261212-14h-03"
       },
       {
-       "t": "Rủi ro: quỹ AFC Vietnam Fund nêu lãi suất tiền gửi 12 tháng lên 8,3%, thanh khoản còn khoảng 400 triệu USD/phiên; đề xuất thuế Điều 301 có thể tới 35%.",
+       "t": "Rủi ro: quỹ AFC Vietnam Fund nêu lãi suất tiền gửi 12 tháng bình quân ở ngân hàng tư nhân lên 8,3%, thanh khoản còn khoảng 400 triệu USD/phiên; đề xuất thuế Điều 301 có thể tới 35%.",
        "id": "20261212-14h-12"
       }
      ]
@@ -930,8 +930,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 55,
-      "ly": "Dùng làm tư liệu cho ca thực hành, không tự vận hành nền tảng voucher: muốn làm mô hình này cần vốn, đội ngũ hoặc đối tác mới."
+      "gt": 65,
+      "ly": "Dùng làm tư liệu cho ca thực hành: làm được trong 1 tháng, cần học thêm một phần (dựng bảng quy trình voucher → nhượng quyền); tự vận hành nền tảng voucher thì không."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1053,10 +1053,10 @@ window.TNO = {
     "coHoi": "Làm kịch bản video AI 30 giây cho khách là cửa hàng vàng bạc, trang sức: giải thích vì sao có chênh lệch mua – bán 4–4,3 triệu và vì sao giá thế giới, giá niêm yết chưa bao giờ khớp từng số; nội dung chỉ giải thích, không gợi ý mua bán."
    },
    "chuoi": [
-    "USD và lợi suất Mỹ giảm, vàng thế giới hồi 1,3%",
-    "Nếu USD còn yếu, quỹ quốc tế có thể mua thêm vàng",
-    "Giá vàng trong nước có thể giữ mặt bằng cao",
-    "Doanh thu bán vàng, trang sức có thể cải thiện"
+    "Vàng thế giới hồi 1,3% khi USD, lợi suất Mỹ giảm",
+    "Nếu USD còn yếu, người giữ vàng có thể chưa bán",
+    "Lượng vàng bán lại cho tiệm có thể giảm",
+    "Tiệm vàng có thể giữ chênh mua – bán rộng"
    ],
    "phien": "2026-12-12-14h",
    "lq": [
@@ -1074,10 +1074,10 @@ window.TNO = {
    "tomTat": "JPT và Zhishang mỗi bên có khung ý định 500 triệu USD cho 2027 với khách Bắc Mỹ, không ràng buộc; đơn thật đặt theo tháng/quý. “Gần 10 tỷ NDT” là tổng kế hoạch mở rộng của bốn hãng do bài ghi; thuế đối ứng Mỹ–Trung 24% hoãn tới 1/2027.",
    "vung": "cn",
    "chuDe": [
-    "thuong-mai",
-    "cong-nghe"
+    "cong-nghe",
+    "thuong-mai"
    ],
-   "nhan": "Thương mại & tiêu dùng",
+   "nhan": "Công nghệ AI",
    "the": [
     "Đầu nối quang",
     "Trung tâm dữ liệu AI",
@@ -1202,7 +1202,7 @@ window.TNO = {
     "Kimi (Moonshot AI) cho biết đã kiểm chứng tinh chỉnh LoRA và suy luận “0 Day” cho K3.1 Pro trên cụm 128 chip Ascend Atlas 950 SuperPOD; tin không nêu hiệu năng so với GPU Nvidia và không nói tới huấn luyện từ đầu (36Kr 10:00 12/12, giờ ước)",
     "Huawei chuẩn bị bán trọn giải pháp trung tâm dữ liệu AI, đẩy mạnh nguồn cấp điện một chiều 800V; Xu Zhijun nêu lưu trữ năng lượng, xe điện thông minh và nguồn điện trung tâm dữ liệu “vẫn còn rủi ro cao” (36Kr 10:00 12/12, giờ ước)"
    ],
-   "bc": "Cộng đồng nội bộ “Xinsheng” (心声社区) của Huawei (华为) đăng bài phát biểu của Chủ tịch luân phiên Xu Zhijun tại “Hội nghị đối tác cung ứng cốt lõi toàn cầu 2026”. Đây là tin ghép từ 4 tin nhanh 36Kr (dẫn Yicai, STAR Market Daily), không có bài dài và không có giờ đăng chính xác — dùng giờ ước 10:00. Hai thước đo khác nhau về chip Ascend: bài 07/12 nêu Epoch AI ước tính Huawei 2026 làm ~1,5 triệu chip (sản lượng làm ra); Huawei nói giao hơn 1 triệu (số đã giao). Bài này không kết luận bên nào đúng.",
+   "bc": "Cộng đồng nội bộ “Xinsheng” (心声社区) của Huawei (华为) đăng bài phát biểu của Chủ tịch luân phiên Xu Zhijun tại “Hội nghị đối tác cung ứng cốt lõi toàn cầu 2026”. Đây là tin ghép từ 4 tin nhanh 36Kr (dẫn Yicai, STAR Market Daily), không có bài dài và không có giờ đăng chính xác — dùng giờ ước 10:00. Số Ascend ở đây là số đã giao theo lời Xu Zhijun, khác với các ước tính sản lượng của bên ngoài.",
    "cs": [
     {
      "ten": "Doanh thu Huawei 2026 (lời Xu Zhijun)",
@@ -1225,7 +1225,7 @@ window.TNO = {
      "huong": "ngang"
     }
    ],
-   "gn": "Giữ đúng chữ “theo Xu Zhijun”, “có thể vượt”: đây là lời phát biểu, chưa phải số báo cáo. Khi so với ước tính ~1,5 triệu chip của Epoch AI, nhớ rằng một bên nói sản lượng làm ra, một bên nói số đã giao.",
+   "gn": "Giữ đúng chữ “theo Xu Zhijun”, “có thể vượt”: đây là lời phát biểu, chưa phải số báo cáo; tin không nêu ngày Huawei công bố báo cáo năm 2026.",
    "lienHe": [
     {
      "id": "20261212-14h-02",
@@ -1263,7 +1263,7 @@ window.TNO = {
      "Người dùng cần hiệu năng ngang GPU Nvidia — tin không nêu so sánh, và Xu Zhijun nói quy trình chế tạo chip Trung Quốc sẽ tụt hậu “trong thời gian khá dài”"
     ],
     "dongTien": "Nếu doanh thu và số chip Ascend đúng như lời Xu Zhijun, đơn đặt hàng cho nhà cung cấp trong nước có thể tăng. Nếu vật tư then chốt tiếp tục khan hiếm, vốn có thể chảy vào nhà cung cấp thay thế nội địa.",
-    "coHoi": "Nguồn không nói về Việt Nam nên chưa có nhóm khách Việt Nam tương ứng rõ. Việc anh làm được là một bài blog dạy đọc tin AI Trung Quốc: phân biệt lời phát biểu (“có thể vượt 1.000 tỷ NDT”) với số báo cáo, đặt cạnh ước tính ~1,5 triệu chip của Epoch AI để chỉ ra hai thước đo khác nhau."
+    "coHoi": "Nguồn không nói về Việt Nam nên chưa có nhóm khách Việt Nam tương ứng rõ. Việc anh làm được là một bài blog dạy đọc tin AI Trung Quốc: phân biệt lời phát biểu (“có thể vượt 1.000 tỷ NDT”) với số báo cáo, và số chip “đã giao” với số chip “làm ra”."
    },
    "chuoi": [
     "Xu Zhijun: vật tư then chốt khan hiếm vì nhu cầu AI",
@@ -33084,7 +33084,7 @@ window.TNO = {
     "Nhượng quyền"
    ],
    "ngan": "Học cách Douyin bán voucher, có kèm rủi ro",
-   "bangChung": "Ebrun 06:32 12/12: nửa đầu 2026 GMV Douyin dịch vụ địa phương hơn 600 tỷ NDT, +50%; Douyin tăng hoa hồng ăn uống từ mức 2,5%, rút trợ giá; bài kể chuỗi làm đẹp giấu tên mỗi tháng 600–700 người quan tâm nhượng quyền. Điểm Phù hợp 55 vì mô hình nền tảng cần đối tác — ca thực hành chỉ dùng làm tư liệu.",
+   "bangChung": "Ebrun 06:32 12/12: nửa đầu 2026 GMV Douyin dịch vụ địa phương hơn 600 tỷ NDT, +50%; Douyin tăng hoa hồng ăn uống từ mức 2,5%, rút trợ giá; bài kể chuỗi làm đẹp giấu tên mỗi tháng 600–700 người quan tâm nhượng quyền. Điểm Phù hợp 65 — ca thực hành dùng làm tư liệu, không tự vận hành nền tảng.",
    "hanhDong": "Ngồi với một chủ chuỗi dịch vụ, vẽ lại quy trình voucher → lên top → khoe số → bán nhượng quyền và tính chi phí hoa hồng.",
    "buoc": [
     [
@@ -33622,7 +33622,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Theo Xu Zhijun (Huawei): doanh thu 2026 có thể vượt 1.000 tỷ NDT, chip Ascend giao hơn 1 triệu",
    "tomTat": "Theo Chủ tịch luân phiên Xu Zhijun (徐直军): doanh thu 2026 có thể vượt 1.000 tỷ NDT, Ascend giao hơn 1 triệu chip — lời phát biểu, chưa phải số báo cáo. Ông cũng nói quy trình chế tạo chip Trung Quốc sẽ tụt hậu “trong thời gian khá dài”.",
-   "noiDung": "Dữ kiện:\n- Theo Chủ tịch luân phiên Xu Zhijun (lời phát biểu, chưa phải số báo cáo), doanh thu Huawei 2026 có thể vượt 1.000 tỷ NDT, mức cao nhất lịch sử, “tốt hơn dự kiến” (36Kr 10:00 12/12, giờ ước)\n- Xu Zhijun: chip AI Ascend giao hơn 1 triệu chiếc năm 2026, vượt dự kiến đầu năm; 5 năm tới Ascend có thể tăng gấp 10 lần, mỗi năm một đời chip, sức tính gần như gấp đôi mỗi đời (36Kr 10:00 12/12, giờ ước)\n- Xu Zhijun nói nhu cầu AI làm lượng vật tư then chốt tăng “gấp bội, thậm chí vài lần” trong khi vật tư, quy trình sản xuất tiên tiến và thiết bị nền đều khan hiếm; ông thừa nhận quy trình chế tạo bán dẫn của Trung Quốc sẽ tụt hậu “trong thời gian khá dài” (36Kr 10:00 12/12, giờ ước)\n- Kimi (Moonshot AI) cho biết đã kiểm chứng tinh chỉnh LoRA và suy luận “0 Day” cho K3.1 Pro trên cụm 128 chip Ascend Atlas 950 SuperPOD; tin không nêu hiệu năng so với GPU Nvidia và không nói tới huấn luyện từ đầu (36Kr 10:00 12/12, giờ ước)\n- Huawei chuẩn bị bán trọn giải pháp trung tâm dữ liệu AI, đẩy mạnh nguồn cấp điện một chiều 800V; Xu Zhijun nêu lưu trữ năng lượng, xe điện thông minh và nguồn điện trung tâm dữ liệu “vẫn còn rủi ro cao” (36Kr 10:00 12/12, giờ ước)\n\nGóc nhìn: Giữ đúng chữ “theo Xu Zhijun”, “có thể vượt”: đây là lời phát biểu, chưa phải số báo cáo. Khi so với ước tính ~1,5 triệu chip của Epoch AI, nhớ rằng một bên nói sản lượng làm ra, một bên nói số đã giao.",
+   "noiDung": "Dữ kiện:\n- Theo Chủ tịch luân phiên Xu Zhijun (lời phát biểu, chưa phải số báo cáo), doanh thu Huawei 2026 có thể vượt 1.000 tỷ NDT, mức cao nhất lịch sử, “tốt hơn dự kiến” (36Kr 10:00 12/12, giờ ước)\n- Xu Zhijun: chip AI Ascend giao hơn 1 triệu chiếc năm 2026, vượt dự kiến đầu năm; 5 năm tới Ascend có thể tăng gấp 10 lần, mỗi năm một đời chip, sức tính gần như gấp đôi mỗi đời (36Kr 10:00 12/12, giờ ước)\n- Xu Zhijun nói nhu cầu AI làm lượng vật tư then chốt tăng “gấp bội, thậm chí vài lần” trong khi vật tư, quy trình sản xuất tiên tiến và thiết bị nền đều khan hiếm; ông thừa nhận quy trình chế tạo bán dẫn của Trung Quốc sẽ tụt hậu “trong thời gian khá dài” (36Kr 10:00 12/12, giờ ước)\n- Kimi (Moonshot AI) cho biết đã kiểm chứng tinh chỉnh LoRA và suy luận “0 Day” cho K3.1 Pro trên cụm 128 chip Ascend Atlas 950 SuperPOD; tin không nêu hiệu năng so với GPU Nvidia và không nói tới huấn luyện từ đầu (36Kr 10:00 12/12, giờ ước)\n- Huawei chuẩn bị bán trọn giải pháp trung tâm dữ liệu AI, đẩy mạnh nguồn cấp điện một chiều 800V; Xu Zhijun nêu lưu trữ năng lượng, xe điện thông minh và nguồn điện trung tâm dữ liệu “vẫn còn rủi ro cao” (36Kr 10:00 12/12, giờ ước)\n\nGóc nhìn: Giữ đúng chữ “theo Xu Zhijun”, “có thể vượt”: đây là lời phát biểu, chưa phải số báo cáo; tin không nêu ngày Huawei công bố báo cáo năm 2026.",
    "tao": 1797060600000,
    "baiId": "20261212-14h-09"
   },
