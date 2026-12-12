@@ -191,10 +191,10 @@ window.TNO = {
    "loai": "tong-hop",
    "noiBat": true,
    "capNhat": false,
-   "tieuDe": "Bản tin 21h 12/12: Chính phủ dự kiến giảm 8,1% biên chế; SemiAnalysis hạ chi chip AI 2028 còn 758 tỷ USD",
+   "tieuDe": "Bản tin 21h 12/12: Chính phủ dự kiến giảm 8,1% biên chế; ARR OpenAI đứng 50 tỷ USD (theo WSJ)",
    "tieuDeNgan": "Bản tin 21h · 12/12",
    "phuDe": "Tổng Biên Tập tổng hợp 15 bài từ Bản tin tài chính và Bản tin AI Trung Quốc khung 20h ngày 12/12 (thứ Bảy, chứng khoán Việt Nam nghỉ).",
-   "tomTat": "Khối Chính phủ dự kiến giảm 8,1% biên chế 2027–2031; Việt Nam điều tra chống bán phá giá PET Trung Quốc. Theo SemiAnalysis, chi chip AI 2028 hạ còn 758 tỷ USD; ARR OpenAI đứng 50 tỷ USD (theo WSJ).",
+   "tomTat": "Khối Chính phủ dự kiến giảm 8,1% biên chế 2027–2031; Việt Nam điều tra chống bán phá giá PET Trung Quốc. Theo WSJ, ARR OpenAI đứng 50 tỷ USD; SemiAnalysis (13/11) đã hạ chi chip AI 2028 còn 758 tỷ USD.",
    "vung": "vn",
    "chuDe": [
     "vi-mo",
@@ -228,7 +228,7 @@ window.TNO = {
        "id": "20261212-21h-02"
       },
       {
-       "t": "Theo SemiAnalysis, chi chip gia tốc AI năm 2028 hạ từ 1.050 tỷ xuống 758 tỷ USD (−28%); theo WSJ, ARR OpenAI đứng ở 50 tỷ USD.",
+       "t": "Theo WSJ, ARR OpenAI đứng ở 50 tỷ USD; trước đó (13/11) SemiAnalysis đã hạ chi chip gia tốc AI năm 2028 từ 1.050 tỷ xuống 758 tỷ USD (−28%).",
        "id": "20261212-21h-09"
       },
       {
@@ -408,9 +408,9 @@ window.TNO = {
    },
    "chuoi": [
     "Khối Chính phủ dự kiến giảm 8,1% biên chế",
-    "Nếu được duyệt, quỹ lương có thể tính theo vị trí",
-    "Chi thường xuyên cho bộ máy có thể giảm",
-    "Ngân sách có thể có thêm dư địa chi đầu tư"
+    "Nếu thực hiện, quỹ lương bộ máy có thể nhỏ lại",
+    "Chi thường xuyên ngân sách có thể giảm",
+    "Dư địa chi đầu tư công có thể tăng"
    ],
    "phien": "2026-12-12-21h",
    "lq": [
@@ -738,7 +738,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261212-21h-04",
-     "ly": "Cạnh tranh: bài này nêu Phó tổng giám đốc Vinasun dự báo cạnh tranh thị phần gay gắt hơn; bài 04 nêu GSM có gần 300.000 tài xế và vốn hơn 43.000 tỷ. Nếu hai bên cùng làm dịch vụ di chuyển, áp lực thị phần có thể tăng; nguồn không nêu GSM là đối thủ của Vinasun."
+     "ly": "Công nghệ: bài 04 nêu GSM có gần 300.000 tài xế, vốn hơn 43.000 tỷ; bài này nêu Phó tổng giám đốc Vinasun dự báo cạnh tranh thị phần gay gắt hơn. Nguồn không nêu GSM là đối thủ của Vinasun."
     }
    ],
    "tk": [
@@ -764,9 +764,9 @@ window.TNO = {
    },
    "chuoi": [
     "Gia đình sáng lập nắm khoảng 51,5% Vinasun",
-    "Quyền biểu quyết của nhóm này có thể tăng",
-    "Cổ đông nhỏ có thể có ít tiếng nói hơn",
-    "Quyết định kinh doanh có thể nghiêng về nhóm lớn"
+    "Nếu ông Lê Hải Đoàn trên 32%, quyền chi phối có thể chia",
+    "Dự án kinh doanh mới có thể cần hai nhóm đồng thuận",
+    "Tái cơ cấu kinh doanh có thể chậm hơn"
    ],
    "capNhat": false,
    "phien": "2026-12-12-21h",
@@ -1087,7 +1087,7 @@ window.TNO = {
     "GPT 6.2 giảm giá API 20%; theo tác giả Dolphin Research, đa số khách phản hồi dùng ít token hơn 40–60%; trên OpenRouter, token cuối tháng 11 tăng gần 40% nhưng chi tiêu tăng gần bằng 0 (Huxiu 19:48 12/12)",
     "Đối trọng (bài 财联社 đăng lại): Anthropic lên Nasdaq 19/11, doanh thu quý 3 17 tỷ USD (gấp hơn 12 lần cùng kỳ), ARR ~81 tỷ USD cuối tháng 10 (Huxiu 15:38 12/12)"
    ],
-   "bc": "Bản tin 13h 12/12 đã đưa chuyện ARR OpenAI hụt mục tiêu; bài này thêm phần phân tích của Dolphin Research về tác động lên chuỗi chip và bộ nhớ, cùng lời CFO OpenAI. Số ARR là của WSJ, số chi chip là của SemiAnalysis, giá bộ nhớ là của DRAMeXchange — bài đăng lại chỉ trích các số này; phần nhận định là của tác giả Dolphin Research. Tác giả vẫn kết luận làn sóng AI 'sẽ không rút'.",
+   "bc": "Bản tin 13h 12/12 đã đưa chuyện ARR OpenAI hụt mục tiêu; bài này thêm phần phân tích của Dolphin Research về tác động lên chuỗi chip và bộ nhớ, cùng lời CFO OpenAI tại hội nghị Wells Fargo: doanh thu quý 3 10 tỷ USD, +140–150% so cùng kỳ năm trước — theo tác giả, lời này không bác được chuyện ARR chững. Số ARR là của WSJ, số chi chip là của SemiAnalysis, giá bộ nhớ là của DRAMeXchange — bài đăng lại chỉ trích các số này; phần nhận định là của tác giả Dolphin Research. Tác giả vẫn kết luận làn sóng AI 'sẽ không rút'.",
    "cs": [
     {
      "ten": "ARR OpenAI cuối tháng 11 (theo WSJ)",
@@ -1249,8 +1249,8 @@ window.TNO = {
     "coHoi": "Làm một video AI ngắn cho chủ doanh nghiệp đặt cạnh nhau hai con số: ngành chi ~1.000 tỷ USD, còn lợi nhuận thêm theo ước Chanos là 30–60 tỷ USD, rồi kết bằng câu hỏi 'AI trong doanh nghiệp bạn đang tạo ra lợi nhuận hay chỉ tạo ra chi phí?', không bàn chuyện mua bán cổ phiếu."
    },
    "chuoi": [
-    "Chanos ước AI chỉ thêm 30–60 tỷ USD lợi nhuận",
-    "Nếu sốt AI nguội, chi đầu tư vốn có thể yếu",
+    "Ngành chi khoảng 1.000 tỷ USD cho AI năm nay",
+    "Nếu lợi nhuận AI thấp như Chanos ước, chi có thể chậm",
     "Tăng trưởng kinh tế có thể mất một chỗ đỡ",
     "Lợi nhuận doanh nghiệp có thể chịu áp lực"
    ],
@@ -1317,7 +1317,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261212-21h-09",
-     "ly": "Chuỗi cung ứng: nếu Anthropic lùi huấn luyện mô hình kế tiếp ít nhất 6 tuần, nhu cầu tính toán cho đợt huấn luyện đó có thể dời theo; bài 09 nêu Nscale dừng khu Monarch dù có hợp đồng tính toán tối đa 45 tỷ USD với Anthropic. Nguồn không nối hai việc."
+     "ly": "Chuỗi cung ứng: nếu Anthropic lùi huấn luyện mô hình kế tiếp ít nhất 6 tuần, nhu cầu tính toán cho đợt đó có thể dời theo; bài 09 nêu SemiAnalysis đã hạ dự báo chi chip AI 2028. Nguồn không nối hai việc."
     }
    ],
    "tk": [
@@ -35085,8 +35085,8 @@ window.TNO = {
    "nguon": "Tổng Biên Tập AI",
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 21h 12/12: Chính phủ dự kiến giảm 8,1% biên chế; SemiAnalysis hạ chi chip AI 2028 còn 758 tỷ USD",
-   "tomTat": "Khối Chính phủ dự kiến giảm 8,1% biên chế 2027–2031; Việt Nam điều tra chống bán phá giá PET Trung Quốc. Theo SemiAnalysis, chi chip AI 2028 hạ còn 758 tỷ USD; ARR OpenAI đứng 50 tỷ USD (theo WSJ).",
+   "tieuDe": "Bản tin 21h 12/12: Chính phủ dự kiến giảm 8,1% biên chế; ARR OpenAI đứng 50 tỷ USD (theo WSJ)",
+   "tomTat": "Khối Chính phủ dự kiến giảm 8,1% biên chế 2027–2031; Việt Nam điều tra chống bán phá giá PET Trung Quốc. Theo WSJ, ARR OpenAI đứng 50 tỷ USD; SemiAnalysis (13/11) đã hạ chi chip AI 2028 còn 758 tỷ USD.",
    "noiDung": "",
    "tao": 1797085440000,
    "baiId": "20261212-21h-00"
