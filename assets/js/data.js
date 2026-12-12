@@ -385,6 +385,10 @@ window.TNO = {
     {
      "id": "20261212-07h-07",
      "ly": "Dòng vốn: khối ngoại bán ròng là một rủi ro Vietcap nêu trong báo cáo tháng 12; số bán ròng hơn 2.215 tỷ cả tuần ở bài này là dữ kiện của rủi ro đó."
+    },
+    {
+     "id": "20261211-14h-09",
+     "ly": "Dòng vốn: bài 11/12 nêu Mitsubishi thành cổ đông Masan Consumer (giá trị thương vụ không công bố); bài này có MCH bị bán ròng 1.935 tỷ, phần lớn qua thỏa thuận phiên 8/12 — nguồn không nối hai việc."
     }
    ],
    "tk": [
@@ -403,7 +407,7 @@ window.TNO = {
      "Nhóm công nghệ — mã đầu ngành được khối ngoại mua ròng cả 5 phiên, nhiều nhất tuần"
     ],
     "batLoi": [
-     "Hàng tiêu dùng — mã đầu ngành bị bán ròng 1.935 tỷ, phần lớn qua thỏa thuận trong một phiên",
+     "Hàng tiêu dùng — lượng bán ròng lớn dồn vào một mã đầu ngành, phần lớn qua thỏa thuận một phiên; nguồn không nêu lý do",
      "Năng lượng — có tên trong danh sách bán ròng nhiều nhất tuần (172,2 tỷ)"
     ],
     "dongTien": "Nếu khối ngoại tiếp tục chọn lọc như tuần này, dòng tiền ngoại có thể còn nghiêng về nhóm công nghệ; nhóm ngân hàng đang phân hóa. Nếu những khoản bán lớn qua thỏa thuận như phiên 8/12 không lặp lại, áp lực bán ròng ở phiên thứ Hai 14/12 có thể nhẹ hơn.",
@@ -418,7 +422,8 @@ window.TNO = {
    "phien": "2026-12-12-07h",
    "lq": [
     "20261211-21h-01",
-    "20261212-07h-07"
+    "20261212-07h-07",
+    "20261211-14h-09"
    ]
   },
   {
@@ -1119,8 +1124,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 85,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: xếp danh sách việc của một khách vào ba loại."
+      "gt": 75,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: thử xếp danh sách việc của một khách vào ba loại, cần chỉnh cho từng ngành khách."
      }
     ]
    },
@@ -1406,8 +1411,8 @@ window.TNO = {
      },
      {
       "ten": "Khả năng tự động hóa",
-      "gt": 65,
-      "ly": "Tự động phần lớn, người chỉ duyệt: tác tử tìm hàng và canh giá; khâu thanh toán phần lớn vẫn do người làm (tác tử dưới 0,5%)."
+      "gt": 55,
+      "ly": "Chỉ tự động phần phụ, việc chính làm tay: tác tử tìm hàng, canh giá; khâu thanh toán phần lớn vẫn do người làm (tác tử dưới 0,5% theo Adyen)."
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
@@ -1608,9 +1613,9 @@ window.TNO = {
    },
    "chuoi": [
     "CMC thuê hơn 30.200 m² làm trung tâm dữ liệu",
-    "Nếu triển khai, đơn hàng máy chủ, làm mát có thể tăng",
-    "Nhà cung cấp thiết bị có thể mở rộng sản xuất",
-    "Nhu cầu điện ở khu công nghệ cao có thể tăng"
+    "Nếu vận hành, trung tâm có thể cần thêm điện, làm mát",
+    "Đơn hàng thiết bị làm mát, máy chủ có thể tăng",
+    "Nhà cung cấp thiết bị có thể cần thêm vốn lưu động"
    ],
    "phien": "2026-12-12-07h",
    "lq": [
@@ -1694,7 +1699,7 @@ window.TNO = {
      "Bậc miễn phí có hạn mức",
      "Bản trả phí cho thương mại"
     ],
-    "vietNam": "Nhóm tương ứng: người làm khóa học online, hội thảo, podcast cần chép lời buổi ghi âm (bài ví dụ chép 10 giờ ghi âm tốn khoảng 1,9 USD). Tiếng Việt bài không có số, cần tự thử.",
+    "vietNam": "Nhóm tương ứng: người làm khóa học online, hội thảo, podcast cần chép lời buổi ghi âm; giá niêm yết 0,19 USD/giờ. Tiếng Việt bài không có số, cần tự thử.",
     "ruiRo": "Tiếng Phổ thông kém tiếng Anh (khoảng 7/100 chữ sai theo tiết lộ không rõ nguồn); tách người nói tối đa 8 người chỉ với bản ghi dưới 15 phút, thế hệ trước là 30 phút; dữ liệu ở bậc miễn phí có thể được Google dùng để cải thiện sản phẩm.",
     "diem": [
      {
