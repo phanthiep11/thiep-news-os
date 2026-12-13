@@ -185,7 +185,7 @@ window.TNO = {
    "loai": "tong-hop",
    "noiBat": true,
    "capNhat": false,
-   "tieuDe": "Bản tin 21h 13/12: dự thảo Thông tư 121 thêm trần trái phiếu 15%; OpenAI: điện trung bình gần 9 lần trung vị",
+   "tieuDe": "Bản tin 21h 13/12: dự thảo Thông tư 121 nêu trần trái phiếu một tổ chức 15%; OpenAI: điện trung bình gấp gần 9 lần",
    "tieuDeNgan": "Bản tin 21h · 13/12",
    "phuDe": "Tổng Biên Tập tổng hợp 16 bài từ Bản tin tài chính và Bản tin AI Trung Quốc khung 20h ngày 13/12 (Chủ Nhật, chứng khoán nghỉ).",
    "tomTat": "Dự thảo sửa Thông tư 121 thêm trần trái phiếu một tổ chức phát hành 15% vốn chủ sở hữu, hiệu lực dự kiến 1/3/2027. Hà Nội chấm dứt 32 dự án chậm. Theo báo cáo OpenAI (36Kr thuật lại), truy vấn trung vị 0,33 Wh, trung bình gần 9 lần.",
@@ -259,11 +259,11 @@ window.TNO = {
        "id": "20261213-21h-02"
       },
       {
-       "t": "Chi phí chạy AI: GenK nói chi phí mô hình cao khiến vốn quyết định số phận Cursor, Augment Code; báo cáo OpenAI cho thấy truy vấn nặng kiểu Codex kéo điện trung bình lên gần 9 lần trung vị.",
+       "t": "Chi phí chạy AI: GenK nói chi phí mô hình cao khiến vốn quyết định số phận Cursor, Augment Code; báo cáo OpenAI ghi điện trung bình gần 9 lần trung vị, bài 36Kr lấy ví dụ Codex chạy cả ngày.",
        "id": "20261213-21h-09"
       },
       {
-       "t": "Dòng vốn: Nscale dừng xây vì chưa có vốn, Nvidia cảnh báo đối tác đám mây AI khó huy động vốn; nếu vốn hạ tầng khó, startup AI phụ thuộc đám mây có thể chịu thêm áp lực.",
+       "t": "Chuỗi cung ứng: bài Huxiu cảnh báo chu kỳ chip nhớ có thể quay đầu sớm; bài 14h 13/12 nêu thương mại Hàn Quốc phụ thuộc lớn vào bán dẫn, hàng Hàn sang Việt Nam tăng mạnh — nếu chu kỳ đổi chiều, dòng hàng này có thể chậm lại.",
        "id": "20261213-21h-10"
       }
      ]
@@ -319,7 +319,7 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": true,
    "capNhat": true,
-   "tieuDe": "Cập nhật: dự thảo Thông tư 121 thêm trần trái phiếu một tổ chức phát hành 15% vốn chủ sở hữu; TCBS trung tính",
+   "tieuDe": "Cập nhật: dự thảo Thông tư 121 nêu trần trái phiếu một tổ chức phát hành 15% vốn chủ sở hữu; TCBS trung tính",
    "tieuDeNgan": "Dự thảo Thông tư 121: trái phiếu một tổ chức tối đa 15%",
    "phuDe": "Dự thảo thêm trần trái phiếu một tổ chức phát hành 15% và mỗi khoản vay margin tối đa 3 tháng; hiệu lực dự kiến 1/3/2027, chưa phải quy định chính thức.",
    "tomTat": "Dự thảo sửa Thông tư 121: trái phiếu một tổ chức phát hành tối đa 15% vốn chủ sở hữu, tổng 70%; mỗi khoản vay margin tối đa 3 tháng. TCBS đánh giá trung tính. Hiệu lực dự kiến 1/3/2027.",
@@ -852,10 +852,10 @@ window.TNO = {
     "coHoi": "Dạy buổi học AI cho chủ doanh nghiệp địa phương lập kế hoạch năm có kịch bản cơ sở và kịch bản thấp, để khi một nguồn thu lớn giảm như mảng điện của Vĩnh Long thì kế hoạch vẫn dùng được."
    },
    "chuoi": [
-    "Nhiệt điện Vĩnh Long giảm, gió – mặt trời không bù đủ",
-    "Nguồn điện tại chỗ cho nhà máy có thể kém ổn định",
-    "Nhà đầu tư công nghiệp có thể chọn tỉnh khác",
-    "FDI mới vào tỉnh có thể tiếp tục thấp"
+    "Sản xuất điện Vĩnh Long giảm 4,94%",
+    "Nhà máy điện có thể giảm mua nhiên liệu, dịch vụ",
+    "Doanh nghiệp cung ứng cho nhà máy có thể mất đơn",
+    "Việc làm quanh nhà máy điện có thể chững lại"
    ],
    "phien": "2026-12-13-21h",
    "lq": [
@@ -1095,7 +1095,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261213-21h-11",
-     "ly": "Chi phí: GenK nêu chi phí chạy mô hình AI cao khiến vốn quyết định; báo cáo OpenAI (bài -11) cho thấy truy vấn nặng kiểu Codex chạy liên tục kéo điện trung bình lên gần 9 lần trung vị, nên công cụ viết mã chạy nhiều truy vấn nặng có thể đẩy chi phí vận hành lên cao."
+     "ly": "Chi phí: GenK nêu chi phí chạy mô hình AI cao khiến vốn quyết định; theo báo cáo OpenAI (bài 11), điện trung bình mỗi truy vấn gần 9 lần trung vị, bài 36Kr lấy ví dụ Codex chạy liên tục cả ngày — nếu công cụ viết mã chạy nhiều truy vấn nặng, chi phí vận hành có thể cao."
     },
     {
      "id": "20261213-21h-10",
@@ -1215,6 +1215,10 @@ window.TNO = {
     {
      "id": "20261210-21h-06",
      "ly": "Chi phí: giá hợp đồng DRAM quý 1/2026 +93–98% theo TrendForce; nếu HBM còn chiếm wafer như bài nêu, giá DRAM thường có thể còn chịu sức ép."
+    },
+    {
+     "id": "20261213-14h-06",
+     "ly": "Chuỗi cung ứng: bài 14h 13/12 nêu thương mại Hàn Quốc phụ thuộc lớn vào bán dẫn, hàng Hàn sang Việt Nam tăng mạnh và đã có lo ngại chip qua đỉnh; nếu chu kỳ bộ nhớ quay đầu sớm như bài Huxiu cảnh báo, dòng chip Hàn sang Việt Nam có thể chậm lại."
     }
    ],
    "tk": [
@@ -1255,7 +1259,8 @@ window.TNO = {
     "20261213-21h-02",
     "20261213-21h-09",
     "20261213-07h-11",
-    "20261210-21h-06"
+    "20261210-21h-06",
+    "20261213-14h-06"
    ]
   },
   {
@@ -1316,7 +1321,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261213-21h-09",
-     "ly": "Chi phí: truy vấn nặng (bài lấy ví dụ Codex chạy liên tục cả ngày) kéo điện trung bình lên gần 9 lần trung vị; GenK (bài -09) nói chi phí chạy mô hình AI cao khiến vốn quyết định với công cụ viết mã."
+     "ly": "Chi phí: theo báo cáo OpenAI, điện trung bình gần 9 lần trung vị vì số ít truy vấn nặng (bài 36Kr lấy ví dụ Codex chạy liên tục cả ngày); GenK (bài 09) nói chi phí chạy mô hình AI cao khiến vốn quyết định với công cụ viết mã."
     }
    ],
    "tk": [
@@ -1346,8 +1351,8 @@ window.TNO = {
      },
      {
       "ten": "Khả năng tự động hóa",
-      "gt": 50,
-      "ly": "Chỉ tự động phần phụ, việc chính làm tay: AI tóm tắt báo cáo, người chọn ví dụ và kiểm từng con số."
+      "gt": 65,
+      "ly": "Tự động phần lớn, người chỉ duyệt: AI tóm tắt báo cáo và dựng bản nháp bài, người chọn ví dụ và duyệt từng con số."
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
@@ -1449,8 +1454,8 @@ window.TNO = {
     "coHoi": "Làm một checklist một trang với ba câu hỏi (đã nối lưới chưa, đã lắp thiết bị chưa, đã chạy đầy chưa) để chủ doanh nghiệp tự hỏi khi nghe một dự án AI hoặc hạ tầng “khủng”; dùng ở phần mở đầu buổi tư vấn."
    },
    "chuoi": [
-    "Tác giả ước chỉ mười mấy % lượng ký sẽ chạy",
-    "Nếu đúng, đơn thiết bị có thể thấp hơn số ký",
+    "Ulanqab ký hơn 25 GW dự án tính toán",
+    "Nếu tác giả ước đúng, đơn thiết bị có thể thấp hơn",
     "Hãng cung cấp máy chủ, GPU có thể hạ dự báo",
     "Đầu tư mở rộng sản xuất thiết bị có thể chậm"
    ],
@@ -1532,7 +1537,7 @@ window.TNO = {
     "taiSao": "Theo tác giả: Huawei vừa mua chip vừa bán máy; dòng máy tầm trung Xingmang (星芒) bán số lượng lớn kéo sản lượng Kirin lên, giá mỗi chip giảm, và dòng Mate, Pura cũng hạ được chi phí (phép tính bài dẫn lại từ báo chí). Tác giả nói chip điện thoại Kirin và chip AI Ascend phải chia nhau công suất SMIC.",
     "kinhTe": "Theo tác giả, công suất 7nm là giới hạn chung của nhiều bên: Yu Chengdong (余承东, Huawei) thừa nhận chip điện thoại và Ascend tranh nhau một phần công suất. Bài cũng nêu hạn chế: chi phí mỗi tấm wafer cao hơn TSMC 40–50%, và một phần thị phần 21,1% của Huawei có thể là hàng còn tồn ở kênh phân phối.",
     "huongLoi": [
-     "Nhóm thiết kế chip AI nội địa dùng chung dây chuyền SMIC: bài nói Cambricon, Horizon Robotics, Biren cũng được hưởng khi SMIC giao hàng tốt hơn"
+     "Nhóm thiết kế chip AI nội địa dùng chung dây chuyền SMIC: theo bài, nhóm này cũng được hưởng khi SMIC giao hàng tốt hơn"
     ],
     "batLoi": [
      "Hãng chỉ làm chip, không có lượng máy: bài nói không có sản lượng máy để chia phí cố định",
@@ -1715,13 +1720,13 @@ window.TNO = {
     "kinhTe": "Theo Rebel Ports, nếu cả châu Âu và Mỹ chuyển sang mua cẩu châu Âu, các hãng châu Âu phải tăng công suất lên khoảng 3 lần mức hiện nay và sẽ đòi người mua cam kết đơn nhiều năm, nên người mua mất cơ hội ép giá từng lần. Luận điểm chính của bài: mỗi cảng tự chọn giá rẻ nhất thì cả châu Âu dần mất lựa chọn. Một cẩu bờ dùng 20–25 năm (TT Club).",
     "huongLoi": [
      "Hãng cẩu châu Âu: nếu người mua chuyển sang họ, Rebel Ports nói họ sẽ đòi cam kết đơn nhiều năm",
-     "Hãng thiết bị bến cảng khác ở Rotterdam: Konecranes cấp tới 71 xe tự hành, Kuenz cấp 62 cẩu giàn bãi"
+     "Hãng thiết bị bến cảng châu Âu khác: đã có phần ở Rotterdam (xe tự hành, cẩu giàn bãi)"
     ],
     "batLoi": [
      "Nhà khai thác bến mua cẩu: mất cơ hội ép giá từng lần nếu phải cam kết đơn nhiều năm",
      "Hãng cẩu Trung Quốc ở châu Âu: doanh thu châu Âu tăng nhưng lãi gộp châu Âu chỉ khoảng 1,8% (tác giả tính)"
     ],
-    "dongTien": "Nếu việc đánh giá của EU dẫn tới hạn chế mua cẩu Trung Quốc, đơn hàng có thể dịch sang hãng châu Âu như Liebherr, kèm cam kết đơn nhiều năm theo Rebel Ports. Nếu đánh giá không dẫn tới biện pháp, đơn hàng có thể ở lại hãng giá rẻ nhất như trong thầu Felixstowe.",
+    "dongTien": "Nếu việc đánh giá của EU dẫn tới hạn chế mua cẩu Trung Quốc, đơn hàng có thể dịch sang hãng châu Âu, kèm cam kết đơn nhiều năm theo Rebel Ports. Nếu đánh giá không dẫn tới biện pháp, đơn hàng có thể ở lại hãng giá rẻ nhất như trong thầu Felixstowe.",
     "coHoi": "Viết một case study (tình huống) một trang cho tài liệu khóa học bán hàng B2B: thầu Felixstowe chấm chi phí 60%, giao hàng 20%, giá thấp hơn dự toán khoảng 16% — người mua chọn theo giá hay theo cả rủi ro phụ thuộc một bên."
    },
    "chuoi": [
@@ -34873,7 +34878,7 @@ window.TNO = {
    "nguon": "Tổng Biên Tập AI",
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 21h 13/12: dự thảo Thông tư 121 thêm trần trái phiếu 15%; OpenAI: điện trung bình gần 9 lần trung vị",
+   "tieuDe": "Bản tin 21h 13/12: dự thảo Thông tư 121 nêu trần trái phiếu một tổ chức 15%; OpenAI: điện trung bình gấp gần 9 lần",
    "tomTat": "Dự thảo sửa Thông tư 121 thêm trần trái phiếu một tổ chức phát hành 15% vốn chủ sở hữu, hiệu lực dự kiến 1/3/2027. Hà Nội chấm dứt 32 dự án chậm. Theo báo cáo OpenAI (36Kr thuật lại), truy vấn trung vị 0,33 Wh, trung bình gần 9 lần.",
    "noiDung": "",
    "tao": 1797172080000,
@@ -34885,7 +34890,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: dự thảo Thông tư 121 thêm trần trái phiếu một tổ chức phát hành 15% vốn chủ sở hữu; TCBS trung tính",
+   "tieuDe": "Cập nhật: dự thảo Thông tư 121 nêu trần trái phiếu một tổ chức phát hành 15% vốn chủ sở hữu; TCBS trung tính",
    "tomTat": "Dự thảo sửa Thông tư 121: trái phiếu một tổ chức phát hành tối đa 15% vốn chủ sở hữu, tổng 70%; mỗi khoản vay margin tối đa 3 tháng. TCBS đánh giá trung tính. Hiệu lực dự kiến 1/3/2027.",
    "noiDung": "Dữ kiện:\n- Dự thảo sửa Thông tư 121/2020/TT-BTC thêm chương riêng về cho vay ký quỹ (margin), giới hạn đầu tư trái phiếu doanh nghiệp và quản lý tiền nhà đầu tư; hiệu lực dự kiến 1/3/2027 (VietnamBiz 14:35 13/12)\n- Trái phiếu doanh nghiệp: tổng mức 70% vốn chủ sở hữu, một tổ chức phát hành tối đa 15%; góp vốn vào một tổ chức hoặc dự án tối đa 15% (VietnamBiz 14:35 13/12)\n- Margin: trần dư nợ 200% vốn chủ sở hữu giữ nguyên; mỗi khoản vay tối đa 3 tháng, mỗi lần gia hạn tối đa 3 tháng (VietnamBiz 14:35 13/12)\n- TCBS (báo cáo 4/12) đánh giá trung tính; dư nợ margin của 10 công ty niêm yết lớn nhất cuối tháng 9 là 237.381 tỷ (+1,2% so cuối quý II), bằng 100,1% vốn chủ sở hữu của nhóm (VietnamBiz 14:35 13/12)\n- Công ty vượt hạn mức có 1 năm để điều chỉnh; hợp đồng ký quỹ đã ký được thực hiện tiếp 6 tháng; hạn góp ý 12/12/2026 đã qua khi bài đăng (VietnamBiz 14:35 13/12)\n\nGóc nhìn: Đây là dự thảo lấy góp ý, chưa phải quy định chính thức. Điều đáng theo dõi ở bản chốt: hạn mức công ty mẹ có tính theo báo cáo tài chính riêng hay không.",
    "tao": 1797172080000,
