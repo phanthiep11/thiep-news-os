@@ -263,11 +263,11 @@ window.TNO = {
        "id": "20261213-07h-03"
       },
       {
-       "t": "Chi phí vốn: tín dụng tăng nhanh hơn huy động (bài 03) là điểm yếu tín dụng/GDP khoảng 155% mà S&I Ratings nêu khiến Việt Nam chưa lên ngưỡng đầu tư; nếu kéo dài, đích 2030 có thể khó hơn.",
+       "t": "Chi phí vốn: tín dụng tăng khoảng 14,4% đến đầu tháng 12, cao hơn mức tăng trưởng 8,4% IMF dự báo; nếu kéo dài, tín dụng/GDP khoảng 155% — lý do S&I nêu khiến Việt Nam chưa lên hạng — khó giảm.",
        "id": "20261213-07h-02"
       },
       {
-       "t": "Chi phí: theo báo Hàn bài dẫn, công suất chip nhớ Samsung 2027–2029 phần lớn đã bị khoá; cùng giá hợp đồng DRAM quý 1/2026 +93–98% (TrendForce, bài 10/12), giá máy cho đội dựng video, AI có thể khó giảm.",
+       "t": "Chi phí: nếu chip nhớ thiếu đến 2027 như báo Hàn và TrendForce dự báo, giá hàng điện tử có thể khó giảm — loại lạm phát quan chức Fed đã cảnh báo; Fed giữ lãi suất cao thì giả định \"tăng một lần\" của ING cho vàng có thể lệch.",
        "id": "20261213-07h-11"
       }
      ]
@@ -284,7 +284,7 @@ window.TNO = {
        "id": "20261213-07h-10"
       },
       {
-       "t": "Rủi ro: qua đêm liên ngân hàng 7,16% phiên cuối tháng 11, thuế gia hạn lần lượt đến hạn nộp — doanh nghiệp vay ngắn hạn cuối năm có thể chịu lãi cao hơn.",
+       "t": "Rủi ro: tín dụng tăng nhanh hơn huy động, thuế gia hạn lần lượt đến hạn nộp — nhu cầu vốn cuối năm tăng; VCBS dự báo lợi suất trái phiếu Chính phủ có thể ngừng giảm.",
        "id": "20261213-07h-03"
       },
       {
@@ -305,7 +305,7 @@ window.TNO = {
        "id": "20261213-07h-09"
       },
       {
-       "t": "Trong tháng: làm video AI ngắn giải thích vì sao qua đêm liên ngân hàng từ có lúc 3,81% đầu tháng 11 lên 7,16% cuối tháng, cho chủ doanh nghiệp đang vay ngắn hạn.",
+       "t": "Trong tháng: làm video AI ngắn giải thích \"tín dụng tăng nhanh hơn huy động\" ảnh hưởng gì tới khoản vay cuối năm của doanh nghiệp nhỏ.",
        "id": "20261213-07h-03"
       }
      ]
@@ -474,7 +474,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261213-07h-03",
-     "ly": "Chi phí vốn: S&I Ratings nêu tín dụng/GDP khoảng 155% là một lý do Việt Nam chưa lên hạng; bài 03 nêu tín dụng tăng khoảng 14,4% đến đầu tháng 12, nhanh hơn huy động — nếu nhịp này kéo dài, điểm cản đó có thể còn nguyên."
+     "ly": "Chi phí vốn: S&I Ratings nêu tín dụng/GDP khoảng 155% là một lý do Việt Nam chưa lên hạng; bài 03 nêu tín dụng tăng khoảng 14,4% đến đầu tháng 12, cao hơn mức tăng trưởng 8,4% IMF dự báo — nếu nhịp này kéo dài, tỷ lệ đó có thể chưa giảm."
     }
    ],
    "tk": [
@@ -501,8 +501,9 @@ window.TNO = {
     "coHoi": "Thêm phần ‘đọc bản tin xếp hạng tín nhiệm bằng AI’ vào buổi học cho chủ doanh nghiệp có kế hoạch vay quốc tế: dán bài vào AI, nhờ tách lý do chưa lên hạng và các biến cần theo dõi."
    },
    "chuoi": [
-    "S&I Ratings đánh giá Việt Nam cách ngưỡng đầu tư một bậc",
-    "Nếu ước tính đúng, chi phí vay quốc tế có thể giảm",
+    "S&I Ratings: Việt Nam cách ngưỡng đầu tư một bậc",
+    "Nếu được nâng hạng, phần bù rủi ro có thể giảm",
+    "Chi phí vay quốc tế của doanh nghiệp có thể giảm",
     "Doanh nghiệp có thể huy động vốn ngoại nhiều hơn",
     "Đầu tư mở rộng của doanh nghiệp có thể tăng"
    ],
@@ -535,7 +536,7 @@ window.TNO = {
    "anh": null,
    "dk": [
     "Sau 11 tháng Kho bạc Nhà nước huy động 392.397 tỷ, đạt 98,1% kế hoạch đã điều chỉnh 400.000 tỷ (thấp hơn kế hoạch ban đầu 100.000 tỷ); còn cần 7.603 tỷ (VnEconomy 17:10 12/12)",
-    "Tháng 11 huy động 23.974 tỷ (−65,44% so tháng 10) qua 16 phiên, tỷ lệ trúng 69,5%; lãi suất trúng thầu bình quân 4,37%/năm (VnEconomy 17:10 12/12)",
+    "Tháng 11 huy động 23.974 tỷ (−65,44% so tháng 10) qua 16 phiên, tỷ lệ trúng 69,5%; kỳ hạn 10 năm trúng 17.356 tỷ (72,4%); lãi suất trúng thầu bình quân 4,37%/năm (VnEconomy 17:10 12/12)",
     "Liên ngân hàng phiên cuối tháng 11: qua đêm 7,16%, 1 tuần 7,09%, 3 tháng 8,52%; đầu tháng có lúc qua đêm 3,81% (VnEconomy 17:10 12/12)",
     "Giao dịch thứ cấp tháng 11 là 322.083 tỷ (−30,8%); lợi suất 10 năm chốt tháng 4,43% (VnEconomy 17:10 12/12)",
     "Tín dụng tăng khoảng 14,4% đến đầu tháng 12, nhanh hơn huy động; NHNN bơm gần 50.000 tỷ qua hoán đổi USD/VND kỳ hạn 6 tháng ngày 6/11 (VnEconomy 17:10 12/12)"
@@ -563,11 +564,15 @@ window.TNO = {
      "huong": "tang"
     }
    ],
-   "gn": "Chú ý mốc thời gian: 7,16% là phiên cuối tháng 11, đầu tháng có lúc qua đêm là 3,81%; đừng đọc như lãi suất hiện nay. Việc lợi suất đi ngang trong tháng cuối năm là dự báo của Chứng khoán Vietcombank (VCBS).",
+   "gn": "Chú ý mốc thời gian: 7,16% là phiên cuối tháng 11, đầu tháng có lúc 3,81%; đừng đọc như lãi suất hiện nay. Biến đáng theo dõi là chênh lệch tín dụng – huy động; việc lợi suất đi ngang là dự báo của Chứng khoán Vietcombank (VCBS).",
    "lienHe": [
     {
      "id": "20261213-07h-01",
      "ly": "Nợ công: kỳ hạn 10 năm chiếm 72,4% lượng trúng thầu tháng 11; Kiểm toán Nhà nước nêu chính việc phát hành dồn kỳ hạn 10 năm làm nợ đến hạn năm 2035 tăng gần 3,2 lần bình quân."
+    },
+    {
+     "id": "20261210-07h-05",
+     "ly": "Lãi suất: mức qua đêm 7,16% là phiên cuối tháng 11; bài Tổng Biên Tập ngày 10/12 ghi lãi qua đêm đã hạ xuống đầu tháng 12 — đọc 7,16% như đỉnh cuối tháng, không phải mức hiện tại."
     },
     {
      "id": "20261212-21h-08",
@@ -575,7 +580,7 @@ window.TNO = {
     },
     {
      "id": "20261213-07h-02",
-     "ly": "Chi phí vốn: tín dụng tăng nhanh hơn huy động ở bài này chính là điểm yếu \"phụ thuộc vốn ngân hàng\" mà S&I Ratings nêu khi giải thích vì sao Việt Nam chưa lên ngưỡng đầu tư."
+     "ly": "Chi phí vốn: tín dụng tăng khoảng 14,4% đến đầu tháng 12, cao hơn mức tăng trưởng 8,4% IMF dự báo (bài 02) — nếu nhịp này kéo dài, tỷ lệ tín dụng/GDP khoảng 155% mà S&I Ratings nêu là lý do chưa lên hạng có thể chưa giảm."
     }
    ],
    "tk": [
@@ -589,26 +594,27 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Sau 11 tháng, Kho bạc Nhà nước huy động 392.397 tỷ đồng trái phiếu Chính phủ, đạt 98,1% kế hoạch đã điều chỉnh 400.000 tỷ; tháng 12 dự kiến phát hành khoảng 7.600 tỷ. Lãi suất liên ngân hàng qua đêm phiên cuối tháng 11 lên 7,16%.",
     "taiSao": "Theo bài, tín dụng (khoảng 14,4% đến đầu tháng 12) tăng nhanh hơn huy động nên ngân hàng khó mua thêm trái phiếu trong ngắn hạn. Ngân hàng Thế giới ước chênh lệch tín dụng – tiền gửi khoảng 2,6 triệu tỷ, khoảng 20% GDP 2025.",
-    "kinhTe": "Nếu ngân hàng tiếp tục thiếu thanh khoản vào cuối năm, chi phí vốn ngắn hạn có thể cao hơn, với cả doanh nghiệp đi vay lẫn Nhà nước huy động. Bài nêu nhu cầu vốn cuối năm tăng khi các khoản thuế được gia hạn lần lượt đến hạn nộp.",
+    "kinhTe": "Nếu tín dụng còn tăng nhanh hơn huy động, ngân hàng có ít tiền hơn để mua trái phiếu Chính phủ, và lợi suất khó giảm thêm — VCBS dự báo lợi suất có thể ngừng giảm, đi ngang trong tháng cuối năm. Nhu cầu vốn cuối năm còn tăng khi các khoản thuế được gia hạn lần lượt đến hạn nộp.",
     "huongLoi": [
-     "Ngân hàng còn thanh khoản dư: cho vay liên ngân hàng ngắn hạn được mức lãi suất cao hơn"
+     "Ngân hàng có nguồn huy động dồi dào: còn dư địa mua trái phiếu Chính phủ khi ngân hàng khác phải đứng ngoài"
     ],
     "batLoi": [
-     "Doanh nghiệp vay vốn ngắn hạn cuối năm: chi phí vốn có thể tăng khi liên ngân hàng ở mức cao",
-     "Ngân hàng thiếu thanh khoản: khó mua thêm trái phiếu Chính phủ trong ngắn hạn theo bài"
+     "Doanh nghiệp vay vốn cuối năm: nhu cầu vốn tăng khi thuế gia hạn đến hạn nộp, trong khi ngân hàng thiếu nguồn huy động",
+     "Ngân hàng tăng tín dụng nhanh hơn huy động: khó mua thêm trái phiếu Chính phủ trong ngắn hạn theo bài"
     ],
     "dongTien": "Nếu lãi suất liên ngân hàng giữ ở mức cao thì ngân hàng có thể ưu tiên giữ thanh khoản hơn mua trái phiếu; nếu VCBS dự báo đúng và lợi suất đi ngang thì dòng vốn vào trái phiếu Chính phủ có thể ổn định trong tháng cuối năm.",
-    "coHoi": "Làm video ngắn bằng AI giải thích ‘vì sao lãi suất liên ngân hàng từ có lúc 3,81% đầu tháng 11 lên 7,16% phiên cuối tháng’, vẽ dòng tiền giữa các ngân hàng, dành cho chủ doanh nghiệp đang vay ngắn hạn."
+    "coHoi": "Làm video ngắn bằng AI giải thích \"tín dụng tăng nhanh hơn huy động\" nghĩa là gì với khoản vay cuối năm của một doanh nghiệp nhỏ, vẽ dòng tiền gửi – cho vay – trái phiếu."
    },
    "chuoi": [
-    "Qua đêm liên ngân hàng cuối tháng 11 lên 7,16%",
-    "Ngân hàng có thể tăng giá cho vay vốn ngắn hạn",
-    "Doanh nghiệp vay ngắn hạn có thể chịu chi phí cao hơn",
-    "Doanh nghiệp có thể hoãn hoặc thu hẹp vay mở rộng"
+    "Tín dụng tăng khoảng 14,4%, nhanh hơn huy động",
+    "Ngân hàng có thể bớt mua thêm trái phiếu Chính phủ",
+    "Lợi suất trái phiếu có thể ngừng giảm, đi ngang",
+    "Chi phí vay dài hạn của Nhà nước có thể khó giảm"
    ],
    "phien": "2026-12-13-07h",
    "lq": [
     "20261213-07h-01",
+    "20261210-07h-05",
     "20261212-21h-08",
     "20261213-07h-02"
    ]
@@ -642,7 +648,7 @@ window.TNO = {
     "Bán Nguyễn Kim cho Pico Holdings hoàn tất ngày 23/4/2026: VnExpress ghi 950 tỷ đồng, CafeF ghi giá trị doanh nghiệp 36 triệu USD, khoảng 853 tỷ (VnExpress 05:07 13/12, CafeF 00:13 13/12)",
     "Tiết kiệm chi phí dự kiến hơn 200 triệu baht năm nay; bà Wallaya Chirathivat (Chủ tịch Central Group) nói tập đoàn sẽ đầu tư thêm 1,5 tỷ USD trong thập niên tới (VnExpress 05:07 13/12)"
    ],
-   "bc": "Quý III là quý đầu tiên tập đoàn không còn mảng Nguyễn Kim; Việt Nam là thị trường lớn thứ hai của Central Retail. Độ tin cậy: hai báo lệch số (mức giảm, tỷ trọng, giá bán Nguyễn Kim); CafeF còn ghi doanh thu ‘34,1 triệu baht’ nhưng quy đổi 25.600 tỷ đồng chỉ khớp ‘tỷ baht’, nên chữ ‘triệu’ nhiều khả năng là lỗi đánh máy.",
+   "bc": "Quý III là quý đầu tiên tập đoàn không còn mảng Nguyễn Kim; Việt Nam là thị trường lớn thứ hai của Central Retail. Độ tin cậy: hai báo lệch số (mức giảm, tỷ trọng, giá bán Nguyễn Kim); CafeF còn ghi doanh thu ‘34,1 triệu baht’ nhưng quy đổi 25.600 tỷ đồng chỉ khớp ‘tỷ baht’, nên chữ ‘triệu’ nhiều khả năng là lỗi đánh máy. Theo CafeF, quý IV tập đoàn mở GO! Tuyên Quang và 3 cửa hàng go!; năm 2027 thêm 3–5 đại siêu thị GO! và 5–6 cửa hàng go!.",
    "cs": [
     {
      "ten": "Doanh thu Việt Nam 9 tháng",
@@ -669,7 +675,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261211-14h-09",
-     "ly": "Đơn hàng: bài 04 nêu thực phẩm là mảng lớn nhất còn tăng (29,8 tỷ baht) và kế hoạch thêm 3–5 đại siêu thị GO! năm 2027 (CafeF); nếu kế hoạch chạy, nhà sản xuất hàng tiêu dùng trong nước như Masan Consumer — vừa có Mitsubishi làm cổ đông (bài 11/12) — có thể có thêm kênh phân phối."
+     "ly": "Dòng vốn: tập đoàn nước ngoài tăng cam kết vào bán lẻ – hàng tiêu dùng Việt Nam: Central Group nói sẽ đầu tư thêm 1,5 tỷ USD trong thập niên tới; Mitsubishi vừa thành cổ đông Masan Consumer (bài 11/12). Hai thương vụ độc lập, nguồn không nói bên nào cung hàng cho bên nào."
     }
    ],
    "tk": [
@@ -767,6 +773,10 @@ window.TNO = {
     {
      "id": "20261212-14h-07",
      "ly": "Giá vàng: vàng SJC 132–136 triệu đồng/lượng ngày 12/12 đi theo vàng thế giới tính bằng USD; nếu vàng thế giới phục hồi như ING dự báo cho quý IV/2027, giá trong nước có thể bị kéo lên theo."
+    },
+    {
+     "id": "20261213-07h-11",
+     "ly": "Lãi suất: ING dựng dự báo vàng trên giả định Fed tăng một lần rồi giữ; nếu chip nhớ thiếu đến 2027 như bài 11 dẫn dự báo, giá hàng điện tử có thể khó giảm — loại lạm phát quan chức Fed đã cảnh báo (bài 12/12) — và Fed có thể giữ lãi suất cao lâu hơn giả định của ING."
     }
    ],
    "tk": [
@@ -799,7 +809,8 @@ window.TNO = {
    "phien": "2026-12-13-07h",
    "lq": [
     "20261212-14h-02",
-    "20261212-14h-07"
+    "20261212-14h-07",
+    "20261213-07h-11"
    ]
   },
   {
@@ -985,7 +996,7 @@ window.TNO = {
    "id": "20261213-07h-08",
    "loai": "phan-tich",
    "noiBat": false,
-   "tieuDe": "Tuần 7–11/12: VIC góp gần 18,7 điểm giữ VN-Index đi ngang; VCB, MCH, BID kéo lùi",
+   "tieuDe": "Cập nhật: tuần 7–11/12 VIC góp gần 18,7 điểm giữ VN-Index đi ngang; VCB, MCH, BID kéo lùi",
    "tieuDeNgan": "Tuần 7–11/12: VIC giữ VN-Index, VCB và MCH kéo lùi",
    "phuDe": "VN-Index kết tuần 1.660,1 điểm, gần như đi ngang dù phiên 9/12 có lúc tăng tới 29 điểm; bài nêu Fed tăng lãi suất 0,25 điểm % là tin nổi bật nhất trong tuần.",
    "tomTat": "Theo Vietstock (dữ liệu FILI), VN-Index kết tuần 7–11/12 ở 1.660,1 điểm, gần như đi ngang; VIC đóng góp gần 18,7 điểm, VCB, MCH, BSR, BID kéo lùi. Giá trị giao dịch bình quân khoảng 14,6 nghìn tỷ đồng/phiên.",
@@ -1057,7 +1068,7 @@ window.TNO = {
     "taiSao": "Theo Vietstock (dữ liệu FILI), điểm đóng góp của VIC giữ cho chỉ số đi ngang, bù lại phần kéo giảm từ nhóm ngân hàng. Bài nêu Fed tăng lãi suất 0,25 điểm % là tin nổi bật nhất tuần; bài không nêu khối ngoại, tự doanh.",
     "kinhTe": "Bài là tổng kết một tuần giao dịch, không nói về kinh tế thực. Chỉ số đi ngang che sự phân hóa: một mã vốn hóa lớn đỡ điểm, nhiều ngân hàng lớn kéo lùi. Khi chỉ số dựa vào vài mã, biến động của các mã đó có thể kéo cả chỉ số trong ngắn hạn.",
     "huongLoi": [
-     "Nhóm vốn hóa lớn bất động sản – đa ngành: đóng góp điểm dương nhiều nhất tuần, giữ chỉ số không giảm"
+     "Nhóm vốn hóa lớn bất động sản – đa ngành: nếu còn được đỡ giá, nhóm này tiếp tục quyết định hướng chỉ số khi ngân hàng lớn yếu"
     ],
     "batLoi": [
      "Nhóm ngân hàng phân hóa: các mã vốn hóa lớn kéo lùi chỉ số, trong khi một số mã nhỏ hơn đỡ điểm"
@@ -1071,6 +1082,7 @@ window.TNO = {
     "Nếu mã đỡ điểm chững, VN-Index có thể giảm nhanh hơn",
     "Tâm lý nhà đầu tư ngắn hạn có thể dè dặt hơn"
    ],
+   "capNhat": true,
    "phien": "2026-12-13-07h",
    "lq": [
     "20261212-07h-01",
@@ -1083,7 +1095,7 @@ window.TNO = {
    "noiBat": true,
    "tieuDe": "LiveWire (Harley) nộp đơn phá sản sau 653 xe năm 2025; Zhang Xue khởi công nhà máy 500.000 xe/năm",
    "tieuDeNgan": "LiveWire phá sản sau 653 xe; Zhang Xue xây nhà máy 500.000 xe",
-   "phuDe": "Hai hãng xe máy, một bên bán vài trăm xe và lỗ nặng, một bên bán hàng chục nghìn xe nhờ chuỗi linh kiện nội địa: ví dụ rõ về việc quy mô quyết định giá thành.",
+   "phuDe": "Một hãng bán vài trăm xe và lỗ nặng, một hãng bán hàng chục nghìn xe (số bài không nêu nguồn): theo tác giả bài, cạnh tranh rốt cuộc là cạnh tranh chuỗi cung ứng và hiệu quả chi phí.",
    "tomTat": "LiveWire nộp đơn Chương 11 sau khi bán 653 xe năm 2025, lỗ hoạt động 73,8 triệu USD. Cùng tuần, hãng Trung Quốc Zhang Xue khởi công nhà máy 500.000 xe/năm ở Trùng Khánh.",
    "vung": "cn",
    "chuDe": [
@@ -1292,7 +1304,7 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "tieuDe": "Theo báo Hàn bài dẫn: phần lớn công suất chip nhớ Samsung 2027–2029 đã bị hợp đồng dài hạn khoá",
-   "tieuDeNgan": "Chip nhớ Samsung 2027–2029 bị khoá; game Steam lên điện thoại",
+   "tieuDeNgan": "Theo báo Hàn: công suất chip nhớ Samsung 2027–2029 bị khoá",
    "phuDe": "Dự báo giá chip nhớ tiêu dùng chỉ hạ nhiệt khoảng 2029 là dữ kiện để tư vấn chủ doanh nghiệp khi mua máy cho đội dựng video, AI.",
    "tomTat": "Bài dẫn báo Hàn Quốc: công suất chip nhớ Samsung 2027–2029 phần lớn đã bị khoá. TrendForce, Goldman Sachs, Deloitte dự báo 2027 thiếu nặng nhất. Cùng bài: DroidDeck chạy game Steam trên Android ở khoảng 40 khung hình/giây.",
    "vung": "qt",
@@ -1344,6 +1356,10 @@ window.TNO = {
     {
      "id": "20261212-21h-09",
      "ly": "Chi phí: bài 12/12 nêu SemiAnalysis hạ dự báo chi chip AI 2028 và DDR5 máy chủ −21%; bài này nêu công suất chip nhớ Samsung bị khoá, gồm cả HBM và chip nhớ tiêu dùng. Hai bài đo hai thứ khác nhau (giá DDR5 máy chủ so với công suất đã đặt trước), nên không mâu thuẫn."
+    },
+    {
+     "id": "20261212-14h-02",
+     "ly": "Chi phí: nếu công suất chip nhớ bị khoá đến 2029 như báo Hàn bài dẫn, giá RAM, ổ cứng và máy điện tử có thể khó giảm — đúng loại lạm phát hàng điện tử mà ông Goolsbee (Fed Chicago) nói đang góp vào lạm phát lõi Mỹ (bài 12/12); nguồn không nối hai việc trực tiếp."
     }
    ],
    "tk": [
@@ -1378,7 +1394,8 @@ window.TNO = {
    "phien": "2026-12-13-07h",
    "lq": [
     "20261210-21h-06",
-    "20261212-21h-09"
+    "20261212-21h-09",
+    "20261212-14h-02"
    ]
   },
   {
@@ -31682,7 +31699,7 @@ window.TNO = {
   },
   {
    "id": "g3",
-   "text": "Trong tháng: làm video AI ngắn giải thích lãi suất liên ngân hàng cuối năm cho chủ doanh nghiệp vay ngắn hạn."
+   "text": "Trong tháng: làm video AI ngắn giải thích \"tín dụng tăng nhanh hơn huy động\" cho chủ doanh nghiệp vay vốn cuối năm."
   }
  ],
  "cauHoiGoiY": [
@@ -31760,7 +31777,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Kho bạc phát hành 98,1% kế hoạch trái phiếu Chính phủ; qua đêm liên ngân hàng cuối tháng 11 lên 7,16%",
    "tomTat": "Sau 11 tháng Kho bạc huy động 392.397 tỷ đồng trái phiếu Chính phủ, đạt 98,1% kế hoạch 400.000 tỷ đã điều chỉnh. Lãi suất liên ngân hàng qua đêm phiên cuối tháng 11 là 7,16%.",
-   "noiDung": "Dữ kiện:\n- Sau 11 tháng Kho bạc Nhà nước huy động 392.397 tỷ, đạt 98,1% kế hoạch đã điều chỉnh 400.000 tỷ (thấp hơn kế hoạch ban đầu 100.000 tỷ); còn cần 7.603 tỷ (VnEconomy 17:10 12/12)\n- Tháng 11 huy động 23.974 tỷ (−65,44% so tháng 10) qua 16 phiên, tỷ lệ trúng 69,5%; lãi suất trúng thầu bình quân 4,37%/năm (VnEconomy 17:10 12/12)\n- Liên ngân hàng phiên cuối tháng 11: qua đêm 7,16%, 1 tuần 7,09%, 3 tháng 8,52%; đầu tháng có lúc qua đêm 3,81% (VnEconomy 17:10 12/12)\n- Giao dịch thứ cấp tháng 11 là 322.083 tỷ (−30,8%); lợi suất 10 năm chốt tháng 4,43% (VnEconomy 17:10 12/12)\n- Tín dụng tăng khoảng 14,4% đến đầu tháng 12, nhanh hơn huy động; NHNN bơm gần 50.000 tỷ qua hoán đổi USD/VND kỳ hạn 6 tháng ngày 6/11 (VnEconomy 17:10 12/12)\n\nGóc nhìn: Chú ý mốc thời gian: 7,16% là phiên cuối tháng 11, đầu tháng có lúc qua đêm là 3,81%; đừng đọc như lãi suất hiện nay. Việc lợi suất đi ngang trong tháng cuối năm là dự báo của Chứng khoán Vietcombank (VCBS).",
+   "noiDung": "Dữ kiện:\n- Sau 11 tháng Kho bạc Nhà nước huy động 392.397 tỷ, đạt 98,1% kế hoạch đã điều chỉnh 400.000 tỷ (thấp hơn kế hoạch ban đầu 100.000 tỷ); còn cần 7.603 tỷ (VnEconomy 17:10 12/12)\n- Tháng 11 huy động 23.974 tỷ (−65,44% so tháng 10) qua 16 phiên, tỷ lệ trúng 69,5%; kỳ hạn 10 năm trúng 17.356 tỷ (72,4%); lãi suất trúng thầu bình quân 4,37%/năm (VnEconomy 17:10 12/12)\n- Liên ngân hàng phiên cuối tháng 11: qua đêm 7,16%, 1 tuần 7,09%, 3 tháng 8,52%; đầu tháng có lúc qua đêm 3,81% (VnEconomy 17:10 12/12)\n- Giao dịch thứ cấp tháng 11 là 322.083 tỷ (−30,8%); lợi suất 10 năm chốt tháng 4,43% (VnEconomy 17:10 12/12)\n- Tín dụng tăng khoảng 14,4% đến đầu tháng 12, nhanh hơn huy động; NHNN bơm gần 50.000 tỷ qua hoán đổi USD/VND kỳ hạn 6 tháng ngày 6/11 (VnEconomy 17:10 12/12)\n\nGóc nhìn: Chú ý mốc thời gian: 7,16% là phiên cuối tháng 11, đầu tháng có lúc 3,81%; đừng đọc như lãi suất hiện nay. Biến đáng theo dõi là chênh lệch tín dụng – huy động; việc lợi suất đi ngang là dự báo của Chứng khoán Vietcombank (VCBS).",
    "tao": 1797121500000,
    "baiId": "20261213-07h-03"
   },
@@ -31818,7 +31835,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Tuần 7–11/12: VIC góp gần 18,7 điểm giữ VN-Index đi ngang; VCB, MCH, BID kéo lùi",
+   "tieuDe": "Cập nhật: tuần 7–11/12 VIC góp gần 18,7 điểm giữ VN-Index đi ngang; VCB, MCH, BID kéo lùi",
    "tomTat": "Theo Vietstock (dữ liệu FILI), VN-Index kết tuần 7–11/12 ở 1.660,1 điểm, gần như đi ngang; VIC đóng góp gần 18,7 điểm, VCB, MCH, BSR, BID kéo lùi. Giá trị giao dịch bình quân khoảng 14,6 nghìn tỷ đồng/phiên.",
    "noiDung": "Dữ kiện:\n- VN-Index kết tuần 1.660,1 điểm, gần như đi ngang dù phiên 9/12 có lúc tăng tới 29 điểm; giá trị giao dịch bình quân khoảng 14,6 nghìn tỷ đồng/phiên (Vietstock 21:02 12/12)\n- Đỡ chỉ số: VIC gần 18,7 điểm (tăng 4/5 phiên, thị giá +gần 5% lên 247.500 đồng), VPL gần 2,3, MSB gần 0,8, KLB gần 0,6 điểm (Vietstock 21:02 12/12)\n- Kéo giảm: VCB hơn 2,9, MCH gần 2,7, BSR hơn 1,8, BID gần 1,5, GAS gần 1,3, CTG hơn 1,1, VPB hơn 1,1 điểm (Vietstock 21:02 12/12)\n- HNX-Index tăng hơn 1 điểm lên 226,83; KSF đóng góp gần 4,2 điểm (cả tuần +hơn 12%) (Vietstock 21:02 12/12)\n- Bài nêu Fed tăng lãi suất 0,25 điểm % là tin nổi bật nhất trong tuần; bài không nêu khối ngoại, tự doanh (Vietstock 21:02 12/12)\n\nGóc nhìn: Chỉ số đi ngang che sự phân hóa bên trong: một mã vốn hóa lớn đỡ điểm còn nhiều mã ngân hàng kéo lùi. Đây là số liệu đã xảy ra trong một tuần; bài không nêu khối ngoại hay tự doanh nên chưa suy ra được dòng tiền.",
    "tao": 1797121500000,
