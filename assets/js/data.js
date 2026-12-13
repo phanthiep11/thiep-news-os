@@ -815,7 +815,7 @@ window.TNO = {
    "noiBat": false,
    "tieuDe": "Xuất khẩu Hàn Quốc 10 ngày đầu tháng 12 kỷ lục 37,67 tỷ USD: chip chiếm 48,1%, sang Việt Nam +55,3%",
    "tieuDeNgan": "Xuất khẩu Hàn Quốc 1–10/12 kỷ lục 37,67 tỷ USD, chip 48,1%",
-   "phuDe": "Số liệu sơ bộ của Hải quan Hàn Quốc ngày 11/12: bán dẫn 18,123 tỷ USD (+243,8%); xuất sang Việt Nam khoảng 3,31 tỷ USD (+55,3%). Cùng ngày, Samsung và SK Hynix tụt xuống 44,5961% vốn hóa KOSPI (tin nhanh 36Kr).",
+   "phuDe": "Số liệu sơ bộ của Hải quan Hàn Quốc ngày 11/12: bán dẫn 18,123 tỷ USD (+243,8%); xuất sang Việt Nam khoảng 3,31 tỷ USD (+55,3%). Tin nhanh 36Kr trưa 13/12: Samsung và SK Hynix tụt xuống 44,5961% vốn hóa KOSPI.",
    "tomTat": "Xuất khẩu Hàn Quốc 1–10/12 đạt 37,668 tỷ USD (+83,4%), bán dẫn chiếm 48,1% (cùng kỳ 25,7%); sang Việt Nam khoảng 3,31 tỷ USD (+55,3%). Cổ phiếu Samsung và SK Hynix bị bán vì lo chip đã qua đỉnh.",
    "vung": "qt",
    "chuDe": [
@@ -1008,7 +1008,7 @@ window.TNO = {
     "taiSao": "Bài không nêu nguyên nhân khối tự doanh bán ròng; báo chưa có căn cứ để gán lý do.",
     "kinhTe": "Tự doanh bán ròng trong tuần HOSE giao dịch 72.726 tỷ, khi VN-Index từ đầu năm giảm hơn 128 điểm, có thể khiến tâm lý nhà đầu tư thận trọng. VnEconomy ghi thanh khoản khớp lệnh gần đây khoảng một nửa bình quân một năm. Một số công ty chứng khoán nhận định tuần 14–18/12 nghiêng về tích lũy; đó là nhận định của họ.",
     "huongLoi": [
-     "Nhà đầu tư giữ tiền mặt, chưa vội vào thị trường: có thêm thời gian quan sát khi nhiều công ty chứng khoán nhận định thị trường còn tích lũy"
+     "Công ty chứng khoán mạnh mảng môi giới, tư vấn: khách cần thêm bản tin, phân tích khi thị trường dao động"
     ],
     "batLoi": [
      "Nhóm cổ phiếu bị tự doanh bán ròng nhiều: áp lực cung ngắn hạn",
@@ -1019,9 +1019,9 @@ window.TNO = {
    },
    "chuoi": [
     "Tự doanh bán ròng khoảng 3.429 tỷ trên HOSE tuần 7–11/12",
-    "Nguồn cung ngắn hạn ở mã bị bán có thể tăng",
-    "Giá các mã đó có thể chịu sức ép",
-    "Tài khoản ký quỹ giữ các mã đó có thể bị gọi"
+    "Giá các mã bị bán mạnh có thể chịu sức ép",
+    "Nhà đầu tư cá nhân có thể chờ thay vì mua đỡ",
+    "Thanh khoản khớp lệnh có thể còn thấp"
    ],
    "phien": "2026-12-13-14h",
    "lq": [
@@ -1113,10 +1113,10 @@ window.TNO = {
     "coHoi": "Dùng AI dựng một bảng tính mẫu cho chủ doanh nghiệp ghi chi phí công cụ AI và số giờ tiết kiệm trên từng việc, kèm ghi chú số của Sun Liping là bài ý kiến không nêu nguồn — dùng làm quà tặng kèm khoá AI."
    },
    "chuoi": [
-    "Sun Liping dự báo 2027 nhà đầu tư đòi lợi nhuận",
-    "Nếu ước tính 770 tỷ USD đúng, hãng có thể cắt chi",
-    "Đơn chip, máy chủ cho trung tâm dữ liệu có thể giảm",
-    "Đơn linh kiện cho phần cứng AI có thể giảm theo"
+    "Sun Liping: nợ mới bằng 32% capex năm 2026",
+    "Nếu đúng, nhà đầu tư có thể đòi lợi nhuận trên vốn",
+    "Hãng đám mây có thể giãn tiến độ trung tâm dữ liệu",
+    "Đơn chip, máy chủ AI có thể giảm"
    ],
    "phien": "2026-12-13-14h",
    "lq": [
@@ -1128,8 +1128,8 @@ window.TNO = {
    "id": "20261213-14h-09",
    "loai": "phan-tich",
    "noiBat": false,
-   "tieuDe": "Xuất khẩu 2026 có thể đạt 625–630 tỷ USD nếu tháng 12 đạt 60–65 tỷ; điện tử góp khoảng 81,5 tỷ phần tăng",
-   "tieuDeNgan": "Xuất khẩu 2026 có thể đạt 625–630 tỷ USD nếu tháng 12 đạt 60–65 tỷ",
+   "tieuDe": "Cập nhật: xuất khẩu 2026 có thể đạt 625–630 tỷ USD nếu tháng 12 đạt 60–65 tỷ; điện tử góp khoảng 81,5 tỷ",
+   "tieuDeNgan": "Cập nhật: xuất khẩu 2026 có thể đạt 625–630 tỷ USD",
    "phuDe": "Báo Đầu tư (Tin nhanh CK đăng lại) nêu kịch bản xuất khẩu 2026 đạt 625–630 tỷ USD nếu tháng 12 đạt 60–65 tỷ USD; nhóm điện tử góp khoảng 81,5 tỷ USD trong mức tăng gần 134 tỷ USD của 11 tháng.",
    "tomTat": "Xuất khẩu 2026 có thể đạt 625–630 tỷ USD nếu tháng 12 đạt 60–65 tỷ USD. 11 tháng xuất khẩu tăng gần 134 tỷ USD (+31%); máy vi tính, điện tử, linh kiện 178,4 tỷ USD, nhập khẩu điện tử 243,5 tỷ USD.",
    "vung": "vn",
@@ -1216,7 +1216,7 @@ window.TNO = {
     "Đơn hàng cho nhà cung cấp linh kiện có thể tăng",
     "Nhu cầu thuê nhà xưởng ở khu công nghiệp có thể tăng"
    ],
-   "capNhat": false,
+   "capNhat": true,
    "phien": "2026-12-13-14h",
    "lq": [
     "20261213-14h-06",
@@ -33314,7 +33314,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Xuất khẩu 2026 có thể đạt 625–630 tỷ USD nếu tháng 12 đạt 60–65 tỷ; điện tử góp khoảng 81,5 tỷ phần tăng",
+   "tieuDe": "Cập nhật: xuất khẩu 2026 có thể đạt 625–630 tỷ USD nếu tháng 12 đạt 60–65 tỷ; điện tử góp khoảng 81,5 tỷ",
    "tomTat": "Xuất khẩu 2026 có thể đạt 625–630 tỷ USD nếu tháng 12 đạt 60–65 tỷ USD. 11 tháng xuất khẩu tăng gần 134 tỷ USD (+31%); máy vi tính, điện tử, linh kiện 178,4 tỷ USD, nhập khẩu điện tử 243,5 tỷ USD.",
    "noiDung": "Dữ kiện:\n- Cả năm xuất khẩu có thể đạt 625–630 tỷ USD nếu xuất khẩu tháng 12 đạt 60–65 tỷ USD; tổng xuất nhập khẩu được nêu vượt 1.200 tỷ USD (11 tháng vượt 1.137 tỷ, +35,2%) (Tin nhanh CK 09:56 13/12, đăng lại từ Báo Đầu tư)\n- 11 tháng xuất khẩu tăng gần 134 tỷ USD (+31%), cao hơn cả quý I/2026 (122,9 tỷ) (Tin nhanh CK 09:56 13/12)\n- Máy vi tính, điện tử, linh kiện 178,4 tỷ USD (khoảng 31,6% tổng, tăng thêm khoảng 81,5 tỷ); máy móc thiết bị 71,23 tỷ (+33%); điện thoại 62,49 tỷ (+18,6%) — ba nhóm góp khoảng 109,3 tỷ (Tin nhanh CK 09:56 13/12)\n- Giảm: cà phê −5,3%, gạo −4,2%, dầu thô −25,3% (Tin nhanh CK 09:56 13/12)\n- Nhập khẩu điện tử 243,5 tỷ USD (+78,5%), nhóm này nhập siêu hơn 65 tỷ; bà Đỗ Thị Thúy Hương (VEIA, Hiệp hội Doanh nghiệp Điện tử Việt Nam) cho rằng doanh nghiệp trong nước cần nâng vị thế trong chuỗi cung ứng điện tử (Tin nhanh CK 09:56 13/12)\n\nGóc nhìn: Đây là kịch bản có điều kiện (nếu tháng 12 đạt 60–65 tỷ USD), chưa phải số đã có. Nhóm máy vi tính, điện tử, linh kiện xuất 178,4 tỷ USD, còn nhập khẩu điện tử là 243,5 tỷ USD; nguồn không nói hai số cùng nhóm hàng.",
    "tao": 1797147600000,
