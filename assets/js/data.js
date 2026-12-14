@@ -330,7 +330,7 @@ window.TNO = {
    "noiBat": true,
    "tieuDe": "Phiên 14/12: tự doanh mua ròng 845 tỷ, riêng GEE 745 tỷ; khối ngoại bán 456 tỷ; VN-Index giữ 1.662,02",
    "tieuDeNgan": "VN-Index 1.662,02; khối ngoại bán 456 tỷ",
-   "phuDe": "Chỉ số giữ sắc xanh nhưng nhóm vốn hóa lớn bị bán ở phiên chiều; khối ngoại và tự doanh đi ngược chiều, phần lớn giá trị nằm ở giao dịch thỏa thuận.",
+   "phuDe": "Chỉ số giữ sắc xanh nhưng nhóm vốn hóa lớn bị bán ở phiên chiều; khối ngoại bán ròng, tự doanh mua ròng, riêng GEE mua chủ yếu qua thỏa thuận.",
    "tomTat": "VN-Index đóng cửa 1.662,02 (+0,12%), khối lượng giảm 8,5%. Khối ngoại bán ròng khoảng 456,2 tỷ (phiên thứ 3 liên tiếp), tự doanh mua ròng khoảng 845 tỷ trên HOSE, riêng GEE khoảng 745 tỷ.",
    "vung": "vn",
    "chuDe": [
@@ -432,7 +432,7 @@ window.TNO = {
    },
    "chuoi": [
     "Nhóm vốn hóa lớn bị bán ở phiên chiều",
-    "Lệnh mua giá cao có thể thưa hơn",
+    "Nhà đầu tư có thể e ngại mua đuổi giá cao",
     "Thanh khoản khớp lệnh có thể tiếp tục thấp",
     "Chỉ số có thể dao động hẹp ngắn hạn"
    ],
@@ -1378,9 +1378,9 @@ window.TNO = {
    "id": "20261214-21h-11",
    "loai": "nghien-cuu",
    "noiBat": false,
-   "tieuDe": "Theo nhà phân tích Ding Daoshi: video AI có thể đắt hơn thuê người khi tỷ lệ đạt yêu cầu dưới 20%",
-   "tieuDeNgan": "Ding Daoshi: video AI có thể đắt hơn thuê người",
-   "phuDe": "Ước tính ‘tỷ lệ đạt dưới 20%’ và ‘tạo lại hơn 10 lần’ là của nhà phân tích độc lập Ding Daoshi; giá niêm yết của các công cụ chỉ vài xu Mỹ mỗi giây.",
+   "tieuDe": "Theo SCMP (VnEconomy dịch): video AI có thể đắt hơn thuê người; Ding Daoshi ước tỷ lệ đạt yêu cầu dưới 20%",
+   "tieuDeNgan": "SCMP: video AI có thể đắt hơn thuê người",
+   "phuDe": "Kết luận \"đắt hơn thuê người\" là của bài SCMP do VnEconomy dịch; ước tính \"tỷ lệ đạt dưới 20%\", \"tạo lại hơn 10 lần\" là của nhà phân tích độc lập Ding Daoshi; giá niêm yết chỉ vài xu Mỹ mỗi giây.",
    "tomTat": "VnEconomy dịch SCMP: HappyWan niêm yết từ 0,05 USD/giây (480p) đến 0,20 USD/giây (1080p), nhưng theo Ding Daoshi tỷ lệ đạt yêu cầu có thể dưới 20%. Thuê biên tập viên cho video 2 phút là 15–30 USD.",
    "vung": "cn",
    "chuDe": [
@@ -1914,10 +1914,10 @@ window.TNO = {
     "coHoi": "Anh viết một bản tóm tắt một trang gửi nhóm học viên: ‘thuế thu ở khâu sản xuất khác khâu bán lẻ thế nào, ai nộp’, lấy tin này làm ví dụ đọc một chính sách thuế nước ngoài; ghi rõ nguồn không nói về Việt Nam."
    },
    "chuoi": [
-    "Thuế tiêu thụ đặc biệt dời sang khâu bán lẻ",
-    "Cửa hàng có thể phải tính thuế vào giá niêm yết",
-    "Người mua có thể đổi lúc mua quanh 1/1/2027",
-    "Doanh số ô tô, trang sức có thể lệch nhịp đầu năm"
+    "Trang sức, đá quý cao cấp khác: thuế 10% xuống 5%",
+    "Cửa hàng có thể hạ giá bán lẻ nhóm này",
+    "Cầu trang sức cao cấp có thể nhích lên",
+    "Doanh thu bán lẻ trang sức có thể tăng"
    ],
    "capNhat": false,
    "phien": "2026-12-14-21h",
@@ -34919,7 +34919,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Theo nhà phân tích Ding Daoshi: video AI có thể đắt hơn thuê người khi tỷ lệ đạt yêu cầu dưới 20%",
+   "tieuDe": "Theo SCMP (VnEconomy dịch): video AI có thể đắt hơn thuê người; Ding Daoshi ước tỷ lệ đạt yêu cầu dưới 20%",
    "tomTat": "VnEconomy dịch SCMP: HappyWan niêm yết từ 0,05 USD/giây (480p) đến 0,20 USD/giây (1080p), nhưng theo Ding Daoshi tỷ lệ đạt yêu cầu có thể dưới 20%. Thuê biên tập viên cho video 2 phút là 15–30 USD.",
    "noiDung": "Dữ kiện:\n- HappyWan (Alibaba) từ 0,05 USD/giây video 480p, 0,20 USD/giây 1080p; Seedance 2.5 (ByteDance) khoảng 0,10 USD/giây 480p (VnEconomy 09:35 14/12)\n- LTX Studio: phí API 0,03–0,70 USD/giây, video một phút khoảng 20–60 USD (VnEconomy 09:35 14/12)\n- Thuê biên tập viên 100–200 nhân dân tệ (15–30 USD) cho video 2 phút, thường đạt ngay lần đầu (VnEconomy 09:35 14/12)\n- Nhà phân tích độc lập Ding Daoshi ước tỷ lệ đạt yêu cầu có thể dưới 20%, có đoạn phải tạo lại hơn 10 lần (VnEconomy 09:35 14/12)\n- Ông Zhang Yi (iiMedia) nói cộng thêm kịch bản, biên tập, kiểm định, lồng tiếng thì chi phí còn cao gấp vài lần (VnEconomy 09:35 14/12)\n\nGóc nhìn: Khi so chi phí video AI với thuê người, nên tính theo video dùng được chứ không theo giá mỗi giây. Tỷ lệ đạt dưới 20% là ước tính của một nhà phân tích, trong bài dịch từ SCMP.",
    "tao": 1797259200000,
