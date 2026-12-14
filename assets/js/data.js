@@ -256,7 +256,7 @@ window.TNO = {
        "id": "20261214-14h-11"
       },
       {
-       "t": "Lạm phát Anh và eurozone tháng 11 cùng 3,7%, gần gấp đôi mục tiêu 2%; đồng yên vượt 161 yên/USD — nền của dự báo BOE, ECB, BOJ tăng lãi suất 17–18/12.",
+       "t": "Lạm phát Anh tháng 11 và eurozone cùng 3,7%, gần gấp đôi mục tiêu 2%; đồng yên vượt 161 yên/USD — nền của dự báo BOE, ECB, BOJ tăng lãi suất 17–18/12.",
        "id": "20261214-14h-07"
       }
      ]
@@ -269,11 +269,11 @@ window.TNO = {
        "id": "20261214-14h-11"
       },
       {
-       "t": "Dòng vốn: Fed đã lên 4–4,25%, BOE, ECB, BOJ được dự báo tăng; nếu lãi suất cao kéo dài, OpenAI — đốt 45 tỷ USD năm nay theo The Information — có thể khó gọi vốn hơn trước IPO.",
+       "t": "Dòng vốn: Fed đã lên 4–4,25%, BOE, ECB, BOJ được dự báo tăng; nếu lãi suất cao kéo dài, OpenAI — dự kiến đốt 45 tỷ USD năm nay theo The Information — có thể khó gọi vốn hơn trước IPO.",
        "id": "20261214-14h-12"
       },
       {
-       "t": "Công nghệ: FPT ký MoU làm AI, dữ liệu với hệ thống 37 bệnh viện Mỹ; nếu bên giữ dữ liệu làm như Eli Lilly — chỉ cho gọi mô hình — dịch vụ có thể phải đưa mô hình tới dữ liệu.",
+       "t": "Công nghệ: FPT ký MoU làm AI, dữ liệu với hệ thống 37 bệnh viện, tổ chức y tế ở Mỹ; nếu bên giữ dữ liệu làm như Eli Lilly — chỉ cho gọi mô hình — dịch vụ có thể phải đưa mô hình tới dữ liệu.",
        "id": "20261214-14h-09"
       }
      ]
@@ -633,9 +633,9 @@ window.TNO = {
    },
    "chuoi": [
     "HĐQT Vinhomes thông qua chào bán tối đa 9.000 tỷ trái phiếu",
-    "Nếu phát hành đủ, nhà đầu tư có thể rót vốn",
-    "Doanh nghiệp bất động sản khác có thể huy động tương tự",
-    "Cạnh tranh vốn trên thị trường trái phiếu có thể tăng"
+    "Nếu phát hành đủ, nợ cũ có thể đảo hạn",
+    "Áp lực trả nợ ngắn hạn có thể giảm bớt",
+    "Tiền mặt có thể dành nhiều hơn cho dự án đang xây"
    ],
    "capNhat": false,
    "phien": "2026-12-14-14h",
@@ -648,10 +648,10 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "capNhat": true,
-   "tieuDe": "Cập nhật: HOSE chốt 4 tiêu chí vào Prime Board, gồm vốn góp từ 1.000 tỷ; kết quả đầu tiên từ 28/12",
+   "tieuDe": "Cập nhật: HOSE chốt 4 tiêu chí vào Prime Board, gồm vốn góp từ 1.000 tỷ; kết quả đầu tiên dự kiến 28/12",
    "tieuDeNgan": "HOSE chốt 4 tiêu chí vào Prime Board",
    "phuDe": "VNX nói hai bảng chỉ là phân loại, không phải hai thị trường, và vào Prime Board không phải khuyến nghị đầu tư. Báo ghi khác nhau về hiệu lực: Vietstock ghi có hiệu lực, VietnamBiz ghi dự kiến từ 28/12.",
-   "tomTat": "VNX chốt 4 tiêu chí đồng thời để vào Prime Board của HOSE: vốn góp từ 1.000 tỷ, FOL và free-float từ 50% hoặc 500 tỷ, không bị cảnh báo hay hạn chế. Kết quả phân loại đầu tiên từ 28/12/2026.",
+   "tomTat": "VNX chốt 4 tiêu chí đồng thời để vào Prime Board của HOSE: vốn góp từ 1.000 tỷ, FOL và free-float từ 50% hoặc 500 tỷ, không bị cảnh báo hay hạn chế. Kết quả phân loại đầu tiên dự kiến từ 28/12/2026 (Vietstock ghi có hiệu lực).",
    "vung": "vn",
    "chuDe": [
     "chung-khoan"
@@ -925,7 +925,7 @@ window.TNO = {
      "Doanh nghiệp nhập khẩu: chịu áp lực cầu ngoại tệ, chi phí nhập khẩu có thể tăng"
     ],
     "dongTien": "Nếu dự báo của bà Hiền đúng (tỷ giá tăng nhẹ so đầu năm), dòng tiền có thể ở lại VND và hệ thống ngân hàng. Nếu dự trữ mỏng như bà Khan cảnh báo hạn chế việc bơm thêm, dòng tiền có thể nghiêng về giữ ngoại tệ ở nhóm doanh nghiệp nhập khẩu.",
-    "coHoi": "Soạn một buổi học ngắn cho chủ doanh nghiệp nhập khẩu: cách đọc tín hiệu thanh khoản và tỷ giá cuối năm để lập kế hoạch giá nhập, dùng AI dựng bảng kịch bản chi phí."
+    "coHoi": "Thêm vào khoá AI cho chủ doanh nghiệp một mẫu bảng do AI dựng: chi phí nhập khẩu theo hai mức tỷ giá cuối năm MBS dự báo (26.400 và 26.600), để khách tự điền giá nhập của mình."
    },
    "chuoi": [
     "Dragon Capital: ngân hàng giảm lãi cho vay, huy động chưa giảm",
@@ -947,7 +947,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: khảo sát Reuters dự báo BOE, ECB, BOJ cùng tăng 0,25 điểm % ngày 17–18/12; BOJ lên 1,5%",
    "tieuDeNgan": "BOE, ECB, BOJ: dự báo cùng tăng lãi suất 17–18/12",
    "phuDe": "Đây là dự báo trước cuộc họp, chưa phải quyết định; TD Securities cho rằng BOE có thể giữ lãi suất suốt 2027 và BOJ có thể tăng tiếp vào tháng 2 hoặc 3/2027.",
-   "tomTat": "Khảo sát Reuters dự báo BOE lên 4,25% (17/12), ECB lên 2,75% (17/12, toàn bộ người được khảo sát), BOJ từ 1,25% lên 1,5% (18/12). Lạm phát Anh và eurozone tháng 11 cùng 3,7%.",
+   "tomTat": "Khảo sát Reuters dự báo BOE lên 4,25% (17/12), ECB lên 2,75% (17/12, toàn bộ người được khảo sát), BOJ từ 1,25% lên 1,5% (18/12). Lạm phát Anh tháng 11 và eurozone cùng 3,7%.",
    "vung": "qt",
    "chuDe": [
     "tai-chinh"
@@ -1001,7 +1001,7 @@ window.TNO = {
     },
     {
      "id": "20261214-14h-12",
-     "ly": "Dòng vốn: Fed đã lên 4–4,25%, BOE, ECB, BOJ được dự báo tăng tiếp; nếu mặt bằng lãi suất cao kéo dài, hãng đốt 45 tỷ USD tiền mặt năm nay như OpenAI (theo The Information, chưa xác nhận) có thể khó gọi vốn hơn trước IPO."
+     "ly": "Dòng vốn: Fed đã lên 4–4,25%, BOE, ECB, BOJ được dự báo tăng tiếp; nếu mặt bằng lãi suất cao kéo dài, hãng dự kiến đốt 45 tỷ USD tiền mặt năm nay như OpenAI (theo The Information, chưa xác nhận) có thể khó gọi vốn hơn trước IPO."
     }
    ],
    "tk": [
@@ -1018,13 +1018,13 @@ window.TNO = {
     "kinhTe": "Ba ngân hàng trung ương lớn cùng tăng lãi suất có thể làm vốn đắt hơn ở Anh, châu Âu, Nhật. Với kinh tế Việt Nam, mặt bằng lãi suất toàn cầu cao hơn có thể làm chi phí vay ngoại tệ tăng và giữ áp lực lên tỷ giá.",
     "huongLoi": [
      "Tiền gửi và tài sản thu nhập cố định bằng bảng Anh, euro, yên: lãi suất tăng có thể làm lợi suất cao hơn",
-     "Đồng yên: BOJ tăng lãi suất có thể giảm bớt sức ép mất giá"
+     "Doanh nghiệp Việt vay vốn bằng VND, không vay ngoại tệ: ít chịu trực tiếp khi lãi suất ở Anh, châu Âu, Nhật tăng"
     ],
     "batLoi": [
      "Doanh nghiệp Việt vay vốn ngoại tệ: lãi suất toàn cầu tăng có thể làm chi phí vay tăng",
      "Doanh nghiệp nhập khẩu: nếu USD mạnh, tỷ giá USD/VND chịu áp lực và chi phí nhập khẩu có thể tăng"
     ],
-    "dongTien": "Nếu cả BOE, ECB, BOJ tăng như dự báo, dòng vốn toàn cầu có thể nghiêng về tài sản của các đồng tiền có lãi suất cao hơn. Nếu BOJ tăng tiếp vào tháng 2 hoặc 3/2027 như TD Securities nói, dòng vốn có thể dịch chuyển về đồng yên.",
+    "dongTien": "Nếu cả BOE, ECB, BOJ tăng như dự báo, dòng vốn toàn cầu có thể nghiêng về tài sản bằng các đồng tiền có lãi suất cao hơn. Nếu BOJ tăng tiếp vào tháng 2 hoặc 3/2027 như TD Securities nói, doanh nghiệp có khoản vay bằng yên có thể chịu chi phí lãi cao hơn.",
     "coHoi": "Gửi email cho khách đang nhập khẩu hoặc vay ngoại tệ: lịch họp 17–18/12 của BOE, ECB, BOJ, nhắc đây là dự báo, kèm 2 việc cần rà là hợp đồng vay và giá nhập."
    },
    "chuoi": [
@@ -1133,7 +1133,7 @@ window.TNO = {
    "id": "20261214-14h-09",
    "loai": "nghien-cuu",
    "noiBat": false,
-   "tieuDe": "FPT ký MoU với WellLink (37 bệnh viện Ohio) nghiên cứu lập trung tâm công nghệ y tế; mảng AI, dữ liệu +hơn 50%",
+   "tieuDe": "FPT ký MoU với WellLink (37 bệnh viện, tổ chức y tế Ohio) về trung tâm công nghệ y tế; mảng AI +hơn 50%",
    "tieuDeNgan": "FPT ký MoU với WellLink về công nghệ y tế",
    "phuDe": "Đây là biên bản ghi nhớ, bài không nêu giá trị và thời điểm lập trung tâm; mảng dịch vụ AI và phân tích dữ liệu của FPT 10 tháng 2026 đạt 3.292 tỷ, tăng hơn 50%.",
    "tomTat": "Sáng 14/12, FPT ký MoU với WellLink Innovations (hệ thống 37 bệnh viện, tổ chức y tế Đông Bắc Ohio) về y tế số, AI và nghiên cứu lập trung tâm công nghệ y tế ở Việt Nam. Bài không nêu giá trị MoU.",
@@ -1453,8 +1453,8 @@ window.TNO = {
    "id": "20261214-14h-12",
    "loai": "phan-tich",
    "noiBat": true,
-   "tieuDe": "OpenAI: FT gọi Brockman “người kế nhiệm”; The Information nói đốt 45 tỷ USD; Fry bị đồn sang Anthropic",
-   "tieuDeNgan": "Tin đồn OpenAI: Brockman “kế nhiệm”, đốt 45 tỷ USD",
+   "tieuDe": "OpenAI: FT gọi Brockman “người kế nhiệm”; The Information nói dự kiến đốt 45 tỷ USD; Fry bị đồn sang Anthropic",
+   "tieuDeNgan": "Tin đồn OpenAI: Brockman “kế nhiệm”, dự kiến đốt 45 tỷ USD",
    "phuDe": "Phần lớn là tin đồn do QbitAI tổng hợp từ FT, The Information, WSJ và bài đăng trên X; OpenAI chưa công bố đổi CEO, OpenAI và Anthropic chưa xác nhận chuyện nhân sự.",
    "tomTat": "FT gọi Brockman “người kế nhiệm đang chờ” của Altman; The Information: OpenAI dự kiến đốt 45 tỷ USD năm nay, vượt 80% ngân sách đầu năm. Trưởng sản phẩm ChatGPT Adam Fry bị đồn sang Anthropic; chưa ai xác nhận.",
    "vung": "qt",
@@ -1507,7 +1507,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261214-14h-07",
-     "ly": "Dòng vốn: Fed đã lên 4–4,25%, BOE, ECB, BOJ được dự báo tăng tiếp; nếu mặt bằng lãi suất cao kéo dài, hãng đốt 45 tỷ USD tiền mặt năm nay như OpenAI (theo The Information, chưa xác nhận) có thể khó gọi vốn hơn trước IPO."
+     "ly": "Dòng vốn: Fed đã lên 4–4,25%, BOE, ECB, BOJ được dự báo tăng tiếp; nếu mặt bằng lãi suất cao kéo dài, hãng dự kiến đốt 45 tỷ USD tiền mặt năm nay như OpenAI (theo The Information, chưa xác nhận) có thể khó gọi vốn hơn trước IPO."
     }
    ],
    "tk": [
@@ -32987,8 +32987,8 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: HOSE chốt 4 tiêu chí vào Prime Board, gồm vốn góp từ 1.000 tỷ; kết quả đầu tiên từ 28/12",
-   "tomTat": "VNX chốt 4 tiêu chí đồng thời để vào Prime Board của HOSE: vốn góp từ 1.000 tỷ, FOL và free-float từ 50% hoặc 500 tỷ, không bị cảnh báo hay hạn chế. Kết quả phân loại đầu tiên từ 28/12/2026.",
+   "tieuDe": "Cập nhật: HOSE chốt 4 tiêu chí vào Prime Board, gồm vốn góp từ 1.000 tỷ; kết quả đầu tiên dự kiến 28/12",
+   "tomTat": "VNX chốt 4 tiêu chí đồng thời để vào Prime Board của HOSE: vốn góp từ 1.000 tỷ, FOL và free-float từ 50% hoặc 500 tỷ, không bị cảnh báo hay hạn chế. Kết quả phân loại đầu tiên dự kiến từ 28/12/2026 (Vietstock ghi có hiệu lực).",
    "noiDung": "Dữ kiện:\n- Sở Giao dịch Chứng khoán Việt Nam (VNX) ban hành quy chế chia cổ phiếu niêm yết trên HOSE thành Prime Board và Standard Board; vào Prime Board phải đạt đồng thời 4 tiêu chí (Vietstock 11:31 14/12)\n- Vốn điều lệ đã góp từ 1.000 tỷ; tỷ lệ sở hữu nước ngoài tối đa (FOL) từ 50% hoặc vốn điều chỉnh theo FOL từ 500 tỷ; free-float (tỷ lệ cổ phiếu tự do chuyển nhượng) từ 50% hoặc vốn điều chỉnh từ 500 tỷ; không bị cảnh báo, kiểm soát, hạn chế, tạm ngừng, đình chỉ (Vietstock 11:31 14/12)\n- Free-float chốt lần đầu ngày giao dịch cuối tháng 9/2026, FOL theo kỳ rà soát 30/11/2026; về sau chốt cuối tháng 6 hằng năm; mã bị cảnh báo thì chuyển bảng trong 7 ngày làm việc (Vietstock 11:31 14/12; VietnamBiz 11:42 14/12)\n- HNX phải gửi danh sách phân loại các mã chuyển sang HOSE trước 28/12/2026; ⚠️ Vietstock ghi kết quả 'có hiệu lực' từ 28/12, VietnamBiz ghi 'dự kiến' (VietnamBiz 11:42 14/12)\n- Phó Chủ tịch Ủy ban Chứng khoán Nhà nước Lê Thị Việt Nga kỳ vọng tiêu chí tạo động lực tăng free-float, minh bạch, quản trị; VNX lưu ý vào Prime Board không phải khuyến nghị đầu tư (VietnamBiz 11:42 14/12)\n\nGóc nhìn: Đáng làm: doanh nghiệp niêm yết đối chiếu free-float cuối tháng 9/2026 và FOL kỳ 30/11/2026 với ngưỡng đã chốt. Đáng tránh: coi Prime Board là khuyến nghị đầu tư, vì VNX nói không phải.",
    "tao": 1797233160000,
    "baiId": "20261214-14h-04"
@@ -33024,7 +33024,7 @@ window.TNO = {
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: khảo sát Reuters dự báo BOE, ECB, BOJ cùng tăng 0,25 điểm % ngày 17–18/12; BOJ lên 1,5%",
-   "tomTat": "Khảo sát Reuters dự báo BOE lên 4,25% (17/12), ECB lên 2,75% (17/12, toàn bộ người được khảo sát), BOJ từ 1,25% lên 1,5% (18/12). Lạm phát Anh và eurozone tháng 11 cùng 3,7%.",
+   "tomTat": "Khảo sát Reuters dự báo BOE lên 4,25% (17/12), ECB lên 2,75% (17/12, toàn bộ người được khảo sát), BOJ từ 1,25% lên 1,5% (18/12). Lạm phát Anh tháng 11 và eurozone cùng 3,7%.",
    "noiDung": "Dữ kiện:\n- Ngân hàng Trung ương Anh (BOE) họp 17/12, khảo sát Reuters dự báo lên 4,25% — lần tăng thứ hai từ khi chiến tranh vùng Vịnh bắt đầu cuối tháng 2 (VnEconomy 11:30 14/12)\n- Ngân hàng Trung ương châu Âu (ECB) họp cùng ngày; toàn bộ người được Reuters khảo sát dự báo lên 2,75%, lần thứ ba trong năm (VnEconomy 11:30 14/12)\n- Ngân hàng Trung ương Nhật (BOJ) họp 18/12, dự báo từ 1,25% lên 1,5%, cao nhất 3 thập kỷ; đồng yên vượt 161 yên/USD, thấp nhất gần 5 tháng (VnEconomy 11:30 14/12)\n- Lạm phát Anh tháng 11 3,7% (tháng 10: 3,6%), eurozone 3,7%, đều gần gấp đôi mục tiêu 2%; Fed đã tăng lên 4–4,25% ngày 9/12 (VnEconomy 11:30 14/12)\n- TD Securities cho rằng BOE có thể giữ lãi suất suốt 2027, BOJ có thể tăng tiếp vào tháng 2 hoặc 3/2027 (VnEconomy 11:30 14/12)\n\nGóc nhìn: Đáng làm: coi 17–18/12 là mốc đọc tin lãi suất. Đáng tránh: ghi dự báo thành quyết định đã có.",
    "tao": 1797233160000,
    "baiId": "20261214-14h-07"
@@ -33047,7 +33047,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "FPT ký MoU với WellLink (37 bệnh viện Ohio) nghiên cứu lập trung tâm công nghệ y tế; mảng AI, dữ liệu +hơn 50%",
+   "tieuDe": "FPT ký MoU với WellLink (37 bệnh viện, tổ chức y tế Ohio) về trung tâm công nghệ y tế; mảng AI +hơn 50%",
    "tomTat": "Sáng 14/12, FPT ký MoU với WellLink Innovations (hệ thống 37 bệnh viện, tổ chức y tế Đông Bắc Ohio) về y tế số, AI và nghiên cứu lập trung tâm công nghệ y tế ở Việt Nam. Bài không nêu giá trị MoU.",
    "noiDung": "Dữ kiện:\n- FPT ký MoU (biên bản ghi nhớ) với WellLink Innovations — thuộc hệ thống 37 bệnh viện, tổ chức y tế ở Đông Bắc Ohio — hợp tác y tế số, AI, nghiên cứu lập Trung tâm Công nghệ và Đổi mới sáng tạo y tế tại Việt Nam (VietnamBiz 10:08 14/12)\n- FPT ở Mỹ từ 2008, khoảng 1.000 nhân sự, 14 văn phòng; Mỹ đóng góp gần 1/4 doanh thu dịch vụ CNTT nước ngoài 2025 (VietnamBiz 10:08 14/12)\n- 10 tháng 2026: doanh thu 44.959 tỷ (+gần 13%), lãi trước thuế 9.954 tỷ (+17%); dịch vụ AI và phân tích dữ liệu 3.292 tỷ (+hơn 50%) (VietnamBiz 10:08 14/12)\n- Ông Nguyễn Khải Hoàn, Phó Tổng Giám đốc FPT Software kiêm Giám đốc khu vực châu Mỹ, kỳ vọng dùng AI và dữ liệu giải bài toán thực tế của ngành y tế Mỹ (VietnamBiz 10:08 14/12)\n\nGóc nhìn: Mô hình ở đây là bán dịch vụ AI và phân tích dữ liệu của đội ngũ Việt cho khách y tế Mỹ, mở đầu từ một hệ thống bệnh viện cụ thể; mới ở bước biên bản ghi nhớ, chưa phải hợp đồng.",
    "tao": 1797233160000,
@@ -33083,7 +33083,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "OpenAI: FT gọi Brockman “người kế nhiệm”; The Information nói đốt 45 tỷ USD; Fry bị đồn sang Anthropic",
+   "tieuDe": "OpenAI: FT gọi Brockman “người kế nhiệm”; The Information nói dự kiến đốt 45 tỷ USD; Fry bị đồn sang Anthropic",
    "tomTat": "FT gọi Brockman “người kế nhiệm đang chờ” của Altman; The Information: OpenAI dự kiến đốt 45 tỷ USD năm nay, vượt 80% ngân sách đầu năm. Trưởng sản phẩm ChatGPT Adam Fry bị đồn sang Anthropic; chưa ai xác nhận.",
    "noiDung": "Dữ kiện:\n- FT gọi Chủ tịch OpenAI Greg Brockman là “người kế nhiệm đang chờ” (leader-in-waiting) của CEO Sam Altman; OpenAI chưa công bố kế hoạch đổi CEO nào (QbitAI 08:08 14/12)\n- The Information: OpenAI dự kiến đốt 45 tỷ USD tiền mặt năm nay, so với 25 tỷ USD lúc lập ngân sách đầu năm, vượt 80% (QbitAI 08:08 14/12)\n- WSJ: doanh thu năm hoá (quy cả năm từ mức hiện tại) cuối tháng 11 khoảng 50 tỷ USD, ngang hai tháng trước, thiếu gần 20% so mục tiêu nội bộ quý 4 (QbitAI 08:08 14/12)\n- Adam Fry, người phụ trách sản phẩm ChatGPT cho người dùng cá nhân (1,2 tỷ người dùng hoạt động hàng tuần), bị đồn rời OpenAI sang Anthropic; cùng ngày hai người khác bị đồn nghỉ; bài không có xác nhận chính thức (QbitAI 11:02 14/12)\n- Trong 11 đồng sáng lập, chỉ còn 3 người ở hệ OpenAI: Altman, Brockman, Wojciech Zaremba (đã sang OpenAI Foundation) (QbitAI 08:08 14/12)\n\nGóc nhìn: Khi dẫn lại, tách ba lớp: điều OpenAI đã công bố, điều báo lớn đưa tin, điều chỉ là tin đồn trên X. Chưa lớp nào xác nhận đổi CEO hay chuyện Fry sang Anthropic.",
    "tao": 1797233160000,
