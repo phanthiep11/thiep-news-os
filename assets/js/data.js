@@ -242,7 +242,7 @@ window.TNO = {
        "id": "20261214-07h-01"
       },
       {
-       "t": "Theo CafeBiz, DXY giảm 0,5% còn 105,1 điểm trong tuần; Chứng khoán Yuanta Việt Nam cho rằng tỷ giá còn chịu sức ép từ USD quốc tế và nhu cầu ngoại tệ cuối năm.",
+       "t": "Tỷ giá trung tâm giảm khi DXY giảm 0,5% còn 105,1 điểm trong tuần (CafeBiz); Chứng khoán Yuanta Việt Nam cho rằng tỷ giá còn chịu sức ép từ USD quốc tế và nhu cầu ngoại tệ cuối năm.",
        "id": "20261214-07h-03"
       },
       {
@@ -280,7 +280,7 @@ window.TNO = {
        "id": "20261214-07h-09"
       },
       {
-       "t": "Cơ hội: theo nhà sáng lập NOWWA, mô hình cửa hàng ở Việt Nam \"chạy rất tốt\"; chủ cửa hàng tiện lợi, quán ăn có thể gặp lời mời đặt quầy kiểu này.",
+       "t": "Cơ hội: mô hình quầy đặt trong cửa hàng sẵn có (đối tác góp mặt bằng, nhân viên; hãng góp máy, hàng) là case phân phối ít vốn để nói với khách F&B; nguồn không có số Việt Nam.",
        "id": "20261214-07h-11"
       },
       {
@@ -669,7 +669,7 @@ window.TNO = {
    "coHoi": null,
    "cauHoi": {
     "xayRa": "MBS dự phóng sản lượng điện khí 2027 khoảng 51,5 tỷ kWh, tăng gần 80% so 2026. Công suất nguồn chỉ tăng khoảng 6,6% nên có thể thiếu 4.200–5.600 MW, chủ yếu ở miền Bắc. FMP 10 tháng bình quân 1.450 đồng/kWh, +62%.",
-    "taiSao": "Theo nguồn, thủy điện giảm rõ từ tháng 6 và nắng nóng đẩy nhu cầu từ quý II/2026; El Niño dự báo đạt đỉnh đầu 2027 làm tăng rủi ro khô hạn (Viện IRI). Giá khí đầu vào năm 2026 tăng khoảng 9–10%; đề xuất nâng tỷ lệ bao tiêu LNG chưa được thông qua.",
+    "taiSao": "Theo nguồn, thủy điện giảm rõ từ tháng 6 và nắng nóng đẩy nhu cầu từ quý II/2026; El Niño dự báo đạt đỉnh đầu 2027 làm tăng rủi ro khô hạn (Viện IRI). Công suất nguồn chỉ tăng khoảng 6,6% nên có thể thiếu hụt.",
     "kinhTe": "Nếu dự phóng đúng, điện khí phải gánh phần lớn nhu cầu tăng, kéo giá điện thị trường cao và chi phí điện của sản xuất tăng. Với Việt Nam, đây là bất lợi cho các nhà máy cần điện ổn định, chủ yếu ở miền Bắc.",
     "huongLoi": [
      "Nhóm phát điện khí, nhà cung cấp LNG: sản lượng và giá điện thị trường có thể cao hơn nếu dự phóng đúng"
@@ -1495,9 +1495,9 @@ window.TNO = {
    },
    "chuoi": [
     "Giá coban quay đầu dù Congo cấm xuất khẩu",
-    "Hãng pin có thể chỉ mua đơn lẻ, ngắn hạn",
-    "Chi phí nguyên liệu pin dùng coban có thể bớt dao động",
-    "Giá pin dùng coban có thể ít chịu sức ép tăng"
+    "Nhà máy vật liệu pin có thể giữ ít hàng tồn kho",
+    "Lượng coban chất kho ở Congo có thể tăng thêm",
+    "Áp lực nới lệnh cấm có thể lớn dần"
    ],
    "phien": "2026-12-14-07h",
    "lq": [
