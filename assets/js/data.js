@@ -276,8 +276,8 @@ window.TNO = {
        "id": "20261215-07h-09"
       },
       {
-       "t": "Chi phí: nếu tỷ lệ video AI đạt yêu cầu dưới 20% như Ding Daoshi ước (bài 14/12), chế độ bản mẫu 480p của Kling 4.5 có thể giảm tiền tạo lại trước khi ra bản 1080p.",
-       "id": "20261215-07h-05"
+       "t": "Dòng vốn: phiên Mỹ 14/12 Nvidia xuống thấp nhất năm; MiniMax định giá khoảng 62,17 lần doanh thu, Huxiu nói đã trả trước một phần kỳ vọng — nếu cổ phiếu AI còn giảm, mức này có thể bị soi lại.",
+       "id": "20261215-07h-08"
       }
      ]
     },
@@ -910,6 +910,10 @@ window.TNO = {
     {
      "id": "20261215-07h-11",
      "ly": "Tỷ giá: CME FedWatch cho 85% khả năng Fed tăng lãi suất tháng 1/2027 khi chỉ số USD cao nhất hơn 20 tháng; Bloomberg nêu nếu Fed tăng thêm 0,5 điểm %, tăng trưởng Mỹ có thể chỉ còn khoảng 0,5%."
+    },
+    {
+     "id": "20261215-07h-08",
+     "ly": "Dòng vốn: nếu cổ phiếu AI tiếp tục giảm sau phiên Nvidia thấp nhất năm, định giá khoảng 62,17 lần doanh thu của MiniMax — mà Huxiu nói đã trả trước một phần kỳ vọng — có thể bị soi lại."
     }
    ],
    "tk": [
@@ -950,7 +954,8 @@ window.TNO = {
    "phien": "2026-12-15-07h",
    "lq": [
     "20261215-07h-14",
-    "20261215-07h-11"
+    "20261215-07h-11",
+    "20261215-07h-08"
    ]
   },
   {
@@ -1111,6 +1116,10 @@ window.TNO = {
     {
      "id": "20261214-21h-03",
      "ly": "Chi phí: Huxiu nói doanh thu theo token càng lớn càng tốn sức tính toán; nếu cách ghép M4 với DeepSeek Flash (chi phí token −72%, thử nghiệm của MiniMax) dùng rộng, chi phí đơn vị có thể giảm — chỉ số Huxiu đòi xem ở hai mùa báo cáo tới."
+    },
+    {
+     "id": "20261215-07h-06",
+     "ly": "Dòng vốn: phiên Mỹ 14/12 Nvidia xuống thấp nhất năm, Nasdaq −1,18% (bài 06); Huxiu nói định giá khoảng 62,17 lần doanh thu của MiniMax \"đã trả trước một phần\" kỳ vọng — nếu cổ phiếu AI còn giảm, mức định giá này có thể bị soi lại."
     }
    ],
    "tk": [
@@ -1158,7 +1167,8 @@ window.TNO = {
    "capNhat": true,
    "phien": "2026-12-15-07h",
    "lq": [
-    "20261214-21h-03"
+    "20261214-21h-03",
+    "20261215-07h-06"
    ]
   },
   {
@@ -1377,7 +1387,7 @@ window.TNO = {
    "anh": null,
    "dk": [
     "Mở cửa sáng 15/12, vàng miếng SJC (cùng DOJI, PNJ, Bảo Tín Mạnh Hải) 131,5 / 135,5 triệu đồng/lượng (mua / bán), Bảo Tín Minh Châu mua 131; phiên 14/12 SJC giảm 0,5 triệu, không đổi so cuối phiên 14/12 (CafeF 01:00 15/12)",
-    "Vàng nhẫn: SJC 131,3 / 135,3; DOJI 130,7 / 134,7; PNJ 127 / 132; Bảo Tín Minh Châu 131 / 135 triệu đồng/lượng; so khảo sát 11:30 14/12 của bản trước: SJC −0,5, DOJI −0,3, PNJ −2, Bảo Tín Minh Châu −0,6 (CafeF 01:00 15/12)",
+    "Vàng nhẫn: SJC 131,3 / 135,3; DOJI 130,7 / 134,7; PNJ 127 / 132; Bảo Tín Minh Châu 131 / 135 triệu đồng/lượng; so khảo sát 11:30 14/12 của bản trước: SJC −0,5, DOJI −0,3, PNJ −2, Bảo Tín Minh Châu −0,6 (CafeF 01:00 15/12; phép so với khảo sát VietnamBiz 11:30 14/12 do bản tin tài chính tự đối chiếu)",
     "Chỉ số USD (DXY) ở mức cao nhất ‘hơn 20 tháng’ (đoạn khác cùng bài ghi ‘gần 21 tháng’); giá dầu tăng hơn 1%; CME FedWatch cho xác suất Fed tăng tiếp tháng 1/2027 là 85% (CafeF 01:00 15/12)",
     "Vàng thế giới và tỷ giá 15/12 chưa có số mới; số gần nhất: vàng thế giới 3.708,60 USD/ounce (Kitco, khoảng 13:40 14/12); tỷ giá trung tâm NHNN 25.704 đồng/USD (−3 ngày 14/12); thị trường tự do Hà Nội 26.320 / 26.360, không đổi (VietnamBiz 14:10 14/12; Tin nhanh Chứng khoán 10:49 14/12)",
     "Ngày 14/12, Ngân hàng Trung ương Hàn Quốc mua 350 kg vàng sản xuất trong nước bằng won, lần đầu sau 13 năm, nâng dự trữ vàng lên 104,75 tấn; bài không nêu giá mua (VietnamBiz 21:30 14/12)"
@@ -1621,7 +1631,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261215-07h-14",
-     "ly": "Dòng vốn: cả hai là tiền vào chuỗi ăn vặt Trung Quốc, tính bằng NDT, mỗi bên một đường: Juewei dự chi khoảng 264,48 triệu NDT tiền tự có hoặc vay; Sequoia China mua 7% Jinlimen, bài không nêu số tiền. Nguồn không nối hai việc."
+     "ly": "Dòng vốn: bài 14 nêu quỹ Trung Quốc định dồn sức vào tiêu dùng năm 2027; Juewei (đồ kho ăn vặt) dự định mua Liaoji (đồ kho ăn kèm bữa) bằng tiền tự có hoặc vay — nếu vốn quỹ đổ vào nhóm đồ ăn, giá các thương vụ chuỗi đang lỗ như Liaoji có thể có thêm người so. Nguồn nói hai mô hình đồ kho này khác nhau."
     }
    ],
    "tk": [
@@ -31626,7 +31636,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: vàng SJC −0,5 triệu còn 131,5–135,5 triệu; USD cao nhất hơn 20 tháng, FedWatch 85% Fed tăng tháng 1",
    "tomTat": "Sáng 15/12, vàng miếng SJC 131,5–135,5 triệu/lượng (−0,5 triệu trong phiên 14/12). Chỉ số USD (DXY) cao nhất hơn 20 tháng; CME FedWatch cho 85% Fed tăng tháng 1/2027. Vàng thế giới, tỷ giá 15/12 chưa có số mới.",
-   "noiDung": "Dữ kiện:\n- Mở cửa sáng 15/12, vàng miếng SJC (cùng DOJI, PNJ, Bảo Tín Mạnh Hải) 131,5 / 135,5 triệu đồng/lượng (mua / bán), Bảo Tín Minh Châu mua 131; phiên 14/12 SJC giảm 0,5 triệu, không đổi so cuối phiên 14/12 (CafeF 01:00 15/12)\n- Vàng nhẫn: SJC 131,3 / 135,3; DOJI 130,7 / 134,7; PNJ 127 / 132; Bảo Tín Minh Châu 131 / 135 triệu đồng/lượng; so khảo sát 11:30 14/12 của bản trước: SJC −0,5, DOJI −0,3, PNJ −2, Bảo Tín Minh Châu −0,6 (CafeF 01:00 15/12)\n- Chỉ số USD (DXY) ở mức cao nhất ‘hơn 20 tháng’ (đoạn khác cùng bài ghi ‘gần 21 tháng’); giá dầu tăng hơn 1%; CME FedWatch cho xác suất Fed tăng tiếp tháng 1/2027 là 85% (CafeF 01:00 15/12)\n- Vàng thế giới và tỷ giá 15/12 chưa có số mới; số gần nhất: vàng thế giới 3.708,60 USD/ounce (Kitco, khoảng 13:40 14/12); tỷ giá trung tâm NHNN 25.704 đồng/USD (−3 ngày 14/12); thị trường tự do Hà Nội 26.320 / 26.360, không đổi (VietnamBiz 14:10 14/12; Tin nhanh Chứng khoán 10:49 14/12)\n- Ngày 14/12, Ngân hàng Trung ương Hàn Quốc mua 350 kg vàng sản xuất trong nước bằng won, lần đầu sau 13 năm, nâng dự trữ vàng lên 104,75 tấn; bài không nêu giá mua (VietnamBiz 21:30 14/12)\n\nGóc nhìn: Giá vàng thế giới và tỷ giá 15/12 chưa có số mới nên bài không kết luận hướng giá. Giá vàng trong nước còn phụ thuộc giờ khảo sát của từng bảng; khi đăng hay trích số, luôn ghi giờ và nguồn. Đây không phải khuyến nghị mua hay bán vàng.",
+   "noiDung": "Dữ kiện:\n- Mở cửa sáng 15/12, vàng miếng SJC (cùng DOJI, PNJ, Bảo Tín Mạnh Hải) 131,5 / 135,5 triệu đồng/lượng (mua / bán), Bảo Tín Minh Châu mua 131; phiên 14/12 SJC giảm 0,5 triệu, không đổi so cuối phiên 14/12 (CafeF 01:00 15/12)\n- Vàng nhẫn: SJC 131,3 / 135,3; DOJI 130,7 / 134,7; PNJ 127 / 132; Bảo Tín Minh Châu 131 / 135 triệu đồng/lượng; so khảo sát 11:30 14/12 của bản trước: SJC −0,5, DOJI −0,3, PNJ −2, Bảo Tín Minh Châu −0,6 (CafeF 01:00 15/12; phép so với khảo sát VietnamBiz 11:30 14/12 do bản tin tài chính tự đối chiếu)\n- Chỉ số USD (DXY) ở mức cao nhất ‘hơn 20 tháng’ (đoạn khác cùng bài ghi ‘gần 21 tháng’); giá dầu tăng hơn 1%; CME FedWatch cho xác suất Fed tăng tiếp tháng 1/2027 là 85% (CafeF 01:00 15/12)\n- Vàng thế giới và tỷ giá 15/12 chưa có số mới; số gần nhất: vàng thế giới 3.708,60 USD/ounce (Kitco, khoảng 13:40 14/12); tỷ giá trung tâm NHNN 25.704 đồng/USD (−3 ngày 14/12); thị trường tự do Hà Nội 26.320 / 26.360, không đổi (VietnamBiz 14:10 14/12; Tin nhanh Chứng khoán 10:49 14/12)\n- Ngày 14/12, Ngân hàng Trung ương Hàn Quốc mua 350 kg vàng sản xuất trong nước bằng won, lần đầu sau 13 năm, nâng dự trữ vàng lên 104,75 tấn; bài không nêu giá mua (VietnamBiz 21:30 14/12)\n\nGóc nhìn: Giá vàng thế giới và tỷ giá 15/12 chưa có số mới nên bài không kết luận hướng giá. Giá vàng trong nước còn phụ thuộc giờ khảo sát của từng bảng; khi đăng hay trích số, luôn ghi giờ và nguồn. Đây không phải khuyến nghị mua hay bán vàng.",
    "tao": 1797294480000,
    "baiId": "20261215-07h-11"
   },
