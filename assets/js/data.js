@@ -263,11 +263,11 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Chi phí vốn: hãng công nghệ lớn có thể vay 270–450 tỷ USD năm 2027; nếu lãi vay vì thế tăng, phần lãi vượt trần Anthropic trả thay TeraWulf có thể lớn hơn.",
+       "t": "Chi phí vốn: hãng công nghệ lớn có thể vay 270–450 tỷ USD năm 2027. Theo người biết chuyện, Anthropic trả phần lãi vượt trần cho TeraWulf; nếu lãi vay tăng, kiểu cam kết này có thể tốn hơn.",
        "id": "20261215-14h-04"
       },
       {
-       "t": "Thuế: ART chưa có biểu thuế, điều tra Mục 301 chưa kết thúc; nếu hàng Trung Quốc bị áp tới 40%, đơn hàng có thể tìm nơi khác, nhưng mức của Việt Nam còn bỏ ngỏ.",
+       "t": "Thuế: ART chưa có biểu thuế, điều tra Mục 301 chưa kết thúc. Nếu hàng Trung Quốc bị áp tới 40%, đơn hàng có thể tìm nơi khác, nhưng mức cuối cho Việt Nam chưa chốt.",
        "id": "20261215-14h-08"
       },
       {
@@ -412,13 +412,13 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Sáng 15/12, Thủ tướng nói Việt Nam – Mỹ sẽ ký ART trong thời gian sớm nhất; mới ký Tuyên bố chung, chưa ký hiệp định. SSI Research ước thuế thực tế có thể từ 5,25% lên khoảng 9–10% dựa trên giả định thuế đối ứng 20%; mức thuế chính thức chưa công bố.",
     "taiSao": "Báo chưa nêu vì sao SSI ước thuế thực tế tăng; nhiều khả năng do mức đối ứng 20% cao hơn mức thuế thực tế hiện hành 5,25% (suy luận). Thủ tướng nói thuế cho Việt Nam sẽ thấp hơn đáng kể so với ngưỡng Mỹ từng công bố, nhưng không nêu con số.",
-    "kinhTe": "Nếu ước tính của SSI đúng, hàng Việt vào Mỹ chịu thuế cao hơn hiện nay, nhất là nhóm đang chịu thuế cao như dệt may, giày dép, tôm. SSI cho rằng khu công nghiệp và cảng container hưởng lợi rõ hơn dệt may, tôm. Xuất xứ hàng hóa là vấn đề cốt lõi theo TS Việt.",
+    "kinhTe": "Nếu ước tính của SSI đúng, hàng Việt vào Mỹ chịu thuế cao hơn hiện nay, nặng hơn với nhóm đang chịu thuế cao như dệt may, giày dép, tôm. SSI cho rằng khu công nghiệp hưởng lợi rõ hơn dệt may, tôm; cảng Cái Mép – Thị Vải có thể tăng sản lượng container 2027–2028.",
     "huongLoi": [
      "Khu công nghiệp — SSI cho rằng hưởng lợi rõ hơn dệt may, tôm",
      "Cảng container Cái Mép – Thị Vải — có thể tăng sản lượng 2027–2028"
     ],
     "batLoi": [
-     "Dệt may, tôm — mới được hỗ trợ tâm lý, chưa kỳ vọng biên lãi cải thiện",
+     "Dệt may — mới được hỗ trợ tâm lý, chưa kỳ vọng biên lãi cải thiện (SSI)",
      "Thực phẩm, đồ uống trong nước — chịu cạnh tranh trực diện từ hàng Mỹ"
     ],
     "dongTien": "Nếu thuế chính thức gần kịch bản 20% và hai cuộc điều tra Mục 301 không thêm thuế, dòng vốn có thể chú ý hạ tầng công nghiệp và cảng container hơn nhóm xuất khẩu hàng tiêu dùng; nếu thuế cao hơn dự kiến, sức ép lên nhóm xuất khẩu có thể kéo dài.",
@@ -463,7 +463,7 @@ window.TNO = {
    "dk": [
     "VN-Index chốt phiên sáng 1.653,83 điểm, −8,19 điểm (−0,49%); phiên đóng cửa 14/12 là 1.662,02 (Tin nhanh CK 10:57 15/12)",
     "Giá trị khớp lệnh HOSE 2.940 tỷ, sát mức thấp kỷ lục 2.932 tỷ của tuần trước (VnEconomy 11:59 15/12)",
-    "Thỏa thuận lên 4.366 tỷ; tính cả thỏa thuận, giá trị HOSE là 7.306,7 tỷ (Tin nhanh CK 10:57 15/12)",
+    "Thỏa thuận lên 4.366 tỷ; tính cả thỏa thuận, giá trị HOSE là 7.306,7 tỷ, +87% so phiên sáng 14/12 (Tin nhanh CK 10:57 15/12)",
     "HOSE 98 mã tăng, 181 mã giảm, trong đó 84 mã giảm quá 1% (Tin nhanh CK 10:57 15/12)",
     "Khối ngoại HOSE: giá trị bán 437,5 tỷ, thấp kỷ lục mới (phá mức 464,7 tỷ của sáng 14/12), mua ròng 100,9 tỷ (VnEconomy 11:59 15/12)"
    ],
@@ -525,9 +525,9 @@ window.TNO = {
    },
    "chuoi": [
     "HOSE khớp lệnh sáng 2.940 tỷ, sát mức thấp kỷ lục",
-    "Phí môi giới của công ty chứng khoán có thể giảm",
-    "Các công ty có thể hạ phí, lãi vay để giữ khách",
-    "Biên lãi mảng môi giới có thể mỏng hơn"
+    "Lệnh bán lớn có thể khó tìm đủ người mua",
+    "Giá có thể dao động mạnh hơn trong phiên",
+    "Bên bán lô lớn có thể chọn kênh thỏa thuận"
    ],
    "phien": "2026-12-15-14h",
    "lq": [
@@ -586,7 +586,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261215-14h-04",
-     "ly": "Chi phí vốn: nếu hãng công nghệ lớn vay thêm 270–450 tỷ USD và đẩy lãi vay lên, bên thuê trung tâm dữ liệu cam kết bù lãi vượt trần như Anthropic có thể phải trả nhiều hơn."
+     "ly": "Chi phí vốn: nếu hãng công nghệ lớn vay thêm 270–450 tỷ USD và đẩy lãi vay lên, các khoản vay trung tâm dữ liệu chưa chốt lãi có thể đắt hơn, và kiểu bên thuê bù lãi như Anthropic có thể tốn kém hơn."
     },
     {
      "id": "20261215-14h-10",
@@ -613,7 +613,7 @@ window.TNO = {
      "Hãng công nghệ lớn — vay thêm khi ngân hàng trung ương không còn mua trái phiếu hỗ trợ"
     ],
     "dongTien": "Nếu nhu cầu vay vượt lượng vốn sẵn có, dòng tiền có thể dồn về trái phiếu chính phủ và hãng công nghệ lớn, để lại ít vốn hơn cho doanh nghiệp nhỏ; nếu hãng công nghệ vay thêm bằng nội tệ châu Á, một phần dòng vốn có thể chảy vào thị trường vốn khu vực.",
-    "coHoi": "Dạy một ca thực hành AI cho chủ doanh nghiệp: lập bảng ngân sách công cụ AI theo tháng, có mức trần chi, để chi phí không phình lên khi vốn vay đắt hơn."
+    "coHoi": "Dạy một ca thực hành AI cho chủ doanh nghiệp: dùng AI đọc hợp đồng vay, liệt kê khoản nào lãi thả nổi, khoản nào sắp đáo hạn, rồi lập lịch trả nợ theo tháng."
    },
    "chuoi": [
     "Trái phiếu ròng 2027 được dự báo kỷ lục 3.600 tỷ USD",
@@ -632,7 +632,7 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": true,
    "tieuDe": "Theo người biết chuyện, Anthropic gánh phần lãi vượt khoảng 8,6% của khoản vay 5,25 tỷ USD TeraWulf huy động",
-   "tieuDeNgan": "Anthropic gánh lãi vay vượt 8,6% cho TeraWulf",
+   "tieuDeNgan": "Theo nguồn tin, Anthropic gánh lãi vượt 8,6% cho TeraWulf",
    "phuDe": "Bên thuê năng lực tính toán bắt đầu gánh bớt lãi vay cho bên xây; các tin này không nói giá API sẽ đổi ra sao.",
    "tomTat": "Theo người biết chuyện, TeraWulf chịu lợi suất tối đa khoảng 8,6% cho khoản 5,25 tỷ USD; phần vượt do Anthropic trả. Nvidia cho Amazon và Meta trả chậm là theo báo chí. Tin không nói giá API đổi ra sao.",
    "vung": "qt",
@@ -685,7 +685,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261215-14h-03",
-     "ly": "Chi phí vốn: BNP Paribas dự báo hãng công nghệ lớn có thể vay 270–450 tỷ USD năm 2027; nếu lãi vay vì thế tăng, phần vượt trần mà Anthropic trả thay TeraWulf có thể lớn hơn."
+     "ly": "Chi phí vốn: BNP Paribas dự báo hãng công nghệ lớn có thể vay 270–450 tỷ USD năm 2027; nếu lãi vay vì thế tăng mà khoản của TeraWulf chưa chốt lãi, phần vượt trần Anthropic trả có thể lớn hơn."
     },
     {
      "id": "20261215-14h-10",
@@ -940,8 +940,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 90,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: chấm theo buổi học bảng ba cột quyền cho AI, đúng việc đào tạo của anh."
+      "gt": 65,
+      "ly": "Dùng làm tư liệu cho buổi học bảng ba cột; tự chạy Skydive thì làm được trong 1 tháng, cần học thêm một phần."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -955,8 +955,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 85,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có, vì buổi học không cần Skydive; muốn chạy thử chính Skydive thì phải có máy Mac và gói Pro hoặc Business Premium."
+      "gt": 65,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: thử chính Skydive phải có máy Mac và gói Pro hoặc Business Premium."
      }
     ]
    },
@@ -1078,7 +1078,7 @@ window.TNO = {
    "tieuDeNgan": "Mỹ đề xuất thuế 301 với 14 nền kinh tế, có Việt Nam",
    "phuDe": "Đây mới là đề xuất và bài không nêu mức riêng cho Việt Nam; người bán sang Mỹ nên tính giá theo nhiều kịch bản.",
    "tomTat": "USTR đề xuất thuế 301 với 14 nền kinh tế, có Việt Nam. Hàng Trung Quốc tối đa 40%; EU, Nhật khoảng 20%. Bài không nêu mức riêng cho Việt Nam. Góp ý đến 5/1/2027, điều trần dự kiến 25/1.",
-   "vung": "cn",
+   "vung": "qt",
    "chuDe": [
     "thuong-mai",
     "vi-mo"
@@ -1101,7 +1101,7 @@ window.TNO = {
     "Việt Nam, Ấn Độ, Singapore có trong danh sách nhưng bài không nêu mức riêng; phân tích pháp lý cho rằng mức chung nằm trong khoảng 10–35% (Ebrun 10:20 15/12)",
     "Hạn góp ý 5/1/2027, điều trần dự kiến 25/1; cuộc điều tra mở ngày 11/3/2026 với 16 nền kinh tế, USTR nhận hơn 1.070 ý kiến bằng văn bản (Ebrun 10:20 15/12)"
    ],
-   "bc": "Đầu tháng 12 USTR đăng đề xuất; cuộc điều tra mở ngày 11/3/2026 với 16 nền kinh tế. Bài Ebrun không nêu mức cho Việt Nam, còn bài 07h sáng nay ghi mức bổ sung tối đa 35% trong kết luận sơ bộ Mục 301 (VnExpress 03:57 15/12). Ngày 14/12 Mỹ và Việt Nam ký thoả thuận theo CCTV; tin không nói ảnh hưởng thế nào tới đề xuất 301.",
+   "bc": "Đầu tháng 12 USTR đăng đề xuất; cuộc điều tra mở ngày 11/3/2026 với 16 nền kinh tế. Bài Ebrun không nêu mức cho Việt Nam, nhưng bài 07h sáng nay ghi mức bổ sung tối đa 35% trong kết luận sơ bộ Mục 301 (VnExpress 03:57 15/12). “Thoả thuận thương mại” Mỹ – Việt ngày 14/12 mà CCTV nhắc tới nhiều khả năng là Tuyên bố chung kết thúc đàm phán ART, chưa phải hiệp định đã ký.",
    "cs": [
     {
      "ten": "Mức tối đa với hàng hoá Trung Quốc",
@@ -1124,7 +1124,7 @@ window.TNO = {
      "huong": "ngang"
     }
    ],
-   "gn": "Đừng lấy mức 25% của Thái Lan làm mức của Việt Nam: bài không nêu mức riêng cho Việt Nam. Mức, ngày hiệu lực và phạm vi đều có thể đổi sau góp ý và điều trần. Khách xuất hàng sang Mỹ nên tìm văn bản gốc của USTR và của thoả thuận Mỹ – Việt trước khi đổi giá.",
+   "gn": "Đừng lấy mức 25% của Thái Lan làm mức của Việt Nam: bài này không nêu, còn kết luận sơ bộ đã đưa tin trước đó là tối đa 35%. Mức, ngày hiệu lực và phạm vi đều có thể đổi sau góp ý và điều trần. Trước khi đổi giá, nên xem văn bản gốc của USTR.",
    "lienHe": [
     {
      "id": "20261215-14h-01",
@@ -1152,10 +1152,10 @@ window.TNO = {
     ],
     "batLoi": [
      "Người bán xuyên biên giới dùng hàng xuất xứ Trung Quốc: chi phí vào Mỹ có thể tăng tới mức tối đa",
-     "Nhóm xuất khẩu Việt Nam: nằm trong danh sách nhưng chưa biết mức nên khó định giá"
+     "Nhóm xuất khẩu Việt Nam — mức sơ bộ từng nêu tối đa 35%, mức cuối chưa chốt nên khó định giá"
     ],
     "dongTien": "Nếu mức cuối cùng khác nhau giữa các nước, đơn hàng và vốn mở rộng sản xuất có thể dịch về nơi có mức thuế thấp hơn; nếu thoả thuận riêng làm đổi mức, dòng dịch chuyển cũng đổi theo.",
-    "coHoi": "Làm bảng tính giá ba kịch bản thuế 20%, 25%, 40% cho khách bán xuyên biên giới, có cột xuất xứ và mã hải quan, ghi rõ Việt Nam chưa có mức riêng."
+    "coHoi": "Làm bảng tính giá theo kịch bản thuế cho khách bán sang Mỹ: 20%, 25%, 40% theo gợi ý của bài, thêm dòng 35% cho hàng Việt Nam theo kết luận sơ bộ; có cột xuất xứ và mã hải quan."
    },
    "chuoi": [
     "USTR đề xuất thuế 301, Trung Quốc tối đa 40%",
@@ -1189,13 +1189,13 @@ window.TNO = {
     "Dự trữ ngoại hối"
    ],
    "nguon": "vnexpress",
-   "thoiGian": "2026-12-15T10:24:00+07:00",
+   "thoiGian": "2026-12-15T10:57:00+07:00",
    "tuBanTin": "tai-chinh",
    "anh": null,
    "dk": [
     "RBA công bố ngày 15/12 đã bán gần nửa lượng vàng nắm giữ, lần đầu trong gần 30 năm: 36 tấn, giá bình quân 4.140 USD/ounce, thu 7,2 tỷ AUD (VnExpress 10:10 15/12)",
     "Từ 1997 kho vàng luôn 80 tấn; dự trữ tháng 11 là 105,3 tỷ AUD, gồm khoảng 14 tỷ vàng; tỷ trọng vàng chuẩn mới 10% (VnExpress 10:10 15/12)",
-    "Vàng giao ngay đóng cửa New York 14/12 ở 3.666,9 USD/ounce, giảm gần 65 USD (−1,7%) (VnEconomy 07:37 15/12)",
+    "Vàng giao ngay đóng cửa New York 14/12 ở 3.666,9 USD/ounce, giảm gần 65 USD (−1,7%); sáng 15/12 hồi lên 3.695,1 USD (VnEconomy 07:37 15/12; Tin nhanh CK 10:57 15/12)",
     "Vàng miếng SJC sáng 15/12: mua 131, bán 135 triệu đồng/lượng, giảm 1 triệu cả hai chiều so sáng 14/12 (CafeF 10:24 15/12)",
     "Ông Christopher Kent của RBA cho rằng tỷ trọng vàng cao làm dự trữ rủi ro hơn và khó huy động nhanh; vàng đã giảm khoảng 30% so đỉnh đầu năm (VnExpress 10:10 15/12)"
    ],
@@ -1248,6 +1248,11 @@ window.TNO = {
      "nguon": "cafef",
      "tieuDe": "Giá vàng bạc 15/12: Phú Quý, DOJI, BTMC, SJC, Mi Hồng giảm mạnh, nhẫn trơn PNJ giảm 2 triệu đồng",
      "url": "https://cafef.vn/gia-vang-bac-15-12-phu-quy-doji-btmc-sjc-mi-hong-giam-manh-nhan-tron-pnj-giam-2-trieu-dong-188261215094724982.chn"
+    },
+    {
+     "nguon": "tinnhanhck",
+     "tieuDe": "Giá vàng hôm nay ngày 15/12: Vàng nhẫn tiếp tục giảm nhẹ",
+     "url": "https://www.tinnhanhchungkhoan.vn/gia-vang-hom-nay-ngay-1512-vang-nhan-tiep-tuc-giam-nhe-post403246.html"
     }
    ],
    "coHoi": null,
@@ -1366,7 +1371,7 @@ window.TNO = {
      "Ngân hàng lớn — chịu sức ép giá vì lo tấn công mạng",
      "Công nghệ và AI — lo nguồn vốn sau khi một trung tâm dữ liệu liên quan Anthropic bị dừng"
     ],
-    "dongTien": "Nếu hai nỗi lo kéo dài, dòng tiền có thể rời nhóm ngân hàng và công nghệ sang nhóm ít nhạy với chúng; nếu biến động chỉ trong tuần này như ông Jason Stephens nói, dòng tiền có thể quay lại khi có đợt tăng cuối năm.",
+    "dongTien": "Nếu hai nỗi lo kéo dài, dòng tiền có thể rời cổ phiếu ngân hàng và công nghệ sang trái phiếu Chính phủ Mỹ, nơi lợi suất 10 năm đang ở 4,849%; nếu biến động chỉ trong tuần này như ông Jason Stephens nói, tiền có thể quay lại cổ phiếu cuối năm.",
     "coHoi": "Soạn checklist bảo mật tài khoản quảng cáo và fanpage (xác thực hai lớp, phân quyền quản trị, kiểm tra thiết bị đăng nhập) bằng AI, dùng làm quà tặng khi mời chủ doanh nghiệp dự buổi học."
    },
    "chuoi": [
@@ -33281,7 +33286,7 @@ window.TNO = {
  "goiY": [
   {
    "id": "g1",
-   "text": "Tuần này: soạn bảng ba cột quyền cho AI (tự làm, hỏi trước, cấm) cho một buổi học chủ doanh nghiệp."
+   "text": "Tuần này: soạn bảng ba cột quyền cho AI (tự làm, hỏi trước, cấm) cho một buổi học chủ doanh nghiệp; buổi học không cần chạy Skydive."
   },
   {
    "id": "g2",
@@ -33355,7 +33360,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Sáng 15/12: VN-Index −8,19 điểm còn 1.653,83; HOSE khớp lệnh 2.940 tỷ, sát mức thấp kỷ lục tuần trước",
    "tomTat": "VN-Index chốt phiên sáng 1.653,83 điểm, −8,19 điểm. HOSE khớp lệnh 2.940 tỷ, thỏa thuận lên 4.366 tỷ; khối ngoại HOSE bán 437,5 tỷ, thấp kỷ lục mới, và mua ròng 100,9 tỷ.",
-   "noiDung": "Dữ kiện:\n- VN-Index chốt phiên sáng 1.653,83 điểm, −8,19 điểm (−0,49%); phiên đóng cửa 14/12 là 1.662,02 (Tin nhanh CK 10:57 15/12)\n- Giá trị khớp lệnh HOSE 2.940 tỷ, sát mức thấp kỷ lục 2.932 tỷ của tuần trước (VnEconomy 11:59 15/12)\n- Thỏa thuận lên 4.366 tỷ; tính cả thỏa thuận, giá trị HOSE là 7.306,7 tỷ (Tin nhanh CK 10:57 15/12)\n- HOSE 98 mã tăng, 181 mã giảm, trong đó 84 mã giảm quá 1% (Tin nhanh CK 10:57 15/12)\n- Khối ngoại HOSE: giá trị bán 437,5 tỷ, thấp kỷ lục mới (phá mức 464,7 tỷ của sáng 14/12), mua ròng 100,9 tỷ (VnEconomy 11:59 15/12)\n\nGóc nhìn: Khối ngoại bán ít không có nghĩa dòng tiền mua mạnh: VnEconomy ghi tiền rải ở nhiều cổ phiếu, không có lệnh mua ròng đáng kể. Số khớp lệnh 2.940 tỷ cần chờ phiên chiều mới biết có chạm kỷ lục thấp hay không.",
+   "noiDung": "Dữ kiện:\n- VN-Index chốt phiên sáng 1.653,83 điểm, −8,19 điểm (−0,49%); phiên đóng cửa 14/12 là 1.662,02 (Tin nhanh CK 10:57 15/12)\n- Giá trị khớp lệnh HOSE 2.940 tỷ, sát mức thấp kỷ lục 2.932 tỷ của tuần trước (VnEconomy 11:59 15/12)\n- Thỏa thuận lên 4.366 tỷ; tính cả thỏa thuận, giá trị HOSE là 7.306,7 tỷ, +87% so phiên sáng 14/12 (Tin nhanh CK 10:57 15/12)\n- HOSE 98 mã tăng, 181 mã giảm, trong đó 84 mã giảm quá 1% (Tin nhanh CK 10:57 15/12)\n- Khối ngoại HOSE: giá trị bán 437,5 tỷ, thấp kỷ lục mới (phá mức 464,7 tỷ của sáng 14/12), mua ròng 100,9 tỷ (VnEconomy 11:59 15/12)\n\nGóc nhìn: Khối ngoại bán ít không có nghĩa dòng tiền mua mạnh: VnEconomy ghi tiền rải ở nhiều cổ phiếu, không có lệnh mua ròng đáng kể. Số khớp lệnh 2.940 tỷ cần chờ phiên chiều mới biết có chạm kỷ lục thấp hay không.",
    "tao": 1797319320000,
    "baiId": "20261215-14h-02"
   },
@@ -33427,7 +33432,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: Mỹ đề xuất thuế 301 với 14 nền kinh tế có Việt Nam; hàng Trung Quốc tối đa 40%, góp ý đến 5/1/2027",
    "tomTat": "USTR đề xuất thuế 301 với 14 nền kinh tế, có Việt Nam. Hàng Trung Quốc tối đa 40%; EU, Nhật khoảng 20%. Bài không nêu mức riêng cho Việt Nam. Góp ý đến 5/1/2027, điều trần dự kiến 25/1.",
-   "noiDung": "Dữ kiện:\n- Văn phòng Đại diện Thương mại Mỹ (USTR) đề xuất thuế Điều khoản 301 với 14 nền kinh tế, gồm Trung Quốc, EU, Nhật, Hàn Quốc, Ấn Độ và Việt Nam; lý do Mỹ nêu là dư thừa công suất mang tính cơ cấu (Ebrun 10:20 15/12)\n- EU, Nhật, Thuỵ Sĩ, Bangladesh khoảng 20%; Hàn Quốc, Đài Loan, Malaysia, Indonesia, Thái Lan, Campuchia khoảng 25% (Ebrun 10:20 15/12)\n- Trung Quốc: tối đa 40% với mọi hàng hoá nếu đàm phán không giải quyết được; hàng ngoài phụ lục mức nền tối đa 20%; phụ lục A tối đa 10%, phụ lục B được miễn (Ebrun 10:20 15/12)\n- Việt Nam, Ấn Độ, Singapore có trong danh sách nhưng bài không nêu mức riêng; phân tích pháp lý cho rằng mức chung nằm trong khoảng 10–35% (Ebrun 10:20 15/12)\n- Hạn góp ý 5/1/2027, điều trần dự kiến 25/1; cuộc điều tra mở ngày 11/3/2026 với 16 nền kinh tế, USTR nhận hơn 1.070 ý kiến bằng văn bản (Ebrun 10:20 15/12)\n\nGóc nhìn: Đừng lấy mức 25% của Thái Lan làm mức của Việt Nam: bài không nêu mức riêng cho Việt Nam. Mức, ngày hiệu lực và phạm vi đều có thể đổi sau góp ý và điều trần. Khách xuất hàng sang Mỹ nên tìm văn bản gốc của USTR và của thoả thuận Mỹ – Việt trước khi đổi giá.",
+   "noiDung": "Dữ kiện:\n- Văn phòng Đại diện Thương mại Mỹ (USTR) đề xuất thuế Điều khoản 301 với 14 nền kinh tế, gồm Trung Quốc, EU, Nhật, Hàn Quốc, Ấn Độ và Việt Nam; lý do Mỹ nêu là dư thừa công suất mang tính cơ cấu (Ebrun 10:20 15/12)\n- EU, Nhật, Thuỵ Sĩ, Bangladesh khoảng 20%; Hàn Quốc, Đài Loan, Malaysia, Indonesia, Thái Lan, Campuchia khoảng 25% (Ebrun 10:20 15/12)\n- Trung Quốc: tối đa 40% với mọi hàng hoá nếu đàm phán không giải quyết được; hàng ngoài phụ lục mức nền tối đa 20%; phụ lục A tối đa 10%, phụ lục B được miễn (Ebrun 10:20 15/12)\n- Việt Nam, Ấn Độ, Singapore có trong danh sách nhưng bài không nêu mức riêng; phân tích pháp lý cho rằng mức chung nằm trong khoảng 10–35% (Ebrun 10:20 15/12)\n- Hạn góp ý 5/1/2027, điều trần dự kiến 25/1; cuộc điều tra mở ngày 11/3/2026 với 16 nền kinh tế, USTR nhận hơn 1.070 ý kiến bằng văn bản (Ebrun 10:20 15/12)\n\nGóc nhìn: Đừng lấy mức 25% của Thái Lan làm mức của Việt Nam: bài này không nêu, còn kết luận sơ bộ đã đưa tin trước đó là tối đa 35%. Mức, ngày hiệu lực và phạm vi đều có thể đổi sau góp ý và điều trần. Trước khi đổi giá, nên xem văn bản gốc của USTR.",
    "tao": 1797319320000,
    "baiId": "20261215-14h-08"
   },
@@ -33439,7 +33444,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Ngân hàng Trung ương Australia bán 36 tấn vàng, gần nửa kho; vàng thế giới −1,7%, vàng miếng SJC 131–135 triệu",
    "tomTat": "RBA công bố đã bán 36 tấn vàng, gần nửa kho, giá bình quân 4.140 USD/ounce, thu 7,2 tỷ AUD. Vàng thế giới giảm 1,7% phiên 14/12 còn 3.666,9 USD/ounce; vàng miếng SJC 131–135 triệu đồng/lượng.",
-   "noiDung": "Dữ kiện:\n- RBA công bố ngày 15/12 đã bán gần nửa lượng vàng nắm giữ, lần đầu trong gần 30 năm: 36 tấn, giá bình quân 4.140 USD/ounce, thu 7,2 tỷ AUD (VnExpress 10:10 15/12)\n- Từ 1997 kho vàng luôn 80 tấn; dự trữ tháng 11 là 105,3 tỷ AUD, gồm khoảng 14 tỷ vàng; tỷ trọng vàng chuẩn mới 10% (VnExpress 10:10 15/12)\n- Vàng giao ngay đóng cửa New York 14/12 ở 3.666,9 USD/ounce, giảm gần 65 USD (−1,7%) (VnEconomy 07:37 15/12)\n- Vàng miếng SJC sáng 15/12: mua 131, bán 135 triệu đồng/lượng, giảm 1 triệu cả hai chiều so sáng 14/12 (CafeF 10:24 15/12)\n- Ông Christopher Kent của RBA cho rằng tỷ trọng vàng cao làm dự trữ rủi ro hơn và khó huy động nhanh; vàng đã giảm khoảng 30% so đỉnh đầu năm (VnExpress 10:10 15/12)\n\nGóc nhìn: Đừng đọc hai tin này như nguyên nhân và kết quả: nguồn giải thích giá vàng giảm bằng USD và kỳ vọng Fed, còn RBA bán để đổi cơ cấu dự trữ. Ai kể chuyện vàng cho khách cần tách hai lý do này.",
+   "noiDung": "Dữ kiện:\n- RBA công bố ngày 15/12 đã bán gần nửa lượng vàng nắm giữ, lần đầu trong gần 30 năm: 36 tấn, giá bình quân 4.140 USD/ounce, thu 7,2 tỷ AUD (VnExpress 10:10 15/12)\n- Từ 1997 kho vàng luôn 80 tấn; dự trữ tháng 11 là 105,3 tỷ AUD, gồm khoảng 14 tỷ vàng; tỷ trọng vàng chuẩn mới 10% (VnExpress 10:10 15/12)\n- Vàng giao ngay đóng cửa New York 14/12 ở 3.666,9 USD/ounce, giảm gần 65 USD (−1,7%); sáng 15/12 hồi lên 3.695,1 USD (VnEconomy 07:37 15/12; Tin nhanh CK 10:57 15/12)\n- Vàng miếng SJC sáng 15/12: mua 131, bán 135 triệu đồng/lượng, giảm 1 triệu cả hai chiều so sáng 14/12 (CafeF 10:24 15/12)\n- Ông Christopher Kent của RBA cho rằng tỷ trọng vàng cao làm dự trữ rủi ro hơn và khó huy động nhanh; vàng đã giảm khoảng 30% so đỉnh đầu năm (VnExpress 10:10 15/12)\n\nGóc nhìn: Đừng đọc hai tin này như nguyên nhân và kết quả: nguồn giải thích giá vàng giảm bằng USD và kỳ vọng Fed, còn RBA bán để đổi cơ cấu dự trữ. Ai kể chuyện vàng cho khách cần tách hai lý do này.",
    "tao": 1797319320000,
    "baiId": "20261215-14h-09"
   },
