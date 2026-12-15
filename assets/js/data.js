@@ -240,6 +240,10 @@ window.TNO = {
       {
        "t": "Theo Bloomberg, nhà đầu tư Nhật, Hàn, Đài Loan giữ 2.490 tỷ USD cổ phiếu Mỹ; Nvidia đã mất 48% giá trị.",
        "id": "20261215-21h-04"
+      },
+      {
+       "t": "Hiệp hội Điện tử Toàn cầu cảnh báo thiếu bảng mạch in ít nhất tới nửa đầu 2027; đơn ở Bắc Mỹ tăng 56,1%, hàng giao chỉ tăng 13,3% trong 9 tháng.",
+       "id": "20261215-21h-13"
       }
      ]
     },
@@ -255,8 +259,8 @@ window.TNO = {
        "id": "20261215-21h-13"
       },
       {
-       "t": "Phim ngắn AI tăng sau khi mô hình Seedance 2.0 ra tháng 2; từ tháng 3 hầu hết nền tảng trừ ReelShort bắt đầu chuyển sang AI, theo phóng sự Huxiu.",
-       "id": "20261215-21h-08"
+       "t": "Tiền từ Nhật, Hàn, Đài Loan mua cổ phiếu AI của Mỹ tạo cầu USD; theo bài, USD có thể giảm nếu họ tăng phòng ngừa tỷ giá.",
+       "id": "20261215-21h-04"
       }
      ]
     },
@@ -264,7 +268,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Chuỗi cung ứng: xưởng bảng mạch ưu tiên máy chủ AI; nếu thiếu kéo tới giữa 2027, linh kiện điện tử Việt Nam nhập, riêng từ Malaysia 5,87 tỷ USD, có thể về chậm hoặc đắt hơn.",
+       "t": "Chuỗi cung ứng: xưởng bảng mạch ưu tiên máy chủ AI; nếu thiếu kéo tới giữa 2027, máy tính, điện tử Việt Nam nhập, riêng từ Malaysia 5,87 tỷ USD, có thể về chậm hoặc đắt hơn.",
        "id": "20261215-21h-12"
       },
       {
@@ -442,10 +446,10 @@ window.TNO = {
     "coHoi": "Quay một video AI 60 giây cho chủ doanh nghiệp mới đọc tin chứng khoán: vì sao chỉ số giảm dù số mã tăng nhiều hơn mã giảm, lấy chính phiên 15/12 (VIC kéo chỉ số, 19 mã trần) làm ví dụ."
    },
    "chuoi": [
-    "Khớp lệnh HOSE giảm khoảng 3% so phiên trước",
-    "Phí môi giới từ khớp lệnh có thể mỏng đi",
-    "Công ty chứng khoán có thể cạnh tranh phí mạnh hơn",
-    "Biên lãi mảng môi giới có thể hẹp lại"
+    "Khối ngoại mua ròng trở lại sau 3 phiên bán",
+    "Nếu kéo dài, vốn ngoại có thể bớt rút",
+    "Nhu cầu mua USD để chuyển đi có thể giảm",
+    "Áp lực lên tỷ giá USD/VND có thể nhẹ hơn"
    ],
    "phien": "2026-12-15-21h",
    "lq": [
@@ -459,7 +463,7 @@ window.TNO = {
    "noiBat": true,
    "capNhat": false,
    "tieuDe": "Phó Vụ trưởng Vụ Chính sách tiền tệ NHNN: sẽ tiến tới bỏ room (hạn mức tín dụng), điều hành bằng giá",
-   "tieuDeNgan": "NHNN tiến tới bỏ room tín dụng, chuyển sang điều hành bằng giá",
+   "tieuDeNgan": "Phó Vụ trưởng ở NHNN: sẽ tiến tới bỏ room tín dụng",
    "phuDe": "Chưa có mốc thời gian bỏ hẳn room; người nói là bà Nguyễn Linh Phương, Phó Vụ trưởng Vụ Chính sách tiền tệ, tại tọa đàm 15/12.",
    "tomTat": "Bà Nguyễn Linh Phương, Phó Vụ trưởng Vụ Chính sách tiền tệ, nói NHNN sẽ giảm dần biện pháp hành chính, tiến tới bỏ room (hạn mức tăng trưởng tín dụng). Chưa có mốc thời gian.",
    "vung": "vn",
@@ -717,7 +721,7 @@ window.TNO = {
      "huong": "giam"
     }
    ],
-   "gn": "Đây là kịch bản có điều kiện do chuyên gia nêu, chưa phải diễn biến đã xảy ra: chính Hani Redha (MetLife IM) nói khả năng cổ phiếu AI bị bán tháo chưa quá cao. Không có số liệu về Việt Nam trong bài.",
+   "gn": "Đây là kịch bản có điều kiện do chuyên gia nêu, chưa phải diễn biến đã xảy ra: chính Hani Redha (MetLife IM) nói khả năng cổ phiếu AI bị bán tháo chưa quá cao. Không có số liệu về Việt Nam trong bài. Hai chiến lược gia của Deutsche Bank từng cảnh báo tương tự (bài đăng 12/12).",
    "lienHe": [
     {
      "id": "20261212-21h-10",
@@ -741,7 +745,7 @@ window.TNO = {
     ],
     "batLoi": [
      "Doanh nghiệp xuất khẩu thu bằng USD — USD yếu đi thì doanh thu quy đổi sang đồng có thể giảm",
-     "Nhóm đang vay ngoại tệ ngắn hạn — biến động USD có thể làm khó dự báo chi phí trả nợ"
+     "Nhóm nắm nhiều tiền gửi, tài sản bằng USD: USD yếu đi thì giá trị quy đổi sang đồng có thể giảm"
     ],
     "dongTien": "Nếu cổ phiếu AI Mỹ bị bán tháo hoặc nhà đầu tư châu Á tăng phòng ngừa tỷ giá thì cầu USD có thể giảm và vốn có thể dịch chuyển sang tài sản khác ngoài USD; nếu cơn sốt AI còn tiếp tục thì dòng vốn vào cổ phiếu Mỹ có thể tiếp tục đỡ cho USD.",
     "coHoi": "Soạn một mẫu prompt AI để chủ doanh nghiệp nhập khẩu tự dựng bảng giá vốn theo ba kịch bản tỷ giá cho một đơn hàng thanh toán bằng USD, phát làm quà tặng để thu khách quan tâm đào tạo AI."
@@ -843,7 +847,7 @@ window.TNO = {
      "Nhóm doanh nghiệp từng chậm trả hoặc gia hạn — khó phát hành mới hơn"
     ],
     "dongTien": "Nếu các tháng cao điểm trả nợ không được tái cấp vốn thuận lợi thì vốn có thể dịch chuyển về doanh nghiệp có dòng tiền rõ và ngân hàng, và rời khỏi nhóm đang phụ thuộc phát hành mới; nếu phát hành mới ở mức lãi cao còn kéo dài thì chi phí vốn của cả nhóm có thể giữ ở mức cao.",
-    "coHoi": "Viết một bài fanpage kể cách chủ doanh nghiệp tự soát \"lịch đáo hạn nợ 12 tháng\" của mình, đánh dấu tháng dồn áp lực, rồi mời xem khóa học AI giúp lập lịch dòng tiền."
+    "coHoi": "Viết một bài fanpage hướng dẫn chủ doanh nghiệp tự soát \"lịch đáo hạn nợ 12 tháng\", đánh dấu tháng dồn áp lực, kèm mẫu prompt để AI dựng bảng dòng tiền theo tháng."
    },
    "chuoi": [
     "Trái phiếu đáo hạn dồn đỉnh 39.000 tỷ vào tháng 6/2027",
@@ -912,7 +916,7 @@ window.TNO = {
      "huong": "tang"
     }
    ],
-   "gn": "Đây là số đo của Microsoft Clarity trên 979 web trong 4 ngày khuyến mãi; bài nói chưa đủ bằng chứng để coi Muse là nguồn đơn ổn định. Nên sửa trang sản phẩm cho dễ đọc trước, chưa nên dồn ngân sách vào riêng Muse.",
+   "gn": "Đây là số đo của Microsoft Clarity trên 979 web trong 4 ngày khuyến mãi; bài nói chưa đủ bằng chứng để coi Muse là nguồn đơn ổn định. Nên sửa trang sản phẩm cho dễ đọc trước, chưa nên dồn ngân sách vào riêng Muse. Theo số Adyen đăng 12/12, giao dịch do tác tử AI hoàn tất còn rất nhỏ, nên đừng đọc lượt vào web như đơn hàng.",
    "lienHe": [
     {
      "id": "20261215-14h-15",
@@ -1259,8 +1263,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 95,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: giao AI một việc lặp lại trong quy trình content, có người chốt, nâng chuẩn đầu ra."
+      "gt": 85,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có, ở quy mô một việc lặp lại có người chốt; không phải cả hệ thống như Faire."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1274,7 +1278,7 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 90,
+      "gt": 85,
       "ly": "Làm được ngay tuần này bằng thứ anh đang có: thử một việc lặp lại, so bản AI với bản người chốt trong vài ngày."
      }
     ]
@@ -1374,8 +1378,8 @@ window.TNO = {
      },
      {
       "ten": "Khả năng tự động hóa",
-      "gt": 80,
-      "ly": "Dùng AI soạn checklist là tự động phần lớn, người chỉ duyệt; việc chọn quy trình của từng khách vẫn làm tay."
+      "gt": 65,
+      "ly": "Tự động phần lớn, người chỉ duyệt: AI soạn checklist và bản nháp quy trình; chủ doanh nghiệp chọn quy trình và duyệt."
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
@@ -1482,7 +1486,7 @@ window.TNO = {
      "Nhóm ngân hàng: nếu lô giá thấp được bán lại trên sổ lệnh, giá có thể chịu sức ép"
     ],
     "dongTien": "Nếu các lô lớn được nắm giữ lâu, dòng tiền trên sổ lệnh có thể ít bị ảnh hưởng; nếu được bán lại sớm, tiền mua hằng ngày có thể bị hút vào nhóm ngân hàng.",
-    "coHoi": "Soạn một mẫu prompt cho lớp AI: AI đóng vai khách mua sỉ đòi giá thấp hơn niêm yết như lô LPB, học viên luyện trả lời và chốt điều kiện mua lô lớn."
+    "coHoi": "Ra một bài tập lớp AI: đưa bảng thỏa thuận này cho AI, hỏi \"ai mua, ai bán\"; nguồn không nêu, nên học viên thấy ngay AI có tự đoán hay chịu nói không biết."
    },
    "chuoi": [
     "LPB sang tay giá thấp hơn giá đóng cửa khoảng 7%",
@@ -1554,7 +1558,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261215-21h-13",
-     "ly": "Chuỗi cung ứng: nhà máy bảng mạch đang ưu tiên hàng máy chủ AI; nếu thiếu kéo tới giữa 2027, linh kiện điện tử Việt Nam nhập (riêng từ Malaysia 5,87 tỷ USD) có thể về chậm hoặc đắt hơn."
+     "ly": "Chuỗi cung ứng: nhà máy bảng mạch đang ưu tiên hàng máy chủ AI; nếu thiếu kéo tới giữa 2027, nhóm máy tính, điện tử Việt Nam nhập (riêng từ Malaysia 5,87 tỷ USD) có thể về chậm hoặc đắt hơn."
     },
     {
      "id": "20261213-14h-06",
@@ -1659,7 +1663,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261215-21h-12",
-     "ly": "Chuỗi cung ứng: Việt Nam nhập máy tính, điện tử từ Malaysia 5,87 tỷ USD trong 11 tháng (+62,1%); nếu bảng mạch cho hàng thường còn phải chờ sau máy chủ AI, linh kiện nhập có thể về chậm hoặc đắt hơn."
+     "ly": "Chuỗi cung ứng: Việt Nam nhập máy tính, điện tử từ Malaysia 5,87 tỷ USD trong 11 tháng (+62,1%); nếu bảng mạch cho hàng thường phải chờ sau máy chủ AI, nhóm hàng này có thể về chậm hoặc đắt hơn."
     }
    ],
    "tk": [
@@ -1775,15 +1779,15 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Vĩnh Hoàn công bố doanh thu tháng 11/2026 đạt 1.407 tỷ (+46%): Mỹ 505 tỷ (+87%), Trung Quốc 153 tỷ (+97%), EU 222 tỷ (+37%). Riêng cá tra 705 tỷ; sản phẩm chăm sóc sức khỏe 35 tỷ (−51%). Phiên 15/12 cổ phiếu cá tra tăng sau tin Việt – Mỹ xong đàm phán thuế.",
     "taiSao": "Báo chưa nêu nguyên nhân doanh thu tăng. Về giá cổ phiếu, VietnamBiz ghi cổ phiếu xuất khẩu sang Mỹ được mua ngay ngày giao dịch đầu tiên sau lễ ký ở Miami.",
-    "kinhTe": "Đơn hàng của một doanh nghiệp lớn tăng ở cả Mỹ, EU và Trung Quốc, nên vùng nuôi và nhà máy chế biến có thể có đầu ra tốt hơn. Nhưng theo VASEP, cả ngành xuất sang Mỹ 11 tháng vẫn giảm 10%, và mức thuế Mỹ chưa chốt.",
+    "kinhTe": "Doanh thu tháng 11 của một doanh nghiệp lớn tăng ở cả Mỹ, EU và Trung Quốc, nên vùng nuôi và nhà máy chế biến có thể có đầu ra tốt hơn. Nhưng theo VASEP, cả ngành xuất sang Mỹ 11 tháng vẫn giảm 10%, và mức thuế Mỹ chưa chốt.",
     "huongLoi": [
-     "Chuỗi cá tra xuất khẩu (nhà máy chế biến, vùng nuôi) — đơn hàng từ Mỹ và Trung Quốc tăng"
+     "Chuỗi cá tra xuất khẩu (nhà máy chế biến, vùng nuôi): doanh thu từ Mỹ và Trung Quốc tăng có thể kéo thêm nhu cầu nguyên liệu"
     ],
     "batLoi": [
      "Nhóm dệt may xuất sang Mỹ: theo SSI, vị thế cạnh tranh không đổi đáng kể, thuế một số mặt hàng có thể cao"
     ],
-    "dongTien": "Nếu đơn hàng từ Mỹ và Trung Quốc còn giữ đà thì dòng vốn có thể dịch chuyển về nhóm xuất khẩu thủy sản, chế biến; nếu thuế thực tế vào Mỹ cao hơn kỳ vọng thì dòng vốn có thể quay lại phòng thủ ở nhóm có thị trường nội địa lớn.",
-    "coHoi": "Dựng một ca mẫu quảng cáo Facebook cho chủ doanh nghiệp xuất khẩu: dùng số doanh thu theo thị trường làm thông điệp \"đơn hàng đang tăng ở đâu\", để dạy cách đặt tiêu đề quảng cáo bằng dữ liệu thật."
+    "dongTien": "Nếu doanh thu từ Mỹ và Trung Quốc còn giữ đà thì dòng vốn có thể dịch chuyển về nhóm xuất khẩu thủy sản, chế biến; nếu thuế thực tế vào Mỹ cao hơn kỳ vọng thì dòng vốn có thể quay lại phòng thủ ở nhóm có thị trường nội địa lớn.",
+    "coHoi": "Dựng một ca mẫu quảng cáo Facebook cho chủ doanh nghiệp xuất khẩu: dùng số doanh thu theo thị trường làm thông điệp \"doanh thu đang tăng ở đâu\", để dạy cách đặt tiêu đề quảng cáo bằng dữ liệu thật."
    },
    "chuoi": [
     "Doanh thu Mỹ của Vĩnh Hoàn tháng 11 tăng 87%",
@@ -35217,7 +35221,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Theo Bloomberg, nhà đầu tư Nhật, Hàn, Đài Loan giữ 2.490 tỷ USD cổ phiếu Mỹ; cơn sốt AI tạo cầu USD",
    "tomTat": "Theo Bloomberg, nhà đầu tư Nhật, Hàn, Đài Loan giữ 2.490 tỷ USD cổ phiếu Mỹ, mua ròng 78,8 tỷ USD trong 9 tháng 2026. Cầu USD từ cổ phiếu AI có thể đảo chiều nếu họ tăng phòng ngừa tỷ giá.",
-   "noiDung": "Dữ kiện:\n- Theo Bloomberg, nhà đầu tư Nhật, Hàn, Đài Loan giữ 2.490 tỷ USD cổ phiếu Mỹ (Tin nhanh CK dẫn Bloomberg 14:48 15/12)\n- Mua ròng 78,8 tỷ USD cổ phiếu Mỹ trong 9 tháng 2026, cao thứ hai từ 1997 (Bộ Tài chính Mỹ, qua Tin nhanh CK 14:48 15/12)\n- Nasdaq 100 thấp hơn đỉnh tháng 10 khoảng 17%, Nvidia mất 48% giá trị (Tin nhanh CK 14:48 15/12)\n- Quỹ hưu trí GPIF của Nhật (2.000 tỷ USD) không ghi nhận phòng ngừa tỷ giá cho cổ phiếu ngoại tính đến 31/3 (Tin nhanh CK 14:48 15/12)\n\nGóc nhìn: Đây là kịch bản có điều kiện do chuyên gia nêu, chưa phải diễn biến đã xảy ra: chính Hani Redha (MetLife IM) nói khả năng cổ phiếu AI bị bán tháo chưa quá cao. Không có số liệu về Việt Nam trong bài.",
+   "noiDung": "Dữ kiện:\n- Theo Bloomberg, nhà đầu tư Nhật, Hàn, Đài Loan giữ 2.490 tỷ USD cổ phiếu Mỹ (Tin nhanh CK dẫn Bloomberg 14:48 15/12)\n- Mua ròng 78,8 tỷ USD cổ phiếu Mỹ trong 9 tháng 2026, cao thứ hai từ 1997 (Bộ Tài chính Mỹ, qua Tin nhanh CK 14:48 15/12)\n- Nasdaq 100 thấp hơn đỉnh tháng 10 khoảng 17%, Nvidia mất 48% giá trị (Tin nhanh CK 14:48 15/12)\n- Quỹ hưu trí GPIF của Nhật (2.000 tỷ USD) không ghi nhận phòng ngừa tỷ giá cho cổ phiếu ngoại tính đến 31/3 (Tin nhanh CK 14:48 15/12)\n\nGóc nhìn: Đây là kịch bản có điều kiện do chuyên gia nêu, chưa phải diễn biến đã xảy ra: chính Hani Redha (MetLife IM) nói khả năng cổ phiếu AI bị bán tháo chưa quá cao. Không có số liệu về Việt Nam trong bài. Hai chiến lược gia của Deutsche Bank từng cảnh báo tương tự (bài đăng 12/12).",
    "tao": 1797344580000,
    "baiId": "20261215-21h-04"
   },
@@ -35241,7 +35245,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Theo Ebrun: Muse của Meta vào 979 web bán hàng khoảng 308.000 lượt/ngày dịp Black Friday (Clarity), +53%",
    "tomTat": "Theo Microsoft Clarity, Muse của Meta vào 979 web bán hàng khoảng 308.000 lượt/ngày trong 4 ngày Black Friday–Cyber Monday, +53% so với 9 ngày trước. Bài nói chưa đủ bằng chứng là nguồn đơn ổn định.",
-   "noiDung": "Dữ kiện:\n- Microsoft Clarity, 979 web bán hàng, 4 ngày từ Black Friday tới Cyber Monday: Muse khoảng 308.000 lượt/ngày, đứng đầu các tác tử AI, +53% so với 9 ngày trước; số lượt có dấu hiệu mua hàng gần gấp đôi (Ebrun 15:27 15/12)\n- Meta, quý 3: hơn 10 triệu người Mỹ và Canada đã thiết lập Muse sau khoảng một tháng rưỡi; hơn một phần tư người dùng hằng tuần từng dùng tính năng mua sắm, trung bình trên 200 USD mỗi lần mua (Ebrun 15:27 15/12)\n- Shopify, mùa Black Friday: lượt vào từ các kênh AI gấp 5,8 lần cùng kỳ, số đơn gấp 6,6 lần; đây là mọi kênh AI, không riêng Muse (Ebrun 15:27 15/12)\n- Một người bán quần áo làm GEO (tối ưu để AI nhắc tới hàng của mình): viết kỹ trang sản phẩm và thẻ mô tả, tự dự đoán tỷ trọng đơn từ AI có thể vượt 10%, thậm chí 20%; hậu trường chưa tách được đơn theo từng nền tảng AI (Ebrun 15:27 15/12)\n- Muse vào Singapore tháng 10 cùng Shopee, Lazada, Grab, vào Anh tháng 11, EU ngày 7/12; bài không nhắc Việt Nam và nêu chưa đủ bằng chứng để nói Muse là nguồn tăng trưởng ổn định cho người bán (Ebrun 15:27 15/12)\n\nGóc nhìn: Đây là số đo của Microsoft Clarity trên 979 web trong 4 ngày khuyến mãi; bài nói chưa đủ bằng chứng để coi Muse là nguồn đơn ổn định. Nên sửa trang sản phẩm cho dễ đọc trước, chưa nên dồn ngân sách vào riêng Muse.",
+   "noiDung": "Dữ kiện:\n- Microsoft Clarity, 979 web bán hàng, 4 ngày từ Black Friday tới Cyber Monday: Muse khoảng 308.000 lượt/ngày, đứng đầu các tác tử AI, +53% so với 9 ngày trước; số lượt có dấu hiệu mua hàng gần gấp đôi (Ebrun 15:27 15/12)\n- Meta, quý 3: hơn 10 triệu người Mỹ và Canada đã thiết lập Muse sau khoảng một tháng rưỡi; hơn một phần tư người dùng hằng tuần từng dùng tính năng mua sắm, trung bình trên 200 USD mỗi lần mua (Ebrun 15:27 15/12)\n- Shopify, mùa Black Friday: lượt vào từ các kênh AI gấp 5,8 lần cùng kỳ, số đơn gấp 6,6 lần; đây là mọi kênh AI, không riêng Muse (Ebrun 15:27 15/12)\n- Một người bán quần áo làm GEO (tối ưu để AI nhắc tới hàng của mình): viết kỹ trang sản phẩm và thẻ mô tả, tự dự đoán tỷ trọng đơn từ AI có thể vượt 10%, thậm chí 20%; hậu trường chưa tách được đơn theo từng nền tảng AI (Ebrun 15:27 15/12)\n- Muse vào Singapore tháng 10 cùng Shopee, Lazada, Grab, vào Anh tháng 11, EU ngày 7/12; bài không nhắc Việt Nam và nêu chưa đủ bằng chứng để nói Muse là nguồn tăng trưởng ổn định cho người bán (Ebrun 15:27 15/12)\n\nGóc nhìn: Đây là số đo của Microsoft Clarity trên 979 web trong 4 ngày khuyến mãi; bài nói chưa đủ bằng chứng để coi Muse là nguồn đơn ổn định. Nên sửa trang sản phẩm cho dễ đọc trước, chưa nên dồn ngân sách vào riêng Muse. Theo số Adyen đăng 12/12, giao dịch do tác tử AI hoàn tất còn rất nhỏ, nên đừng đọc lượt vào web như đơn hàng.",
    "tao": 1797344580000,
    "baiId": "20261215-21h-06"
   },
@@ -35780,7 +35784,7 @@ window.TNO = {
   {
    "id": "n3",
    "icon": "bars",
-   "text": "NHNN tiến tới bỏ room tín dụng, chuyển sang điều hành bằng giá",
+   "text": "Phó Vụ trưởng ở NHNN: sẽ tiến tới bỏ room tín dụng",
    "link": "bai-viet.html?id=20261215-21h-02",
    "thoiGian": "2026-12-15T16:05:00+07:00"
   },
