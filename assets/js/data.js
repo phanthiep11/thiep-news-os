@@ -264,12 +264,12 @@ window.TNO = {
        "id": "20261216-14h-13"
       },
       {
-       "t": "Giá bộ nhớ: Morgan Stanley dự báo HBM của Micron tăng khoảng 100%. Nếu đúng, video AI của ByteDance, vốn không cần HBM, có thể ít bị đội chi phí.",
-       "id": "20261216-14h-08"
+       "t": "Dòng vốn: Nvidia mất 50,2% từ đỉnh, một phần vì nghi ngờ hiệu quả chi AI. Nếu khách mua chip vì thế khó huy động vốn, khoản nợ 81 tỷ USD có thể khó thu hơn.",
+       "id": "20261216-14h-02"
       },
       {
-       "t": "Đơn xuất khẩu: theo một bài ý kiến, khoảng hai phần ba người mua sỉ đã dùng AI tìm nhà cung cấp. Nếu khách Mỹ cũng vậy, xưởng may Việt có thể cần hồ sơ rõ hơn.",
-       "id": "20261216-14h-05"
+       "t": "Nguồn cung chip: Nvidia tạm ngừng xuất một số chip AI sang Trung Quốc, còn ông Trump nói muốn bán thêm. Nếu được nới, doanh thu của hãng có thể bớt sức ép.",
+       "id": "20261216-14h-02"
       }
      ]
     },
@@ -371,7 +371,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261216-14h-09",
-     "ly": "Dòng vốn: khối ngoại HOSE bán ròng 299,6 tỷ phiên sáng 16/12, trong khi bài 09 nêu khối ngoại bán ròng cổ phiếu Hàn Quốc 4,75 tỷ USD, Đài Loan 3,84 tỷ tuần 7–11/12; nếu vốn ngoại còn ưu tiên tài sản Mỹ, vốn ngoại vào Việt Nam có thể yếu đi."
+     "ly": "Dòng vốn: tuần 7–11/12 khối ngoại bán ròng cổ phiếu Hàn Quốc, Đài Loan; nếu họ còn giảm cổ phiếu châu Á, lực bán ròng ở HOSE như sáng 16/12 có thể lặp lại."
     }
    ],
    "tk": [
@@ -399,7 +399,7 @@ window.TNO = {
      "Doanh nghiệp niêm yết vừa và nhỏ: cổ phiếu dễ giao dịch hơn nếu tiền còn tìm đến nhóm này"
     ],
     "batLoi": [
-     "Nhóm vốn hóa lớn: có thể thiếu người mua nếu khối ngoại còn bán ròng"
+     "Ngân hàng, bất động sản vốn hóa lớn: khó phát hành thêm cổ phiếu hơn nếu khối ngoại còn bán ròng"
     ],
     "dongTien": "Nếu khối ngoại còn bán ròng ở nhóm vốn hóa lớn, dòng tiền trong nước có thể tiếp tục chuyển sang cổ phiếu vừa và nhỏ; nếu khối ngoại quay lại mua ròng, nhóm lớn có thể lấy lại vai trò dẫn dắt.",
     "coHoi": "Viết một bài fanpage cho chủ doanh nghiệp giải thích vì sao chỉ số chốt sáng chỉ +0,40 điểm mà dòng tiền bên dưới đã đổi chỗ: lấy ví dụ khối ngoại bán ròng 299,6 tỷ và tiền ngoài VN30, ghi rõ đây là phiên sáng."
@@ -515,7 +515,7 @@ window.TNO = {
    ],
    "cauHoi": {
     "xayRa": "Phiên 15/12, Dow Jones đóng cửa 47.713,51 (−786 điểm, −1,62%), S&P 500 −1,30%, Nasdaq −0,87%; Dow và Nasdaq nay âm so với đầu năm. Brent còn 83,17 USD/thùng, thấp nhất từ đầu tháng 8. Nvidia còn 119,13 USD, mất 50,2% so với đỉnh 239,24 USD ngày 6/10.",
-    "taiSao": "Theo Vietstock và VnEconomy, giá sản xuất lõi tháng 11 tăng 0,4%, gấp đôi dự báo, làm thị trường lo Fed thắt quá tay; nhóm công nghệ chịu thêm lo ngại về nguồn vốn cho AI. Với Nvidia, theo CafeBiz dẫn VTC News, nhà đầu tư nghi ngờ hiệu quả chi tiêu hạ tầng AI, SEC điều tra kế toán và hãng tạm ngừng xuất một số chip AI sang Trung Quốc. Dầu giảm vì dự báo dư cung.",
+    "taiSao": "Theo Vietstock và VnEconomy, giá sản xuất lõi tháng 11 tăng 0,4%, gấp đôi dự báo, làm thị trường lo Fed thắt quá tay; nhóm công nghệ chịu thêm lo ngại về nguồn vốn cho AI. Với Nvidia, CafeBiz dẫn VTC News nêu ông Jensen Huang từ chức ngày 12/11 giữa tranh cãi (phục chức 23/11), SEC điều tra kế toán và nghi ngờ về hiệu quả chi AI; Tin nhanh CK nêu thêm việc hãng tạm ngừng xuất một số chip AI sang Trung Quốc.",
     "kinhTe": "Cổ phiếu công nghệ và chip AI giảm sâu có thể làm các hãng AI khó huy động vốn hơn, mà vốn là thứ nuôi chi tiêu hạ tầng AI. Dầu rẻ hơn có thể nhẹ bớt chi phí vận tải, nhiên liệu của doanh nghiệp. Nguồn chưa nói về tác động trực tiếp lên Việt Nam.",
     "huongLoi": [
      "Doanh nghiệp dùng nhiều nhiên liệu và vận tải: giá dầu thấp nhất từ đầu tháng 8 nhẹ bớt chi phí đầu vào"
@@ -805,7 +805,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261216-14h-15",
-     "ly": "Đơn xuất khẩu: khoảng hai phần ba người mua sỉ đã dùng AI tìm nhà cung cấp, theo một bài ý kiến; nếu người mua Mỹ cũng vậy, xưởng may có hồ sơ xuất xứ rõ có thể dễ được hỏi giá hơn."
+     "ly": "Đơn xuất khẩu: một bài ý kiến cho rằng AI chỉ nêu vài cái tên khi được hỏi về nhà máy; nếu khách Mỹ tìm xưởng theo cách này, xưởng may thiếu hồ sơ rõ ràng có thể bị bỏ qua."
     },
     {
      "id": "20261215-14h-08",
@@ -1043,7 +1043,7 @@ window.TNO = {
      "Nhà xuất khẩu cạnh tranh trực tiếp với hàng Trung Quốc: có thể chịu sức ép giá"
     ],
     "dongTien": "Nếu lợi suất thấp kéo sang 2027 như thị trường kỳ vọng, dòng tiền trong nước Trung Quốc có thể tiếp tục dồn vào trái phiếu vì kiểm soát vốn hạn chế đường ra nước ngoài.",
-    "coHoi": "Làm video AI 60 giây cho chủ doanh nghiệp nhập hàng Trung Quốc: lãi suất ở Trung Quốc thấp nhất từ năm 2000 nói lên điều gì về cầu nội địa; nêu rõ bài nguồn chưa nói về giá hàng xuất sang Việt Nam."
+    "coHoi": "Trong buổi học AI cho chủ doanh nghiệp nhập hàng Trung Quốc, thêm bài tập: dùng AI lập bảng so báo giá của ba nhà cung cấp và soạn tin nhắn thương lượng. Nêu rõ bài nguồn chưa nói về giá hàng xuất sang Việt Nam."
    },
    "chuoi": [
     "Lợi suất trái phiếu chính phủ Trung Quốc 10 năm chạm 1,5%",
@@ -1158,8 +1158,8 @@ window.TNO = {
    "chuoi": [
     "AI hút chip nhớ, linh kiện mới đắt lên",
     "Hãng máy giá rẻ có thể chuyển sang bộ nhớ tái chế",
-    "Chi phí bảo hành của các hãng này có thể tăng",
-    "Người mua có thể chọn hãng bảo hành tốt hơn"
+    "Máy lỗi có thể nhiều hơn",
+    "Chi phí bảo hành của các hãng này có thể tăng"
    ],
    "tuBanTin": "tai-chinh",
    "anh": null,
@@ -1231,7 +1231,7 @@ window.TNO = {
     },
     {
      "id": "20261216-14h-01",
-     "ly": "Dòng vốn: tuần trước khối ngoại bán ròng cổ phiếu Hàn Quốc, Đài Loan; sáng 16/12 khối ngoại HOSE bán ròng 299,6 tỷ; nếu vốn ngoại còn ưu tiên tài sản Mỹ, vốn vào Việt Nam có thể yếu đi."
+     "ly": "Dòng vốn: tuần 7–11/12 khối ngoại bán ròng cổ phiếu Hàn Quốc, Đài Loan; nếu họ còn giảm cổ phiếu châu Á, lực bán ròng ở HOSE như sáng 16/12 có thể lặp lại."
     }
    ],
    "tk": [
@@ -1249,22 +1249,22 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Tuần 7–11/12, dòng vốn vào ETF Mỹ tăng 178,6% so tuần trước, đúng tuần Fed nâng lãi suất 0,25 điểm %, dù Dow −3,5% và S&P 500 −3,2%. Khối ngoại bán ròng 4,75 tỷ USD cổ phiếu Hàn Quốc và 3,84 tỷ ở Đài Loan (không phải dòng vốn ETF). Ở Việt Nam, E1VFVN30 hút 7,6 triệu USD trong khi FUEVFVND, VanEck, Fubon bị rút.",
     "taiSao": "Theo bài, có thể là tiền bắt đáy; trái phiếu được mua nhờ lợi suất cao.",
-    "kinhTe": "Vốn vào ETF khi thị trường giảm cho thấy một phần nhà đầu tư vẫn mua qua quỹ, nhưng khối ngoại bán cổ phiếu châu Á cùng tuần. Với Việt Nam, quỹ bám FTSE Vietnam 30 phải đảo danh mục ngày 18/12, nên dòng tiền có thể biến động quanh ngày này.",
+    "kinhTe": "ETF cổ phiếu Mỹ và cả ETF cổ phiếu ngoài Mỹ (12,5 tỷ USD) đều hút vốn, nên tiền không chỉ chảy về Mỹ. Riêng Hàn Quốc, Đài Loan bị khối ngoại bán ròng. Với Việt Nam, quỹ bám FTSE Vietnam 30 phải đảo danh mục ngày 18/12, giao dịch có thể biến động quanh ngày này.",
     "huongLoi": [
      "Thị trường trái phiếu Mỹ: được ETF mua nhờ lợi suất cao"
     ],
     "batLoi": [
-     "Cổ phiếu Hàn Quốc, Đài Loan: chịu khối ngoại bán ròng",
+     "Nhóm điện tử, chip niêm yết ở Hàn Quốc, Đài Loan: gọi vốn cổ phiếu có thể khó hơn khi khối ngoại bán ròng",
      "Nhóm cổ phiếu Việt bị loại khỏi rổ FTSE Vietnam 30: có thể chịu lực bán từ quỹ bám chỉ số"
     ],
-    "dongTien": "Nếu vốn bắt đáy tiếp tục chảy vào ETF Mỹ, dòng tiền toàn cầu có thể nghiêng về tài sản Mỹ; nếu khối ngoại còn bán ròng ở châu Á, vốn ngoại vào Việt Nam có thể yếu đi. Ngày 18/12 quỹ bám rổ FTSE Vietnam 30 phải đảo danh mục.",
+    "dongTien": "Nếu tiền bắt đáy còn vào ETF, cả cổ phiếu Mỹ lẫn cổ phiếu ngoài Mỹ có thể được mua thêm. Nếu khối ngoại còn bán ở Hàn Quốc, Đài Loan, nhà đầu tư có thể thận trọng hơn với các thị trường châu Á khác, kể cả Việt Nam.",
     "coHoi": "Thiết kế một infographic một trang “Tiền đi đâu trong tuần” cho fanpage doanh nghiệp: ETF Mỹ hút vốn dù cổ phiếu giảm, khối ngoại bán ròng Hàn Quốc, Đài Loan; ghi rõ khoản bán ròng không phải dòng ETF và đây là số tuần 7–11/12."
    },
    "chuoi": [
-    "ETF Mỹ hút vốn, khối ngoại bán ròng Hàn Quốc, Đài Loan",
-    "Vốn có thể ưu tiên tài sản Mỹ hơn châu Á",
-    "Dòng vốn ngoại vào Việt Nam có thể yếu đi",
-    "Cổ phiếu Việt Nam có thể thiếu lực cầu ngoại"
+    "Khối ngoại bán ròng cổ phiếu Hàn Quốc 4,75 tỷ USD",
+    "Đồng won có thể chịu sức ép giảm giá",
+    "Hàng Hàn Quốc nhập về có thể rẻ hơn",
+    "Nhà nhập khẩu linh kiện Hàn Quốc có thể bớt chi phí"
    ],
    "tuBanTin": "tai-chinh",
    "anh": null,
@@ -1551,7 +1551,7 @@ window.TNO = {
      "huong": "tang"
     }
    ],
-   "gn": "Token nhiều không có nghĩa là lời nhiều: ba báo cáo đo mức sử dụng, không đo lợi nhuận. OpenAI và Google đều bán sản phẩm AI, nên đọc dự đoán “2027 là năm thiết kế lại quy trình quanh người và tác tử” như lời người bán.",
+   "gn": "Token nhiều không có nghĩa là lời nhiều: ba báo cáo đo mức sử dụng, không đo lợi nhuận. OpenAI dự đoán 2027 là năm doanh nghiệp thiết kế lại quy trình quanh người và tác tử; hãng bán AI nên cần đọc như lời người bán.",
    "lienHe": [
     {
      "id": "20261216-14h-16",
@@ -1614,7 +1614,7 @@ window.TNO = {
      {
       "ten": "Tiềm năng tại Việt Nam",
       "gt": 75,
-      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ doanh nghiệp đang dùng AI ở mức hỏi – đáp; nguồn không nói về Việt Nam."
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ doanh nghiệp học AI; nguồn không nói về Việt Nam."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -1633,9 +1633,9 @@ window.TNO = {
    "id": "20261216-14h-13",
    "loai": "phan-tich",
    "noiBat": false,
-   "capNhat": false,
-   "tieuDe": "Nvidia cho Amazon trả chậm tối đa 364 ngày; tiền khách còn nợ lên 81 tỷ USD",
-   "tieuDeNgan": "Nvidia cho trả chậm tối đa 364 ngày, nợ 81 tỷ USD",
+   "capNhat": true,
+   "tieuDe": "Cập nhật: khách còn nợ Nvidia 81 tỷ USD, cùng kỳ 33,4 tỷ; Amazon được trả chậm tối đa 364 ngày",
+   "tieuDeNgan": "Cập nhật: khách còn nợ Nvidia 81 tỷ USD",
    "phuDe": "Hãng bán chip AI ghi doanh thu ngay khi giao hàng nhưng tiền về sau gần một năm, trong lúc chi đầu tư của khách lớn tăng nhanh hơn dòng tiền.",
    "tomTat": "Nvidia cho Amazon trả chậm tối đa 364 ngày; khoản phải thu lên 81 tỷ USD, cùng kỳ năm trước 33,4 tỷ. Báo chí nói Nvidia đứng sau khoản vay 15,7 tỷ USD của Oracle, lãi cố định 5,5%; Nvidia bác việc “tiền chạy vòng tròn”.",
    "vung": "qt",
@@ -1729,14 +1729,13 @@ window.TNO = {
      "Hãng AI chưa kiếm đủ tiền: nợ và nghĩa vụ trả tăng khi doanh thu chưa theo kịp chi đầu tư"
     ],
     "dongTien": "Nếu hãng AI tiếp tục chi nhiều hơn dòng tiền kinh doanh, vốn có thể đi qua tín dụng của nhà cung cấp chip và vay thế chấp thay vì tiền mặt của chính hãng. Nếu các hãng AI cắt chi, rủi ro có thể dồn về nhà cung cấp chip và bên cho vay.",
-    "coHoi": "Viết một bài fanpage “Doanh thu ghi rồi, tiền về chưa?”: dùng ca ghi doanh thu ngay khi giao chip dù tiền về sau gần một năm để nhắc chủ doanh nghiệp nhỏ rà công nợ phải thu của chính mình trước khi nhận đơn lớn cho trả chậm."
+    "coHoi": "Làm mẫu bảng theo dõi công nợ có AI nhắc hạn và soạn sẵn tin nhắn đòi nợ lịch sự, tặng chủ doanh nghiệp nhỏ đăng ký buổi học; lấy ca doanh thu ghi ngay mà tiền về sau gần một năm làm ví dụ mở đầu."
    },
    "chuoi": [
     "Khoản phải thu của Nvidia lên 81 tỷ USD",
-    "Nvidia có thể siết điều khoản trả chậm",
-    "Khách mua chip có thể phải vay ngoài nhiều hơn",
-    "Chi phí vốn trung tâm dữ liệu AI có thể tăng",
-    "Giá thuê tính toán AI có thể tăng"
+    "Nvidia có thể phải vay hoặc giữ lại thêm tiền mặt",
+    "Hãng có thể bớt bảo lãnh, đầu tư vào khách",
+    "Dự án AI ít tiền mặt có thể khó triển khai hơn"
    ],
    "phien": "2026-12-16-14h",
    "lq": [
@@ -1864,8 +1863,8 @@ window.TNO = {
    "loai": "nghien-cuu",
    "noiBat": false,
    "capNhat": false,
-   "tieuDe": "Người mua sỉ hỏi AI trước khi nhắn nhà máy: khoảng hai phần ba đã dùng AI tìm nhà cung cấp",
-   "tieuDeNgan": "Người mua sỉ hỏi AI trước khi nhắn nhà máy",
+   "tieuDe": "Bài ý kiến: khoảng hai phần ba người mua sỉ đã dùng AI để tìm hiểu nhà cung cấp trước khi nhắn nhà máy",
+   "tieuDeNgan": "Bài ý kiến: người mua sỉ hỏi AI trước khi nhắn nhà máy",
    "phuDe": "Bài ý kiến cho rằng xưởng xuất khẩu nhỏ cần được AI đọc hiểu, còn tiền tiết kiệm nhờ AI dễ chảy về nền tảng.",
    "tomTat": "Bài ý kiến: khoảng hai phần ba người quyết định mua hàng giữa doanh nghiệp với nhau đã dùng AI tìm hiểu nhà cung cấp; gói vào cửa Alibaba.com khoảng 45.800 NDT, muốn lượt xem tốt dễ vượt 100.000 NDT. Nhiều số không ghi nguồn gốc.",
    "vung": "cn",
@@ -1894,7 +1893,7 @@ window.TNO = {
    "bc": "Tác giả (tài khoản WeChat 独雕寒江雪) tính ba khoản cho xưởng xuất khẩu nhỏ: ai hưởng tiền tiết kiệm, nghề bán hàng còn giá bao nhiêu, nên chi vào đâu. Tác giả lưu ý riêng: Mỹ nhập hàng Trung Quốc tăng khoảng 35% hồi tháng 5/2026 (so cùng kỳ) là do chạy thuế, không do AI.",
    "cs": [
     {
-     "ten": "Người mua sỉ đã dùng AI tìm nhà cung cấp",
+     "ten": "Người mua sỉ đã dùng AI tìm hiểu nhà cung cấp (bài ý kiến)",
      "gt": "khoảng hai phần ba",
      "huong": "tang"
     },
@@ -1918,7 +1917,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261216-14h-05",
-     "ly": "Đơn xuất khẩu: Mỹ chiếm khoảng 40% kim ngạch dệt may Việt Nam; nếu người mua Mỹ cũng hỏi AI trước khi nhắn xưởng, xưởng may thiếu hồ sơ rõ ràng có thể mất lượt báo giá."
+     "ly": "Đơn xuất khẩu: Mỹ chiếm khoảng 40% kim ngạch dệt may Việt Nam; nếu khách Mỹ tìm xưởng qua AI, xưởng may thiếu hồ sơ rõ ràng có thể mất lượt báo giá."
     }
    ],
    "tk": [
@@ -1975,7 +1974,7 @@ window.TNO = {
    "capNhat": false,
    "tieuDe": "McKinsey: 80% người đi làm thấy AI giúp hiệu quả hơn, chỉ 37% tổ chức báo tác động lên EBIT",
    "tieuDeNgan": "McKinsey: 80% thấy nhanh hơn, 37% tổ chức thấy lợi nhuận",
-   "phuDe": "Hai khảo sát khác nhau cùng chỉ ra khoảng cách giữa cảm giác hiệu quả của cá nhân và việc công ty đổi quy trình.",
+   "phuDe": "McKinsey nêu khoảng cách giữa cá nhân và lợi nhuận công ty; khảo sát riêng của EY cho thấy chỉ 35% tổ chức đã thiết kế lại quy trình.",
    "tomTat": "Theo McKinsey, 80% người đi làm thấy AI giúp hiệu quả hơn, 37% tổ chức báo tác động lên EBIT (lợi nhuận trước lãi vay và thuế). Khảo sát EY (khác): 95% đã dùng AI, chỉ 35% tổ chức đã thiết kế lại quy trình.",
    "vung": "qt",
    "chuDe": [
@@ -2022,7 +2021,7 @@ window.TNO = {
      "huong": "tang"
     }
    ],
-   "gn": "Hai khảo sát khác nhau cùng chỉ một khoảng trống: cá nhân thấy nhanh hơn, tổ chức chưa thấy tiền. Khi bán đào tạo AI, gói nên gắn với một chỉ số tiền hoặc giờ của cả phòng ban thay vì chỉ dạy công cụ.",
+   "gn": "Theo McKinsey, cá nhân thấy AI giúp hiệu quả hơn nhưng ít tổ chức thấy lợi nhuận. EY cho góc khác: 58% nhân viên thấy kiểm tra việc AI làm còn tốn công hơn tự làm. Gói đào tạo nên gắn với một chỉ số tiền hoặc giờ của cả phòng ban.",
    "lienHe": [
     {
      "id": "20261216-14h-12",
@@ -2066,7 +2065,7 @@ window.TNO = {
      {
       "ten": "Tiềm năng tại Việt Nam",
       "gt": 70,
-      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ doanh nghiệp đã mua công cụ AI; nguồn không nói về Việt Nam."
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: phòng ban văn phòng của doanh nghiệp vừa và nhỏ; nguồn không nói về Việt Nam."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -33785,7 +33784,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "OpenAI: tác tử chiếm 76% Token đầu ra của khách doanh nghiệp, một năm trước 3%",
    "tomTat": "Theo OpenAI, ChatGPT Work, Codex và Dots tạo 76% Token đầu ra của khách doanh nghiệp cuối tháng 11/2026; sáu tháng trước 38%, một năm trước 3%. Nhóm 10% dùng nhiều nhất gấp 8,1 lần doanh nghiệp thường, tháng 5 là 4,9 lần.",
-   "noiDung": "Dữ kiện:\n- Cuối tháng 11/2026, ChatGPT Work, Codex và Dots tạo 76% Token đầu ra của khách doanh nghiệp; sáu tháng trước 38%, một năm trước 3%; số do OpenAI, hãng bán AI, công bố (36Kr khoảng 07:00 16/12)\n- Ngành sản xuất 82%, tài chính – bảo hiểm 62% Token đầu ra đến từ sản phẩm tác tử (36Kr khoảng 07:00 16/12)\n- Nhóm 10% doanh nghiệp dùng nhiều nhất tạo lượng Token trên mỗi người dùng gấp 8,1 lần doanh nghiệp thường; hồi tháng 5 là 4,9 lần (36Kr khoảng 07:00 16/12)\n- Google phân tích 60 triệu lượt tương tác ẩn danh ở 151 nước và vùng: người 18–34 tuổi dùng AI gấp đôi nhóm 45–64 tuổi; thợ điện, thợ máy và nghề tương tự chiếm gần 10% lượng dùng AI cho công việc (36Kr khoảng 07:00 16/12)\n- Copilot của Microsoft có trên 80 triệu người dùng doanh nghiệp mỗi tuần, hơn gấp đôi năm trước, theo lời một lãnh đạo trong cuộc họp nội bộ (36Kr khoảng 07:00 16/12)\n\nGóc nhìn: Token nhiều không có nghĩa là lời nhiều: ba báo cáo đo mức sử dụng, không đo lợi nhuận. OpenAI và Google đều bán sản phẩm AI, nên đọc dự đoán “2027 là năm thiết kế lại quy trình quanh người và tác tử” như lời người bán.",
+   "noiDung": "Dữ kiện:\n- Cuối tháng 11/2026, ChatGPT Work, Codex và Dots tạo 76% Token đầu ra của khách doanh nghiệp; sáu tháng trước 38%, một năm trước 3%; số do OpenAI, hãng bán AI, công bố (36Kr khoảng 07:00 16/12)\n- Ngành sản xuất 82%, tài chính – bảo hiểm 62% Token đầu ra đến từ sản phẩm tác tử (36Kr khoảng 07:00 16/12)\n- Nhóm 10% doanh nghiệp dùng nhiều nhất tạo lượng Token trên mỗi người dùng gấp 8,1 lần doanh nghiệp thường; hồi tháng 5 là 4,9 lần (36Kr khoảng 07:00 16/12)\n- Google phân tích 60 triệu lượt tương tác ẩn danh ở 151 nước và vùng: người 18–34 tuổi dùng AI gấp đôi nhóm 45–64 tuổi; thợ điện, thợ máy và nghề tương tự chiếm gần 10% lượng dùng AI cho công việc (36Kr khoảng 07:00 16/12)\n- Copilot của Microsoft có trên 80 triệu người dùng doanh nghiệp mỗi tuần, hơn gấp đôi năm trước, theo lời một lãnh đạo trong cuộc họp nội bộ (36Kr khoảng 07:00 16/12)\n\nGóc nhìn: Token nhiều không có nghĩa là lời nhiều: ba báo cáo đo mức sử dụng, không đo lợi nhuận. OpenAI dự đoán 2027 là năm doanh nghiệp thiết kế lại quy trình quanh người và tác tử; hãng bán AI nên cần đọc như lời người bán.",
    "tao": 1797405878000,
    "baiId": "20261216-14h-12"
   },
@@ -33795,7 +33794,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Nvidia cho Amazon trả chậm tối đa 364 ngày; tiền khách còn nợ lên 81 tỷ USD",
+   "tieuDe": "Cập nhật: khách còn nợ Nvidia 81 tỷ USD, cùng kỳ 33,4 tỷ; Amazon được trả chậm tối đa 364 ngày",
    "tomTat": "Nvidia cho Amazon trả chậm tối đa 364 ngày; khoản phải thu lên 81 tỷ USD, cùng kỳ năm trước 33,4 tỷ. Báo chí nói Nvidia đứng sau khoản vay 15,7 tỷ USD của Oracle, lãi cố định 5,5%; Nvidia bác việc “tiền chạy vòng tròn”.",
    "noiDung": "Dữ kiện:\n- Khoản phải thu của Nvidia 81 tỷ USD, cùng kỳ năm trước 33,4 tỷ; thời gian thu tiền bình quân tăng từ 51 lên 64 ngày, tính từ cuối tháng 1 đến cuối tháng 10 (Huxiu 07:08 16/12)\n- Nvidia cho khách lớn trả chậm tối đa 364 ngày; theo bản tin 13h 15/12, Amazon được trả chậm tối đa một năm, Meta 90 ngày (Huxiu 07:08 16/12)\n- Oracle: báo chí nói Nvidia đứng sau khoản vay 15,7 tỷ USD, lãi cố định 5,5%, trả trong 5 năm, thế chấp bằng chính thiết bị; Oracle không bắt buộc phải dùng và không nêu tên bên cho vay (Huxiu 07:08 16/12)\n- Vay thế chấp bằng chip AI trên toàn cầu khoảng 232 tỷ USD tính tới tháng 12; chi đầu tư 2026 của Amazon, Alphabet, Microsoft và Meta khoảng 730 tỷ USD, theo hướng dẫn của các công ty (Huxiu 07:08 16/12)\n- Nvidia cam kết bảo lãnh tiền thuê trung tâm dữ liệu của OpenAI ở Ohio tối đa 105 tỷ USD; Nvidia bác việc “tiền chạy vòng tròn”, nói đầu tư chiến lược chỉ khoảng 7% doanh thu quý (Huxiu 07:08 16/12)\n\nGóc nhìn: Khi đọc doanh thu của hãng bán chip AI, hỏi thêm tiền đã về chưa và trả chậm bao lâu: bài nêu Nvidia ghi doanh thu ngay khi giao chip dù tiền về sau gần một năm. Khoản Oracle là theo báo chí nói; Nvidia bác việc “tiền chạy vòng tròn”.",
    "tao": 1797405878000,
@@ -33819,7 +33818,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Người mua sỉ hỏi AI trước khi nhắn nhà máy: khoảng hai phần ba đã dùng AI tìm nhà cung cấp",
+   "tieuDe": "Bài ý kiến: khoảng hai phần ba người mua sỉ đã dùng AI để tìm hiểu nhà cung cấp trước khi nhắn nhà máy",
    "tomTat": "Bài ý kiến: khoảng hai phần ba người quyết định mua hàng giữa doanh nghiệp với nhau đã dùng AI tìm hiểu nhà cung cấp; gói vào cửa Alibaba.com khoảng 45.800 NDT, muốn lượt xem tốt dễ vượt 100.000 NDT. Nhiều số không ghi nguồn gốc.",
    "noiDung": "Dữ kiện:\n- Khoảng hai phần ba người quyết định mua hàng giữa doanh nghiệp với nhau đã dùng AI để tìm hiểu nhà cung cấp; đây là bài ý kiến, nhiều số trong bài không ghi nguồn gốc (Huxiu 08:28 16/12)\n- 6sense: người mua giữa doanh nghiệp với nhau chỉ liên hệ nhà cung cấp lần đầu khi đã đi khoảng 61% hành trình mua (mẫu nghiêng về đơn giá trị vừa và cao) (Huxiu 08:28 16/12)\n- Accio, trợ lý AI của Alibaba.com: doanh nghiệp trả tiền tăng từ 50.000 lên 100.000 trong một quý, lượng Token gấp 10 lần trong một năm (Huxiu 08:28 16/12)\n- Gói vào cửa thấp nhất trên Alibaba.com khoảng 45.800 NDT (hội viên 35.800 cộng nạp trước quảng cáo 10.000); muốn có lượt xem tốt, tổng chi dễ vượt 100.000 NDT (Huxiu 08:28 16/12)\n- Thư chào hàng viết bằng AI có tỷ lệ trả lời 1–5% đã là khá; thông tin của xưởng nhỏ hay nằm trên giấy và danh thiếp nên máy không đọc được, AI chỉ nêu vài cái tên khi được hỏi “giới thiệu nhà máy” (Huxiu 08:28 16/12)\n\nGóc nhìn: Giá trị đang chuyển từ “được khách nhìn thấy” sang “được AI đọc hiểu”: thông số, chứng nhận, thời gian giao và ca thực tế phải thống nhất trên mọi trang. Đây là bài ý kiến, nhiều số chưa rõ nguồn gốc.",
    "tao": 1797405878000,
@@ -33833,7 +33832,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "McKinsey: 80% người đi làm thấy AI giúp hiệu quả hơn, chỉ 37% tổ chức báo tác động lên EBIT",
    "tomTat": "Theo McKinsey, 80% người đi làm thấy AI giúp hiệu quả hơn, 37% tổ chức báo tác động lên EBIT (lợi nhuận trước lãi vay và thuế). Khảo sát EY (khác): 95% đã dùng AI, chỉ 35% tổ chức đã thiết kế lại quy trình.",
-   "noiDung": "Dữ kiện:\n- Theo McKinsey (do bài Huxiu dẫn): 80% người đi làm được hỏi thấy AI giúp hiệu quả hơn; ở cấp tổ chức 37% báo được tác động lên EBIT (lợi nhuận trước lãi vay và thuế), khoảng 6% đạt mức tác động từ 5% EBIT trở lên (Huxiu 07:01 16/12)\n- QuestMobile: tổng người dùng tháng của văn phòng AI tăng 84,4% từ tháng 7 đến tháng 10/2026; ba sản phẩm dẫn đầu cộng dồn trên 100 triệu trong tháng 10, có thể đếm trùng người (Huxiu 07:01 16/12)\n- GitHub: 95 lập trình viên cùng làm một việc; nhóm dùng Copilot mất 1 giờ 11 phút, nhóm kia 2 giờ 41 phút, tức nhanh hơn 55,8% (Huxiu 07:01 16/12)\n- Khảo sát khác, của EY: 21.500 nhân viên ở hơn 70 quốc gia, 19 lĩnh vực; tỷ lệ dùng AI tăng từ 75% (2024) lên 95%, chỉ 35% tổ chức đã thiết kế lại quy trình, 46% nhân viên hiểu tầm nhìn AI của lãnh đạo (CafeBiz 12:04 16/12)\n- Cũng theo khảo sát EY (CafeBiz dẫn The Register): 58% nhân viên thấy kiểm tra việc AI làm còn tốn công hơn tự làm (CafeBiz 12:04 16/12)\n\nGóc nhìn: Hai khảo sát khác nhau cùng chỉ một khoảng trống: cá nhân thấy nhanh hơn, tổ chức chưa thấy tiền. Khi bán đào tạo AI, gói nên gắn với một chỉ số tiền hoặc giờ của cả phòng ban thay vì chỉ dạy công cụ.",
+   "noiDung": "Dữ kiện:\n- Theo McKinsey (do bài Huxiu dẫn): 80% người đi làm được hỏi thấy AI giúp hiệu quả hơn; ở cấp tổ chức 37% báo được tác động lên EBIT (lợi nhuận trước lãi vay và thuế), khoảng 6% đạt mức tác động từ 5% EBIT trở lên (Huxiu 07:01 16/12)\n- QuestMobile: tổng người dùng tháng của văn phòng AI tăng 84,4% từ tháng 7 đến tháng 10/2026; ba sản phẩm dẫn đầu cộng dồn trên 100 triệu trong tháng 10, có thể đếm trùng người (Huxiu 07:01 16/12)\n- GitHub: 95 lập trình viên cùng làm một việc; nhóm dùng Copilot mất 1 giờ 11 phút, nhóm kia 2 giờ 41 phút, tức nhanh hơn 55,8% (Huxiu 07:01 16/12)\n- Khảo sát khác, của EY: 21.500 nhân viên ở hơn 70 quốc gia, 19 lĩnh vực; tỷ lệ dùng AI tăng từ 75% (2024) lên 95%, chỉ 35% tổ chức đã thiết kế lại quy trình, 46% nhân viên hiểu tầm nhìn AI của lãnh đạo (CafeBiz 12:04 16/12)\n- Cũng theo khảo sát EY (CafeBiz dẫn The Register): 58% nhân viên thấy kiểm tra việc AI làm còn tốn công hơn tự làm (CafeBiz 12:04 16/12)\n\nGóc nhìn: Theo McKinsey, cá nhân thấy AI giúp hiệu quả hơn nhưng ít tổ chức thấy lợi nhuận. EY cho góc khác: 58% nhân viên thấy kiểm tra việc AI làm còn tốn công hơn tự làm. Gói đào tạo nên gắn với một chỉ số tiền hoặc giờ của cả phòng ban.",
    "tao": 1797405878000,
    "baiId": "20261216-14h-16"
   },
