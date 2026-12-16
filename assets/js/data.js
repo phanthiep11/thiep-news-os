@@ -2,17 +2,17 @@
  * DỮ LIỆU THẬT — Thiệp News OS
  * File do Tổng Biên Tập AI sinh tự động (.claude/skills/tong-bien-tap/scripts/xuat_ban.py).
  * ĐỪNG sửa tay: sửa file projects/tong-bien-tap/so-bai/<phiên>.json rồi chạy lại script.
- * Phiên mới nhất: 2026-12-16-14h · xuất bản 2026-12-16T14:24:38+07:00 · 316 bài trong 20 lần chạy.
+ * Phiên mới nhất: 2026-12-16-21h · xuất bản 2026-12-16T21:23:39+07:00 · 333 bài trong 21 lần chạy.
  */
 window.TNO = {
  "meta": {
-  "capNhat": "2026-12-16T14:24:38+07:00",
-  "phien": "2026-12-16-14h",
-  "khung": "14h",
+  "capNhat": "2026-12-16T21:23:39+07:00",
+  "phien": "2026-12-16-21h",
+  "khung": "21h",
   "ngay": "2026-12-16",
-  "soPhien": 20,
-  "soBai": 316,
-  "phienBan": "2026-12-16-14h@2026-12-16T14:24:38+07:00"
+  "soPhien": 21,
+  "soBai": 333,
+  "phienBan": "2026-12-16-21h@2026-12-16T21:23:39+07:00"
  },
  "nguon": {
   "baodautu": {
@@ -142,8 +142,8 @@ window.TNO = {
     "Lãi suất",
     "Xuất khẩu",
     "Fed",
-    "Trung Quốc",
-    "Bất động sản"
+    "Đầu tư công",
+    "Trung Quốc"
    ]
   },
   "tai-chinh": {
@@ -165,7 +165,7 @@ window.TNO = {
     "Nvidia",
     "Anthropic",
     "OpenAI",
-    "Video AI"
+    "Chip AI"
    ]
   },
   "kinh-doanh": {
@@ -185,13 +185,1790 @@ window.TNO = {
    "the": [
     "Xuất khẩu",
     "Xuyên biên giới",
+    "Amazon",
     "Chip nhớ",
-    "Trung Quốc",
-    "Bán lẻ"
+    "Trung Quốc"
    ]
   }
  },
  "bai": [
+  {
+   "id": "20261216-21h-00",
+   "loai": "tong-hop",
+   "noiBat": true,
+   "capNhat": false,
+   "tieuDe": "Bản tin 21h 16/12: ngân hàng huy động ròng 20.198 tỷ trái phiếu tháng 11; CXMT lãi 132,04 tỷ NDT 9 tháng",
+   "tieuDeNgan": "Bản tin 21h · 16/12",
+   "phuDe": "Tổng Biên Tập tổng hợp 16 bài từ Bản tin tài chính và Bản tin AI Trung Quốc",
+   "tomTat": "VN-Index còn 1.657,60, khối ngoại bán ròng 568,9 tỷ. Theo Tân Hoa Xã, ông Trump nói Mỹ sẵn sàng bán thêm chip cho Trung Quốc. Theo eComFuel, cửa hàng dùng AI và không dùng AI có biên lãi gần bằng nhau.",
+   "vung": "vn",
+   "chuDe": [
+    "tai-chinh",
+    "cong-nghe"
+   ],
+   "nhan": "Tổng hợp",
+   "the": [
+    "Trái phiếu ngân hàng",
+    "VN-Index",
+    "Chip",
+    "CXMT"
+   ],
+   "nguon": "tong-bien-tap",
+   "thoiGian": "2026-12-16T21:23:39+07:00",
+   "tuBanTin": "ca-hai",
+   "anh": null,
+   "dk": [],
+   "lienHe": [],
+   "tk": [],
+   "coHoi": null,
+   "namCauHoi": [
+    {
+     "q": "Thế giới đang xảy ra chuyện gì?",
+     "y": [
+      {
+       "t": "Tháng 11, 32 ngân hàng huy động ròng 20.198 tỷ đồng trái phiếu, tháng 10 chỉ 2.022 tỷ. Lãi phát hành có lô tới 9,95%/năm.",
+       "id": "20261216-21h-03"
+      },
+      {
+       "t": "VN-Index đóng cửa 1.657,60 (−1,58 điểm) dù 202 mã trên HOSE tăng. Khối ngoại bán ròng 568,9 tỷ trên toàn thị trường.",
+       "id": "20261216-21h-01"
+      },
+      {
+       "t": "Theo Tân Hoa Xã, ông Trump nói với ông Tập rằng Mỹ sẵn sàng bán thêm chip. Phía Mỹ chưa công bố nội dung; đình chiến thương mại chưa được gia hạn.",
+       "id": "20261216-21h-02"
+      },
+      {
+       "t": "CXMT, hãng chip nhớ Trung Quốc, lãi 132,04 tỷ NDT trong 9 tháng. Cổ phiếu vẫn thấp hơn giá đóng cửa cao nhất khoảng 35%.",
+       "id": "20261216-21h-11"
+      },
+      {
+       "t": "Thu ngân sách 11 tháng ước đạt 2,673 triệu tỷ đồng, bằng 105,7% dự toán năm. Giải ngân đầu tư công đến 10/12 đạt 86,9%.",
+       "id": "20261216-21h-04"
+      }
+     ]
+    },
+    {
+     "q": "Tại sao vấn đề này lại xảy ra?",
+     "y": [
+      {
+       "t": "Ngân hàng cần vốn trung, dài hạn để cho vay và giữ tỷ lệ an toàn vốn. Họ phát hành sớm để khỏi dồn vào cuối 2027, theo VietnamBiz.",
+       "id": "20261216-21h-03"
+      },
+      {
+       "t": "Theo bài trên Huxiu, trung tâm dữ liệu AI hút bộ nhớ; Samsung, SK Hynix, Micron dồn máy cho hàng máy chủ nên bộ nhớ điện thoại thiếu và tăng giá.",
+       "id": "20261216-21h-11"
+      },
+      {
+       "t": "Buổi chiều, nhóm Vingroup (VHM, VRE, VPL) và ngân hàng bị bán, kéo chỉ số xuống. Báo chưa nêu lý do khối ngoại quay lại bán ròng.",
+       "id": "20261216-21h-01"
+      }
+     ]
+    },
+    {
+     "q": "Nó có mối liên hệ với những vấn đề nào khác?",
+     "y": [
+      {
+       "t": "Chip: DeepSeek có kế hoạch lắp ít nhất 160.000 chip Huawei, theo Bloomberg. Nếu Mỹ thật sự bán thêm chip, hãng có thể so lại phần việc dành cho chip nội địa.",
+       "id": "20261216-21h-15"
+      },
+      {
+       "t": "Chuỗi cung ứng: Lite-On duyệt mua nhà máy ở Hải Phòng khi nhu cầu thiết bị trung tâm dữ liệu AI tăng. Nếu khoản chi này chững, đơn của nhà máy và giá bộ nhớ có thể cùng giảm.",
+       "id": "20261216-21h-05"
+      },
+      {
+       "t": "Tỷ giá: DXY lên 106,27, giá sản xuất lõi của Mỹ nóng hơn dự báo. Nếu bộ nhớ đắt còn đẩy giá sản xuất lên, USD có thể mạnh lâu hơn.",
+       "id": "20261216-21h-09"
+      }
+     ]
+    },
+    {
+     "q": "Nó tạo ra cơ hội và rủi ro gì?",
+     "y": [
+      {
+       "t": "Cơ hội: theo Amazon, khách Mỹ dùng trợ lý mua sắm AI của hãng chi mỗi đơn cao hơn khách khác 50%. Amazon không giải thích vì sao.",
+       "id": "20261216-21h-13"
+      },
+      {
+       "t": "Cơ hội: FTAI nhận đơn 1,465 tỷ USD nhờ biến động cơ máy bay cũ thành máy phát điện cho trung tâm dữ liệu AI.",
+       "id": "20261216-21h-06"
+      },
+      {
+       "t": "Rủi ro: 64.765 tỷ trái phiếu ngân hàng đáo hạn năm 2027. Nếu phải thay bằng vốn đắt hơn, lãi vay của doanh nghiệp có thể khó giảm.",
+       "id": "20261216-21h-03"
+      },
+      {
+       "t": "Rủi ro: theo eComFuel, nhóm cửa hàng dùng AI có biên lãi ròng 12,7%, nhóm không dùng 12,0%. Hứa với khách “dùng AI là lãi tăng” dễ mất uy tín.",
+       "id": "20261216-21h-10"
+      }
+     ]
+    },
+    {
+     "q": "Anh có thể học hỏi và ứng dụng điều gì vào kinh doanh?",
+     "y": [
+      {
+       "t": "Tuần này: thêm vào buổi học AI bài tập đo giờ. Học viên ghi giờ làm trước và sau khi dùng AI, rồi ghi giờ tiết kiệm được đi vào việc gì.",
+       "id": "20261216-21h-10"
+      },
+      {
+       "t": "Tuần này: cho học viên bán hàng viết lại một trang sản phẩm bằng năm câu khách sẽ hỏi AI, mỗi câu có câu trả lời ngay trên trang.",
+       "id": "20261216-21h-13"
+      },
+      {
+       "t": "Trong tháng: soạn mẫu điều khoản cho hợp đồng video AI, ghi ai cấp quyền dùng gương mặt, giọng nói và giữ giấy phép ở đâu.",
+       "id": "20261216-21h-16"
+      }
+     ]
+    }
+   ],
+   "phien": "2026-12-16-21h",
+   "lq": []
+  },
+  {
+   "id": "20261216-21h-01",
+   "loai": "phan-tich",
+   "noiBat": true,
+   "capNhat": true,
+   "tieuDe": "Cập nhật: VN-Index đóng cửa 1.657,60 (−1,58) dù 202 mã tăng; khối ngoại bán ròng 568,9 tỷ toàn thị trường",
+   "tieuDeNgan": "VN-Index 1.657,60, khối ngoại bán ròng 568,9 tỷ",
+   "phuDe": "Nhóm VN30 mất điểm trong khi đa số mã trên HOSE tăng; khối ngoại quay lại bán ròng sau một phiên mua.",
+   "tomTat": "Phiên 16/12 VN-Index đóng cửa 1.657,60 (−1,58 điểm) dù HOSE có 202 mã tăng, 122 mã giảm; VN30 mất 11,23 điểm. Khối ngoại bán ròng 568,9 tỷ toàn thị trường, tự doanh bán ròng 162 tỷ trên HOSE.",
+   "vung": "vn",
+   "chuDe": [
+    "chung-khoan"
+   ],
+   "nhan": "Chứng khoán",
+   "the": [
+    "VN-Index",
+    "Khối ngoại",
+    "VN30",
+    "Thanh khoản"
+   ],
+   "nguon": "tinnhanhck",
+   "thoiGian": "2026-12-16T18:17:00+07:00",
+   "tuBanTin": "tai-chinh",
+   "anh": null,
+   "dk": [
+    "VN-Index đóng cửa 1.657,60 (−1,58 điểm, −0,10%) dù HOSE có 202 mã tăng, 122 mã giảm, 53 mã đứng giá; HNX-Index 230,83 (+4,48 điểm, +1,98%); UPCoM 120,30 (+0,37 điểm, +0,31%) (Tin nhanh Chứng khoán 15:47 16/12)",
+    "VN30 mất 11,23 điểm (−0,63%) còn 1.757,91; VIC tăng 1,04% đỡ khoảng 4 điểm; cổ phiếu nhỏ tăng 0,87% (Vietstock 18:17 16/12)",
+    "Khối ngoại bán ròng 568,9 tỷ toàn thị trường (HOSE −588,67 tỷ, HNX +13,26 tỷ, UPCoM +6,51 tỷ); VCB bị bán nhiều nhất 74,1 tỷ, FPT 62,3 tỷ (Tin nhanh Chứng khoán 17:48 16/12)",
+    "Tự doanh bán ròng 162 tỷ trên HOSE; FPT hết chuỗi 10 phiên được mua ròng, tổng hơn 1.000 tỷ (CafeF đếm 10 phiên, VietnamBiz đếm 9 phiên) (CafeF 16:36 16/12)"
+   ],
+   "bc": "Phiên 15/12 khối ngoại mua ròng 124,8 tỷ, sang 16/12 quay lại bán ròng. Từ đầu năm khối ngoại đã bán ròng hơn 44.400 tỷ ở 12 mã ngân hàng; tỷ lệ sở hữu nước ngoài toàn thị trường còn 13%, thấp nhất 10 năm (Vietcap, CafeF 15:30 16/12).",
+   "cs": [
+    {
+     "ten": "VN-Index",
+     "gt": "1.657,60 (−0,10%)",
+     "huong": "giam"
+    },
+    {
+     "ten": "Khối ngoại ròng toàn thị trường",
+     "gt": "−568,9 tỷ",
+     "huong": "giam"
+    },
+    {
+     "ten": "HNX-Index",
+     "gt": "230,83 (+1,98%)",
+     "huong": "tang"
+    },
+    {
+     "ten": "HOSE tăng / giảm",
+     "gt": "202 / 122 mã",
+     "huong": "tang"
+    }
+   ],
+   "gn": "Đọc phiên này đừng chỉ nhìn VN-Index: 202 mã tăng nhưng nhóm VN30 mất 11,23 điểm. Chỉ số chung đang lệch với diễn biến của đa số mã.",
+   "lienHe": [
+    {
+     "id": "20261216-14h-01",
+     "ly": "Dòng vốn: khối ngoại đã bán ròng ở HOSE ngay từ phiên sáng; sang chiều lực bán tiếp tục nên cả ngày HOSE bị bán ròng 588,67 tỷ."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "tinnhanhck",
+     "tieuDe": "Phiên giao dịch chiều 16/12: thị trường phân hóa, nhiều cổ phiếu bất ngờ tăng trần",
+     "url": "https://www.tinnhanhchungkhoan.vn/phien-giao-dich-chieu-1612-thi-truong-phan-hoa-nhieu-co-phieu-bat-ngo-tang-tran-post403334.html"
+    },
+    {
+     "nguon": "vietstock",
+     "tieuDe": "Vietstock Daily 17/12/2026: Giằng co kéo dài",
+     "url": "https://vietstock.vn/2026/12/vietstock-daily-17122026-giang-co-keo-dai-1636-1524443.htm"
+    },
+    {
+     "nguon": "tinnhanhck",
+     "tieuDe": "Khối ngoại giao dịch mạnh, cổ phiếu tài chính bán ròng gần 570 tỷ đồng trong phiên 16/12",
+     "url": "https://www.tinnhanhchungkhoan.vn/khoi-ngoai-giao-dich-manh-co-phieu-tai-chinh-ban-rong-gan-570-ty-dong-trong-phien-1612-post403336.html"
+    },
+    {
+     "nguon": "cafef",
+     "tieuDe": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn"
+    },
+    {
+     "nguon": "cafef",
+     "tieuDe": "Tự doanh CTCK bán ròng gần 200 tỷ đồng",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn"
+    }
+   ],
+   "coHoi": null,
+   "cauHoi": {
+    "xayRa": "VN-Index đóng cửa 1.657,60, giảm 1,58 điểm (−0,10%) dù HOSE có 202 mã tăng, 122 mã giảm. VN30 mất 11,23 điểm (−0,63%) còn HNX-Index tăng 1,98%. Khối ngoại bán ròng 568,9 tỷ toàn thị trường; tự doanh bán ròng 162 tỷ trên HOSE.",
+    "taiSao": "Chiều 16/12 nhóm Vingroup (VHM, VRE, VPL) và ngân hàng bị bán, 20/30 mã VN30 thấp hơn giá chốt sáng; VIC tăng 1,04% đỡ khoảng 4 điểm. Bản tin chưa nêu nguyên nhân khối ngoại quay lại bán ròng sau phiên mua ròng 124,8 tỷ ngày 15/12.",
+    "kinhTe": "Tác động tới nền kinh tế nhỏ vì đây là biến động một phiên. Tiền trong nước rời nhóm lớn sang nhóm vừa và nhỏ, nên doanh nghiệp vốn hóa lớn khó gọi vốn cổ phần giá tốt hơn nhóm còn lại nếu tình trạng này kéo dài.",
+    "huongLoi": [
+     "Doanh nghiệp niêm yết vừa và nhỏ — cổ phiếu dễ giao dịch hơn nếu tiền còn ở lại nhóm này"
+    ],
+    "batLoi": [
+     "Công nghệ thông tin, ngân hàng lớn — mất bớt lực mua nếu khối ngoại còn bán",
+     "Công ty chứng khoán có khách ngoại lớn — phí môi giới có thể giảm nếu khối ngoại giao dịch ít đi"
+    ],
+    "dongTien": "Nếu khối ngoại và tự doanh còn bán ròng, tiền trong nước có thể tiếp tục xoay quanh nhóm vừa và nhỏ thay vì nhóm vốn hóa lớn. Nếu khối ngoại mua ròng trở lại như phiên 15/12 (124,8 tỷ), nhóm VN30 có thể nhận lại dòng tiền.",
+    "coHoi": "Viết một bài fanpage và làm ca thực hành AI: dán bảng độ rộng thị trường (202 mã tăng, 122 mã giảm) vào AI để giải thích vì sao chỉ số đỏ mà đa số mã xanh, dùng làm ví dụ đọc số liệu cho chủ doanh nghiệp."
+   },
+   "chuoi": [
+    "Khối ngoại bán ròng 568,9 tỷ toàn thị trường",
+    "Nhóm vốn hóa lớn có thể phải dựa vào tiền trong nước",
+    "Cổ phiếu nhóm này có thể khó tăng",
+    "Quỹ mô phỏng VN30 có thể kém hấp dẫn người gửi tiền"
+   ],
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261216-14h-01"
+   ]
+  },
+  {
+   "id": "20261216-21h-02",
+   "loai": "phan-tich",
+   "noiBat": true,
+   "capNhat": true,
+   "tieuDe": "Cập nhật: theo Tân Hoa Xã, ông Trump nói Mỹ sẵn sàng bán thêm chip cho Trung Quốc; chưa gia hạn đình chiến",
+   "tieuDeNgan": "Trump nói Mỹ sẵn sàng bán thêm chip; chưa gia hạn đình chiến",
+   "phuDe": "Nội dung về chip chỉ đến từ phía Trung Quốc, trong khi đình chiến thương mại Mỹ–Trung hết hạn 10/1/2027 vẫn chưa có thỏa thuận gia hạn.",
+   "tomTat": "Theo Tân Hoa Xã, ông Trump nói với ông Tập tại bữa tối 2,5 giờ ngày 15/12 rằng Mỹ sẵn sàng xuất thêm chip. Phía Mỹ chưa công bố nội dung; đình chiến thương mại hết hạn 10/1/2027 chưa được gia hạn.",
+   "vung": "qt",
+   "chuDe": [
+    "vi-mo",
+    "cong-nghe"
+   ],
+   "nhan": "Kinh tế vĩ mô",
+   "the": [
+    "Mỹ–Trung",
+    "Chip AI",
+    "Xuất khẩu chip",
+    "Đình chiến thương mại"
+   ],
+   "nguon": "vneconomy",
+   "thoiGian": "2026-12-16T16:16:00+07:00",
+   "tuBanTin": "tai-chinh",
+   "anh": null,
+   "dk": [
+    "Theo Tân Hoa Xã, Tổng thống Trump nói với Chủ tịch Tập Cận Bình rằng Mỹ sẵn sàng xuất thêm chip và hai bên nhất trí hợp tác về chip; không nêu loại chip, số lượng (VnEconomy 16:16 16/12)",
+    "Bữa tối 15/12 ở Doral kéo dài 2,5 giờ, là lần gặp thứ 4 trong năm; chưa có thỏa thuận gia hạn đình chiến thương mại hết hạn 10/1/2027 (VnEconomy 16:16 16/12)",
+    "Hướng này ngược với Quốc hội Mỹ, nơi muốn siết thêm xuất khẩu chip AI; Mỹ mới cho bán dòng H200 của Nvidia cho bên mua được phê duyệt (VnEconomy 16:16 16/12)",
+    "Neil Thomas (Bloomberg Economics) cho rằng hai bên chưa chốt gia hạn đình chiến; George Chen (The Asia Group) khuyên đừng kỳ vọng nhiều vì lời lẽ giống ngoại giao (VnEconomy 16:16 16/12)",
+    "Nội dung về chip chỉ đến từ phía Trung Quốc (Tân Hoa Xã); phía Mỹ chưa công bố nội dung bữa tối; Quốc hội Mỹ nghỉ lễ từ 18/12 (VnEconomy 16:16 16/12)"
+   ],
+   "bc": "Lịch ăn tối 15/12 ở Doral đã có ở bản tin 14/12. Phần mới là tường thuật của Tân Hoa Xã về chip và nhận định của ông Neil Thomas rằng hai bên chưa chốt gia hạn đình chiến.",
+   "cs": [
+    {
+     "ten": "Thời lượng bữa tối",
+     "gt": "2,5 giờ",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Hạn đình chiến thương mại",
+     "gt": "10/1/2027",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Lần gặp Trump – Tập trong năm",
+     "gt": "thứ 4",
+     "huong": "ngang"
+    }
+   ],
+   "gn": "Đây là tường thuật một phía (Tân Hoa Xã): chưa có loại chip, số lượng hay văn bản từ Mỹ. Chủ doanh nghiệp nên coi là tín hiệu chính sách chưa chốt, chưa phải thay đổi đã có hiệu lực.",
+   "lienHe": [
+    {
+     "id": "20261216-21h-15",
+     "ly": "Chuỗi cung ứng: nếu Mỹ thật sự cho bán thêm chip, phần chip nội địa trong kế hoạch của DeepSeek ở Ulanqab có thể bị so giá lại; bản tin chưa nêu loại chip trong cuộc gặp."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "vneconomy",
+     "tieuDe": "Tổng thống Trump nói Mỹ sẵn sàng xuất khẩu thêm chip sang Trung Quốc",
+     "url": "https://vneconomy.vn/tong-thong-trump-noi-my-san-sang-xuat-khau-them-chip-sang-trung-quoc.htm"
+    }
+   ],
+   "coHoi": null,
+   "cauHoi": {
+    "xayRa": "Theo Tân Hoa Xã, ông Trump nói với ông Tập rằng Mỹ sẵn sàng xuất thêm chip và hai bên nhất trí hợp tác về chip, không nêu loại chip hay số lượng. Bữa tối 15/12 kéo dài 2,5 giờ; chưa có thỏa thuận gia hạn đình chiến thương mại hết hạn 10/1/2027.",
+    "taiSao": "Báo chưa nêu nguyên nhân Mỹ đổi hướng. Bản tin chỉ nói hướng này ngược với Quốc hội Mỹ, nơi muốn siết thêm xuất khẩu chip AI, và Mỹ mới cho bán dòng H200 của Nvidia cho bên mua được phê duyệt.",
+    "kinhTe": "Nếu Mỹ nới xuất khẩu chip, nguồn chip AI và chi phí huấn luyện mô hình ở Trung Quốc có thể đổi. Đình chiến chưa gia hạn nghĩa là thuế quan Mỹ–Trung còn bất định tới 10/1/2027, ảnh hưởng tới kế hoạch nhập hàng và đặt đơn của doanh nghiệp xuất nhập khẩu.",
+    "huongLoi": [
+     "Nhóm hãng chip và hạ tầng AI của Mỹ — có thể có thêm thị trường nếu được cấp phép",
+     "Doanh nghiệp AI Trung Quốc — có thể tiếp cận nguồn chip rộng hơn"
+    ],
+    "batLoi": [
+     "Nhóm chip nội địa Trung Quốc — có thể bị so giá, so hiệu năng với chip Mỹ",
+     "Doanh nghiệp xuất nhập khẩu Mỹ–Trung — thuế quan còn bất định vì đình chiến chưa gia hạn"
+    ],
+    "dongTien": "Nếu Mỹ cấp phép thêm, vốn có thể quay lại nhóm hạ tầng AI. Nếu đình chiến không được gia hạn khi hết hạn 10/1/2027, doanh nghiệp xuất nhập khẩu có thể giữ tiền lại, chờ rõ thuế rồi mới đặt hàng.",
+    "coHoi": "Trong buổi học AI, cho chủ doanh nghiệp làm bài tập “nếu công cụ AI chính đổi giá hoặc ngừng phục vụ”: liệt kê việc đang phụ thuộc và thử chạy một việc trên mô hình thứ hai."
+   },
+   "chuoi": [
+    "Theo Tân Hoa Xã, Mỹ sẵn sàng xuất thêm chip",
+    "Nếu được cấp phép, hãng chip Mỹ có thể nhận thêm đơn",
+    "Doanh nghiệp AI Trung Quốc có thể có thêm nguồn chip",
+    "Chip nội địa có thể bị so giá với chip Mỹ",
+    "Kế hoạch mua chip của doanh nghiệp AI có thể thay đổi"
+   ],
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261216-21h-15"
+   ]
+  },
+  {
+   "id": "20261216-21h-03",
+   "loai": "phan-tich",
+   "noiBat": true,
+   "tieuDe": "32 ngân hàng phát hành 43.215 tỷ trong tháng 11, huy động ròng 20.198 tỷ; lãi cao nhất 9,95%/năm",
+   "tieuDeNgan": "Ngân hàng huy động ròng 20.198 tỷ trái phiếu tháng 11",
+   "phuDe": "Ngân hàng phát hành sớm để chuẩn bị cho lượng trái phiếu đáo hạn năm 2027; lãi phát hành đã lên tới 9,95%/năm, chi phí vốn là điều chủ doanh nghiệp vay vốn cần theo dõi.",
+   "tomTat": "Tháng 11, 32 ngân hàng phát hành 43.215 tỷ trái phiếu và hoàn trả 23.017 tỷ nên huy động ròng 20.198 tỷ, tháng 10 chỉ 2.022 tỷ. Đáo hạn năm 2027 là 64.765 tỷ; lãi phát hành cao nhất 9,95%/năm.",
+   "vung": "vn",
+   "chuDe": [
+    "tai-chinh"
+   ],
+   "nhan": "Tài chính – Ngân hàng",
+   "the": [
+    "Trái phiếu ngân hàng",
+    "Lãi suất",
+    "Chi phí vốn"
+   ],
+   "nguon": "vietnambiz",
+   "thoiGian": "2026-12-16T15:46:00+07:00",
+   "tuBanTin": "tai-chinh",
+   "anh": null,
+   "dk": [
+    "Tháng 11, 32 ngân hàng phát hành 43.215 tỷ trái phiếu (+54,6% so tháng 10) và hoàn trả 23.017 tỷ; huy động ròng 20.198 tỷ, tháng 10 huy động ròng chỉ 2.022 tỷ (VietnamBiz 15:46 16/12)",
+    "Huy động ròng: VietinBank 11.600 tỷ, Techcombank 8.250 tỷ, Sacombank 5.500 tỷ (VietnamBiz 15:46 16/12)",
+    "Lãi suất phát hành: Sacombank 9,6%/năm, LPBank 9,68–9,95%, Techcombank bình quân 8,92%; VIB mua lại lô 3.000 tỷ lãi 6,4% rồi phát hành lô mới lãi 8,7%, tốn thêm khoảng 69 tỷ/năm (VietnamBiz 15:46 16/12)",
+    "Đáo hạn năm 2027 là 64.765 tỷ, riêng Agribank 20.348 tỷ và ACB 19.220 tỷ; gần 80% rơi vào nửa cuối năm, trong đó 30.465 tỷ dồn vào tháng 12/2027 (VietnamBiz 15:46 16/12)",
+    "Bài ước tính nếu thay toàn bộ phần đáo hạn bằng vốn đắt hơn 1 điểm %, chi phí lãi tăng khoảng 648 tỷ/năm; BIDV dự kiến mua lại trước hạn 8.000 tỷ vào 25 và 29/12 (VietnamBiz 15:46 16/12)"
+   ],
+   "bc": "Con số 648 tỷ là ước tính của bài báo theo giả định thay toàn bộ phần đáo hạn bằng vốn đắt hơn 1 điểm %, chưa phải chi phí đã phát sinh.",
+   "cs": [
+    {
+     "ten": "Huy động ròng tháng 11",
+     "gt": "20.198 tỷ",
+     "huong": "tang"
+    },
+    {
+     "ten": "Phát hành tháng 11",
+     "gt": "43.215 tỷ (+54,6%)",
+     "huong": "tang"
+    },
+    {
+     "ten": "Đáo hạn năm 2027",
+     "gt": "64.765 tỷ",
+     "huong": "tang"
+    },
+    {
+     "ten": "Lãi phát hành cao nhất",
+     "gt": "9,95%/năm",
+     "huong": "tang"
+    }
+   ],
+   "gn": "Ngân hàng đang giành vốn trung, dài hạn sớm và chấp nhận lãi cao: VIB đổi lô lãi 6,4% sang 8,7%. Chủ doanh nghiệp vay vốn nên tính lại kịch bản chi phí vốn năm 2027 thay vì mặc định lãi vay đứng yên.",
+   "lienHe": [
+    {
+     "id": "20261215-21h-05",
+     "ly": "Dòng vốn: ngân hàng chào trái phiếu lãi tới 9,95%/năm có thể cạnh tranh nguồn vốn trung, dài hạn với trái phiếu doanh nghiệp đang có đỉnh đáo hạn vào tháng 6/2027."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "vietnambiz",
+     "tieuDe": "Huy động ròng hơn 20.000 tỷ đồng trái phiếu trong tháng 11, các ngân hàng chuẩn bị nguồn lực cho năm 2027",
+     "url": "https://vietnambiz.vn/huy-dong-rong-hon-20000-ty-dong-trai-phieu-trong-thang-11-cac-ngan-hang-chuan-bi-nguon-luc-cho-nam-2027-20261216142429134.htm"
+    }
+   ],
+   "coHoi": null,
+   "cauHoi": {
+    "xayRa": "Tháng 11, 32 ngân hàng phát hành 43.215 tỷ và hoàn trả 23.017 tỷ trái phiếu nên huy động ròng 20.198 tỷ, gần gấp 10 lần tháng 10 (2.022 tỷ). VietinBank 11.600 tỷ, Techcombank 8.250 tỷ, Sacombank 5.500 tỷ. Lãi phát hành tới 9,95%/năm.",
+    "taiSao": "Ngân hàng cần vốn trung, dài hạn để cho vay và giữ tỷ lệ an toàn vốn; phát hành sớm để khỏi dồn vào cuối 2027.",
+    "kinhTe": "Vốn trung, dài hạn đắt hơn làm chi phí vốn của ngân hàng tăng, nên lãi suất cho vay có thể khó giảm. Lượng đáo hạn 64.765 tỷ năm 2027 khiến ngân hàng phải liên tục thay vốn, ảnh hưởng tới biên lợi nhuận và khả năng mở rộng tín dụng.",
+    "huongLoi": [
+     "Nhóm khách mua trái phiếu ngân hàng — lãi phát hành tới 9,95%/năm",
+     "Ngân hàng phát hành sớm — chủ động vốn trước cuối 2027"
+    ],
+    "batLoi": [
+     "Doanh nghiệp vay vốn ngân hàng — chi phí vốn ngân hàng tăng có thể truyền sang lãi cho vay",
+     "Ngân hàng có lô đáo hạn lớn — phải thay vốn bằng nguồn đắt hơn"
+    ],
+    "dongTien": "Nếu ngân hàng tiếp tục phát hành sớm cho lô đáo hạn 2027, tiền có thể dịch từ các kênh khác sang trái phiếu ngân hàng. Nếu lãi phát hành còn cao, chi phí vốn của hệ thống có thể ở mức cao lâu hơn.",
+    "coHoi": "Dùng AI dựng một bảng chi phí marketing và quảng cáo theo hai kịch bản lãi vay cao hơn và giữ nguyên, rồi hướng dẫn chủ doanh nghiệp lên ngân sách marketing online có tính tới chi phí vốn trong buổi học AI."
+   },
+   "chuoi": [
+    "Ngân hàng huy động ròng 20.198 tỷ trái phiếu tháng 11",
+    "Chi phí vốn của ngân hàng có thể tăng",
+    "Lãi suất cho vay có thể bị giữ ở mức cao",
+    "Chi phí vay của doanh nghiệp có thể tăng",
+    "Kế hoạch đầu tư và mở rộng có thể chậm lại"
+   ],
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261215-21h-05"
+   ]
+  },
+  {
+   "id": "20261216-21h-04",
+   "loai": "phan-tich",
+   "noiBat": false,
+   "capNhat": true,
+   "tieuDe": "Cập nhật: thu ngân sách 11 tháng 2,673 triệu tỷ; giải ngân đầu tư công đến 10/12 đạt 86,9% kế hoạch",
+   "tieuDeNgan": "Thu ngân sách 2,673 triệu tỷ; giải ngân công 86,9%",
+   "phuDe": "Thu vượt dự toán nhưng chi mới bằng 74% dự toán; giải ngân đầu tư công đang tăng tốc, 28 bộ, ngành và 18 địa phương vẫn dưới mức bình quân.",
+   "tomTat": "Theo Bộ Tài chính, thu ngân sách 11 tháng đạt 2,673 triệu tỷ, vượt dự toán khoảng 143.500 tỷ. Giải ngân đầu tư công đến 10/12 đạt 841.960 tỷ, bằng 86,9% kế hoạch, một tuần thêm gần 19.000 tỷ.",
+   "vung": "vn",
+   "chuDe": [
+    "vi-mo"
+   ],
+   "nhan": "Kinh tế vĩ mô",
+   "the": [
+    "Thu ngân sách",
+    "Đầu tư công",
+    "Giải ngân"
+   ],
+   "nguon": "dautu",
+   "thoiGian": "2026-12-16T16:14:00+07:00",
+   "tuBanTin": "tai-chinh",
+   "anh": null,
+   "dk": [
+    "Thu ngân sách 11 tháng ước đạt 2,673 triệu tỷ (+11,1% so cùng kỳ), bằng 105,7% dự toán cả năm, vượt khoảng 143.500 tỷ; thu dầu thô 64.300 tỷ, bằng 149,6% dự toán (Tin nhanh Chứng khoán 15:55 16/12)",
+    "Chi gần 2,338 triệu tỷ (+14%), mới bằng 74% dự toán; chi đầu tư phát triển 810.300 tỷ (Tin nhanh Chứng khoán 15:55 16/12)",
+    "Giải ngân đầu tư công đến 10/12 đạt 841.960 tỷ, bằng 86,9% kế hoạch; một tuần trước (3/12) tỷ lệ là 85%; tuần qua thêm gần 19.000 tỷ (Báo Đầu tư 16:14 16/12)",
+    "28 bộ, ngành và 18 địa phương dưới mức bình quân; Bộ Khoa học và Công nghệ mới 13,4%, Liên minh Hợp tác xã Việt Nam 0%; còn 10.776 tỷ vốn trung ương chưa phân bổ (Báo Đầu tư 16:14 16/12)",
+    "Hà Nội giải ngân 143.800 tỷ, TP.HCM 134.100 tỷ; mục tiêu cả năm là 100%, niên hạn ngân sách 2026 kết thúc 31/1/2027 (Báo Đầu tư 16:14 16/12)"
+   ],
+   "bc": "Hai tin cùng ngày, cùng lấy số của Bộ Tài chính. Bài 10/12 của Thiệp News OS đã đưa mức giải ngân 85% đến 3/12.",
+   "cs": [
+    {
+     "ten": "Thu ngân sách 11 tháng",
+     "gt": "2,673 triệu tỷ",
+     "huong": "tang"
+    },
+    {
+     "ten": "Chi ngân sách / dự toán",
+     "gt": "74%",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Giải ngân đầu tư công",
+     "gt": "86,9% kế hoạch",
+     "huong": "tang"
+    },
+    {
+     "ten": "Bộ Khoa học và Công nghệ",
+     "gt": "13,4%",
+     "huong": "giam"
+    }
+   ],
+   "gn": "Thu vượt dự toán nên dư địa chi còn; chỗ nghẽn nằm ở các bộ, ngành giải ngân chậm. Doanh nghiệp bán cho nhà thầu nên hỏi dự án thuộc đơn vị nào, vì tốc độ trả tiền có thể rất khác nhau.",
+   "lienHe": [
+    {
+     "id": "20261215-07h-09",
+     "ly": "Dòng vốn: dự thảo nghị quyết cho 2027 đặt kịch bản tăng trưởng cao; nếu vốn công năm 2026 giải ngân không hết và phải chuyển tiếp, áp lực giải ngân đầu năm 2027 có thể lớn hơn."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "tinnhanhck",
+     "tieuDe": "Thu ngân sách vượt dự toán sau 11 tháng, giải ngân đầu tư công tăng hơn 21%",
+     "url": "https://www.tinnhanhchungkhoan.vn/thu-ngan-sach-vuot-du-toan-sau-11-thang-giai-ngan-dau-tu-cong-tang-hon-21-post403329.html"
+    },
+    {
+     "nguon": "dautu",
+     "tieuDe": "Giải ngân vốn đầu tư công tiến gần hơn đến đích, đã đạt gần 87% kế hoạch Thủ tướng giao",
+     "url": "https://baodautu.vn/giai-ngan-von-dau-tu-cong-tien-gan-hon-den-dich-da-dat-gan-87-ke-hoach-thu-tuong-giao-d760274.html"
+    }
+   ],
+   "coHoi": null,
+   "cauHoi": {
+    "xayRa": "Thu ngân sách 11 tháng ước đạt 2,673 triệu tỷ, vượt dự toán cả năm khoảng 143.500 tỷ; chi mới bằng 74% dự toán. Giải ngân đầu tư công đến 10/12 đạt 841.960 tỷ (86,9% kế hoạch), một tuần thêm gần 19.000 tỷ.",
+    "taiSao": "Bản tin chưa nêu nguyên nhân thu vượt dự toán, chỉ ghi thu dầu thô bằng 149,6% dự toán. Mục tiêu giải ngân cả năm là 100% và niên hạn ngân sách 2026 kết thúc 31/1/2027.",
+    "kinhTe": "Thu vượt dự toán trong khi chi mới bằng 74% nghĩa là ngân sách còn dư địa chi. Giải ngân tăng đưa vốn nhà nước vào xây dựng và vật liệu, còn phần chậm ở một số bộ, ngành có thể dồn sang những tuần cuối và đầu 2027.",
+    "huongLoi": [
+     "Xây dựng, vật liệu và hạ tầng — giải ngân tăng đưa thêm đơn hàng",
+     "Nhà thầu ở địa phương giải ngân nhanh như Hà Nội, TP.HCM — dòng vốn đều hơn"
+    ],
+    "batLoi": [
+     "Dự án của các bộ, ngành giải ngân chậm — vốn có thể dồn vào cuối kỳ, dễ chậm tiến độ"
+    ],
+    "dongTien": "Nếu các bộ, ngành và địa phương dưới bình quân tăng tốc trước 31/1/2027, vốn có thể dồn vào những tuần cuối và kéo cầu xi măng, thép, nhân công. Nếu còn tồn, phần vốn chưa giải ngân có thể phải chuyển sang kỳ sau.",
+    "coHoi": "Chào dịch vụ nội dung cho nhà cung cấp vật liệu xây dựng: một bộ bài fanpage kể công trình đã làm, kèm năng lực giao hàng, để nhà thầu tìm thấy khi cần mua gấp cuối năm."
+   },
+   "chuoi": [
+    "Giải ngân đầu tư công đạt 86,9% kế hoạch",
+    "Nhà thầu và vật liệu có thể có thêm đơn",
+    "Doanh nghiệp có thể tăng mua vật tư, thuê người",
+    "Tiêu dùng ở địa phương có thể tăng"
+   ],
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261215-07h-09"
+   ]
+  },
+  {
+   "id": "20261216-21h-05",
+   "loai": "phan-tich",
+   "noiBat": true,
+   "tieuDe": "Lite-On (Đài Loan) duyệt mua 100% vốn Hitron Việt Nam ở Hải Phòng, trả tối đa 48 triệu USD",
+   "tieuDeNgan": "Lite-On duyệt mua 100% Hitron Việt Nam, tối đa 48 triệu USD",
+   "phuDe": "Lite-On chuyển từ thuê sang sở hữu nhà máy ở Hải Phòng, khi mảng đám mây đã chiếm 69% doanh thu tháng 11 của tập đoàn.",
+   "tomTat": "Ngày 14/12, HĐQT Lite-On Technology duyệt mua 100% vốn Hitron Việt Nam, chủ nhà máy VSIP Hải Phòng mà Lite-On thuê từ 6/2025, trả tối đa 48 triệu USD. Mảng đám mây chiếm 69% doanh thu tháng 11 của tập đoàn.",
+   "vung": "vn",
+   "chuDe": [
+    "kinh-doanh",
+    "cong-nghe"
+   ],
+   "nhan": "Mô hình kinh doanh",
+   "the": [
+    "Lite-On",
+    "FDI",
+    "Hải Phòng",
+    "Trung tâm dữ liệu AI"
+   ],
+   "nguon": "vietnambiz",
+   "thoiGian": "2026-12-16T15:59:00+07:00",
+   "tuBanTin": "tai-chinh",
+   "anh": null,
+   "dk": [
+    "Ngày 14/12, HĐQT Lite-On Technology duyệt mua 100% vốn Hitron Việt Nam, chủ nhà máy ở khu VSIP Hải Phòng mà Lite-On thuê từ tháng 6/2025; giá trả tối đa 48 triệu USD, giá bán tối thiểu bên Hitron chấp nhận là 43,52 triệu USD (VietnamBiz 15:59 16/12)",
+    "Nhà máy gần 3,5 ha, công suất thiết kế 7,2 triệu sản phẩm/năm (VietnamBiz 15:59 16/12)",
+    "Nếu đủ đợt tăng 320 triệu USD duyệt cuối tháng 10, vốn góp lũy kế của Lite-On là 542,5 triệu USD ở Hải Phòng và 369 triệu USD ở Quảng Ninh (VietnamBiz 15:59 16/12)",
+    "Mảng đám mây chiếm 69% doanh thu tháng 11 của tập đoàn, tăng gần 130%; tháng 4/2026 Lite-On Việt Nam từng bị Hải Phòng phạt 320 triệu đồng và đình chỉ nguồn thải 4,5 tháng (VietnamBiz 15:59 16/12)"
+   ],
+   "bc": "Lite-On đã thuê nhà máy này từ tháng 6/2025, nay chuyển sang mua đứt. Đây là bước từ thuê sang sở hữu của một khoản đầu tư FDI vốn đã lớn ở Hải Phòng và Quảng Ninh.",
+   "cs": [
+    {
+     "ten": "Giá mua tối đa",
+     "gt": "48 triệu USD",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Vốn góp lũy kế ở Hải Phòng",
+     "gt": "542,5 triệu USD",
+     "huong": "tang"
+    },
+    {
+     "ten": "Mảng đám mây / doanh thu tháng 11",
+     "gt": "69%",
+     "huong": "tang"
+    },
+    {
+     "ten": "Công suất thiết kế",
+     "gt": "7,2 triệu sản phẩm/năm",
+     "huong": "ngang"
+    }
+   ],
+   "gn": "48 triệu USD là mức trả tối đa, chưa phải giá chốt. Phần doanh nghiệp Việt cần theo dõi là nhà máy này sẽ mua linh kiện, dịch vụ ở đâu; bài chưa nêu.",
+   "lienHe": [
+    {
+     "id": "20261216-21h-11",
+     "ly": "Chuỗi cung ứng: chi tiêu cho trung tâm dữ liệu AI kéo đơn thiết bị của Lite-On và hút bộ nhớ khỏi điện thoại; nếu khoản chi này chững, đơn của nhà máy Hải Phòng có thể giảm cùng lúc với giá bộ nhớ."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "vietnambiz",
+     "tieuDe": "Tập đoàn điện tử Đài Loan chi hơn 1.000 tỷ mua lại nhà máy tại Hải Phòng để làm gì?",
+     "url": "https://vietnambiz.vn/tap-doan-dien-tu-dai-loan-chi-hon-1000-ty-mua-lai-nha-may-tai-hai-phong-de-lam-gi-2026121615508582.htm"
+    }
+   ],
+   "coHoi": null,
+   "cauHoi": {
+    "xayRa": "Ngày 14/12, HĐQT Lite-On Technology duyệt mua 100% vốn Hitron Việt Nam, chủ nhà máy VSIP Hải Phòng mà Lite-On đang thuê từ tháng 6/2025, trả tối đa 48 triệu USD. Nhà máy gần 3,5 ha, công suất thiết kế 7,2 triệu sản phẩm/năm.",
+    "taiSao": "Nhu cầu thiết bị cho trung tâm dữ liệu AI: mảng đám mây chiếm 69% doanh thu tháng 11 của tập đoàn, tăng gần 130%.",
+    "kinhTe": "Vốn FDI bằng USD tiếp tục vào sản xuất thiết bị điện tử ở Hải Phòng, Quảng Ninh, gắn việc làm ở đây với chu kỳ chi tiêu trung tâm dữ liệu AI. Chuyển từ thuê sang mua có thể khiến hãng khó rời đi hơn khi đơn hàng giảm.",
+    "huongLoi": [
+     "Khu công nghiệp và xây dựng nhà xưởng ở Hải Phòng — vốn FDI tiếp tục vào",
+     "Nhà cung ứng linh kiện và logistics cho sản xuất thiết bị điện tử"
+    ],
+    "batLoi": [
+     "Chủ nhà xưởng cho thuê — có thể mất khách thuê dài hạn nếu hãng lớn chuyển sang mua đứt"
+    ],
+    "dongTien": "Nếu Lite-On giải ngân đủ đợt tăng vốn 320 triệu USD, vốn FDI bằng USD có thể tiếp tục vào Hải Phòng, Quảng Ninh. Nếu nhu cầu thiết bị trung tâm dữ liệu AI chững, đơn hàng của nhà máy có thể giảm.",
+    "coHoi": "Mở buổi thực hành AI cho xưởng linh kiện: dùng AI soạn hồ sơ năng lực tiếng Anh và tiếng Trung để chào hàng nhà máy FDI, người của xưởng duyệt lại thông số."
+   },
+   "chuoi": [
+    "Lite-On duyệt mua 100% vốn Hitron Việt Nam ở Hải Phòng",
+    "Lite-On có thể tự quyết việc mở rộng dây chuyền",
+    "Nhà máy có thể cần thêm linh kiện, dịch vụ tại chỗ",
+    "Nhà cung ứng ở Hải Phòng có thể có thêm đơn"
+   ],
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261216-21h-11"
+   ]
+  },
+  {
+   "id": "20261216-21h-06",
+   "loai": "phan-tich",
+   "noiBat": false,
+   "tieuDe": "FTAI biến động cơ máy bay cũ thành máy phát điện cho trung tâm dữ liệu AI, nhận đơn 1,465 tỷ USD",
+   "tieuDeNgan": "FTAI nhận đơn 1,465 tỷ USD máy phát điện cho AI",
+   "phuDe": "Điện đang là điểm nghẽn của trung tâm dữ liệu AI; một hãng Mỹ biến động cơ máy bay dư thành nguồn điện tại chỗ và vừa ký hợp tác với Vietjet.",
+   "tomTat": "FTAI Aviation (Mỹ) nhận đơn 1,465 tỷ USD tổ máy phát điện cải từ động cơ máy bay, giao đến tháng 11/2027; hơn 100 tổ máy đã có hợp đồng cho Mỹ, Canada. Hãng ký hợp tác với Vietjet ngày 13/12.",
+   "vung": "qt",
+   "chuDe": [
+    "cong-nghe",
+    "kinh-doanh"
+   ],
+   "nhan": "Công nghệ AI",
+   "the": [
+    "FTAI",
+    "Điện cho AI",
+    "Trung tâm dữ liệu",
+    "Vietjet"
+   ],
+   "nguon": "cafebiz",
+   "thoiGian": "2026-12-16T09:36:00+07:00",
+   "tuBanTin": "tai-chinh",
+   "anh": null,
+   "dk": [
+    "FTAI Aviation (Mỹ, sàn Nasdaq), chủ hơn 1.000 động cơ máy bay, ký văn kiện hợp tác với Vietjet ở Miami ngày 13/12; hãng cũng cho Vietnam Airlines thuê một chiếc A320 (CafeBiz 09:36 16/12)",
+    "Tổ máy MOD-1 cải từ động cơ CFM56 cho công suất liên tục khoảng 23 MW, lắp dưới 2 tuần nếu hạ tầng có sẵn (CafeBiz 09:36 16/12)",
+    "Đơn 1,465 tỷ USD giao đến tháng 11/2027; hơn 100 tổ máy đã có hợp đồng cho Mỹ, Canada; mục tiêu 300 tổ máy mỗi năm vào 2030 (CafeBiz 09:36 16/12)",
+    "Doanh thu dịch vụ kỹ thuật 9 tháng 2,53 tỷ USD (+84%); Vietjet đang đầu tư tổ hợp bảo dưỡng 100 triệu USD ở Long Thành (CafeBiz 09:36 16/12)"
+   ],
+   "bc": "Ông David Moreno, Chủ tịch FTAI, muốn cùng Vietjet phát triển bảo dưỡng động cơ, turbine tại Việt Nam và đào tạo kỹ thuật viên. Bản tin chưa có số về quy mô hợp tác với Vietjet.",
+   "cs": [
+    {
+     "ten": "Giá trị đơn hàng",
+     "gt": "1,465 tỷ USD",
+     "huong": "tang"
+    },
+    {
+     "ten": "Công suất mỗi tổ máy MOD-1",
+     "gt": "khoảng 23 MW",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Doanh thu dịch vụ kỹ thuật 9 tháng",
+     "gt": "2,53 tỷ USD (+84%)",
+     "huong": "tang"
+    },
+    {
+     "ten": "Mục tiêu tổ máy mỗi năm vào 2030",
+     "gt": "300",
+     "huong": "tang"
+    }
+   ],
+   "gn": "Nút thắt của AI đang lan sang điện: tài sản dư của ngành hàng không có thêm người mua. Đơn 1,465 tỷ USD giao dần đến tháng 11/2027, chưa phải doanh thu đã ghi nhận.",
+   "lienHe": [
+    {
+     "id": "20261213-21h-12",
+     "ly": "Điện: bài 13/12 nêu một số dự án trung tâm dữ liệu ở Texas bị hoãn nối lưới (theo Bloomberg); nếu nối lưới chậm, nhu cầu máy phát tại chỗ như của FTAI có thể tăng."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "cafebiz",
+     "tieuDe": "Một công ty bắt tay cả Vietnam Airlines, Vietjet và Sun PhuQuoc Airways: biến động cơ máy bay thành máy phát điện, nhận đơn hàng gần 1,5 tỷ USD",
+     "url": "https://cafebiz.vn/mot-cong-ty-bat-tay-voi-ca-vietnam-airlines-vietjet-va-sun-phuquoc-airways-bien-dong-co-may-bay-thanh-may-phat-dien-nhan-don-hang-gan-15-ty-usd-17626121609360596.chn"
+    }
+   ],
+   "coHoi": null,
+   "cauHoi": {
+    "xayRa": "FTAI Aviation (Mỹ) nhận đơn 1,465 tỷ USD tổ máy phát điện cải từ động cơ máy bay cho trung tâm dữ liệu AI, giao đến tháng 11/2027. Hơn 100 tổ máy đã có hợp đồng cho Mỹ, Canada; hãng ký hợp tác với Vietjet ngày 13/12.",
+    "taiSao": "Hãng bay đổi sang máy bay tiết kiệm nhiên liệu nên dư động cơ cũ, còn AI đang thiếu điện; Cơ quan Năng lượng Quốc tế (IEA) dự báo điện cho trung tâm dữ liệu gấp đôi vào 2030.",
+    "kinhTe": "Điện trở thành chi phí và điểm nghẽn của trung tâm dữ liệu AI, nên nguồn điện tại chỗ dựng trong dưới 2 tuần có giá trị. Động cơ cũ vốn là tài sản dư của hãng bay có thêm một đầu ra, còn Việt Nam có thể là nơi bảo dưỡng động cơ.",
+    "huongLoi": [
+     "Nhóm bảo dưỡng, tái chế động cơ máy bay — động cơ dư có thêm đầu ra",
+     "Nhà vận hành trung tâm dữ liệu AI thiếu điện lưới — có thêm nguồn điện tại chỗ"
+    ],
+    "batLoi": [
+     "Dự án trung tâm dữ liệu chưa có hạ tầng — tổ máy chỉ lắp nhanh nếu hạ tầng có sẵn"
+    ],
+    "dongTien": "Nếu thiếu điện còn là điểm nghẽn của AI, vốn có thể chảy vào máy phát tại chỗ và bảo dưỡng động cơ. Nếu điện cho trung tâm dữ liệu tăng gấp đôi như IEA dự báo, nhu cầu loại thiết bị này có thể còn tăng.",
+    "coHoi": "Dùng chuyện động cơ cũ thành máy phát điện làm ví dụ mở đầu một buổi học AI về tận dụng tài sản dư cho nhu cầu mới, rồi cho chủ doanh nghiệp tự liệt kê tài sản dư của mình bằng AI."
+   },
+   "chuoi": [
+    "FTAI nhận đơn 1,465 tỷ USD máy phát điện cho AI",
+    "Nhu cầu mua động cơ máy bay cũ có thể tăng",
+    "Giá động cơ cũ có thể tăng",
+    "Hãng bay có thể thu thêm từ động cơ dư"
+   ],
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261213-21h-12"
+   ]
+  },
+  {
+   "id": "20261216-21h-07",
+   "loai": "phan-tich",
+   "noiBat": false,
+   "tieuDe": "Năng suất lao động tăng gấp đôi sau 14 năm, thu nhập thực tế chỉ gấp 1,7 lần (Cục Thống kê, ILO)",
+   "tieuDeNgan": "Năng suất gấp đôi sau 14 năm, thu nhập gấp 1,7 lần",
+   "phuDe": "Vốn đầu tư đóng góp hơn 47% mức tăng năng suất, phần của chất lượng lao động chỉ còn 4,2%; thu nhập không theo kịp năng suất.",
+   "tomTat": "Báo cáo Cục Thống kê và ILO 2010–2024: năng suất từ 50,2 triệu lên gần 103 triệu đồng/người, thu nhập từ 34,1 triệu lên 59,3 triệu đồng. Thu nhập trên năng suất từ 67,8% còn 57,8%.",
+   "vung": "vn",
+   "chuDe": [
+    "vi-mo"
+   ],
+   "nhan": "Kinh tế vĩ mô",
+   "the": [
+    "Năng suất lao động",
+    "Thu nhập",
+    "ILO"
+   ],
+   "nguon": "vnexpress",
+   "thoiGian": "2026-12-16T16:33:00+07:00",
+   "tuBanTin": "tai-chinh",
+   "anh": null,
+   "dk": [
+    "Cục Thống kê và ILO công bố báo cáo 2010–2024 ngày 16/12: năng suất từ 50,2 triệu lên gần 103 triệu đồng/người; thu nhập từ 34,1 triệu lên 59,3 triệu đồng (VnExpress 16:33 16/12)",
+    "Thu nhập trên năng suất từ 67,8% còn 57,8%; ngành xây dựng từ 72,9% còn 49,5% (VnExpress 16:33 16/12)",
+    "Vốn đầu tư đóng góp hơn 47% mức tăng năng suất; phần của chất lượng lao động giảm từ 30% (2015) còn 4,2% (2024) (VnExpress 16:33 16/12)",
+    "Ông Phạm Minh Thắng, Phó Chủ tịch Hiệp hội Công nghiệp Hỗ trợ, nêu ví dụ đơn hàng 500 tỷ mà doanh nghiệp thuần lắp ráp chỉ giữ lại 45 tỷ giá trị gia tăng; ông đề nghị hỗ trợ theo giá trị tạo ra (VnExpress 16:33 16/12)"
+   ],
+   "bc": "Số liệu dài hạn 2010–2024 của cơ quan thống kê và ILO. Ví dụ đơn hàng 500 tỷ là ý kiến một đại diện hiệp hội, chưa phải thống kê.",
+   "cs": [
+    {
+     "ten": "Năng suất lao động",
+     "gt": "gần 103 triệu đồng/người",
+     "huong": "tang"
+    },
+    {
+     "ten": "Thu nhập",
+     "gt": "59,3 triệu đồng",
+     "huong": "tang"
+    },
+    {
+     "ten": "Thu nhập trên năng suất",
+     "gt": "57,8% (từ 67,8%)",
+     "huong": "giam"
+    },
+    {
+     "ten": "Ngành xây dựng",
+     "gt": "49,5% (từ 72,9%)",
+     "huong": "giam"
+    }
+   ],
+   "gn": "Con số đáng nhớ là 4,2%: phần của chất lượng lao động trong tăng năng suất. Doanh nghiệp muốn giữ giá trị gia tăng cần đầu tư vào kỹ năng, không chỉ vào máy móc.",
+   "lienHe": [
+    {
+     "id": "20261216-21h-05",
+     "ly": "Chuỗi cung ứng: nếu nhà máy mới của Lite-On chỉ lắp ráp, phần giá trị gia tăng giữ lại ở Việt Nam có thể nhỏ như ví dụ đơn hàng lắp ráp của hiệp hội trong bài này."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "vnexpress",
+     "tieuDe": "Năng suất lao động người Việt tăng gấp đôi nhưng thu nhập không theo kịp",
+     "url": "https://vnexpress.net/nang-suat-lao-dong-nguoi-viet-tang-gap-doi-nhung-thu-nhap-khong-theo-kip-5156879.html"
+    }
+   ],
+   "coHoi": null,
+   "cauHoi": {
+    "xayRa": "Báo cáo Cục Thống kê và ILO 2010–2024: năng suất từ 50,2 triệu lên gần 103 triệu đồng/người, thu nhập từ 34,1 triệu lên 59,3 triệu đồng. Thu nhập trên năng suất từ 67,8% còn 57,8%; ngành xây dựng từ 72,9% còn 49,5%.",
+    "taiSao": "Vốn đầu tư đóng góp hơn 47% mức tăng năng suất; phần của chất lượng lao động giảm từ 30% (2015) còn 4,2% (2024).",
+    "kinhTe": "Phần thu nhập người lao động nhận trên mỗi đồng năng suất đang nhỏ lại. Sức mua tăng chậm hơn năng suất có thể kìm tiêu dùng nội địa, còn doanh nghiệp thuần lắp ráp giữ ít giá trị gia tăng trên mỗi đơn hàng.",
+    "huongLoi": [
+     "Doanh nghiệp đầu tư vào đào tạo kỹ năng — phần chất lượng lao động mới 4,2% là dư địa lớn",
+     "Doanh nghiệp có giá trị gia tăng cao — được đề nghị hỗ trợ theo giá trị tạo ra"
+    ],
+    "batLoi": [
+     "Doanh nghiệp thuần lắp ráp — chỉ giữ 45 tỷ trong đơn 500 tỷ theo ví dụ của hiệp hội",
+     "Người lao động ngành xây dựng — thu nhập trên năng suất còn 49,5%"
+    ],
+    "dongTien": "Nếu chính sách hỗ trợ chuyển sang theo giá trị tạo ra như hiệp hội đề nghị, nguồn lực có thể dịch về doanh nghiệp tạo nhiều giá trị gia tăng. Nếu không, vốn đầu tư vẫn là động lực chính của năng suất.",
+    "coHoi": "Thiết kế một buổi học AI ngắn cho chủ doanh nghiệp sản xuất, gia công: dùng AI tính phần giá trị gia tăng giữ lại trong từng đơn hàng và tìm bước nâng giá trị."
+   },
+   "chuoi": [
+    "Thu nhập trên năng suất giảm từ 67,8% còn 57,8%",
+    "Sức mua của người lao động có thể tăng chậm hơn",
+    "Cầu hàng tiêu dùng trong nước có thể yếu hơn",
+    "Doanh nghiệp tiêu dùng có thể phải khuyến mãi nhiều hơn"
+   ],
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261216-21h-05"
+   ]
+  },
+  {
+   "id": "20261216-21h-08",
+   "loai": "nghien-cuu",
+   "noiBat": false,
+   "tieuDe": "TypingMind của Tony Dinh: không làm mô hình AI, vẫn thu hơn 210.000 USD trong tháng 12/2025 (số tự công bố)",
+   "tieuDeNgan": "TypingMind: bán giao diện AI, doanh thu tự công bố",
+   "phuDe": "Một lập trình viên Việt bán giao diện gom ChatGPT, Claude, Gemini vào một chỗ; số liệu do chính anh công bố.",
+   "tomTat": "Tony Dinh bán TypingMind, giao diện gom nhiều mô hình AI. Số do chính anh công bố: thu khoảng 22.000 USD sau 7 ngày, đạt 1 triệu USD trong 12 tháng, tháng 10/2025 khoảng 130.000–160.000 USD/tháng.",
+   "vung": "vn",
+   "chuDe": [
+    "kinh-doanh",
+    "cong-nghe"
+   ],
+   "nhan": "Báo cáo nghiên cứu",
+   "the": [
+    "TypingMind",
+    "Giao diện AI",
+    "Tony Dinh",
+    "Phần mềm thu phí"
+   ],
+   "nguon": "genk",
+   "thoiGian": "2026-12-16T16:19:00+07:00",
+   "tuBanTin": "tai-chinh",
+   "anh": null,
+   "dk": [
+    "Tony Dinh, tốt nghiệp Đại học FPT, bán một giao diện gom ChatGPT, Claude, Gemini vào một chỗ; số liệu do chính anh công bố (GenK 16:19 16/12)",
+    "Đăng ký tên miền 2/3/2023, xong bản đầu 6/3/2023, thu khoảng 22.000 USD sau 7 ngày (GenK 16:19 16/12)",
+    "Mốc 1 triệu USD trong 12 tháng đạt vào tháng 11/2024; tháng 10/2025 khoảng 130.000–160.000 USD/tháng; tiêu đề bài ghi hơn 210.000 USD trong tháng 12/2025 (GenK 16:19 16/12)",
+    "Khách doanh nghiệp trả định kỳ chiếm hơn một nửa doanh thu tháng nhờ bản cài trên máy chủ riêng, kho tri thức nội bộ và phân quyền (GenK 16:19 16/12)"
+   ],
+   "bc": "Anh Dinh ra mắt ngay khi OpenAI mở cổng kết nối; khách đến từ việc anh chia sẻ công khai, không dựa vào quảng cáo trả tiền. Bài chỉ có một nguồn là GenK.",
+   "cs": [
+    {
+     "ten": "Doanh thu sau 7 ngày",
+     "gt": "khoảng 22.000 USD",
+     "huong": "tang"
+    },
+    {
+     "ten": "Doanh thu tháng 10/2025",
+     "gt": "130.000–160.000 USD",
+     "huong": "tang"
+    },
+    {
+     "ten": "Doanh thu tháng 12/2025 (tiêu đề bài)",
+     "gt": "hơn 210.000 USD",
+     "huong": "tang"
+    },
+    {
+     "ten": "Khách doanh nghiệp / doanh thu tháng",
+     "gt": "hơn một nửa",
+     "huong": "tang"
+    }
+   ],
+   "gn": "Điểm đáng học không phải công nghệ mà là cách chọn chỗ bất tiện (tìm lại hội thoại cũ, quản lý phiên) và bán cho khách doanh nghiệp. Mọi số liệu doanh thu đều do chính anh Dinh công bố, chưa có kiểm chứng độc lập.",
+   "lienHe": [
+    {
+     "id": "20261215-14h-11",
+     "ly": "Chi phí: báo cáo OpenRouter ghi giá token giảm mạnh; nếu đà này giữ, công cụ bán giao diện trên mô hình của hãng khác có thể rẻ hơn cho người dùng."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "genk",
+     "tieuDe": "Không tạo ra AI mới, một lập trình viên người Việt vẫn kiếm được hàng triệu USD nhờ dựa trên vai những người khổng lồ AI",
+     "url": "https://genk.vn/khong-tao-ra-ai-moi-mot-lap-trinh-vien-nguoi-viet-van-kiem-duoc-hang-trieu-usd-nho-dung-tren-vai-nhung-nguoi-khong-lo-ai-165261216144524087.chn"
+    }
+   ],
+   "coHoi": null,
+   "baoCao": {
+    "tomTat": "Tony Dinh, tốt nghiệp Đại học FPT, bán TypingMind, giao diện gom ChatGPT, Claude, Gemini vào một chỗ, không làm mô hình AI. Số do chính anh công bố: thu khoảng 22.000 USD sau 7 ngày, mốc 1 triệu USD trong 12 tháng vào tháng 11/2024, tháng 10/2025 khoảng 130.000–160.000 USD/tháng.",
+    "dangQuanTam": "Bán công cụ trên API của hãng khác cho phép một người có doanh thu cao mà không cần vốn huấn luyện mô hình. Khách doanh nghiệp trả định kỳ chiếm hơn một nửa doanh thu tháng nhờ bản cài trên máy chủ riêng, kho tri thức nội bộ và phân quyền.",
+    "moHinh": [
+     "Bán giao diện trên API hãng khác",
+     "Gói định kỳ cho doanh nghiệp",
+     "Bản cài trên máy chủ riêng",
+     "Kho tri thức và phân quyền",
+     "Khách đến từ chia sẻ công khai"
+    ],
+    "vietNam": "Chủ doanh nghiệp, agency Việt dùng nhiều mô hình AI cùng lúc là nhóm khách tương ứng; nguồn chưa có số liệu Việt Nam. Việc thử của anh: đóng gói một bộ câu lệnh theo ngành, dùng được trên nhiều mô hình, bán cho một nhóm học viên cũ trước khi nghĩ tới làm phần mềm.",
+    "ruiRo": "Doanh thu do Tony Dinh tự công bố, một nguồn GenK, chưa kiểm chứng độc lập. Sản phẩm phụ thuộc API của OpenAI, Anthropic, Google; hãng mô hình có thể tự thêm tính năng tương tự.",
+    "diem": [
+     {
+      "ten": "Phù hợp với năng lực cá nhân",
+      "gt": 75,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: anh có sẵn nội dung đào tạo, phải học thêm cách thu phí định kỳ."
+     },
+     {
+      "ten": "Khả năng tự động hóa",
+      "gt": 70,
+      "ly": "Tự động phần lớn, người chỉ duyệt: AI nháp và thử câu lệnh trên từng mô hình, người kiểm kết quả trước khi bán."
+     },
+     {
+      "ten": "Tiềm năng tại Việt Nam",
+      "gt": 70,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ (chủ doanh nghiệp, agency dùng nhiều mô hình AI), chưa có số."
+     },
+     {
+      "ten": "Dễ thử nghiệm",
+      "gt": 75,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: gom câu lệnh đã dạy, mở bán cho học viên cũ, chưa cần viết phần mềm."
+     }
+    ]
+   },
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261215-14h-11"
+   ]
+  },
+  {
+   "id": "20261216-21h-09",
+   "loai": "phan-tich",
+   "noiBat": false,
+   "capNhat": true,
+   "tieuDe": "Cập nhật: nhẫn PNJ còn 125/130 triệu; vàng thế giới 3.660 USD khi DXY lên 106,27, tỷ giá trung tâm 25.707",
+   "tieuDeNgan": "Nhẫn PNJ 125/130 triệu, DXY 106,27, tỷ giá trung tâm 25.707",
+   "phuDe": "Vàng thế giới lùi khi chỉ số USD quanh đỉnh 21 tháng; nhẫn PNJ giảm thêm trong khi vàng miếng SJC đứng giá.",
+   "tomTat": "Nhẫn PNJ hạ thêm 1 triệu mỗi chiều còn 125/130 triệu đồng/lượng. Vàng thế giới 3.660 USD/ounce khi chỉ số USD (DXY) lên 106,27; tỷ giá trung tâm NHNN 25.707 đồng/USD (+6).",
+   "vung": "vn",
+   "chuDe": [
+    "tai-chinh"
+   ],
+   "nhan": "Tài chính – Ngân hàng",
+   "the": [
+    "Vàng",
+    "Tỷ giá",
+    "DXY",
+    "PPI Mỹ"
+   ],
+   "nguon": "tinnhanhck",
+   "thoiGian": "2026-12-16T18:05:00+07:00",
+   "tuBanTin": "tai-chinh",
+   "anh": null,
+   "dk": [
+    "Nhẫn PNJ hạ thêm 1 triệu mỗi chiều lúc 14:45, còn 125/130 triệu đồng/lượng, rẻ hơn nhẫn SJC 5,3 triệu; mua nhẫn PNJ rồi bán ngay lỗ 5 triệu, khoảng 3,8% (CafeF 15:22 16/12)",
+    "Vàng miếng SJC 131,5/135,5 triệu đồng/lượng, không đổi; vàng thế giới 3.660 USD/ounce cuối ngày ở châu Á, giảm khoảng 43 so chốt phiên Mỹ 15/12 (3.703) (Tin nhanh Chứng khoán 18:05 16/12)",
+    "Chỉ số sức mạnh đồng USD (DXY) lên 106,02 lúc 12:00 rồi 106,27 cuối ngày, quanh đỉnh 21 tháng; giá sản xuất (PPI) lõi của Mỹ nóng hơn dự báo (Tin nhanh Chứng khoán 18:05 16/12)",
+    "Tỷ giá trung tâm NHNN 25.707 đồng/USD (+6); USD ngân hàng mức phổ biến buổi chiều 25.880 mua – 26.260 bán (Tin nhanh Chứng khoán 18:05 16/12)",
+    "Vàng miếng SJC cao hơn thế giới 17,51 triệu/lượng tính cả thuế phí theo VnEconomy; VietnamBiz tính 19,2 triệu quy đổi thẳng (VnEconomy 15:21 16/12)"
+   ],
+   "bc": "Bản 13h ghi nhẫn PNJ 126/131 và vàng thế giới 3.687,7 USD; phần mới là đợt giảm giá chiều của PNJ, DXY chạm 106,27 và tỷ giá trung tâm. Hai báo vênh nhau về mức giảm của nhẫn SJC và DOJI nên bài chỉ dùng số nhiều báo khớp.",
+   "cs": [
+    {
+     "ten": "Nhẫn PNJ mua/bán",
+     "gt": "125/130 triệu đồng/lượng",
+     "huong": "giam"
+    },
+    {
+     "ten": "Vàng thế giới",
+     "gt": "3.660 USD/ounce",
+     "huong": "giam"
+    },
+    {
+     "ten": "DXY",
+     "gt": "106,27",
+     "huong": "tang"
+    },
+    {
+     "ten": "Tỷ giá trung tâm NHNN",
+     "gt": "25.707 đồng/USD (+6)",
+     "huong": "tang"
+    }
+   ],
+   "gn": "Hai số cần đọc cùng nhau: DXY quanh đỉnh 21 tháng và PPI lõi Mỹ nóng hơn dự báo. Chủ doanh nghiệp có chi phí trả bằng USD nên theo dõi tỷ giá chứ không chỉ giá vàng.",
+   "lienHe": [
+    {
+     "id": "20261216-21h-11",
+     "ly": "Chi phí: giá bộ nhớ tăng theo nhu cầu AI; nếu nó còn đẩy giá sản xuất lõi của Mỹ lên, USD có thể mạnh lâu hơn và vàng có thể chịu thêm sức ép."
+    },
+    {
+     "id": "20261216-07h-01",
+     "ly": "Tỷ giá: bản tin nêu giá sản xuất lõi của Mỹ nóng hơn dự báo là một lý do vàng thế giới giảm; bài trước có chi tiết số đó."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "cafef",
+     "tieuDe": "Giá vàng PNJ tiếp tục gây sốc",
+     "url": "https://cafef.vn/gia-vang-pnj-tiep-tuc-gay-soc-188261216151948058.chn"
+    },
+    {
+     "nguon": "vneconomy",
+     "tieuDe": "Giá vàng nhẫn 4 số 9 đồng loạt giảm giá",
+     "url": "https://vneconomy.vn/gia-vang-nhan-4-so-9-dong-loat-giam-gia.htm"
+    },
+    {
+     "nguon": "vietnambiz",
+     "tieuDe": "Bảng giá vàng hôm nay 16/12: vàng SJC tăng giá, vàng nhẫn trái chiều, chênh lệch thế giới lên 19,2 triệu đồng/lượng",
+     "url": "https://vietnambiz.vn/bang-gia-vang-hom-nay-1612-vang-sjc-tang-gia-vang-nhan-trai-chieu-chenh-lech-the-gioi-len-192-trieu-dongluong-20261216141028135.htm"
+    },
+    {
+     "nguon": "tinnhanhck",
+     "tieuDe": "Thị trường tài chính 24h: Định giá thị trường đã ở mức thấp trong 5 năm",
+     "url": "https://www.tinnhanhchungkhoan.vn/thi-truong-tai-chinh-24h-dinh-gia-thi-truong-da-o-muc-thap-trong-5-nam-post403319.html"
+    }
+   ],
+   "coHoi": null,
+   "cauHoi": {
+    "xayRa": "Nhẫn PNJ hạ thêm 1 triệu mỗi chiều còn 125/130 triệu đồng/lượng; vàng miếng SJC giữ 131,5/135,5. Vàng thế giới 3.660 USD/ounce, DXY lên 106,27 và tỷ giá trung tâm NHNN 25.707 đồng/USD (+6).",
+    "taiSao": "Vàng thế giới giảm vì DXY lên 106,27 cuối ngày, quanh đỉnh 21 tháng, và giá sản xuất lõi của Mỹ nóng hơn dự báo. Bản tin không nêu lý do riêng cho việc PNJ hạ giá nhẫn.",
+    "kinhTe": "USD mạnh lên trên thế giới, nhưng tỷ giá trung tâm hôm nay chỉ tăng 6 đồng nên tác động trong ngày nhỏ. Nếu USD còn mạnh, chi phí nhập khẩu trả bằng USD có thể tăng.",
+    "huongLoi": [
+     "Nhóm xuất khẩu thu USD — tỷ giá trung tâm nhích lên 25.707"
+    ],
+    "batLoi": [
+     "Nhóm nhập khẩu nguyên liệu bằng USD — chi phí đầu vào có thể tăng khi USD mạnh",
+     "Doanh nghiệp bán lẻ vàng nhẫn — giá hạ, chênh lệch mua bán rộng, người bán lại lỗ khoảng 3,8%"
+    ],
+    "dongTien": "Nếu DXY còn quanh đỉnh 21 tháng vì giá sản xuất lõi của Mỹ nóng hơn dự báo, vàng thế giới có thể còn chịu sức ép và tỷ giá trung tâm có thể tiếp tục nhích lên. Nếu DXY quay đầu, vàng thế giới có thể ổn định hơn.",
+    "coHoi": "Làm một video AI ngắn \"USD mạnh lên, chủ doanh nghiệp rà lại chi phí công cụ AI và quảng cáo trả bằng USD\", kèm mẫu bảng theo dõi chi phí hằng tháng."
+   },
+   "chuoi": [
+    "DXY lên 106,27, quanh đỉnh 21 tháng",
+    "Nếu USD còn mạnh, tỷ giá USD/VND có thể tăng",
+    "Chi phí nhập khẩu bằng USD có thể tăng",
+    "Giá bán hàng nhập khẩu có thể nhích lên"
+   ],
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261216-21h-11",
+    "20261216-07h-01"
+   ]
+  },
+  {
+   "id": "20261216-21h-10",
+   "loai": "nghien-cuu",
+   "noiBat": true,
+   "capNhat": false,
+   "tieuDe": "Theo eComFuel: 300 cửa hàng, nhóm dùng AI biên lãi ròng 12,7%, nhóm không dùng AI 12,0%",
+   "tieuDeNgan": "Theo eComFuel: dùng AI và không dùng, lãi ròng 12,7% và 12,0%",
+   "phuDe": "Theo eComFuel, nhóm cửa hàng dùng AI và nhóm không dùng gần như ngang nhau về tăng trưởng doanh thu và biên lãi ròng; đây là so hai nhóm, không cho biết AI gây ra khác biệt nào.",
+   "tomTat": "Theo eComFuel, 300 cửa hàng trực tuyến: nhóm dùng AI tăng doanh thu 26,7%, nhóm không dùng 27,8%; biên lãi ròng 12,7% và 12,0%. Đây là so hai nhóm cửa hàng, không chứng minh AI làm lãi thay đổi.",
+   "vung": "qt",
+   "chuDe": [
+    "thuong-mai",
+    "cong-nghe"
+   ],
+   "nhan": "Báo cáo nghiên cứu",
+   "the": [
+    "eComFuel",
+    "Cửa hàng trực tuyến",
+    "Biên lãi",
+    "AI"
+   ],
+   "nguon": "ebrun",
+   "thoiGian": "2026-12-16T15:07:00+07:00",
+   "tuBanTin": "ai-tq",
+   "anh": null,
+   "dk": [
+    "eComFuel thống kê 300 cửa hàng trực tuyến, tổng doanh thu năm 3,5 tỷ USD, 72% đã dùng AI (Ebrun 15:07 16/12)",
+    "Tăng trưởng doanh thu: nhóm dùng AI 26,7%, nhóm không dùng 27,8%; biên lãi ròng: 12,7% và 12,0% (Ebrun 15:07 16/12)",
+    "Tăng trưởng lợi nhuận: 32,7% (dùng AI) so với 55,3% (không dùng); doanh thu mỗi nhân viên: 824.000 USD so với 937.000 USD (Ebrun 15:07 16/12)",
+    "Bán lẻ Trung Quốc tháng 1–10/2026 đạt 41.600 tỷ NDT, tăng 1,0% so cùng kỳ; riêng tháng 10 tăng 0,4% (Ebrun 15:07 16/12)",
+    "Bộ 20 ảnh bán hàng từ 2.000–3.000 NDT xuống dưới 50 NDT; một khảo sát của Báo Thanh niên Trung Quốc: 95,8% người được hỏi thấy thiếu yên tâm khi mua vì ảnh sản phẩm do AI tạo (Ebrun 15:07 16/12)"
+   ],
+   "bc": "Bài của tác giả Trương Duệ (张睿) trên Ebrun là bài ý kiến: tác giả tự gọi luận điểm “AI càng giỏi, người ta càng ít muốn mua sắm” là rất chủ quan, rồi gom số liệu bán lẻ, việc làm và thương mại điện tử. Số của eComFuel là so hai nhóm cửa hàng.",
+   "cs": [
+    {
+     "ten": "Biên lãi ròng nhóm dùng AI",
+     "gt": "12,7%",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Biên lãi ròng nhóm không dùng AI",
+     "gt": "12,0%",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Tăng trưởng doanh thu: dùng AI / không dùng",
+     "gt": "26,7% / 27,8%",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Bán lẻ Trung Quốc tháng 1–10/2026",
+     "gt": "tăng 1,0%",
+     "huong": "tang"
+    }
+   ],
+   "gn": "Số của eComFuel không cho biết AI làm lãi tăng hay giảm. Nhóm dùng AI có biên lãi ròng cao hơn một chút nhưng tăng trưởng lợi nhuận thấp hơn. Dùng bài này để hỏi “giờ tiết kiệm được đang đi đâu”, không dùng để hứa với khách rằng dùng AI là lãi tăng.",
+   "lienHe": [
+    {
+     "id": "20261216-21h-14",
+     "ly": "Công nghệ: Đàm Đãi (Volcano Engine) nói cá nhân làm nhanh hơn không có nghĩa là tổ chức làm nhanh hơn; bài eComFuel nêu cửa hàng dùng AI chưa tăng trưởng doanh thu hơn nhóm không dùng. Nếu cả hai cùng đúng, lợi từ AI có thể chỉ hiện khi AI vào quy trình của cả đội."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "ebrun",
+     "tieuDe": "AI生产力越强 消费欲望越弱",
+     "url": "https://www.ebrun.com/20261216/728733.shtml"
+    }
+   ],
+   "coHoi": "co-ai-vao-quy-trinh",
+   "baoCao": {
+    "tomTat": "Theo eComFuel, trong 300 cửa hàng trực tuyến (doanh thu năm 3,5 tỷ USD, 72% đã dùng AI), nhóm dùng AI tăng doanh thu 26,7%, nhóm không dùng 27,8%; biên lãi ròng 12,7% và 12,0%. Đây là so hai nhóm, không chứng minh AI làm lãi thay đổi.",
+    "dangQuanTam": "Lời hứa phổ biến là dùng AI sẽ làm lãi tăng, nhưng hai nhóm gần như ngang nhau ở tăng trưởng doanh thu và biên lãi ròng. Bài còn nêu bán lẻ Trung Quốc tháng 1–10/2026 chỉ tăng 1,0% và 95,8% người được hỏi thiếu yên tâm khi mua vì ảnh sản phẩm do AI tạo, nên lời hứa này cần kiểm bằng số của chính cửa hàng.",
+    "moHinh": [
+     "Giảm giờ làm nội dung",
+     "Tiết kiệm chuyển sang hạ giá",
+     "Tiết kiệm chuyển sang quảng cáo",
+     "Bộ 20 ảnh dưới 50 NDT"
+    ],
+    "vietNam": "Nguồn không nói về Việt Nam. Việc anh thử: một bài fanpage và một bài tập cho chủ shop bán hàng trực tuyến tự ghi số giờ làm trước và sau khi dùng AI, rồi ghi giờ tiết kiệm được đã đi vào việc nào (ảnh thật, lời khách thật, chăm khách cũ).",
+    "ruiRo": "Bài là bài ý kiến, tác giả tự gọi luận điểm là rất chủ quan. Số eComFuel là so hai nhóm, không chứng minh AI làm lãi tăng chậm hơn; báo cáo giải thích thời gian học và lắp AI có vẻ đang bù trừ phần lợi, cần thêm thời gian mới thành giá trị kinh doanh.",
+    "diem": [
+     {
+      "ten": "Phù hợp với năng lực cá nhân",
+      "gt": 90,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: một bài fanpage và một bài tập đo giờ làm trước và sau khi dùng AI."
+     },
+     {
+      "ten": "Khả năng tự động hóa",
+      "gt": 70,
+      "ly": "Tự động phần lớn, người chỉ duyệt: AI gom bảng giờ làm khách ghi và soạn nháp bài, người đọc số và kết luận."
+     },
+     {
+      "ten": "Tiềm năng tại Việt Nam",
+      "gt": 65,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ shop bán hàng trực tuyến; nguồn không nói về Việt Nam."
+     },
+     {
+      "ten": "Dễ thử nghiệm",
+      "gt": 85,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: một bảng đo giờ cho một học viên."
+     }
+    ]
+   },
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261216-21h-14"
+   ]
+  },
+  {
+   "id": "20261216-21h-11",
+   "loai": "phan-tich",
+   "noiBat": true,
+   "capNhat": false,
+   "tieuDe": "CXMT lãi 132,04 tỷ NDT 9 tháng, cổ phiếu giảm khoảng 35% so giá đóng cửa cao nhất",
+   "tieuDeNgan": "CXMT lãi 132,04 tỷ NDT, cổ phiếu giảm khoảng 35% từ đỉnh",
+   "phuDe": "Theo bài, trung tâm dữ liệu AI hút bộ nhớ nên hãng chip nhớ lãi kỷ lục; câu hỏi còn lại là mức lãi này kéo dài bao lâu.",
+   "tomTat": "CXMT lãi ròng thuộc cổ đông công ty mẹ 132,04 tỷ NDT trong 9 tháng, biên lãi gộp quý 3 là 89,53%, nhưng cổ phiếu đóng cửa 16/12 ở 40,23 NDT, thấp hơn giá đóng cửa cao nhất (17/8) khoảng 35%. Bài hỏi mức lãi kéo dài bao lâu.",
+   "vung": "cn",
+   "chuDe": [
+    "cong-nghe",
+    "kinh-doanh"
+   ],
+   "nhan": "Công nghệ AI",
+   "the": [
+    "CXMT",
+    "DRAM",
+    "Bộ nhớ",
+    "Trung tâm dữ liệu AI"
+   ],
+   "nguon": "huxiu",
+   "thoiGian": "2026-12-16T15:24:00+07:00",
+   "tuBanTin": "ai-tq",
+   "anh": null,
+   "dk": [
+    "Lãi ròng của cổ đông công ty mẹ CXMT 9 tháng 2026 đạt 132,04 tỷ NDT, cùng kỳ năm trước lỗ 5,28 tỷ NDT; Mao Đài (贵州茅台) cùng kỳ lãi 64,467 tỷ NDT (Huxiu 15:24 16/12)",
+    "Quý 3: lãi ròng của cổ đông công ty mẹ 54,435 tỷ NDT, doanh thu 118,714 tỷ NDT, biên lãi gộp 89,53% (Huxiu 15:24 16/12)",
+    "Cổ phiếu lên sàn 27/7 giá 8,66 NDT, ba tuần sau 61,80 NDT; ngày 16/12 đóng cửa 40,23 NDT, thấp hơn giá đóng cửa cao nhất (17/8) khoảng 35% (Huxiu 15:24 16/12)",
+    "Thị phần doanh thu DRAM toàn cầu theo Counterpoint: 5% quý 3/2025, 10% quý 2/2026, còn 9% quý 3/2026 (Huxiu 15:24 16/12)",
+    "Doanh thu bán DRAM toàn cầu quý 3 tăng 369% so cùng kỳ năm trước và 26% so quý 2 (Huxiu 15:24 16/12)"
+   ],
+   "bc": "Bài của tài khoản WeChat Jinjiao Caijing (金角财经) phân tích vì sao hãng chip nhớ lớn của Trung Quốc lãi kỷ lục mà cổ phiếu vẫn giảm. Số lãi là lãi ròng thuộc cổ đông công ty mẹ; trong tổng lãi 196,532 tỷ NDT của tập đoàn, cổ đông ở các công ty con hưởng 64,492 tỷ NDT. Bản tin trước đã đưa việc hãng mua lại cổ phiếu 2,5–5 tỷ NDT.",
+   "cs": [
+    {
+     "ten": "Lãi ròng 9 tháng (cổ đông công ty mẹ)",
+     "gt": "132,04 tỷ NDT",
+     "huong": "tang"
+    },
+    {
+     "ten": "Biên lãi gộp quý 3",
+     "gt": "89,53%",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Cổ phiếu so giá đóng cửa cao nhất (17/8)",
+     "gt": "thấp hơn khoảng 35%",
+     "huong": "giam"
+    },
+    {
+     "ten": "Thị phần doanh thu DRAM quý 3/2026 (Counterpoint)",
+     "gt": "9%",
+     "huong": "giam"
+    }
+   ],
+   "gn": "Lãi kỷ lục chưa đủ giữ giá cổ phiếu: theo bài, nếu lãi giữ trên 200 tỷ NDT mỗi năm thì cổ phiếu đang ở khoảng 12,5 lần lãi, còn lãi giảm một nửa thì thành 25 lần. Với khách của anh, điều dùng được là lý do thiết bị điện tử đắt lên: AI hút bộ nhớ.",
+   "lienHe": [
+    {
+     "id": "20261216-21h-05",
+     "ly": "Chuỗi cung ứng: trung tâm dữ liệu AI vừa hút bộ nhớ vừa kéo đơn thiết bị của Lite-On; nếu khoản chi này chững lại, giá bộ nhớ có thể hạ và nhà máy Hải Phòng có thể bớt đơn."
+    },
+    {
+     "id": "20261216-07h-01",
+     "ly": "Chi phí: giá bộ nhớ tăng có thể nằm trong lực đẩy giá linh kiện điện tử mà bài PPI lõi Mỹ nêu; nếu giá sản xuất ở Mỹ còn nóng, USD có thể còn mạnh."
+    },
+    {
+     "id": "20261216-21h-09",
+     "ly": "Tỷ giá: nếu giá bộ nhớ còn đẩy giá sản xuất lõi của Mỹ lên, USD có thể mạnh lâu hơn và chi phí nhập khẩu trả bằng USD có thể tăng."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "huxiu",
+     "tieuDe": "一天赚近6亿，长鑫要拿50亿稳股价了",
+     "url": "https://m.huxiu.com/article/4913990.html"
+    }
+   ],
+   "coHoi": null,
+   "cauHoi": {
+    "xayRa": "CXMT (长鑫), hãng chip nhớ lớn của Trung Quốc, lãi ròng thuộc cổ đông công ty mẹ 132,04 tỷ NDT trong 9 tháng 2026, cùng kỳ năm trước lỗ 5,28 tỷ NDT. Ngày 16/12 cổ phiếu đóng cửa 40,23 NDT, thấp hơn giá đóng cửa cao nhất (17/8) khoảng 35%.",
+    "taiSao": "Theo bài: trung tâm dữ liệu AI hút bộ nhớ; Samsung, SK Hynix và Micron dồn máy cho hàng máy chủ, nên bộ nhớ điện thoại thiếu và tăng giá. Doanh thu bán DRAM toàn cầu quý 3 tăng 369% so cùng kỳ năm trước.",
+    "kinhTe": "Giá bộ nhớ tăng chuyển thành lợi nhuận lớn cho nhà sản xuất và thành chi phí cho nhà làm thiết bị: Xiaomi 18 bản thường bán 5.499 NDT, đắt hơn đời trước 1.000 NDT. TrendForce nói ngày 9/12 giá giao ngay của một số loại bộ nhớ bắt đầu chịu sức ép, còn giá hợp đồng cho máy chủ vẫn nhích lên, nên lãi của nhà sản xuất có thể còn cao nếu giá hợp đồng giữ được.",
+    "huongLoi": [
+     "Hãng bộ nhớ bán cho máy chủ: giá hợp đồng cho máy chủ vẫn nhích lên, biên lãi gộp quý 3 đạt 89,53%"
+    ],
+    "batLoi": [
+     "Nhà làm điện thoại: bộ nhớ thiếu và tăng giá, Xiaomi 18 bản thường đắt hơn đời trước 1.000 NDT",
+     "Hãng chip nhớ ít hợp đồng máy chủ: lãi có thể giảm nhanh nếu giá giao ngay quay đầu"
+    ],
+    "dongTien": "Nếu giá giao ngay tiếp tục chịu sức ép, dòng tiền có thể rời nhóm chip nhớ sang các nhóm ít phụ thuộc chu kỳ giá bộ nhớ; nếu giá hợp đồng cho máy chủ còn tăng, nhóm chip nhớ có thể giữ được dòng tiền.",
+    "coHoi": "Thêm vào buổi học AI một bảng dự trù thiết bị: chủ doanh nghiệp liệt kê máy tính, điện thoại cần thay, việc nào chuyển lên dịch vụ đám mây được, rồi nhờ AI so hai phương án."
+   },
+   "chuoi": [
+    "Giá bộ nhớ tăng, biên lãi gộp CXMT đạt 89,53%",
+    "Nhà làm điện thoại có thể cắt cấu hình hoặc nâng giá",
+    "Người mua có thể giữ máy cũ lâu hơn",
+    "Đơn linh kiện điện thoại khác có thể giảm"
+   ],
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261216-21h-05",
+    "20261216-07h-01",
+    "20261216-21h-09"
+   ]
+  },
+  {
+   "id": "20261216-21h-12",
+   "loai": "nghien-cuu",
+   "noiBat": false,
+   "capNhat": false,
+   "tieuDe": "Tinghuadao: tỷ lệ hit 60% tính trên phim đã phát hành, khoảng 30% nếu tính cả tác phẩm bị loại",
+   "tieuDeNgan": "Tinghuadao: hit 60%, còn khoảng 30% nếu tính tác phẩm bị loại",
+   "phuDe": "Hãng phim ngắn do Mễ Mông lập bắt biên kịch thuộc bộ tiêu chuẩn 30.000–40.000 chữ và đặt cửa duyệt ở từng bước; cái giá là biên kịch thường làm 14–16 giờ mỗi ngày.",
+   "tomTat": "Tinghuadao (听花岛) có tỷ lệ hit 60% trên phim đã phát hành, khoảng 30% nếu tính cả tác phẩm bị loại. Hãng bắt biên kịch thuộc bộ tiêu chuẩn 30.000–40.000 chữ, có cửa duyệt từng bước; biên kịch thường làm 14–16 giờ/ngày.",
+   "vung": "cn",
+   "chuDe": [
+    "kinh-doanh"
+   ],
+   "nhan": "Báo cáo nghiên cứu",
+   "the": [
+    "Tinghuadao",
+    "Phim ngắn",
+    "Biên kịch",
+    "Hongguo"
+   ],
+   "nguon": "huxiu",
+   "thoiGian": "2026-12-16T18:32:00+07:00",
+   "tuBanTin": "ai-tq",
+   "anh": null,
+   "dk": [
+    "Nửa đầu 2026, Tinghuadao (听花岛), hãng phim ngắn do Mễ Mông (咪蒙) lập, chiếm hơn một nửa trong 16 phim hit trên Hongguo (Huxiu 18:32 16/12)",
+    "Một người trong ngành ước năm 2025 hãng thu gần 300 triệu NDT, lãi trên 100 triệu NDT; đây là ước tính, không phải số hãng công bố (Huxiu 18:32 16/12)",
+    "Tỷ lệ hit 60% tính trên phim đã phát hành hoặc gắn nhãn hãng; tính cả tác phẩm bị loại trước đó thì còn khoảng 30%; ở nơi khác, biên kịch đạt 20% đã là giỏi (Huxiu 18:32 16/12)",
+    "Biên kịch phải thuộc bộ tiêu chuẩn 30.000–40.000 chữ và bị hỏi bất chợt; kịch bản 100 tập phải ghép đủ ít nhất 100 tình tiết hay trước khi viết (Huxiu 18:32 16/12)",
+    "Biên kịch thường làm 14–16 giờ/ngày; nhân viên kể đối thủ trả lương gấp 2–3 lần mà trong thời gian dài không kéo được biên kịch (Huxiu 18:32 16/12)"
+   ],
+   "bc": "Bài của tài khoản WeChat Yu Dongqi (于冬琪商业笔记) trên Huxiu: tác giả nói chuyện với người của Tinghuadao để tìm cách hãng làm ra phim hit đều đặn. Tác giả nói rõ không tán thành giá trị quan của Mễ Mông. Cách làm dựa vào lời kể của người trong hãng.",
+   "cs": [
+    {
+     "ten": "Tỷ lệ hit trên phim đã phát hành",
+     "gt": "60%",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Tỷ lệ hit nếu tính cả tác phẩm bị loại",
+     "gt": "khoảng 30%",
+     "huong": "giam"
+    },
+    {
+     "ten": "Giờ làm của biên kịch",
+     "gt": "14–16 giờ/ngày",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Tình tiết hay tối thiểu cho kịch bản 100 tập",
+     "gt": "100",
+     "huong": "ngang"
+    }
+   ],
+   "gn": "Số thu và lãi của hãng chỉ là ước tính của một người trong ngành, còn cách làm dựa vào lời kể của người trong hãng. Phần dùng được là cách làm: tiêu chuẩn viết ra giấy, cửa duyệt từng bước và kho tình tiết có trước khi viết.",
+   "lienHe": [
+    {
+     "id": "20261216-21h-16",
+     "ly": "Công nghệ: Tinghuadao nêu đạo diễn phim ngắn chỉ có khoảng một tuần nên kịch bản quyết định phần lớn; bài Seedance nêu một đạo diễn ước kỹ xảo rút từ nửa năm còn chưa đến một tháng. Nếu công cụ video AI vào phim ngắn, thời gian quay và dựng có thể rút, khâu kịch bản có thể còn quyết định hơn."
+    },
+    {
+     "id": "20261216-14h-14",
+     "ly": "Chi phí: bài này nêu một phim hit ở nơi khác trả khoảng 90% dòng tiền cho Douyin để mua lượt xem. Nếu Hongguo bớt sống nhờ quảng cáo, cách hãng phim thu tiền có thể phải đổi theo."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "huxiu",
+     "tieuDe": "万字拆解听花岛：千亿短剧市场，如何成为最挣钱的公司？",
+     "url": "https://m.huxiu.com/article/4914022.html"
+    }
+   ],
+   "coHoi": "co-tieu-chuan-kich-ban",
+   "baoCao": {
+    "tomTat": "Tinghuadao, hãng phim ngắn do Mễ Mông lập, có tỷ lệ hit 60% trên phim đã phát hành, khoảng 30% nếu tính cả tác phẩm bị loại. Hãng bắt biên kịch thuộc bộ tiêu chuẩn 30.000–40.000 chữ, có cửa duyệt ở chọn truyện, đề án, dàn ý, 10 tập đầu và bản quay thử.",
+    "dangQuanTam": "Ở nơi khác, biên kịch đạt 20% đã là giỏi; một phim hit ở nơi khác có dòng tiền 30 triệu NDT thì khoảng 90% trả cho Douyin mua lượt xem, còn phim không hit thì lỗ. Tỷ lệ hit vì vậy quyết định lãi lỗ, và hãng đặt trọng tâm vào quy trình viết kịch bản.",
+    "moHinh": [
+     "Phim ngắn trên Hongguo",
+     "Bộ tiêu chuẩn kịch bản",
+     "Cửa duyệt từng bước",
+     "Kho tình tiết trước khi viết"
+    ],
+    "vietNam": "Nguồn không nói về Việt Nam. Việc anh thử: mỗi tuần mổ xẻ 5 video nổi trong ngách của khách làm video ngắn, ghi vì sao giữ người xem, rồi gom thành bộ tiêu chuẩn kịch bản và kho tình tiết trong 4 tuần.",
+    "ruiRo": "Số thu và lãi chỉ là ước tính của một người trong ngành; cách làm dựa vào lời kể của người trong hãng. Cái giá là giờ làm 14–16 giờ mỗi ngày; tác giả cho rằng đa số công ty không theo nổi vì chủ phải là người giỏi nội dung nhất. Tác giả không tán thành giá trị quan của Mễ Mông.",
+    "diem": [
+     {
+      "ten": "Phù hợp với năng lực cá nhân",
+      "gt": 85,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: mổ xẻ 5 video nổi trong ngách và ghi vì sao giữ người xem."
+     },
+     {
+      "ten": "Khả năng tự động hóa",
+      "gt": 55,
+      "ly": "Chỉ tự động phần phụ, việc chính làm tay: AI gỡ băng và gom tình tiết, người xem phải tự nhận ra vì sao video giữ người."
+     },
+     {
+      "ten": "Tiềm năng tại Việt Nam",
+      "gt": 65,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ kênh và đội làm video ngắn cần kịch bản; nguồn không nói về Việt Nam."
+     },
+     {
+      "ten": "Dễ thử nghiệm",
+      "gt": 75,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: cần 4 tuần mổ xẻ video mới đủ thành bộ tiêu chuẩn."
+     }
+    ]
+   },
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261216-21h-16",
+    "20261216-14h-14"
+   ]
+  },
+  {
+   "id": "20261216-21h-13",
+   "loai": "nghien-cuu",
+   "noiBat": false,
+   "capNhat": true,
+   "tieuDe": "Cập nhật: theo Amazon, khách Mỹ dùng Alexa for Shopping chi mỗi đơn cao hơn 50%, tương tác tăng 570%",
+   "tieuDeNgan": "Theo Amazon: Alexa for Shopping, chi mỗi đơn cao hơn 50%",
+   "phuDe": "Theo Amazon, khách Mỹ dùng trợ lý mua sắm AI chi nhiều hơn mỗi đơn, và hãng khuyên người bán viết trang sản phẩm theo câu khách hỏi thay vì chỉ xếp từ khoá.",
+   "tomTat": "Theo Amazon, lượt tương tác với Alexa for Shopping tăng 570% so cùng kỳ; ở Mỹ khách dùng nó chi mỗi đơn cao hơn 50%. Amazon cũng nói hơn 98% người bán Trung Quốc được hỏi dùng AI, hơn 16% dựng được quy trình trọn vẹn.",
+   "vung": "qt",
+   "chuDe": [
+    "thuong-mai",
+    "cong-nghe"
+   ],
+   "nhan": "Báo cáo nghiên cứu",
+   "the": [
+    "Amazon",
+    "Alexa for Shopping",
+    "Mua sắm bằng AI",
+    "Người bán Trung Quốc"
+   ],
+   "nguon": "ebrun",
+   "thoiGian": "2026-12-16T14:04:00+07:00",
+   "tuBanTin": "ai-tq",
+   "anh": null,
+   "dk": [
+    "Theo Amazon, lượt tương tác với Alexa for Shopping tăng 570% so cùng kỳ; ở Mỹ, khách dùng nó chi mỗi đơn cao hơn khách khác 50% (Ebrun 14:04 16/12)",
+    "Theo Amazon, hơn 98% người bán Trung Quốc được hỏi dùng AI; chỉ hơn 16% tự dựng được tác tử hoặc quy trình trọn vẹn ra kết quả kinh doanh (Ebrun 14:04 16/12)",
+    "Tháng 1–10/2026, doanh số của người bán mới cao hơn nhóm người bán mới cùng kỳ gần 45%; ở châu Âu, số người bán mới đạt trên 1 triệu USD trong năm đầu tăng hơn 90% (Ebrun 14:04 16/12)",
+    "Ba công cụ chọn sản phẩm miễn phí gọi qua Trợ lý người bán: gợi ý ngách kèm khoảng giá, thử ý tưởng sản phẩm, hướng dẫn từng bước cho hàng mới (Ebrun 14:04 16/12)",
+    "Trong tháng 12, kho ở Trung Quốc nối thêm bốn nước EU, Anh và Nhật, ngoài Mỹ; năm 2027 thêm Úc, Canada và chợ tác tử cho các hãng dịch vụ (Ebrun 14:04 16/12)"
+   ],
+   "bc": "Các bản tin trước (15/12 và 06h 16/12) đã đưa chiến lược “bán là ra toàn cầu” của Amazon. Bản 06h ghi “chưa đến 1/4” người bán Trung Quốc dựng quy trình AI, bài này ghi “hơn 16%”: hai lãnh đạo Amazon dùng hai cách hỏi, bài không nêu cỡ mẫu. Bài là phỏng vấn sáu lãnh đạo Amazon phụ trách người bán Trung Quốc; mọi số do Amazon công bố.",
+   "cs": [
+    {
+     "ten": "Tương tác với Alexa for Shopping (theo Amazon)",
+     "gt": "tăng 570%",
+     "huong": "tang"
+    },
+    {
+     "ten": "Chi mỗi đơn của khách Mỹ dùng Alexa so khách khác (theo Amazon)",
+     "gt": "cao hơn 50%",
+     "huong": "tang"
+    },
+    {
+     "ten": "Người bán Trung Quốc dựng được quy trình AI trọn vẹn (theo Amazon)",
+     "gt": "hơn 16%",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Doanh số người bán mới tháng 1–10/2026 so nhóm cùng kỳ",
+     "gt": "cao hơn gần 45%",
+     "huong": "tang"
+    }
+   ],
+   "gn": "Số 50% do Amazon tự công bố, và Amazon không giải thích vì sao khách dùng trợ lý chi nhiều hơn; có thể họ vốn đã mua nhiều. Điều dùng được: khách nay tả nhu cầu thay vì gõ từ khoá, nên trang sản phẩm cần trả lời được câu khách hỏi.",
+   "lienHe": [
+    {
+     "id": "20261216-21h-10",
+     "ly": "Công nghệ: Amazon khuyên người bán viết trang sản phẩm theo câu khách hỏi AI; eComFuel nêu cửa hàng dùng AI chưa tăng trưởng doanh thu hơn nhóm không dùng. Nếu người mua chuyển sang hỏi AI, lợi thế có thể đến từ trang sản phẩm trả lời được câu hỏi hơn là từ việc có dùng AI."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "ebrun",
+     "tieuDe": "对话亚马逊高管团：从“开售即全球”到AI贯穿全链路，跨境电商将迎来哪些变化？",
+     "url": "https://www.ebrun.com/20261216/728728.shtml"
+    }
+   ],
+   "coHoi": "co-geo-trang-san-pham",
+   "baoCao": {
+    "tomTat": "Theo Amazon, lượt tương tác với Alexa for Shopping tăng 570% so cùng kỳ và ở Mỹ khách dùng nó chi mỗi đơn cao hơn khách khác 50%. Amazon cũng nói hơn 98% người bán Trung Quốc được hỏi dùng AI, hơn 16% dựng được quy trình trọn vẹn ra kết quả kinh doanh.",
+    "dangQuanTam": "Phó chủ tịch Amazon Trung Quốc Bành Gia Kỷ (彭嘉屺) nói khách nay tả nhu cầu thay vì gõ từ khoá, ví dụ “quà cho cháu gái 18 tuổi thích nhảy”, và người bán nên viết sản phẩm giải quyết việc gì, cho ai, trong cảnh nào. Cách khách tìm hàng vì vậy có thể đổi từ từ khoá sang câu hỏi.",
+    "moHinh": [
+     "Trợ lý mua sắm AI",
+     "Công cụ chọn hàng miễn phí",
+     "Trợ lý người bán làm thay",
+     "Kho Trung Quốc nối thêm nước"
+    ],
+    "vietNam": "Nguồn không nói về Việt Nam. Việc anh thử: một bài tập cho học viên bán hàng viết lại một trang sản phẩm bằng năm câu khách sẽ hỏi AI, mỗi câu có câu trả lời ngay trên trang.",
+    "ruiRo": "Số 50% và 570% do Amazon tự công bố; khách chi nhiều hơn có thể vì vốn đã mua nhiều, không hẳn do AI, và Amazon không giải thích. Số “hơn 16%” khác “chưa đến 1/4” của bản tin 06h; bài không nêu cỡ mẫu.",
+    "diem": [
+     {
+      "ten": "Phù hợp với năng lực cá nhân",
+      "gt": 90,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: bài tập viết lại trang sản phẩm là việc đào tạo và nội dung."
+     },
+     {
+      "ten": "Khả năng tự động hóa",
+      "gt": 80,
+      "ly": "Tự động phần lớn, người chỉ duyệt: AI viết lại trang theo câu khách hỏi, người duyệt câu trả lời có đúng sản phẩm."
+     },
+     {
+      "ten": "Tiềm năng tại Việt Nam",
+      "gt": 65,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ shop bán hàng trực tuyến; nguồn không nói về Việt Nam."
+     },
+     {
+      "ten": "Dễ thử nghiệm",
+      "gt": 90,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: một trang sản phẩm của một học viên."
+     }
+    ]
+   },
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261216-21h-10"
+   ]
+  },
+  {
+   "id": "20261216-21h-14",
+   "loai": "nghien-cuu",
+   "noiBat": false,
+   "capNhat": true,
+   "tieuDe": "Cập nhật: theo Ebrun, “đồng nghiệp AI” của ByteDance vào hơn 2.000 doanh nghiệp trong ba tháng",
+   "tieuDeNgan": "Theo Ebrun: “đồng nghiệp AI” vào hơn 2.000 doanh nghiệp",
+   "phuDe": "Mỗi tác tử AI của ByteDance có tài khoản Feishu, bộ nhớ công việc, phòng ban và cấp trên; bài chưa nêu giá hay kết quả kinh doanh của khách.",
+   "tomTat": "Theo Ebrun, trong ba tháng đồng nghiệp AI của ByteDance vào làm ở hơn 2.000 doanh nghiệp: mỗi tác tử có tài khoản Feishu, bộ nhớ công việc, phòng ban và cấp trên. Volcano Engine nói mình chiếm 45,1% doanh thu thuê mô hình qua API ở Trung Quốc.",
+   "vung": "cn",
+   "chuDe": [
+    "cong-nghe",
+    "kinh-doanh"
+   ],
+   "nhan": "Báo cáo nghiên cứu",
+   "the": [
+    "ByteDance",
+    "Volcano Engine",
+    "Tác tử AI",
+    "Doubao Work"
+   ],
+   "nguon": "ebrun",
+   "thoiGian": "2026-12-16T14:37:00+07:00",
+   "tuBanTin": "ai-tq",
+   "anh": null,
+   "dk": [
+    "Trong ba tháng, đồng nghiệp AI vào làm ở hơn 2.000 doanh nghiệp; Doubao Work có trên 12 triệu người dùng mỗi ngày (Ebrun 14:37 16/12)",
+    "Volcano Engine nói mình chiếm 45,1% doanh thu thị trường cho thuê mô hình qua API ở Trung Quốc; bài không nêu kỳ đo (Ebrun 14:37 16/12)",
+    "Mỗi đồng nghiệp AI có tài khoản Feishu (飞书), bộ nhớ công việc, phòng ban và cấp trên; nó vào nhóm chat, dự họp, thao tác phần mềm công ty (Ebrun 14:37 16/12)",
+    "COSCO Shipping (中远海运), Haidilao (海底捞) và Luckin (瑞幸) đã chạy tác tử cho an toàn lao động, quản lý cửa hàng (Ebrun 14:37 16/12)",
+    "Bài không nêu giá hay kết quả kinh doanh của khách; Doubao Work vừa mở phần tự dựng bàn làm việc theo vị trí (Ebrun 14:37 16/12)"
+   ],
+   "bc": "Ebrun dự hội nghị FORCE ở Thượng Hải ngày 16/12 và mô tả cách ByteDance bán AI cho doanh nghiệp: từ công cụ cá nhân sang tác tử (AI tự làm nhiều bước) làm việc trong phòng ban. Các bản tin trước đã đưa Doubao Work mở cho khách Feishu và số ARR (doanh thu quy ra cả năm); bài này thêm số doanh nghiệp, cách “biên chế” một tác tử và ba sản phẩm mới.",
+   "cs": [
+    {
+     "ten": "Doanh nghiệp có đồng nghiệp AI trong ba tháng",
+     "gt": "hơn 2.000",
+     "huong": "tang"
+    },
+    {
+     "ten": "Người dùng mỗi ngày của Doubao Work",
+     "gt": "trên 12 triệu",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Thị phần doanh thu thuê mô hình qua API (Volcano Engine nói)",
+     "gt": "45,1%",
+     "huong": "ngang"
+    }
+   ],
+   "gn": "Điểm đáng học là cách “biên chế” tác tử như nhân viên: có tài khoản, phòng ban, cấp trên, quyền hạn. Bài không nêu giá hay kết quả kinh doanh của khách, nên con số 2.000 doanh nghiệp là số lượng, chưa phải số hiệu quả.",
+   "lienHe": [
+    {
+     "id": "20261216-21h-10",
+     "ly": "Công nghệ: Đàm Đãi (Volcano Engine) nói cá nhân làm nhanh hơn không có nghĩa là tổ chức làm nhanh hơn; bài eComFuel nêu cửa hàng dùng AI chưa tăng trưởng doanh thu hơn nhóm không dùng. Nếu cả hai cùng đúng, AI có thể chỉ hiện lợi khi vào quy trình của cả đội, không chỉ ở từng người."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "ebrun",
+     "tieuDe": "从1.4%视频Token占比到1200万日活，火山引擎正在重写企业AI交付逻辑",
+     "url": "https://www.ebrun.com/20261216/728732.shtml"
+    }
+   ],
+   "coHoi": "co-ai-vao-quy-trinh",
+   "baoCao": {
+    "tomTat": "Theo Ebrun, trong ba tháng đồng nghiệp AI của ByteDance vào làm ở hơn 2.000 doanh nghiệp; mỗi tác tử có tài khoản Feishu, bộ nhớ công việc, phòng ban và cấp trên. Volcano Engine nói mình chiếm 45,1% doanh thu thuê mô hình qua API ở Trung Quốc; bài không nêu kỳ đo.",
+    "dangQuanTam": "Đàm Đãi (谭待), tổng giám đốc Volcano Engine, nói cá nhân làm nhanh hơn không có nghĩa là tổ chức làm nhanh hơn; hệ thống phần mềm cũ thiết kế cho người dùng, nay phải sửa cho tác tử. Ba sản phẩm mới đi theo hướng đó: veKnow, Managed Agents và AI Trust.",
+    "moHinh": [
+     "Tác tử như nhân viên Feishu",
+     "veKnow gom kiến thức công ty",
+     "Managed Agents cho thuê hạ tầng",
+     "AI Trust kiểm soát quyền"
+    ],
+    "vietNam": "Nguồn không nói về Việt Nam. Việc anh thử: khi bán tác tử cho khách, viết cho nó một “bản mô tả công việc” gồm thuộc phòng nào, báo cáo ai, được đụng vào phần mềm nào; làm một bản mẫu cho một khách.",
+    "ruiRo": "Bài không nêu giá hay kết quả kinh doanh của khách; 2.000 doanh nghiệp là số lượng, chưa phải hiệu quả. Số 45,1% do Volcano Engine tự nói, bài không nêu kỳ đo. Bản nói chuyện hai chiều vẫn đang thử.",
+    "diem": [
+     {
+      "ten": "Phù hợp với năng lực cá nhân",
+      "gt": 90,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: một bản mô tả công việc mẫu cho tác tử là việc tài liệu và đào tạo."
+     },
+     {
+      "ten": "Khả năng tự động hóa",
+      "gt": 70,
+      "ly": "Tự động phần lớn, người chỉ duyệt: AI soạn bản mô tả từ quy trình khách kể, người duyệt quyền được đụng vào phần mềm."
+     },
+     {
+      "ten": "Tiềm năng tại Việt Nam",
+      "gt": 65,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ doanh nghiệp có đội vận hành hoặc cửa hàng; nguồn không nói về Việt Nam."
+     },
+     {
+      "ten": "Dễ thử nghiệm",
+      "gt": 85,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: một bản mô tả công việc cho một tác tử của một khách."
+     }
+    ]
+   },
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261216-21h-10"
+   ]
+  },
+  {
+   "id": "20261216-21h-15",
+   "loai": "phan-tich",
+   "noiBat": false,
+   "capNhat": true,
+   "tieuDe": "Cập nhật: theo Bloomberg, DeepSeek có kế hoạch lắp ít nhất 160.000 chip Ascend 950DT ở Ulanqab; chưa xác nhận",
+   "tieuDeNgan": "Theo Bloomberg: kế hoạch 160.000 chip Ascend của DeepSeek",
+   "phuDe": "Kế hoạch chưa được DeepSeek xác nhận: lắp chip Huawei ở Nội Mông cho bước trả lời người dùng, trong khi huấn luyện vẫn chủ yếu dùng Nvidia.",
+   "tomTat": "Theo Bloomberg, kế hoạch trung tâm tính toán Ulanqab của DeepSeek có công suất 1 GW, ít nhất 160.000 chip Ascend 950DT, đơn hàng ước 2,56 tỷ USD; DeepSeek chưa xác nhận. Huấn luyện mô hình vẫn chủ yếu dùng Nvidia.",
+   "vung": "cn",
+   "chuDe": [
+    "cong-nghe",
+    "kinh-doanh"
+   ],
+   "nhan": "Công nghệ AI",
+   "the": [
+    "DeepSeek",
+    "Huawei Ascend",
+    "Ulanqab",
+    "Chip AI"
+   ],
+   "nguon": "huxiu",
+   "thoiGian": "2026-12-16T13:09:00+07:00",
+   "tuBanTin": "ai-tq",
+   "anh": null,
+   "dk": [
+    "Kế hoạch trung tâm tính toán Ulanqab (乌兰察布), Nội Mông: công suất 1 GW, ít nhất 160.000 chip Ascend 950DT, đơn hàng ước 2,56 tỷ USD theo Bloomberg; DeepSeek chưa xác nhận (Huxiu 13:09 16/12)",
+    "Huấn luyện mô hình vẫn chủ yếu dùng Nvidia; lô chip Huawei ở Ulanqab dành hết cho bước trả lời người dùng; một phần dự kiến chạy cuối 2027 đến đầu 2028, phụ thuộc nguồn bộ nhớ (Huxiu 13:09 16/12)",
+    "Doanh thu quy đổi của một chip khi chạy V4.1 Flash, do DeepSeek công bố 1/12: Ascend 950DT 17,6 USD/giờ, chip đối thủ không nêu tên 47,5 USD/giờ, tức Ascend bằng khoảng 37% (Huxiu 13:09 16/12)",
+    "Theo các tin đã công bố, vòng hai 105,5 tỷ NDT từ gần 30 nhà đầu tư, định giá sau vòng 615,5 tỷ NDT; vốn nhà nước từ 2% ở vòng một lên 27% ở vòng hai (Huxiu 13:09 16/12)",
+    "Theo các tin đã công bố, vòng một khoảng 51 tỷ NDT: Lương Văn Phong (梁文锋) tự góp khoảng 20 tỷ, Tencent khoảng 10 tỷ, định giá sau vòng gần 400 tỷ NDT (Huxiu 13:09 16/12)"
+   ],
+   "bc": "Bản tin trước (11/12 và 06h 16/12) đưa tin Reuters nói DeepSeek nhắm định giá 250 tỷ USD trên sàn STAR Thượng Hải; đó là mục tiêu, chưa phải vốn hoá. Bài Huxiu này gom tin đã công bố về điều kiện góp vốn, nơi tiêu tiền và người rời đi. Bài tổng hợp từ Reuters, Bloomberg, The Information; DeepSeek chưa trả lời. Đến 10/12, cơ quan quản lý chứng khoán Chiết Giang chưa công bố hồ sơ tư vấn niêm yết.",
+   "cs": [
+    {
+     "ten": "Công suất Ulanqab (kế hoạch)",
+     "gt": "1 GW",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Số chip Ascend 950DT (kế hoạch)",
+     "gt": "ít nhất 160.000",
+     "huong": "tang"
+    },
+    {
+     "ten": "Đơn hàng ước (theo Bloomberg)",
+     "gt": "2,56 tỷ USD",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Doanh thu quy đổi mỗi chip Ascend so chip đối thủ (DeepSeek công bố 1/12)",
+     "gt": "khoảng 37%",
+     "huong": "ngang"
+    }
+   ],
+   "gn": "Giữ ba lớp chắc chắn: đây là kế hoạch lấy từ tin đã công bố, DeepSeek chưa xác nhận, và bài là bài tổng hợp từ Reuters, Bloomberg, The Information. Số 17,6 và 47,5 USD/giờ do DeepSeek công bố, tính theo giá giờ thấp điểm và 80% tải là bước đọc đầu vào, nên cần đọc kèm cách tính.",
+   "lienHe": [
+    {
+     "id": "20261216-21h-02",
+     "ly": "Chuỗi cung ứng: nếu Mỹ bán thêm chip cho Trung Quốc như Tân Hoa Xã dẫn lời ông Trump, DeepSeek có thể so lại phần việc dành cho chip Huawei; nguồn không nêu loại chip Mỹ sẽ bán."
+    },
+    {
+     "id": "20261216-21h-11",
+     "ly": "Chuỗi cung ứng: bài này nêu một phần Ulanqab dự kiến chạy cuối 2027 đến đầu 2028 và phụ thuộc nguồn bộ nhớ; bài CXMT nêu trung tâm dữ liệu AI hút bộ nhớ. Nếu bộ nhớ còn thiếu, tiến độ lắp chip có thể chậm."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "huxiu",
+     "tieuDe": "DeepSeek万亿估值将要上市，创始人梁文锋还在北京租房？",
+     "url": "https://m.huxiu.com/article/4913939.html"
+    }
+   ],
+   "coHoi": null,
+   "cauHoi": {
+    "xayRa": "Bài tổng hợp từ Reuters, Bloomberg, The Information nêu kế hoạch trung tâm tính toán Ulanqab (Nội Mông) của DeepSeek: công suất 1 GW, ít nhất 160.000 chip Ascend 950DT, đơn hàng ước 2,56 tỷ USD theo Bloomberg. DeepSeek chưa xác nhận.",
+    "taiSao": "Báo chưa nêu nguyên nhân DeepSeek chọn Ascend cho Ulanqab. Bài chỉ cho biết huấn luyện mô hình vẫn chủ yếu dùng Nvidia, còn lô chip Huawei dành hết cho bước trả lời người dùng.",
+    "kinhTe": "Nếu kế hoạch thành thật, phần trả lời người dùng của DeepSeek có thể chạy hết trên chip Huawei, còn huấn luyện vẫn chủ yếu dùng Nvidia. Theo cách tính DeepSeek công bố 1/12, doanh thu quy đổi mỗi chip Ascend 950DT bằng khoảng 37% chip đối thủ không nêu tên, nên chip Huawei có thể cần nhiều chip hơn cho cùng doanh thu.",
+    "huongLoi": [
+     "Nhà cung cấp chip Huawei Ascend: kế hoạch ít nhất 160.000 chip nếu thành hiện thực",
+     "Nhóm cung cấp hạ tầng trung tâm dữ liệu ở Nội Mông: dự án công suất 1 GW cần điện và thiết bị"
+    ],
+    "batLoi": [
+     "Nhóm chip khác Huawei ở bước trả lời người dùng: nếu kế hoạch thành thật, phần việc này có thể chuyển sang Ascend"
+    ],
+    "dongTien": "Nếu kế hoạch Ulanqab được xác nhận và triển khai, vốn NDT DeepSeek huy động (vòng một khoảng 51 tỷ, vòng hai 105,5 tỷ NDT) có thể chảy nhiều hơn vào chip Huawei và hạ tầng trong nước; nếu thiếu bộ nhớ làm chậm một phần dự án đến cuối 2027–đầu 2028, dòng tiền này có thể giải ngân chậm hơn.",
+    "coHoi": "Làm một video AI giải thích cho chủ doanh nghiệp hai khâu của AI là huấn luyện và trả lời người dùng, dùng kế hoạch Ulanqab (chưa được DeepSeek xác nhận) làm ví dụ, rồi đưa vào buổi học AI phần “chi phí chạy AI hằng tháng nằm ở đâu”."
+   },
+   "chuoi": [
+    "Bloomberg nêu kế hoạch lắp ít nhất 160.000 chip Ascend",
+    "Nếu thành thật, Huawei có thể phải tăng sản lượng Ascend",
+    "Nhu cầu bộ nhớ đi kèm chip có thể tăng",
+    "Giá hợp đồng bộ nhớ cho máy chủ có thể nhích thêm"
+   ],
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261216-21h-02",
+    "20261216-21h-11"
+   ]
+  },
+  {
+   "id": "20261216-21h-16",
+   "loai": "nghien-cuu",
+   "noiBat": false,
+   "capNhat": true,
+   "tieuDe": "Cập nhật: Volcano Engine cấp phép bản quyền gần 100 tác phẩm cho phim AI; PICC ra bảo hiểm quyền hình ảnh",
+   "tieuDeNgan": "Seedance 2.6: cấp phép gần 100 tác phẩm, bảo hiểm với PICC",
+   "phuDe": "Khi video AI vào phim thật, Volcano Engine trả lời vấn đề bản quyền bằng nơi cấp phép tác phẩm và bảo hiểm quyền hình ảnh cùng tập đoàn PICC.",
+   "tomTat": "Volcano Engine mở nơi cấp phép bản quyền để làm lại tác phẩm bằng AI, đã có gần 100 tác phẩm, và cùng PICC ra bảo hiểm quyền hình ảnh cho phim AI. Đạo diễn Hứa Hoành Vũ ước kỹ xảo rút từ nửa năm còn chưa đến một tháng.",
+   "vung": "cn",
+   "chuDe": [
+    "cong-nghe",
+    "kinh-doanh"
+   ],
+   "nhan": "Báo cáo nghiên cứu",
+   "the": [
+    "Seedance 2.6",
+    "Volcano Engine",
+    "Bản quyền",
+    "PICC"
+   ],
+   "nguon": "qbitai",
+   "thoiGian": "2026-12-16T17:43:00+07:00",
+   "tuBanTin": "ai-tq",
+   "anh": null,
+   "dk": [
+    "Volcano Engine mở nơi cấp phép bản quyền để làm lại tác phẩm bằng AI, đã có gần 100 tác phẩm, gồm hình ảnh và phim hành động của Lý Liên Kiệt (李连杰) (QbitAI 17:43 16/12)",
+    "Volcano Engine cùng tập đoàn bảo hiểm PICC (中国人民保险) ra bảo hiểm quyền hình ảnh cho phim AI, được giới thiệu là loại đầu tiên ở Trung Quốc (QbitAI 17:43 16/12)",
+    "Đạo diễn Hứa Hoành Vũ (许宏宇) quay người thật rồi ghép AI; đạo diễn ước cách cũ mất khoảng nửa năm cho kỹ xảo, lần này chưa đến một tháng (QbitAI 17:43 16/12)",
+    "Seedream 5.5 vẽ ảnh từ 0,13 NDT/ảnh; Seed Audio 1.5 lồng tiếng hơn 30 ngôn ngữ, mỗi lần tối đa 6 phút (QbitAI 17:43 16/12)",
+    "Đàm Đãi (谭待), tổng giám đốc Volcano Engine, nói thị trường video AI chưa có chiến tranh giá, chất lượng quyết định, và bản quyền đã thành vấn đề cốt lõi (QbitAI 17:43 16/12)"
+   ],
+   "bc": "Bản tin trước đã đưa Seedance 2.6, Seed-World và Seed3D 3.0 ra mắt tại hội nghị FORCE và ca XCMG dựng video hướng dẫn. Bài QbitAI này kể ai đang dùng Seedance 2.6 và bộ công cụ đi kèm: Lý Liên Kiệt góp ý tưởng cho phim trình diễn, đạo diễn Pháp Luc Besson cũng hợp tác với Seedance. Seedance 3.0 dự kiến ra đầu năm 2027.",
+   "cs": [
+    {
+     "ten": "Tác phẩm đã cấp phép bản quyền",
+     "gt": "gần 100",
+     "huong": "tang"
+    },
+    {
+     "ten": "Thời gian kỹ xảo (đạo diễn Hứa Hoành Vũ ước)",
+     "gt": "từ nửa năm còn chưa đến một tháng",
+     "huong": "giam"
+    },
+    {
+     "ten": "Giá ảnh Seedream 5.5",
+     "gt": "từ 0,13 NDT/ảnh",
+     "huong": "ngang"
+    },
+    {
+     "ten": "Ngôn ngữ lồng tiếng của Seed Audio 1.5",
+     "gt": "hơn 30",
+     "huong": "ngang"
+    }
+   ],
+   "gn": "Điểm dùng được là bản quyền: Đàm Đãi gọi đó là vấn đề cốt lõi, và Volcano Engine đã mở nơi cấp phép gần 100 tác phẩm kèm bảo hiểm quyền hình ảnh. Số “nửa năm còn chưa đến một tháng” là ước tính của một đạo diễn, không phải số đo của hãng.",
+   "lienHe": [
+    {
+     "id": "20261216-21h-12",
+     "ly": "Chi phí: nếu video AI rút ngắn kỹ xảo như đạo diễn Hứa Hoành Vũ ước, phần đắt của phim ngắn có thể dồn về kịch bản, đúng khâu Tinghuadao đặt nhiều cửa duyệt nhất."
+    }
+   ],
+   "tk": [
+    {
+     "nguon": "qbitai",
+     "tieuDe": "李连杰，已经在用Seedance 2.6了！",
+     "url": "https://www.qbitai.com/2026/12/517567.html"
+    }
+   ],
+   "coHoi": null,
+   "baoCao": {
+    "tomTat": "Volcano Engine mở nơi cấp phép bản quyền để làm lại tác phẩm bằng AI, đã có gần 100 tác phẩm, và cùng PICC ra bảo hiểm quyền hình ảnh cho phim AI. Đạo diễn Hứa Hoành Vũ ước kỹ xảo rút từ nửa năm còn chưa đến một tháng.",
+    "dangQuanTam": "Đàm Đãi nói thị trường video AI chưa có chiến tranh giá, chất lượng quyết định, và bản quyền đã thành vấn đề cốt lõi. Hãng đang trả lời bằng giấy phép tác phẩm và bảo hiểm quyền hình ảnh.",
+    "moHinh": [
+     "Cấp phép bản quyền tác phẩm",
+     "Bảo hiểm quyền hình ảnh",
+     "Seedream 5.5 từ 0,13 NDT/ảnh",
+     "Lồng tiếng hơn 30 ngôn ngữ"
+    ],
+    "vietNam": "Nguồn không nói về Việt Nam. Việc anh thử: thêm vào hợp đồng video AI một dòng nói ai cấp quyền dùng gương mặt và giọng nói, giữ giấy phép ở đâu, rồi làm một mẫu điều khoản cho khách đặt video AI.",
+    "ruiRo": "Số “nửa năm còn chưa đến một tháng” là ước tính của một đạo diễn. Việc cấp phép mới có gần 100 tác phẩm, và bản quyền vẫn là vấn đề cốt lõi theo lời Đàm Đãi. Seedance 3.0 dự kiến đầu năm 2027, bài không hứa tính năng nào chắc chắn.",
+    "diem": [
+     {
+      "ten": "Phù hợp với năng lực cá nhân",
+      "gt": 75,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: anh đã làm video AI, phần quyền hình ảnh cần người hiểu luật xem lại."
+     },
+     {
+      "ten": "Khả năng tự động hóa",
+      "gt": 50,
+      "ly": "Chỉ tự động phần phụ, việc chính làm tay: AI nháp câu chữ, người phải xin phép và lưu giấy đồng ý."
+     },
+     {
+      "ten": "Tiềm năng tại Việt Nam",
+      "gt": 65,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: khách đặt video AI dùng gương mặt hoặc giọng nói người thật; nguồn không nói về Việt Nam."
+     },
+     {
+      "ten": "Dễ thử nghiệm",
+      "gt": 75,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: soạn một mẫu điều khoản, nhờ người hiểu luật duyệt rồi dùng cho một khách."
+     }
+    ]
+   },
+   "phien": "2026-12-16-21h",
+   "lq": [
+    "20261216-21h-12"
+   ]
+  },
   {
    "id": "20261216-14h-00",
    "loai": "tong-hop",
@@ -33168,24 +34945,26 @@ window.TNO = {
     "Đào tạo AI",
     "Quy trình"
    ],
-   "ngan": "Mục tiêu, giới hạn, bảng chấm kết quả",
-   "bangChung": "Theo OpenAI, tác tử chiếm 76% Token đầu ra của khách doanh nghiệp cuối tháng 11, một năm trước 3% (36Kr khoảng 07:00 16/12). Theo McKinsey, 80% người đi làm thấy hiệu quả hơn, 37% tổ chức báo tác động lên lợi nhuận (Huxiu 07:01 16/12).",
-   "hanhDong": "Phát phiếu giao việc cho tác tử trong một buổi học",
+   "ngan": "Mô tả công việc cho tác tử, đo giờ làm",
+   "bangChung": "Theo Ebrun, đồng nghiệp AI của ByteDance vào hơn 2.000 doanh nghiệp trong ba tháng (Ebrun 14:37 16/12). Theo eComFuel, nhóm cửa hàng dùng AI có biên lãi ròng 12,7%, nhóm không dùng 12,0% (Ebrun 15:07 16/12).",
+   "hanhDong": "Viết bản mô tả công việc cho một tác tử, đo giờ trước và sau",
    "buoc": [
     [
      "Bước 1",
-     "Mỗi học viên chọn một quy trình lặp lại"
+     "Chọn một quy trình lặp lại của học viên"
     ],
     [
      "Bước 2",
-     "Ghi việc giao cho tác tử và người duyệt"
+     "Ghi tác tử thuộc phòng nào, báo cáo ai, được đụng phần mềm nào"
     ],
     [
      "Bước 3",
-     "So số giờ trước và sau 4 tuần"
+     "Đo giờ trước và sau, ghi giờ dư dùng vào việc gì"
     ]
    ],
    "bai": [
+    "20261216-21h-14",
+    "20261216-21h-10",
     "20261216-14h-12",
     "20261216-14h-16",
     "20261216-07h-10",
@@ -33196,40 +34975,73 @@ window.TNO = {
     "20261212-21h-06",
     "20261214-07h-09"
    ],
-   "capNhat": "2026-12-16T14:24:38+07:00"
+   "capNhat": "2026-12-16T21:23:39+07:00"
   },
   {
    "id": "co-geo-trang-san-pham",
-   "ten": "Hồ sơ nhà máy để AI đọc được",
-   "trangThai": "Có tiềm năng",
-   "icon": "ship",
+   "ten": "Trang sản phẩm trả lời câu khách hỏi AI",
+   "trangThai": "Đang lên",
+   "icon": "cart",
    "anh": null,
    "the": [
-    "Xuất khẩu",
+    "Thương mại điện tử",
     "GEO"
    ],
-   "ngan": "Thông số, chứng nhận, ca thật trên một trang",
-   "bangChung": "Theo một bài ý kiến, khoảng hai phần ba người mua sỉ đã dùng AI tìm hiểu nhà cung cấp; nhiều số trong bài không ghi nguồn gốc (Huxiu 08:28 16/12).",
-   "hanhDong": "Làm thử một trang hồ sơ cho một xưởng",
+   "ngan": "Năm câu khách hỏi, năm câu trả lời",
+   "bangChung": "Theo Amazon, lượt tương tác với Alexa for Shopping tăng 570% so cùng kỳ; khách Mỹ dùng nó chi mỗi đơn cao hơn khách khác 50% (Ebrun 14:04 16/12).",
+   "hanhDong": "Viết lại một trang sản phẩm của một học viên",
    "buoc": [
     [
      "Bước 1",
-     "Gom thông số, chứng nhận, thời gian giao"
+     "Ghi năm câu khách sẽ hỏi AI"
     ],
     [
      "Bước 2",
-     "Viết một trang thống nhất, có ba ca thật"
+     "Viết câu trả lời ngay trên trang"
     ],
     [
      "Bước 3",
-     "Mỗi tháng hỏi 10 câu trên các trợ lý AI"
+     "So tỷ lệ hỏi mua trước và sau"
     ]
    ],
    "bai": [
+    "20261216-21h-13",
     "20261216-14h-15",
     "20261215-21h-06"
    ],
-   "capNhat": "2026-12-16T14:24:38+07:00"
+   "capNhat": "2026-12-16T21:23:39+07:00"
+  },
+  {
+   "id": "co-tieu-chuan-kich-ban",
+   "ten": "Bộ tiêu chuẩn kịch bản video ngắn",
+   "trangThai": "Có tiềm năng",
+   "icon": "tvPlay",
+   "anh": null,
+   "the": [
+    "Video ngắn",
+    "Nội dung"
+   ],
+   "ngan": "Mổ xẻ video nổi, gom thành tiêu chuẩn",
+   "bangChung": "Tinghuadao bắt biên kịch thuộc bộ tiêu chuẩn 30.000–40.000 chữ; tỷ lệ hit 60% trên phim đã phát hành, khoảng 30% nếu tính cả tác phẩm bị loại, theo lời kể của người trong hãng (Huxiu 18:32 16/12).",
+   "hanhDong": "Mổ xẻ 5 video nổi mỗi tuần trong 4 tuần",
+   "buoc": [
+    [
+     "Bước 1",
+     "Chọn 5 video nổi trong ngách mỗi tuần"
+    ],
+    [
+     "Bước 2",
+     "Ghi vì sao video giữ người xem"
+    ],
+    [
+     "Bước 3",
+     "Gom thành bộ tiêu chuẩn và kho tình tiết"
+    ]
+   ],
+   "bai": [
+    "20261216-21h-12"
+   ],
+   "capNhat": "2026-12-16T21:23:39+07:00"
   },
   {
    "id": "co-video-huong-dan-xuong",
@@ -33526,112 +35338,284 @@ window.TNO = {
     "20261213-07h-10"
    ],
    "capNhat": "2026-12-15T07:28:00+07:00"
-  },
-  {
-   "id": "co-tep-khach-rieng",
-   "ten": "Xây tệp khách riêng cho chủ shop nhỏ",
-   "trangThai": "Có tiềm năng",
-   "icon": "message",
-   "anh": null,
-   "the": [
-    "Bán hàng online",
-    "Tệp khách riêng"
-   ],
-   "ngan": "Một mã hàng, email cho 200 người quen, rồi gói định kỳ",
-   "bangChung": "Kosterina khởi đầu bằng 1 mã hàng, một website và email gửi 200 người quen; nay bán gói định kỳ, bộ 15 chai 49 USD; hãng tự công bố doanh thu 2022–2025 +173% (Ebrun 13:24 14/12).",
-   "hanhDong": "Viết mẫu tin nhắn gửi 200 người quen để bán thử sản phẩm đầu tiên cho một học viên",
-   "buoc": [
-    [
-     "Bước 1",
-     "Chọn 1 sản phẩm và danh sách người quen của học viên"
-    ],
-    [
-     "Bước 2",
-     "Dùng AI soạn 3 mẫu tin nhắn mời dùng thử"
-    ],
-    [
-     "Bước 3",
-     "Đếm số người trả lời, mua thử sau 2 tuần"
-    ]
-   ],
-   "bai": [
-    "20261215-07h-15"
-   ],
-   "capNhat": "2026-12-15T07:28:00+07:00"
   }
  ],
  "xuHuong": [
   {
-   "ten": "Tác tử AI trong doanh nghiệp",
+   "ten": "Trái phiếu ngân hàng",
    "muc": "Tăng mạnh",
-   "q": "tác tử"
-  },
-  {
-   "ten": "Cổ phiếu chip AI",
-   "muc": "Giảm",
-   "q": "Nvidia"
+   "q": "trái phiếu"
   },
   {
    "ten": "Giá bộ nhớ",
-   "muc": "Tăng mạnh",
+   "muc": "Tăng",
    "q": "bộ nhớ"
   },
   {
-   "ten": "Vay nợ để xây hạ tầng AI",
-   "muc": "Tăng",
-   "q": "thế chấp"
+   "ten": "Đồng nghiệp AI trong doanh nghiệp",
+   "muc": "Tăng mạnh",
+   "q": "đồng nghiệp AI"
   },
   {
-   "ten": "Lợi suất trái phiếu Trung Quốc",
-   "muc": "Giảm",
-   "q": "lợi suất"
+   "ten": "Mua sắm bằng trợ lý AI",
+   "muc": "Tăng mạnh",
+   "q": "Amazon"
+  },
+  {
+   "ten": "Điện cho trung tâm dữ liệu",
+   "muc": "Tăng",
+   "q": "trung tâm dữ liệu"
   }
  ],
  "goiY": [
   {
    "id": "g1",
-   "text": "Tuần này: làm một video AI mẫu hướng dẫn sau bán hàng cho một xưởng."
+   "text": "Tuần này: thêm bài tập đo giờ làm trước và sau khi dùng AI vào buổi học."
   },
   {
    "id": "g2",
-   "text": "Tuần này: dùng phiếu “giao việc cho tác tử” trong buổi học AI, đo số giờ trước và sau 4 tuần."
+   "text": "Tuần này: viết lại một trang sản phẩm của học viên bằng năm câu khách sẽ hỏi AI."
   },
   {
    "id": "g3",
-   "text": "Trong tháng: làm thử một trang hồ sơ để AI đọc được cho một xưởng xuất khẩu."
+   "text": "Trong tháng: soạn mẫu điều khoản quyền gương mặt, giọng nói cho hợp đồng video AI."
   }
  ],
  "cauHoiGoiY": [
   {
    "nhom": "Tóm tắt",
-   "q": "Tóm tắt bản tin 14h 16/12 trong 5 dòng"
+   "q": "Tóm tắt bản tin 21h 16/12 trong 5 dòng"
   },
   {
    "nhom": "Thị trường",
-   "q": "Vì sao Nvidia mất một nửa giá trị từ đỉnh?"
+   "q": "Vì sao ngân hàng tăng phát hành trái phiếu trong tháng 11?"
   },
   {
    "nhom": "Thị trường",
-   "q": "NHNN hoán đổi USD kỳ hạn 63 ngày để làm gì?"
+   "q": "Vì sao VN-Index giảm khi nhiều mã tăng?"
   },
   {
    "nhom": "So sánh",
-   "q": "Khảo sát McKinsey và EY về AI khác nhau thế nào?"
+   "q": "Cửa hàng dùng AI và không dùng AI khác nhau thế nào?"
   },
   {
    "nhom": "Cơ hội",
-   "q": "Video AI hướng dẫn sau bán hàng làm thế nào?"
+   "q": "Viết trang sản phẩm cho trợ lý mua sắm AI thế nào?"
   },
   {
    "nhom": "Bắt đầu",
-   "q": "Phiếu giao việc cho tác tử AI gồm những gì?"
+   "q": "Bản mô tả công việc cho tác tử AI gồm những gì?"
   },
   {
    "nhom": "Tìm tin",
-   "q": "Vì sao lợi suất trái phiếu Trung Quốc chạm 1,5%?"
+   "q": "DeepSeek dự định dùng chip Huawei vào việc gì?"
   }
  ],
  "banThao": [
+  {
+   "id": "d-20261216-21h-00",
+   "trangThai": "xb",
+   "nguon": "Tổng Biên Tập AI",
+   "theLoai": "Tổng hợp",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "Bản tin 21h 16/12: ngân hàng huy động ròng 20.198 tỷ trái phiếu tháng 11; CXMT lãi 132,04 tỷ NDT 9 tháng",
+   "tomTat": "VN-Index còn 1.657,60, khối ngoại bán ròng 568,9 tỷ. Theo Tân Hoa Xã, ông Trump nói Mỹ sẵn sàng bán thêm chip cho Trung Quốc. Theo eComFuel, cửa hàng dùng AI và không dùng AI có biên lãi gần bằng nhau.",
+   "noiDung": "",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-00"
+  },
+  {
+   "id": "d-20261216-21h-01",
+   "trangThai": "xb",
+   "nguon": "Bản tin tài chính",
+   "theLoai": "Phân tích",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "Cập nhật: VN-Index đóng cửa 1.657,60 (−1,58) dù 202 mã tăng; khối ngoại bán ròng 568,9 tỷ toàn thị trường",
+   "tomTat": "Phiên 16/12 VN-Index đóng cửa 1.657,60 (−1,58 điểm) dù HOSE có 202 mã tăng, 122 mã giảm; VN30 mất 11,23 điểm. Khối ngoại bán ròng 568,9 tỷ toàn thị trường, tự doanh bán ròng 162 tỷ trên HOSE.",
+   "noiDung": "Dữ kiện:\n- VN-Index đóng cửa 1.657,60 (−1,58 điểm, −0,10%) dù HOSE có 202 mã tăng, 122 mã giảm, 53 mã đứng giá; HNX-Index 230,83 (+4,48 điểm, +1,98%); UPCoM 120,30 (+0,37 điểm, +0,31%) (Tin nhanh Chứng khoán 15:47 16/12)\n- VN30 mất 11,23 điểm (−0,63%) còn 1.757,91; VIC tăng 1,04% đỡ khoảng 4 điểm; cổ phiếu nhỏ tăng 0,87% (Vietstock 18:17 16/12)\n- Khối ngoại bán ròng 568,9 tỷ toàn thị trường (HOSE −588,67 tỷ, HNX +13,26 tỷ, UPCoM +6,51 tỷ); VCB bị bán nhiều nhất 74,1 tỷ, FPT 62,3 tỷ (Tin nhanh Chứng khoán 17:48 16/12)\n- Tự doanh bán ròng 162 tỷ trên HOSE; FPT hết chuỗi 10 phiên được mua ròng, tổng hơn 1.000 tỷ (CafeF đếm 10 phiên, VietnamBiz đếm 9 phiên) (CafeF 16:36 16/12)\n\nGóc nhìn: Đọc phiên này đừng chỉ nhìn VN-Index: 202 mã tăng nhưng nhóm VN30 mất 11,23 điểm. Chỉ số chung đang lệch với diễn biến của đa số mã.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-01"
+  },
+  {
+   "id": "d-20261216-21h-02",
+   "trangThai": "xb",
+   "nguon": "Bản tin tài chính",
+   "theLoai": "Phân tích",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "Cập nhật: theo Tân Hoa Xã, ông Trump nói Mỹ sẵn sàng bán thêm chip cho Trung Quốc; chưa gia hạn đình chiến",
+   "tomTat": "Theo Tân Hoa Xã, ông Trump nói với ông Tập tại bữa tối 2,5 giờ ngày 15/12 rằng Mỹ sẵn sàng xuất thêm chip. Phía Mỹ chưa công bố nội dung; đình chiến thương mại hết hạn 10/1/2027 chưa được gia hạn.",
+   "noiDung": "Dữ kiện:\n- Theo Tân Hoa Xã, Tổng thống Trump nói với Chủ tịch Tập Cận Bình rằng Mỹ sẵn sàng xuất thêm chip và hai bên nhất trí hợp tác về chip; không nêu loại chip, số lượng (VnEconomy 16:16 16/12)\n- Bữa tối 15/12 ở Doral kéo dài 2,5 giờ, là lần gặp thứ 4 trong năm; chưa có thỏa thuận gia hạn đình chiến thương mại hết hạn 10/1/2027 (VnEconomy 16:16 16/12)\n- Hướng này ngược với Quốc hội Mỹ, nơi muốn siết thêm xuất khẩu chip AI; Mỹ mới cho bán dòng H200 của Nvidia cho bên mua được phê duyệt (VnEconomy 16:16 16/12)\n- Neil Thomas (Bloomberg Economics) cho rằng hai bên chưa chốt gia hạn đình chiến; George Chen (The Asia Group) khuyên đừng kỳ vọng nhiều vì lời lẽ giống ngoại giao (VnEconomy 16:16 16/12)\n- Nội dung về chip chỉ đến từ phía Trung Quốc (Tân Hoa Xã); phía Mỹ chưa công bố nội dung bữa tối; Quốc hội Mỹ nghỉ lễ từ 18/12 (VnEconomy 16:16 16/12)\n\nGóc nhìn: Đây là tường thuật một phía (Tân Hoa Xã): chưa có loại chip, số lượng hay văn bản từ Mỹ. Chủ doanh nghiệp nên coi là tín hiệu chính sách chưa chốt, chưa phải thay đổi đã có hiệu lực.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-02"
+  },
+  {
+   "id": "d-20261216-21h-03",
+   "trangThai": "xb",
+   "nguon": "Bản tin tài chính",
+   "theLoai": "Phân tích",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "32 ngân hàng phát hành 43.215 tỷ trong tháng 11, huy động ròng 20.198 tỷ; lãi cao nhất 9,95%/năm",
+   "tomTat": "Tháng 11, 32 ngân hàng phát hành 43.215 tỷ trái phiếu và hoàn trả 23.017 tỷ nên huy động ròng 20.198 tỷ, tháng 10 chỉ 2.022 tỷ. Đáo hạn năm 2027 là 64.765 tỷ; lãi phát hành cao nhất 9,95%/năm.",
+   "noiDung": "Dữ kiện:\n- Tháng 11, 32 ngân hàng phát hành 43.215 tỷ trái phiếu (+54,6% so tháng 10) và hoàn trả 23.017 tỷ; huy động ròng 20.198 tỷ, tháng 10 huy động ròng chỉ 2.022 tỷ (VietnamBiz 15:46 16/12)\n- Huy động ròng: VietinBank 11.600 tỷ, Techcombank 8.250 tỷ, Sacombank 5.500 tỷ (VietnamBiz 15:46 16/12)\n- Lãi suất phát hành: Sacombank 9,6%/năm, LPBank 9,68–9,95%, Techcombank bình quân 8,92%; VIB mua lại lô 3.000 tỷ lãi 6,4% rồi phát hành lô mới lãi 8,7%, tốn thêm khoảng 69 tỷ/năm (VietnamBiz 15:46 16/12)\n- Đáo hạn năm 2027 là 64.765 tỷ, riêng Agribank 20.348 tỷ và ACB 19.220 tỷ; gần 80% rơi vào nửa cuối năm, trong đó 30.465 tỷ dồn vào tháng 12/2027 (VietnamBiz 15:46 16/12)\n- Bài ước tính nếu thay toàn bộ phần đáo hạn bằng vốn đắt hơn 1 điểm %, chi phí lãi tăng khoảng 648 tỷ/năm; BIDV dự kiến mua lại trước hạn 8.000 tỷ vào 25 và 29/12 (VietnamBiz 15:46 16/12)\n\nGóc nhìn: Ngân hàng đang giành vốn trung, dài hạn sớm và chấp nhận lãi cao: VIB đổi lô lãi 6,4% sang 8,7%. Chủ doanh nghiệp vay vốn nên tính lại kịch bản chi phí vốn năm 2027 thay vì mặc định lãi vay đứng yên.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-03"
+  },
+  {
+   "id": "d-20261216-21h-04",
+   "trangThai": "xb",
+   "nguon": "Bản tin tài chính",
+   "theLoai": "Phân tích",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "Cập nhật: thu ngân sách 11 tháng 2,673 triệu tỷ; giải ngân đầu tư công đến 10/12 đạt 86,9% kế hoạch",
+   "tomTat": "Theo Bộ Tài chính, thu ngân sách 11 tháng đạt 2,673 triệu tỷ, vượt dự toán khoảng 143.500 tỷ. Giải ngân đầu tư công đến 10/12 đạt 841.960 tỷ, bằng 86,9% kế hoạch, một tuần thêm gần 19.000 tỷ.",
+   "noiDung": "Dữ kiện:\n- Thu ngân sách 11 tháng ước đạt 2,673 triệu tỷ (+11,1% so cùng kỳ), bằng 105,7% dự toán cả năm, vượt khoảng 143.500 tỷ; thu dầu thô 64.300 tỷ, bằng 149,6% dự toán (Tin nhanh Chứng khoán 15:55 16/12)\n- Chi gần 2,338 triệu tỷ (+14%), mới bằng 74% dự toán; chi đầu tư phát triển 810.300 tỷ (Tin nhanh Chứng khoán 15:55 16/12)\n- Giải ngân đầu tư công đến 10/12 đạt 841.960 tỷ, bằng 86,9% kế hoạch; một tuần trước (3/12) tỷ lệ là 85%; tuần qua thêm gần 19.000 tỷ (Báo Đầu tư 16:14 16/12)\n- 28 bộ, ngành và 18 địa phương dưới mức bình quân; Bộ Khoa học và Công nghệ mới 13,4%, Liên minh Hợp tác xã Việt Nam 0%; còn 10.776 tỷ vốn trung ương chưa phân bổ (Báo Đầu tư 16:14 16/12)\n- Hà Nội giải ngân 143.800 tỷ, TP.HCM 134.100 tỷ; mục tiêu cả năm là 100%, niên hạn ngân sách 2026 kết thúc 31/1/2027 (Báo Đầu tư 16:14 16/12)\n\nGóc nhìn: Thu vượt dự toán nên dư địa chi còn; chỗ nghẽn nằm ở các bộ, ngành giải ngân chậm. Doanh nghiệp bán cho nhà thầu nên hỏi dự án thuộc đơn vị nào, vì tốc độ trả tiền có thể rất khác nhau.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-04"
+  },
+  {
+   "id": "d-20261216-21h-05",
+   "trangThai": "xb",
+   "nguon": "Bản tin tài chính",
+   "theLoai": "Phân tích",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "Lite-On (Đài Loan) duyệt mua 100% vốn Hitron Việt Nam ở Hải Phòng, trả tối đa 48 triệu USD",
+   "tomTat": "Ngày 14/12, HĐQT Lite-On Technology duyệt mua 100% vốn Hitron Việt Nam, chủ nhà máy VSIP Hải Phòng mà Lite-On thuê từ 6/2025, trả tối đa 48 triệu USD. Mảng đám mây chiếm 69% doanh thu tháng 11 của tập đoàn.",
+   "noiDung": "Dữ kiện:\n- Ngày 14/12, HĐQT Lite-On Technology duyệt mua 100% vốn Hitron Việt Nam, chủ nhà máy ở khu VSIP Hải Phòng mà Lite-On thuê từ tháng 6/2025; giá trả tối đa 48 triệu USD, giá bán tối thiểu bên Hitron chấp nhận là 43,52 triệu USD (VietnamBiz 15:59 16/12)\n- Nhà máy gần 3,5 ha, công suất thiết kế 7,2 triệu sản phẩm/năm (VietnamBiz 15:59 16/12)\n- Nếu đủ đợt tăng 320 triệu USD duyệt cuối tháng 10, vốn góp lũy kế của Lite-On là 542,5 triệu USD ở Hải Phòng và 369 triệu USD ở Quảng Ninh (VietnamBiz 15:59 16/12)\n- Mảng đám mây chiếm 69% doanh thu tháng 11 của tập đoàn, tăng gần 130%; tháng 4/2026 Lite-On Việt Nam từng bị Hải Phòng phạt 320 triệu đồng và đình chỉ nguồn thải 4,5 tháng (VietnamBiz 15:59 16/12)\n\nGóc nhìn: 48 triệu USD là mức trả tối đa, chưa phải giá chốt. Phần doanh nghiệp Việt cần theo dõi là nhà máy này sẽ mua linh kiện, dịch vụ ở đâu; bài chưa nêu.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-05"
+  },
+  {
+   "id": "d-20261216-21h-06",
+   "trangThai": "xb",
+   "nguon": "Bản tin tài chính",
+   "theLoai": "Phân tích",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "FTAI biến động cơ máy bay cũ thành máy phát điện cho trung tâm dữ liệu AI, nhận đơn 1,465 tỷ USD",
+   "tomTat": "FTAI Aviation (Mỹ) nhận đơn 1,465 tỷ USD tổ máy phát điện cải từ động cơ máy bay, giao đến tháng 11/2027; hơn 100 tổ máy đã có hợp đồng cho Mỹ, Canada. Hãng ký hợp tác với Vietjet ngày 13/12.",
+   "noiDung": "Dữ kiện:\n- FTAI Aviation (Mỹ, sàn Nasdaq), chủ hơn 1.000 động cơ máy bay, ký văn kiện hợp tác với Vietjet ở Miami ngày 13/12; hãng cũng cho Vietnam Airlines thuê một chiếc A320 (CafeBiz 09:36 16/12)\n- Tổ máy MOD-1 cải từ động cơ CFM56 cho công suất liên tục khoảng 23 MW, lắp dưới 2 tuần nếu hạ tầng có sẵn (CafeBiz 09:36 16/12)\n- Đơn 1,465 tỷ USD giao đến tháng 11/2027; hơn 100 tổ máy đã có hợp đồng cho Mỹ, Canada; mục tiêu 300 tổ máy mỗi năm vào 2030 (CafeBiz 09:36 16/12)\n- Doanh thu dịch vụ kỹ thuật 9 tháng 2,53 tỷ USD (+84%); Vietjet đang đầu tư tổ hợp bảo dưỡng 100 triệu USD ở Long Thành (CafeBiz 09:36 16/12)\n\nGóc nhìn: Nút thắt của AI đang lan sang điện: tài sản dư của ngành hàng không có thêm người mua. Đơn 1,465 tỷ USD giao dần đến tháng 11/2027, chưa phải doanh thu đã ghi nhận.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-06"
+  },
+  {
+   "id": "d-20261216-21h-07",
+   "trangThai": "xb",
+   "nguon": "Bản tin tài chính",
+   "theLoai": "Phân tích",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "Năng suất lao động tăng gấp đôi sau 14 năm, thu nhập thực tế chỉ gấp 1,7 lần (Cục Thống kê, ILO)",
+   "tomTat": "Báo cáo Cục Thống kê và ILO 2010–2024: năng suất từ 50,2 triệu lên gần 103 triệu đồng/người, thu nhập từ 34,1 triệu lên 59,3 triệu đồng. Thu nhập trên năng suất từ 67,8% còn 57,8%.",
+   "noiDung": "Dữ kiện:\n- Cục Thống kê và ILO công bố báo cáo 2010–2024 ngày 16/12: năng suất từ 50,2 triệu lên gần 103 triệu đồng/người; thu nhập từ 34,1 triệu lên 59,3 triệu đồng (VnExpress 16:33 16/12)\n- Thu nhập trên năng suất từ 67,8% còn 57,8%; ngành xây dựng từ 72,9% còn 49,5% (VnExpress 16:33 16/12)\n- Vốn đầu tư đóng góp hơn 47% mức tăng năng suất; phần của chất lượng lao động giảm từ 30% (2015) còn 4,2% (2024) (VnExpress 16:33 16/12)\n- Ông Phạm Minh Thắng, Phó Chủ tịch Hiệp hội Công nghiệp Hỗ trợ, nêu ví dụ đơn hàng 500 tỷ mà doanh nghiệp thuần lắp ráp chỉ giữ lại 45 tỷ giá trị gia tăng; ông đề nghị hỗ trợ theo giá trị tạo ra (VnExpress 16:33 16/12)\n\nGóc nhìn: Con số đáng nhớ là 4,2%: phần của chất lượng lao động trong tăng năng suất. Doanh nghiệp muốn giữ giá trị gia tăng cần đầu tư vào kỹ năng, không chỉ vào máy móc.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-07"
+  },
+  {
+   "id": "d-20261216-21h-08",
+   "trangThai": "xb",
+   "nguon": "Bản tin tài chính",
+   "theLoai": "Báo cáo nghiên cứu",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "TypingMind của Tony Dinh: không làm mô hình AI, vẫn thu hơn 210.000 USD trong tháng 12/2025 (số tự công bố)",
+   "tomTat": "Tony Dinh bán TypingMind, giao diện gom nhiều mô hình AI. Số do chính anh công bố: thu khoảng 22.000 USD sau 7 ngày, đạt 1 triệu USD trong 12 tháng, tháng 10/2025 khoảng 130.000–160.000 USD/tháng.",
+   "noiDung": "Dữ kiện:\n- Tony Dinh, tốt nghiệp Đại học FPT, bán một giao diện gom ChatGPT, Claude, Gemini vào một chỗ; số liệu do chính anh công bố (GenK 16:19 16/12)\n- Đăng ký tên miền 2/3/2023, xong bản đầu 6/3/2023, thu khoảng 22.000 USD sau 7 ngày (GenK 16:19 16/12)\n- Mốc 1 triệu USD trong 12 tháng đạt vào tháng 11/2024; tháng 10/2025 khoảng 130.000–160.000 USD/tháng; tiêu đề bài ghi hơn 210.000 USD trong tháng 12/2025 (GenK 16:19 16/12)\n- Khách doanh nghiệp trả định kỳ chiếm hơn một nửa doanh thu tháng nhờ bản cài trên máy chủ riêng, kho tri thức nội bộ và phân quyền (GenK 16:19 16/12)\n\nGóc nhìn: Điểm đáng học không phải công nghệ mà là cách chọn chỗ bất tiện (tìm lại hội thoại cũ, quản lý phiên) và bán cho khách doanh nghiệp. Mọi số liệu doanh thu đều do chính anh Dinh công bố, chưa có kiểm chứng độc lập.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-08"
+  },
+  {
+   "id": "d-20261216-21h-09",
+   "trangThai": "xb",
+   "nguon": "Bản tin tài chính",
+   "theLoai": "Phân tích",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "Cập nhật: nhẫn PNJ còn 125/130 triệu; vàng thế giới 3.660 USD khi DXY lên 106,27, tỷ giá trung tâm 25.707",
+   "tomTat": "Nhẫn PNJ hạ thêm 1 triệu mỗi chiều còn 125/130 triệu đồng/lượng. Vàng thế giới 3.660 USD/ounce khi chỉ số USD (DXY) lên 106,27; tỷ giá trung tâm NHNN 25.707 đồng/USD (+6).",
+   "noiDung": "Dữ kiện:\n- Nhẫn PNJ hạ thêm 1 triệu mỗi chiều lúc 14:45, còn 125/130 triệu đồng/lượng, rẻ hơn nhẫn SJC 5,3 triệu; mua nhẫn PNJ rồi bán ngay lỗ 5 triệu, khoảng 3,8% (CafeF 15:22 16/12)\n- Vàng miếng SJC 131,5/135,5 triệu đồng/lượng, không đổi; vàng thế giới 3.660 USD/ounce cuối ngày ở châu Á, giảm khoảng 43 so chốt phiên Mỹ 15/12 (3.703) (Tin nhanh Chứng khoán 18:05 16/12)\n- Chỉ số sức mạnh đồng USD (DXY) lên 106,02 lúc 12:00 rồi 106,27 cuối ngày, quanh đỉnh 21 tháng; giá sản xuất (PPI) lõi của Mỹ nóng hơn dự báo (Tin nhanh Chứng khoán 18:05 16/12)\n- Tỷ giá trung tâm NHNN 25.707 đồng/USD (+6); USD ngân hàng mức phổ biến buổi chiều 25.880 mua – 26.260 bán (Tin nhanh Chứng khoán 18:05 16/12)\n- Vàng miếng SJC cao hơn thế giới 17,51 triệu/lượng tính cả thuế phí theo VnEconomy; VietnamBiz tính 19,2 triệu quy đổi thẳng (VnEconomy 15:21 16/12)\n\nGóc nhìn: Hai số cần đọc cùng nhau: DXY quanh đỉnh 21 tháng và PPI lõi Mỹ nóng hơn dự báo. Chủ doanh nghiệp có chi phí trả bằng USD nên theo dõi tỷ giá chứ không chỉ giá vàng.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-09"
+  },
+  {
+   "id": "d-20261216-21h-10",
+   "trangThai": "xb",
+   "nguon": "Bản tin AI Trung Quốc",
+   "theLoai": "Báo cáo nghiên cứu",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "Theo eComFuel: 300 cửa hàng, nhóm dùng AI biên lãi ròng 12,7%, nhóm không dùng AI 12,0%",
+   "tomTat": "Theo eComFuel, 300 cửa hàng trực tuyến: nhóm dùng AI tăng doanh thu 26,7%, nhóm không dùng 27,8%; biên lãi ròng 12,7% và 12,0%. Đây là so hai nhóm cửa hàng, không chứng minh AI làm lãi thay đổi.",
+   "noiDung": "Dữ kiện:\n- eComFuel thống kê 300 cửa hàng trực tuyến, tổng doanh thu năm 3,5 tỷ USD, 72% đã dùng AI (Ebrun 15:07 16/12)\n- Tăng trưởng doanh thu: nhóm dùng AI 26,7%, nhóm không dùng 27,8%; biên lãi ròng: 12,7% và 12,0% (Ebrun 15:07 16/12)\n- Tăng trưởng lợi nhuận: 32,7% (dùng AI) so với 55,3% (không dùng); doanh thu mỗi nhân viên: 824.000 USD so với 937.000 USD (Ebrun 15:07 16/12)\n- Bán lẻ Trung Quốc tháng 1–10/2026 đạt 41.600 tỷ NDT, tăng 1,0% so cùng kỳ; riêng tháng 10 tăng 0,4% (Ebrun 15:07 16/12)\n- Bộ 20 ảnh bán hàng từ 2.000–3.000 NDT xuống dưới 50 NDT; một khảo sát của Báo Thanh niên Trung Quốc: 95,8% người được hỏi thấy thiếu yên tâm khi mua vì ảnh sản phẩm do AI tạo (Ebrun 15:07 16/12)\n\nGóc nhìn: Số của eComFuel không cho biết AI làm lãi tăng hay giảm. Nhóm dùng AI có biên lãi ròng cao hơn một chút nhưng tăng trưởng lợi nhuận thấp hơn. Dùng bài này để hỏi “giờ tiết kiệm được đang đi đâu”, không dùng để hứa với khách rằng dùng AI là lãi tăng.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-10"
+  },
+  {
+   "id": "d-20261216-21h-11",
+   "trangThai": "xb",
+   "nguon": "Bản tin AI Trung Quốc",
+   "theLoai": "Phân tích",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "CXMT lãi 132,04 tỷ NDT 9 tháng, cổ phiếu giảm khoảng 35% so giá đóng cửa cao nhất",
+   "tomTat": "CXMT lãi ròng thuộc cổ đông công ty mẹ 132,04 tỷ NDT trong 9 tháng, biên lãi gộp quý 3 là 89,53%, nhưng cổ phiếu đóng cửa 16/12 ở 40,23 NDT, thấp hơn giá đóng cửa cao nhất (17/8) khoảng 35%. Bài hỏi mức lãi kéo dài bao lâu.",
+   "noiDung": "Dữ kiện:\n- Lãi ròng của cổ đông công ty mẹ CXMT 9 tháng 2026 đạt 132,04 tỷ NDT, cùng kỳ năm trước lỗ 5,28 tỷ NDT; Mao Đài (贵州茅台) cùng kỳ lãi 64,467 tỷ NDT (Huxiu 15:24 16/12)\n- Quý 3: lãi ròng của cổ đông công ty mẹ 54,435 tỷ NDT, doanh thu 118,714 tỷ NDT, biên lãi gộp 89,53% (Huxiu 15:24 16/12)\n- Cổ phiếu lên sàn 27/7 giá 8,66 NDT, ba tuần sau 61,80 NDT; ngày 16/12 đóng cửa 40,23 NDT, thấp hơn giá đóng cửa cao nhất (17/8) khoảng 35% (Huxiu 15:24 16/12)\n- Thị phần doanh thu DRAM toàn cầu theo Counterpoint: 5% quý 3/2025, 10% quý 2/2026, còn 9% quý 3/2026 (Huxiu 15:24 16/12)\n- Doanh thu bán DRAM toàn cầu quý 3 tăng 369% so cùng kỳ năm trước và 26% so quý 2 (Huxiu 15:24 16/12)\n\nGóc nhìn: Lãi kỷ lục chưa đủ giữ giá cổ phiếu: theo bài, nếu lãi giữ trên 200 tỷ NDT mỗi năm thì cổ phiếu đang ở khoảng 12,5 lần lãi, còn lãi giảm một nửa thì thành 25 lần. Với khách của anh, điều dùng được là lý do thiết bị điện tử đắt lên: AI hút bộ nhớ.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-11"
+  },
+  {
+   "id": "d-20261216-21h-12",
+   "trangThai": "xb",
+   "nguon": "Bản tin AI Trung Quốc",
+   "theLoai": "Báo cáo nghiên cứu",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "Tinghuadao: tỷ lệ hit 60% tính trên phim đã phát hành, khoảng 30% nếu tính cả tác phẩm bị loại",
+   "tomTat": "Tinghuadao (听花岛) có tỷ lệ hit 60% trên phim đã phát hành, khoảng 30% nếu tính cả tác phẩm bị loại. Hãng bắt biên kịch thuộc bộ tiêu chuẩn 30.000–40.000 chữ, có cửa duyệt từng bước; biên kịch thường làm 14–16 giờ/ngày.",
+   "noiDung": "Dữ kiện:\n- Nửa đầu 2026, Tinghuadao (听花岛), hãng phim ngắn do Mễ Mông (咪蒙) lập, chiếm hơn một nửa trong 16 phim hit trên Hongguo (Huxiu 18:32 16/12)\n- Một người trong ngành ước năm 2025 hãng thu gần 300 triệu NDT, lãi trên 100 triệu NDT; đây là ước tính, không phải số hãng công bố (Huxiu 18:32 16/12)\n- Tỷ lệ hit 60% tính trên phim đã phát hành hoặc gắn nhãn hãng; tính cả tác phẩm bị loại trước đó thì còn khoảng 30%; ở nơi khác, biên kịch đạt 20% đã là giỏi (Huxiu 18:32 16/12)\n- Biên kịch phải thuộc bộ tiêu chuẩn 30.000–40.000 chữ và bị hỏi bất chợt; kịch bản 100 tập phải ghép đủ ít nhất 100 tình tiết hay trước khi viết (Huxiu 18:32 16/12)\n- Biên kịch thường làm 14–16 giờ/ngày; nhân viên kể đối thủ trả lương gấp 2–3 lần mà trong thời gian dài không kéo được biên kịch (Huxiu 18:32 16/12)\n\nGóc nhìn: Số thu và lãi của hãng chỉ là ước tính của một người trong ngành, còn cách làm dựa vào lời kể của người trong hãng. Phần dùng được là cách làm: tiêu chuẩn viết ra giấy, cửa duyệt từng bước và kho tình tiết có trước khi viết.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-12"
+  },
+  {
+   "id": "d-20261216-21h-13",
+   "trangThai": "xb",
+   "nguon": "Bản tin AI Trung Quốc",
+   "theLoai": "Báo cáo nghiên cứu",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "Cập nhật: theo Amazon, khách Mỹ dùng Alexa for Shopping chi mỗi đơn cao hơn 50%, tương tác tăng 570%",
+   "tomTat": "Theo Amazon, lượt tương tác với Alexa for Shopping tăng 570% so cùng kỳ; ở Mỹ khách dùng nó chi mỗi đơn cao hơn 50%. Amazon cũng nói hơn 98% người bán Trung Quốc được hỏi dùng AI, hơn 16% dựng được quy trình trọn vẹn.",
+   "noiDung": "Dữ kiện:\n- Theo Amazon, lượt tương tác với Alexa for Shopping tăng 570% so cùng kỳ; ở Mỹ, khách dùng nó chi mỗi đơn cao hơn khách khác 50% (Ebrun 14:04 16/12)\n- Theo Amazon, hơn 98% người bán Trung Quốc được hỏi dùng AI; chỉ hơn 16% tự dựng được tác tử hoặc quy trình trọn vẹn ra kết quả kinh doanh (Ebrun 14:04 16/12)\n- Tháng 1–10/2026, doanh số của người bán mới cao hơn nhóm người bán mới cùng kỳ gần 45%; ở châu Âu, số người bán mới đạt trên 1 triệu USD trong năm đầu tăng hơn 90% (Ebrun 14:04 16/12)\n- Ba công cụ chọn sản phẩm miễn phí gọi qua Trợ lý người bán: gợi ý ngách kèm khoảng giá, thử ý tưởng sản phẩm, hướng dẫn từng bước cho hàng mới (Ebrun 14:04 16/12)\n- Trong tháng 12, kho ở Trung Quốc nối thêm bốn nước EU, Anh và Nhật, ngoài Mỹ; năm 2027 thêm Úc, Canada và chợ tác tử cho các hãng dịch vụ (Ebrun 14:04 16/12)\n\nGóc nhìn: Số 50% do Amazon tự công bố, và Amazon không giải thích vì sao khách dùng trợ lý chi nhiều hơn; có thể họ vốn đã mua nhiều. Điều dùng được: khách nay tả nhu cầu thay vì gõ từ khoá, nên trang sản phẩm cần trả lời được câu khách hỏi.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-13"
+  },
+  {
+   "id": "d-20261216-21h-14",
+   "trangThai": "xb",
+   "nguon": "Bản tin AI Trung Quốc",
+   "theLoai": "Báo cáo nghiên cứu",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "Cập nhật: theo Ebrun, “đồng nghiệp AI” của ByteDance vào hơn 2.000 doanh nghiệp trong ba tháng",
+   "tomTat": "Theo Ebrun, trong ba tháng đồng nghiệp AI của ByteDance vào làm ở hơn 2.000 doanh nghiệp: mỗi tác tử có tài khoản Feishu, bộ nhớ công việc, phòng ban và cấp trên. Volcano Engine nói mình chiếm 45,1% doanh thu thuê mô hình qua API ở Trung Quốc.",
+   "noiDung": "Dữ kiện:\n- Trong ba tháng, đồng nghiệp AI vào làm ở hơn 2.000 doanh nghiệp; Doubao Work có trên 12 triệu người dùng mỗi ngày (Ebrun 14:37 16/12)\n- Volcano Engine nói mình chiếm 45,1% doanh thu thị trường cho thuê mô hình qua API ở Trung Quốc; bài không nêu kỳ đo (Ebrun 14:37 16/12)\n- Mỗi đồng nghiệp AI có tài khoản Feishu (飞书), bộ nhớ công việc, phòng ban và cấp trên; nó vào nhóm chat, dự họp, thao tác phần mềm công ty (Ebrun 14:37 16/12)\n- COSCO Shipping (中远海运), Haidilao (海底捞) và Luckin (瑞幸) đã chạy tác tử cho an toàn lao động, quản lý cửa hàng (Ebrun 14:37 16/12)\n- Bài không nêu giá hay kết quả kinh doanh của khách; Doubao Work vừa mở phần tự dựng bàn làm việc theo vị trí (Ebrun 14:37 16/12)\n\nGóc nhìn: Điểm đáng học là cách “biên chế” tác tử như nhân viên: có tài khoản, phòng ban, cấp trên, quyền hạn. Bài không nêu giá hay kết quả kinh doanh của khách, nên con số 2.000 doanh nghiệp là số lượng, chưa phải số hiệu quả.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-14"
+  },
+  {
+   "id": "d-20261216-21h-15",
+   "trangThai": "xb",
+   "nguon": "Bản tin AI Trung Quốc",
+   "theLoai": "Phân tích",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "Cập nhật: theo Bloomberg, DeepSeek có kế hoạch lắp ít nhất 160.000 chip Ascend 950DT ở Ulanqab; chưa xác nhận",
+   "tomTat": "Theo Bloomberg, kế hoạch trung tâm tính toán Ulanqab của DeepSeek có công suất 1 GW, ít nhất 160.000 chip Ascend 950DT, đơn hàng ước 2,56 tỷ USD; DeepSeek chưa xác nhận. Huấn luyện mô hình vẫn chủ yếu dùng Nvidia.",
+   "noiDung": "Dữ kiện:\n- Kế hoạch trung tâm tính toán Ulanqab (乌兰察布), Nội Mông: công suất 1 GW, ít nhất 160.000 chip Ascend 950DT, đơn hàng ước 2,56 tỷ USD theo Bloomberg; DeepSeek chưa xác nhận (Huxiu 13:09 16/12)\n- Huấn luyện mô hình vẫn chủ yếu dùng Nvidia; lô chip Huawei ở Ulanqab dành hết cho bước trả lời người dùng; một phần dự kiến chạy cuối 2027 đến đầu 2028, phụ thuộc nguồn bộ nhớ (Huxiu 13:09 16/12)\n- Doanh thu quy đổi của một chip khi chạy V4.1 Flash, do DeepSeek công bố 1/12: Ascend 950DT 17,6 USD/giờ, chip đối thủ không nêu tên 47,5 USD/giờ, tức Ascend bằng khoảng 37% (Huxiu 13:09 16/12)\n- Theo các tin đã công bố, vòng hai 105,5 tỷ NDT từ gần 30 nhà đầu tư, định giá sau vòng 615,5 tỷ NDT; vốn nhà nước từ 2% ở vòng một lên 27% ở vòng hai (Huxiu 13:09 16/12)\n- Theo các tin đã công bố, vòng một khoảng 51 tỷ NDT: Lương Văn Phong (梁文锋) tự góp khoảng 20 tỷ, Tencent khoảng 10 tỷ, định giá sau vòng gần 400 tỷ NDT (Huxiu 13:09 16/12)\n\nGóc nhìn: Giữ ba lớp chắc chắn: đây là kế hoạch lấy từ tin đã công bố, DeepSeek chưa xác nhận, và bài là bài tổng hợp từ Reuters, Bloomberg, The Information. Số 17,6 và 47,5 USD/giờ do DeepSeek công bố, tính theo giá giờ thấp điểm và 80% tải là bước đọc đầu vào, nên cần đọc kèm cách tính.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-15"
+  },
+  {
+   "id": "d-20261216-21h-16",
+   "trangThai": "xb",
+   "nguon": "Bản tin AI Trung Quốc",
+   "theLoai": "Báo cáo nghiên cứu",
+   "tacGia": "Tổng Biên Tập AI",
+   "tieuDe": "Cập nhật: Volcano Engine cấp phép bản quyền gần 100 tác phẩm cho phim AI; PICC ra bảo hiểm quyền hình ảnh",
+   "tomTat": "Volcano Engine mở nơi cấp phép bản quyền để làm lại tác phẩm bằng AI, đã có gần 100 tác phẩm, và cùng PICC ra bảo hiểm quyền hình ảnh cho phim AI. Đạo diễn Hứa Hoành Vũ ước kỹ xảo rút từ nửa năm còn chưa đến một tháng.",
+   "noiDung": "Dữ kiện:\n- Volcano Engine mở nơi cấp phép bản quyền để làm lại tác phẩm bằng AI, đã có gần 100 tác phẩm, gồm hình ảnh và phim hành động của Lý Liên Kiệt (李连杰) (QbitAI 17:43 16/12)\n- Volcano Engine cùng tập đoàn bảo hiểm PICC (中国人民保险) ra bảo hiểm quyền hình ảnh cho phim AI, được giới thiệu là loại đầu tiên ở Trung Quốc (QbitAI 17:43 16/12)\n- Đạo diễn Hứa Hoành Vũ (许宏宇) quay người thật rồi ghép AI; đạo diễn ước cách cũ mất khoảng nửa năm cho kỹ xảo, lần này chưa đến một tháng (QbitAI 17:43 16/12)\n- Seedream 5.5 vẽ ảnh từ 0,13 NDT/ảnh; Seed Audio 1.5 lồng tiếng hơn 30 ngôn ngữ, mỗi lần tối đa 6 phút (QbitAI 17:43 16/12)\n- Đàm Đãi (谭待), tổng giám đốc Volcano Engine, nói thị trường video AI chưa có chiến tranh giá, chất lượng quyết định, và bản quyền đã thành vấn đề cốt lõi (QbitAI 17:43 16/12)\n\nGóc nhìn: Điểm dùng được là bản quyền: Đàm Đãi gọi đó là vấn đề cốt lõi, và Volcano Engine đã mở nơi cấp phép gần 100 tác phẩm kèm bảo hiểm quyền hình ảnh. Số “nửa năm còn chưa đến một tháng” là ước tính của một đạo diễn, không phải số đo của hãng.",
+   "tao": 1797431019000,
+   "baiId": "20261216-21h-16"
+  },
   {
    "id": "d-20261216-14h-00",
    "trangThai": "xb",
@@ -33653,7 +35637,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: sáng 16/12 VN-Index +0,40 điểm lên 1.659,58; khối ngoại HOSE bán ròng 299,6 tỷ",
    "tomTat": "Phiên sáng 16/12 (chưa phải giá đóng cửa): VN-Index chốt 1.659,58, +0,40 điểm sau khi có lúc mất 11,4 điểm. Khối ngoại HOSE bán ròng 299,6 tỷ; khớp lệnh HOSE tăng 40% nhưng tính cả thỏa thuận thì giá trị giảm 37,3% còn 4.579 tỷ.",
    "noiDung": "Dữ kiện:\n- Phiên sáng 16/12: VN-Index chốt 1.659,58 (+0,40 điểm, +0,02%); HNX-Index 231,12 (+4,77 điểm, +2,11%); UPCoM 120,66 (+0,73 điểm, +0,61%). Đây là số chốt phiên sáng, chưa phải giá đóng cửa (Tin nhanh Chứng khoán 09:57 16/12)\n- Lúc 9:30 VN-Index 1.651,09 (−8,09 điểm), có lúc mất 11,4 điểm (−0,68%); sau khoảng 10 giờ sắc xanh quay lại, khoảng 10:40 lên 1.661,86 (+2,68 điểm) nhờ VIC đảo chiều, rồi chốt sáng 1.659,58 (VnEconomy 12:02 16/12)\n- Khối ngoại HOSE bán ròng 299,6 tỷ: bán khoảng 793,5 tỷ (+81% so sáng 15/12), mua giảm hơn 8%; đây là phiên sáng bán ròng đầu tiên sau 2 phiên sáng mua ròng. Bán ròng nhiều nhất: VCB 38,3 tỷ, MSN 29,9 tỷ, VIC 27 tỷ (VnEconomy 12:02 16/12)\n- Khớp lệnh HOSE tăng 40% giá trị so sáng 15/12 (VnEconomy ghi 41%); tính cả thỏa thuận, giá trị 4.579 tỷ, giảm 37,3% vì sáng 15/12 có tới 4.366 tỷ thỏa thuận (VnEconomy 12:02 16/12)\n- Giá trị khớp của VN30 chỉ tăng khoảng 12%, trong khi các mã ngoài VN30 tăng hơn 1.000 tỷ so sáng 15/12; VN30 −0,24%, chưa có điểm số (VnEconomy 12:02 16/12)\n\nGóc nhìn: Chỉ số gần như không đổi nhưng bên dưới có hai dòng ngược chiều: vốn ngoại bán ròng ở nhóm lớn, tiền trong nước chuyển sang cổ phiếu ngoài VN30. Đây mới là một phiên sáng, chưa thể coi là xu hướng.",
-   "tao": 1797405878000,
+   "tao": 1797397320000,
    "baiId": "20261216-14h-01"
   },
   {
@@ -33665,7 +35649,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: Dow mất 786 điểm phiên 15/12, âm so đầu năm; Nvidia còn 119,13 USD, mất 50,2% từ đỉnh",
    "tomTat": "Phiên 15/12 Dow Jones mất 786 điểm (−1,62%), cùng Nasdaq xuống dưới mức đầu năm; Brent còn 83,17 USD/thùng. Nvidia giảm hơn 3% xuống 119,13 USD, mất 50,2% so với đỉnh ngày 6/10, giá thấp nhất từ tháng 5/2025.",
    "noiDung": "Dữ kiện:\n- Dow Jones 47.713,51 (−786 điểm, −1,62%), S&P 500 6.893,46 (−1,30%), Nasdaq 23.106,43 (−0,87%); phiên thứ hai liền Dow mất hơn 490 điểm (VnEconomy 08:42 16/12)\n- So với đầu năm Dow −0,7%, Nasdaq −0,6%, S&P 500 +0,7%; Oracle tăng gần 10% nhờ kết quả kinh doanh vượt dự báo, kèm hợp đồng mới 42 tỷ USD với Google, Meta (Tin nhanh Chứng khoán 10:35 16/12)\n- Giá sản xuất lõi tháng 11 của Mỹ tăng 0,4%, gấp đôi dự báo, làm thị trường lo Fed thắt quá tay; nhóm công nghệ chịu thêm lo ngại về nguồn vốn cho AI và đã giảm hơn 20% từ đỉnh (Vietstock 08:31 16/12)\n- Dầu Brent 83,17 USD/thùng, WTI 76,08 USD, cùng −1,9%, thấp nhất từ đầu tháng 8, do dự báo dư cung (VnEconomy 08:42 16/12)\n- Nvidia còn 119,13 USD, mất 50,2% so với đỉnh 239,24 USD ngày 6/10, thấp nhất từ tháng 5/2025; vốn hóa mất khoảng 2.900 tỷ USD từ tháng 10 theo Investing.com; mức giảm phiên 15/12 các báo ghi 3,5% (Tin nhanh CK), 3,6% (CafeBiz) hoặc hơn 3% (VnEconomy, Vietstock) (CafeBiz 09:39 16/12)\n\nGóc nhìn: Hai lo ngại chồng lên nhau: lãi suất Mỹ có thể tăng thêm và nhà đầu tư nghi ngờ hiệu quả chi tiêu hạ tầng AI. Anthony Saglimbene (Ameriprise) coi đây là nhịp điều chỉnh lành mạnh nhưng dự báo nhóm công nghệ còn biến động sang năm sau.",
-   "tao": 1797405878000,
+   "tao": 1797392100000,
    "baiId": "20261216-14h-02"
   },
   {
@@ -33677,7 +35661,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: NHNN hoán đổi thêm tối đa 1 tỷ USD, có thể bơm 24.465 tỷ; vay liên ngân hàng 1 tháng vẫn 8%/năm",
    "tomTat": "Ngày 16/12 NHNN hoán đổi thêm tối đa 1 tỷ USD, có thể bơm 24.465 tỷ đồng, thu về 18/2/2027 (kỳ hạn 63 ngày). Lãi liên ngân hàng cuối 15/12: qua đêm 4,3%, một tuần 4,6%, một tháng 8%/năm.",
    "noiDung": "Dữ kiện:\n- Ngày 16/12 NHNN mua USD giao ngay của các ngân hàng ở 24.465 đồng và bán lại kỳ hạn ở 24.550 đồng, bơm tối đa 24.465 tỷ; mỗi ngân hàng đăng ký không quá 80% quy mô đợt (VietnamBiz 10:33 16/12)\n- Kỳ hạn 63 ngày, tiền vào hệ thống 17/12, đáo hạn 18/2/2027; đây là đợt thứ ba kể từ 6/11, cộng cả ba đợt tối đa 122.159 tỷ (VietnamBiz 10:33 16/12)\n- Hai đợt trước (6/11 và 3/12) bơm gần 97.700 tỷ; chi phí hoán đổi quy năm giảm dần 2,51%, 2,26%, 2,01% (VietnamBiz 10:33 16/12)\n- Cuối ngày 15/12 lãi qua đêm 4,3%, một tuần 4,6%, một tháng 8%/năm; vay tiền đồng qua kênh này tốn khoảng 6,5%/năm, rẻ hơn vay liên ngân hàng một tháng khoảng 1,5 điểm % (bài ước tính) (VietnamBiz 10:33 16/12)\n- NHNN nâng tỷ giá trung tâm 6 đồng lên 25.707; USD tự do Hà Nội bán 26.120 đồng (Tin nhanh Chứng khoán 10:58 16/12)\n\nGóc nhìn: Hoán đổi cho ngân hàng tiền đồng kỳ hạn dài với chi phí khoảng 6,5%/năm (bài ước tính), thấp hơn vay liên ngân hàng một tháng 8%/năm. Giá hoán đổi 24.465 đồng/USD thấp hơn giá liên ngân hàng 26.055 đồng; bài không giải thích chênh lệch này.",
-   "tao": 1797405878000,
+   "tao": 1797393480000,
    "baiId": "20261216-14h-03"
   },
   {
@@ -33689,7 +35673,7 @@ window.TNO = {
    "tieuDe": "23 ngân hàng Việt vào Top 1.000 của The Asian Banker; bao phủ nợ xấu trung vị top 10 từ 143% còn 104%",
    "tomTat": "The Asian Banker xếp 23 ngân hàng Việt vào Top 1.000, Techcombank hạng 215 về sức mạnh tài chính. Nhóm 10 ngân hàng dẫn đầu: dư nợ +118% so với chi phí dự phòng +77%, bao phủ nợ xấu trung vị từ 143% (2021) còn 104% (2025).",
    "noiDung": "Dữ kiện:\n- The Asian Banker công bố bảng TAB Global 1000 năm 2026, chấm theo số liệu tài chính năm 2025: Việt Nam có 23 ngân hàng, nhiều hơn Indonesia (17) và Malaysia (12) (VietnamBiz 07:00 16/12)\n- Xếp hạng sức mạnh tài chính: Techcombank 215 (+161 bậc), Vietcombank 271 (+129), TPBank 277 (+59), ABBank 299 (từ 942); BIDV −101 bậc, Eximbank −74, Sacombank −61; về quy mô tài sản BIDV lớn nhất Việt Nam, hạng 201 (VietnamBiz 07:00 16/12)\n- Nhóm 10 ngân hàng dẫn đầu giai đoạn 2020–2025: dư nợ +118%, chi phí dự phòng +77%, tiền gửi +86%; cho vay trên tiền gửi (LDR) trung vị từ 92% lên 106% (VietnamBiz 07:00 16/12)\n- Dự phòng bằng 1,2–1,6% dư nợ (Indonesia 3,9%); tỷ lệ bao phủ nợ xấu trung vị từ 143% (2021) còn 104% (2025); tỷ lệ an toàn vốn trung vị 12,2%, bằng một nửa Indonesia (24,7%) (VietnamBiz 07:00 16/12)\n- Ông Chris Kapfer (TABInsights) cho rằng vốn và dự phòng của ngân hàng Việt chưa theo kịp tốc độ cho vay; áp lực huy động vốn và thu hẹp biên lãi đang hiện rõ (VietnamBiz 07:00 16/12)\n\nGóc nhìn: Danh sách dài nhưng bộ đệm mỏng: ở nhóm 10 ngân hàng dẫn đầu, dư nợ tăng nhanh hơn dự phòng và tiền gửi. Đây là số của cả nhóm, không nói cho từng ngân hàng.",
-   "tao": 1797405878000,
+   "tao": 1797379200000,
    "baiId": "20261216-14h-04"
   },
   {
@@ -33701,7 +35685,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: dệt may 11 tháng xuất 43,61 tỷ USD (+4,3%); Chủ tịch Vinatex kỳ vọng thuế Mỹ quanh 20%",
    "tomTat": "Dệt may Việt Nam 11 tháng xuất 43,61 tỷ USD (+4,3%); Mỹ chiếm khoảng 40% kim ngạch. TS Lê Tiến Trường, Chủ tịch HĐQT Vinatex, kỳ vọng thuế Mỹ quanh 20%, chưa phải mức đã công bố; Mỹ từng đề xuất sơ bộ tối đa 35% theo Mục 301.",
    "noiDung": "Dữ kiện:\n- Xuất khẩu dệt may 11 tháng đạt 43,61 tỷ USD, +4,3% (Báo Đầu tư 12:20 16/12)\n- Theo Hiệp hội Dệt May Việt Nam (Vitas), Mỹ chiếm khoảng 40% kim ngạch xuất khẩu của ngành; hàng Việt dẫn đầu với 22,6% nguồn cung hàng may mặc vào Mỹ; Vitas nhắc mục tiêu 51–52 tỷ USD, bài không nói rõ cho năm nào (Báo Đầu tư 12:20 16/12)\n- TS Lê Tiến Trường, Chủ tịch HĐQT Vinatex, cho rằng mức khoảng 20% sẽ giảm áp lực cho doanh nghiệp và giúp giữ thị phần số một; đây là kỳ vọng, chưa phải mức đã công bố (Báo Đầu tư 12:20 16/12)\n- Doanh nghiệp phải rà xuất xứ bông, xơ, sợi, vải; chờ biểu thuế từng nhóm hàng và quy định chuyển tiếp cho đơn đã ký; chưa có ngày ký (Báo Đầu tư 12:20 16/12)\n- Vinatex quý III lãi ròng 324 tỷ (+44%), biên lãi gộp từ 12% lên 15%; 9 tháng lãi ròng 886 tỷ (+53%) trên doanh thu 14.797 tỷ (+8%), nhờ giá bán sợi phục hồi (Vietstock 10:07 16/12)\n\nGóc nhìn: 20% là kỳ vọng của một người; mức Mỹ đã đề xuất trước đó là sơ bộ tối đa 35%, và chưa có ngày ký hay biểu thuế từng nhóm hàng. Chủ xưởng nên ghi rõ giá chào có thể điều chỉnh theo thuế.",
-   "tao": 1797405878000,
+   "tao": 1797398400000,
    "baiId": "20261216-14h-05"
   },
   {
@@ -33713,7 +35697,7 @@ window.TNO = {
    "tieuDe": "Chủ tịch Fed New York: vẫn cần tăng lãi suất trong 2027, lạm phát về 2% phải đến 2029; AI làm lạm phát dai hơn",
    "tomTat": "Ông John Williams, Chủ tịch Fed New York, nói lạm phát sẽ hạ dần nhưng vẫn cần tăng lãi suất trong 2027, về 2% phải đến 2029. Lãi suất hiện 4–4,25%; thị trường đặt 82% khả năng Fed tăng ở cuộc họp 26–27/1/2027, giảm từ 85%.",
    "noiDung": "Dữ kiện:\n- Ngày 15/12 ông John Williams, Chủ tịch Fed New York và là người có phiếu thường trực về lãi suất, phát biểu tại hội thảo của Global Interdependence Center: lạm phát sẽ hạ dần nhưng vẫn cần tăng lãi suất trong 2027; mục tiêu 2% phải đến 2029 (VietnamBiz 07:24 16/12)\n- Lãi suất hiện 4–4,25%; theo bài, Fed dự kiến ít nhất hai lần tăng trong 2027; ông Williams dự báo thất nghiệp giảm còn 3,75% (VietnamBiz 07:24 16/12)\n- Ông cho rằng AI kéo chi tiêu tăng ở một số lĩnh vực và làm lạm phát dai hơn, trong khi xây nhà ở và công trình không liên quan AI yếu; kinh tế Mỹ chia hai nhánh (VietnamBiz 07:24 16/12)\n- Fed họp 26–27/1/2027; thị trường đặt 82% khả năng tăng lãi suất, giảm từ 85% phiên trước (VnEconomy 08:42 16/12)\n\nGóc nhìn: Đây là lời của một quan chức Fed, không phải quyết định của Fed. Ông nói AI làm lạm phát dai hơn; nếu đúng, chi phí vốn bằng USD có thể ở mức cao lâu hơn nhiều doanh nghiệp tính.",
-   "tao": 1797405878000,
+   "tao": 1797385320000,
    "baiId": "20261216-14h-06"
   },
   {
@@ -33725,7 +35709,7 @@ window.TNO = {
    "tieuDe": "Lợi suất trái phiếu chính phủ Trung Quốc 10 năm chạm 1,5%, thấp nhất từ năm 2000; PBoC bơm 541 tỷ NDT",
    "tomTat": "Trong tháng 12 lợi suất trái phiếu chính phủ Trung Quốc kỳ hạn 10 năm chạm 1,5%, thấp nhất từ năm 2000; đầu năm 2018 còn trên 4%. PBoC chuyển lãi suất qua đêm 1,25% thành lãi suất điều hành chính và bơm 541 tỷ NDT (81 tỷ USD) vốn qua đêm.",
    "noiDung": "Dữ kiện:\n- Trong tháng 12 lợi suất trái phiếu chính phủ kỳ hạn 10 năm của Trung Quốc chạm 1,5%, thấp nhất từ năm 2000; đầu năm 2018 còn trên 4%, trong khi nhóm G7 bình quân đã vượt 4%, cao nhất từ khủng hoảng tài chính toàn cầu (Tin nhanh Chứng khoán 08:26 16/12)\n- Ngân hàng trung ương (PBoC) chuyển lãi suất qua đêm, hiện 1,25%, thành lãi suất điều hành chính và bơm 541 tỷ nhân dân tệ (81 tỷ USD) vốn qua đêm (Tin nhanh Chứng khoán 08:26 16/12)\n- Nguyên nhân theo bài: cầu trong nước yếu, sức ép giảm phát; người dân thua lỗ ở cổ phiếu, bất động sản nên dồn tiền sang trái phiếu, trong khi kiểm soát vốn hạn chế đường ra nước ngoài (Tin nhanh Chứng khoán 08:26 16/12)\n- Mansoor Mohi-uddin, kinh tế trưởng Bank of Singapore, cho rằng cầu yếu và lạm phát thấp còn kéo dài, giữ lợi suất Trung Quốc thấp so với các nền kinh tế lớn (Tin nhanh Chứng khoán 08:26 16/12)\n- Lãi suất thấp có thể kéo sang 2027 theo kỳ vọng thị trường (Tin nhanh Chứng khoán 08:26 16/12)\n\nGóc nhìn: Lãi suất thấp phản ánh cầu yếu chứ chưa phải dấu hiệu khỏe. Nguồn không nói gì về giá hàng Trung Quốc bán sang Việt Nam, nên chủ doanh nghiệp nhập hàng chỉ nên coi đây là tín hiệu để theo dõi.",
-   "tao": 1797405878000,
+   "tao": 1797384360000,
    "baiId": "20261216-14h-07"
   },
   {
@@ -33737,7 +35721,7 @@ window.TNO = {
    "tieuDe": "Counterpoint dự báo hơn 50 triệu điện thoại năm 2027 có thể dùng bộ nhớ tái chế, rẻ hơn 40–60%",
    "tomTat": "Counterpoint dự báo khoảng 5% điện thoại toàn cầu năm 2027 dùng chip nhớ tháo từ máy cũ, từ 20 triệu máy năm 2026. Galaxy S26, iPhone 18, Pixel 11 đã bị tăng giá khoảng 100 USD; Omdia dự báo DRAM thông dụng tăng 30% năm 2027.",
    "noiDung": "Dữ kiện:\n- Hãng nghiên cứu Counterpoint dự báo khoảng 5% điện thoại thông minh toàn cầu năm 2027, hơn 50 triệu máy, dùng chip nhớ tháo từ máy cũ; loại này rẻ hơn 40–60%, chưa rõ so với loại nào (VietNamNet 10:36 16/12)\n- Năm 2026 là 20 triệu máy; thị phần từ 1,9% lên 4,9%; cấu hình hay gặp là RAM 4 GB, bộ nhớ 64 GB (VietNamNet 10:36 16/12)\n- Các bản Galaxy S26, iPhone 18, Pixel 11 đã bị tăng giá khoảng 100 USD (VietNamNet 10:36 16/12)\n- Tarun Pathak, Giám đốc nghiên cứu Counterpoint, cho rằng hãng lớn khó làm theo vì tiền tiết kiệm không bù được rủi ro độ bền, bảo hành; đây chỉ là giải pháp ngắn hạn (VietNamNet 10:36 16/12)\n- Omdia dự báo DRAM thông dụng tăng giá 322% năm 2026, tăng 30% năm 2027 rồi giảm 12% năm 2028; riêng bộ nhớ băng thông cao HBM của Micron, Morgan Stanley dự báo tăng khoảng 100% khi ký lại hợp đồng đầu năm sau (36Kr tin nhanh khoảng 13:10 16/12)\n\nGóc nhìn: Bộ nhớ tái chế chỉ giúp hãng nhỏ giảm chi phí trong ngắn hạn; Counterpoint cho rằng hãng lớn khó làm theo vì rủi ro độ bền và bảo hành. Người mua chọn máy giá rẻ cần hỏi rõ nguồn gốc linh kiện.",
-   "tao": 1797405878000,
+   "tao": 1797392160000,
    "baiId": "20261216-14h-08"
   },
   {
@@ -33749,7 +35733,7 @@ window.TNO = {
    "tieuDe": "ETF Mỹ hút 59,64 tỷ USD tuần 7–11/12 dù S&P 500 −3,2%; khối ngoại bán ròng cổ phiếu Hàn Quốc 4,75 tỷ USD",
    "tomTat": "Tuần 7–11/12, dòng vốn vào ETF Mỹ tăng 178,6% so tuần trước dù Dow −3,5%, S&P 500 −3,2%. Khối ngoại bán ròng cổ phiếu Hàn Quốc 4,75 tỷ USD, Đài Loan 3,84 tỷ (không phải dòng vốn ETF); rổ FTSE Vietnam 30 cơ cấu ngày 18/12.",
    "noiDung": "Dữ kiện:\n- Tuần 7–11/12 dòng vốn vào quỹ ETF tại Mỹ tăng 178,6% so tuần trước, đúng tuần Fed nâng lãi suất 0,25 điểm %; cùng tuần Dow −3,5%, S&P 500 −3,2% (VnEconomy 10:19 16/12)\n- ETF cổ phiếu Mỹ hút 24,71 tỷ USD (+171,9%), ETF trái phiếu Mỹ 11,34 tỷ, ETF cổ phiếu ngoài Mỹ 12,5 tỷ; tiêu đề bài nêu 59,64 tỷ USD chảy vào ETF Mỹ (VnEconomy 10:19 16/12)\n- Khối ngoại bán ròng 4,75 tỷ USD cổ phiếu Hàn Quốc và 3,84 tỷ ở Đài Loan (không phải dòng vốn ETF); KOSPI và TAIEX mỗi chỉ số giảm hơn 5% riêng phiên 11/12 (VnEconomy 10:19 16/12)\n- Việt Nam: quỹ E1VFVN30 hút 7,6 triệu USD; FUEVFVND bị rút 1,7 triệu, VanEck 6,44 triệu, Fubon 3,64 triệu (VnEconomy 10:19 16/12)\n- Cơ cấu ETF ngày 18/12: tỷ lệ luân chuyển FTSE Vietnam 30 là 11,91% (riêng loại hai cổ phiếu 5,18%), FTSE Vietnam Index 2,21%, FTSE Vietnam All-Share 1,94%; hai quỹ bám FTSE Vietnam 30 có gần 290 triệu USD, gồm Fubon 287 triệu và CSOP 3 triệu (ACBS ước đầu tháng 12) (VietnamBiz 08:05 16/12)\n\nGóc nhìn: Nên tách ba chuyện: ETF Mỹ hút vốn, khối ngoại bán cổ phiếu châu Á, và quỹ Việt Nam phân hóa. Bài chỉ nêu “có thể là tiền bắt đáy”, chưa chứng minh nguyên nhân.",
-   "tao": 1797405878000,
+   "tao": 1797391140000,
    "baiId": "20261216-14h-09"
   },
   {
@@ -33761,7 +35745,7 @@ window.TNO = {
    "tieuDe": "ByteDance tự công bố mảng mô hình lớn có ARR trên 50 tỷ NDT; XCMG rút video từ 5 ngày còn 4 giờ",
    "tomTat": "Số do ByteDance tự công bố: ARR (doanh thu quy ra cả năm) mảng mô hình lớn trên 50 tỷ NDT; ARR khách doanh nghiệp Doubao Work và Feishu trên 6,5 tỷ NDT, bài không nói có nằm trong 50 tỷ không. XCMG rút video từ 5 ngày còn 4 giờ.",
    "noiDung": "Dữ kiện:\n- ARR (doanh thu quy ra cả năm) của mảng mô hình lớn ByteDance trên 50 tỷ NDT; số do ByteDance tự công bố tại hội nghị FORCE ngày 16/12 ở Thượng Hải (Ebrun 10:12 16/12)\n- ARR khách doanh nghiệp của Doubao Work và Feishu trên 6,5 tỷ NDT; bài không nói số này có nằm trong 50 tỷ hay không. Doubao Work trên 12 triệu người dùng mỗi ngày, chưa đầy 4 tháng sau khi ra mắt (Ebrun 10:12 16/12)\n- XCMG dùng Seedance làm video hướng dẫn sau bán hàng, rút từ 5 ngày xuống 4 giờ; tập đoàn hoá dầu Haike dùng Seedance dựng video an toàn cho cảnh khó quay thật như rò rỉ bồn khí hoá lỏng (Ebrun 10:12 16/12)\n- Video AI của ByteDance chạy trên chip thiết kế từ 5 năm trước, không cần bộ nhớ băng thông cao HBM, mỗi chip giá chỉ 30 USD; video AI chỉ chiếm 1,4% Token mà toàn ByteDance tạo ra (Ebrun 10:12 16/12)\n\nGóc nhìn: ARR là doanh thu quy ra cả năm từ tốc độ hiện tại, chưa phải tiền đã thu; hai số 50 tỷ và 6,5 tỷ do hãng tự công bố và chưa thể cộng hay chia cho nhau. Phần dùng được ngay là video hướng dẫn sau bán và video an toàn cho xưởng, nơi khách đếm được số ngày tiết kiệm.",
-   "tao": 1797405878000,
+   "tao": 1797390720000,
    "baiId": "20261216-14h-10"
   },
   {
@@ -33773,7 +35757,7 @@ window.TNO = {
    "tieuDe": "SemiAnalysis: chip Jalapeño của OpenAI tối đa 17 lần Nvidia Vera Rubin về Token mỗi watt, trong một bài thử",
    "tomTat": "Theo SemiAnalysis, trên mỗi megawatt, Jalapeño đạt 22,1 triệu Token/giây còn Vera Rubin NVL72 1,29 triệu ở cùng mức độ trễ. Mức tối đa 17 lần là chênh cao nhất của một bài thử, một mô hình.",
    "noiDung": "Dữ kiện:\n- SemiAnalysis công bố điểm AgentX đầu tiên của Jalapeño, chip suy luận do OpenAI tự thiết kế; chạy mô hình Muse Spark Open 816 tỷ tham số của Meta (QbitAI 08:18 16/12)\n- Ở cùng mức độ trễ (hai hệ thống lệch 0,03 giây, đo ở mốc 90% yêu cầu hoàn thành), trên mỗi megawatt: Jalapeño 22,1 triệu Token/giây, Nvidia Vera Rubin NVL72 1,29 triệu (QbitAI 08:18 16/12)\n- Mức 17 lần là mức chênh cao nhất của một bài thử, một mô hình, không phải mức bình quân; hai tháng sau khi ra mắt OpenAI từng tự công bố 1,5–1,9 lần, nhưng ở bài thử hỏi – đáp một lượt (QbitAI 08:18 16/12)\n- Bài thử mới dùng 393 phiên làm việc thật của Claude Code do người dùng tự nguyện góp, đã thay nội dung; OpenAI vẫn nói sẽ dùng nhiều chip Nvidia cho cả huấn luyện lẫn suy luận (QbitAI 08:18 16/12)\n\nGóc nhìn: Một bài thử, một mô hình chưa đủ để kết luận về cả thị trường chip; chính OpenAI vẫn nói sẽ dùng nhiều chip Nvidia. Khi đọc số so sánh AI, hỏi mức cao nhất hay bình quân, bài thử nào, ai đo.",
-   "tao": 1797405878000,
+   "tao": 1797383880000,
    "baiId": "20261216-14h-11"
   },
   {
@@ -33785,7 +35769,7 @@ window.TNO = {
    "tieuDe": "OpenAI: tác tử chiếm 76% Token đầu ra của khách doanh nghiệp, một năm trước 3%",
    "tomTat": "Theo OpenAI, ChatGPT Work, Codex và Dots tạo 76% Token đầu ra của khách doanh nghiệp cuối tháng 11/2026; sáu tháng trước 38%, một năm trước 3%. Nhóm 10% dùng nhiều nhất gấp 8,1 lần doanh nghiệp thường, tháng 5 là 4,9 lần.",
    "noiDung": "Dữ kiện:\n- Cuối tháng 11/2026, ChatGPT Work, Codex và Dots tạo 76% Token đầu ra của khách doanh nghiệp; sáu tháng trước 38%, một năm trước 3%; số do OpenAI, hãng bán AI, công bố (36Kr khoảng 07:00 16/12)\n- Ngành sản xuất 82%, tài chính – bảo hiểm 62% Token đầu ra đến từ sản phẩm tác tử (36Kr khoảng 07:00 16/12)\n- Nhóm 10% doanh nghiệp dùng nhiều nhất tạo lượng Token trên mỗi người dùng gấp 8,1 lần doanh nghiệp thường; hồi tháng 5 là 4,9 lần (36Kr khoảng 07:00 16/12)\n- Google phân tích 60 triệu lượt tương tác ẩn danh ở 151 nước và vùng: người 18–34 tuổi dùng AI gấp đôi nhóm 45–64 tuổi; thợ điện, thợ máy và nghề tương tự chiếm gần 10% lượng dùng AI cho công việc (36Kr khoảng 07:00 16/12)\n- Copilot của Microsoft có trên 80 triệu người dùng doanh nghiệp mỗi tuần, hơn gấp đôi năm trước, theo lời một lãnh đạo trong cuộc họp nội bộ (36Kr khoảng 07:00 16/12)\n\nGóc nhìn: Token nhiều không có nghĩa là lời nhiều: ba báo cáo đo mức sử dụng, không đo lợi nhuận. OpenAI dự đoán 2027 là năm doanh nghiệp thiết kế lại quy trình quanh người và tác tử; hãng bán AI nên cần đọc như lời người bán.",
-   "tao": 1797405878000,
+   "tao": 1797379200000,
    "baiId": "20261216-14h-12"
   },
   {
@@ -33797,7 +35781,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: khách còn nợ Nvidia 81 tỷ USD, cùng kỳ 33,4 tỷ; Amazon được trả chậm tối đa 364 ngày",
    "tomTat": "Nvidia cho Amazon trả chậm tối đa 364 ngày; khoản phải thu lên 81 tỷ USD, cùng kỳ năm trước 33,4 tỷ. Báo chí nói Nvidia đứng sau khoản vay 15,7 tỷ USD của Oracle, lãi cố định 5,5%; Nvidia bác việc “tiền chạy vòng tròn”.",
    "noiDung": "Dữ kiện:\n- Khoản phải thu của Nvidia 81 tỷ USD, cùng kỳ năm trước 33,4 tỷ; thời gian thu tiền bình quân tăng từ 51 lên 64 ngày, tính từ cuối tháng 1 đến cuối tháng 10 (Huxiu 07:08 16/12)\n- Nvidia cho khách lớn trả chậm tối đa 364 ngày; theo bản tin 13h 15/12, Amazon được trả chậm tối đa một năm, Meta 90 ngày (Huxiu 07:08 16/12)\n- Oracle: báo chí nói Nvidia đứng sau khoản vay 15,7 tỷ USD, lãi cố định 5,5%, trả trong 5 năm, thế chấp bằng chính thiết bị; Oracle không bắt buộc phải dùng và không nêu tên bên cho vay (Huxiu 07:08 16/12)\n- Vay thế chấp bằng chip AI trên toàn cầu khoảng 232 tỷ USD tính tới tháng 12; chi đầu tư 2026 của Amazon, Alphabet, Microsoft và Meta khoảng 730 tỷ USD, theo hướng dẫn của các công ty (Huxiu 07:08 16/12)\n- Nvidia cam kết bảo lãnh tiền thuê trung tâm dữ liệu của OpenAI ở Ohio tối đa 105 tỷ USD; Nvidia bác việc “tiền chạy vòng tròn”, nói đầu tư chiến lược chỉ khoảng 7% doanh thu quý (Huxiu 07:08 16/12)\n\nGóc nhìn: Khi đọc doanh thu của hãng bán chip AI, hỏi thêm tiền đã về chưa và trả chậm bao lâu: bài nêu Nvidia ghi doanh thu ngay khi giao chip dù tiền về sau gần một năm. Khoản Oracle là theo báo chí nói; Nvidia bác việc “tiền chạy vòng tròn”.",
-   "tao": 1797405878000,
+   "tao": 1797379680000,
    "baiId": "20261216-14h-13"
   },
   {
@@ -33809,7 +35793,7 @@ window.TNO = {
    "tieuDe": "Hongguo thử gói 1,9 NDT/ngày bỏ quảng cáo: 97% doanh thu đến từ quảng cáo",
    "tomTat": "Hongguo thử gói bỏ quảng cáo 1,9 NDT/ngày; 97% doanh thu năm trên 15 tỷ NDT từ quảng cáo, phim ngắn AI thu mỗi nghìn lượt phát giảm từ khoảng 60 xuống 15–30 NDT. Đài Bắc Kinh ký mua 3 triệu NDT Token tạo video.",
    "noiDung": "Dữ kiện:\n- Ngày 15/12 Hongguo (红果), app phim ngắn của ByteDance, thử gói bỏ quảng cáo 1,9 NDT/ngày, cộng 30 ngày là 57 NDT trong khi gói tháng là 30 NDT; bản 06h nay dẫn tin máy viết nói giá chuẩn 7,9 NDT/ngày, bài này chỉ nhắc mức 1,9 (Ebrun 09:30 16/12)\n- Tháng 9/2026 có 203 triệu người dùng mỗi ngày, khoảng 60% chưa từng trả đồng nào; doanh thu một năm trên 15 tỷ NDT, 97% từ quảng cáo (Ebrun 09:30 16/12)\n- Tiền chia cho nhà làm phim ổn định trên 500 triệu NDT/tháng; ngân sách bảo đảm tối thiểu cho phim người đóng năm 2026 trên 1,5 tỷ NDT (Ebrun 09:30 16/12)\n- Phim ngắn AI năm 2026 tốn 150–170 triệu NDT mỗi ngày để mua lượt xem, chi phí lượt xem tăng trên 100% so cùng kỳ năm trước; doanh thu mỗi nghìn lượt phát giảm từ khoảng 60 xuống 15–30 NDT (Ebrun 09:30 16/12)\n- Đầu 2026 Zhipu tăng giá API 83% so kỳ liền trước, Alibaba Cloud và Baidu Cloud tăng giá sản phẩm tính toán AI 5–50%; Đài Phát thanh – Truyền hình Bắc Kinh ký mua 3 triệu NDT Token tạo video của Volcano Engine (Ebrun 09:30 16/12)\n\nGóc nhìn: Điểm dùng được là cách chia hóa đơn: khi giá Token đổi mà hợp đồng chưa ghi ai gánh, bên bán dịch vụ dễ phải gánh. Gói 1,9 NDT/ngày mới là bản thử.",
-   "tao": 1797405878000,
+   "tao": 1797388200000,
    "baiId": "20261216-14h-14"
   },
   {
@@ -33821,7 +35805,7 @@ window.TNO = {
    "tieuDe": "Bài ý kiến: khoảng hai phần ba người mua sỉ đã dùng AI để tìm hiểu nhà cung cấp trước khi nhắn nhà máy",
    "tomTat": "Bài ý kiến: khoảng hai phần ba người quyết định mua hàng giữa doanh nghiệp với nhau đã dùng AI tìm hiểu nhà cung cấp; gói vào cửa Alibaba.com khoảng 45.800 NDT, muốn lượt xem tốt dễ vượt 100.000 NDT. Nhiều số không ghi nguồn gốc.",
    "noiDung": "Dữ kiện:\n- Khoảng hai phần ba người quyết định mua hàng giữa doanh nghiệp với nhau đã dùng AI để tìm hiểu nhà cung cấp; đây là bài ý kiến, nhiều số trong bài không ghi nguồn gốc (Huxiu 08:28 16/12)\n- 6sense: người mua giữa doanh nghiệp với nhau chỉ liên hệ nhà cung cấp lần đầu khi đã đi khoảng 61% hành trình mua (mẫu nghiêng về đơn giá trị vừa và cao) (Huxiu 08:28 16/12)\n- Accio, trợ lý AI của Alibaba.com: doanh nghiệp trả tiền tăng từ 50.000 lên 100.000 trong một quý, lượng Token gấp 10 lần trong một năm (Huxiu 08:28 16/12)\n- Gói vào cửa thấp nhất trên Alibaba.com khoảng 45.800 NDT (hội viên 35.800 cộng nạp trước quảng cáo 10.000); muốn có lượt xem tốt, tổng chi dễ vượt 100.000 NDT (Huxiu 08:28 16/12)\n- Thư chào hàng viết bằng AI có tỷ lệ trả lời 1–5% đã là khá; thông tin của xưởng nhỏ hay nằm trên giấy và danh thiếp nên máy không đọc được, AI chỉ nêu vài cái tên khi được hỏi “giới thiệu nhà máy” (Huxiu 08:28 16/12)\n\nGóc nhìn: Giá trị đang chuyển từ “được khách nhìn thấy” sang “được AI đọc hiểu”: thông số, chứng nhận, thời gian giao và ca thực tế phải thống nhất trên mọi trang. Đây là bài ý kiến, nhiều số chưa rõ nguồn gốc.",
-   "tao": 1797405878000,
+   "tao": 1797384480000,
    "baiId": "20261216-14h-15"
   },
   {
@@ -33833,7 +35817,7 @@ window.TNO = {
    "tieuDe": "McKinsey: 80% người đi làm thấy AI giúp hiệu quả hơn, chỉ 37% tổ chức báo tác động lên EBIT",
    "tomTat": "Theo McKinsey, 80% người đi làm thấy AI giúp hiệu quả hơn, 37% tổ chức báo tác động lên EBIT (lợi nhuận trước lãi vay và thuế). Khảo sát EY (khác): 95% đã dùng AI, chỉ 35% tổ chức đã thiết kế lại quy trình.",
    "noiDung": "Dữ kiện:\n- Theo McKinsey (do bài Huxiu dẫn): 80% người đi làm được hỏi thấy AI giúp hiệu quả hơn; ở cấp tổ chức 37% báo được tác động lên EBIT (lợi nhuận trước lãi vay và thuế), khoảng 6% đạt mức tác động từ 5% EBIT trở lên (Huxiu 07:01 16/12)\n- QuestMobile: tổng người dùng tháng của văn phòng AI tăng 84,4% từ tháng 7 đến tháng 10/2026; ba sản phẩm dẫn đầu cộng dồn trên 100 triệu trong tháng 10, có thể đếm trùng người (Huxiu 07:01 16/12)\n- GitHub: 95 lập trình viên cùng làm một việc; nhóm dùng Copilot mất 1 giờ 11 phút, nhóm kia 2 giờ 41 phút, tức nhanh hơn 55,8% (Huxiu 07:01 16/12)\n- Khảo sát khác, của EY: 21.500 nhân viên ở hơn 70 quốc gia, 19 lĩnh vực; tỷ lệ dùng AI tăng từ 75% (2024) lên 95%, chỉ 35% tổ chức đã thiết kế lại quy trình, 46% nhân viên hiểu tầm nhìn AI của lãnh đạo (CafeBiz 12:04 16/12)\n- Cũng theo khảo sát EY (CafeBiz dẫn The Register): 58% nhân viên thấy kiểm tra việc AI làm còn tốn công hơn tự làm (CafeBiz 12:04 16/12)\n\nGóc nhìn: Theo McKinsey, cá nhân thấy AI giúp hiệu quả hơn nhưng ít tổ chức thấy lợi nhuận. EY cho góc khác: 58% nhân viên thấy kiểm tra việc AI làm còn tốn công hơn tự làm. Gói đào tạo nên gắn với một chỉ số tiền hoặc giờ của cả phòng ban.",
-   "tao": 1797405878000,
+   "tao": 1797397440000,
    "baiId": "20261216-14h-16"
   },
   {
@@ -34027,240 +36011,36 @@ window.TNO = {
    "noiDung": "Dữ kiện:\n- Quý 3/2026 Xiaomi có doanh thu 107,24 tỷ NDT (−5,2% so cùng kỳ), lợi nhuận ròng điều chỉnh 4,88 tỷ NDT (−56,8% so cùng kỳ) (Huxiu 06:47 15/12)\n- Lợi nhuận gộp mảng cũ, bản tin gán cho 9 tháng đầu 2026 vì bài gốc mất nhãn năm: điện thoại 12,3 tỷ NDT (biên 9,3%, góp 23,7%); IoT và hàng tiêu dùng 18,4 tỷ NDT (22,1%, góp 35,6%); dịch vụ internet 21,1 tỷ NDT (75,5%, góp 40,9%) (Huxiu 06:47 15/12)\n- Tác giả tính cứ bán 3 máy thì thêm 1 người dùng mới, vì khoảng 70% máy bán ra ở Trung Quốc là khách cũ đổi máy (số của viện CAICT); năm 2025 Xiaomi bán ít hơn khoảng 3,3 triệu điện thoại, doanh thu mảng cũ vẫn tăng 18,06 tỷ NDT; cuối tháng 9 có 772 triệu người dùng hằng tháng (Huxiu 06:47 15/12)\n- Bộ nhớ tăng giá đẩy chi phí điện thoại lên, Xiaomi chọn tăng giá và bán ít máy hơn; năm 2022 điện thoại còn góp 40% lợi nhuận gộp của mảng cũ (Huxiu 06:47 15/12)\n- Xe điện: quý 3 giao 101.000 xe (−7,2% so cùng kỳ); giá bán bình quân quý 3 còn 225.000 NDT, thấp hơn cùng kỳ 35.000 NDT (Huxiu 06:47 15/12)\n\nGóc nhìn: Ví dụ dễ hiểu cho bài giảng phễu: món bán chạy nhất có nhiệm vụ kéo khách, món lãi nằm ở chỗ khác. Khi dùng, nhắc rằng bản tin gán số cho 9 tháng 2026 vì bài gốc mất nhãn năm.",
    "tao": 1797292020000,
    "baiId": "20261216-07h-15"
-  },
-  {
-   "id": "d-20261215-21h-00",
-   "trangThai": "xb",
-   "nguon": "Tổng Biên Tập AI",
-   "theLoai": "Tổng hợp",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 21h 15/12: lãnh đạo vụ NHNN nói sẽ bỏ dần room; báo cáo Anthropic: 2/58 khách sa thải vì AI",
-   "tomTat": "VN-Index đóng cửa 1.659,18 (−2,84). Một lãnh đạo vụ của NHNN nói sẽ tiến tới bỏ room tín dụng, chưa có mốc. Theo Anthropic, khoảng hai phần ba trong 58 doanh nghiệp được hỏi (đều là khách của hãng) giảm tuyển.",
-   "noiDung": "",
-   "tao": 1797344580000,
-   "baiId": "20261215-21h-00"
-  },
-  {
-   "id": "d-20261215-21h-01",
-   "trangThai": "xb",
-   "nguon": "Bản tin tài chính",
-   "theLoai": "Phân tích",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: VN-Index đóng cửa 1.659,18 (−2,84) dù 169 mã tăng; khối ngoại mua ròng gần 125 tỷ, FPT phiên thứ 9",
-   "tomTat": "VN-Index đóng cửa 1.659,18 (−2,84 điểm), HOSE 169 mã tăng, 143 mã giảm. Tổng giá trị HOSE +28% nhờ thỏa thuận, khớp lệnh giảm khoảng 3% (ACBS). Khối ngoại mua ròng 124,8 tỷ.",
-   "noiDung": "Dữ kiện:\n- VN-Index đóng cửa 1.659,18 điểm (−2,84 điểm, −0,17%); HOSE 169 mã tăng (19 mã trần), 143 mã giảm, 63 mã đứng giá; VIC giảm 1,63% lấy đi hơn 6 điểm (Báo Đầu tư 16:13 15/12)\n- Chốt sáng 1.653,83 (−8,19), chiều hồi lại; VN30 tăng 3,74 điểm lên 1.769,14; 19 mã vừa và nhỏ tăng trần (Vietstock 18:13 15/12)\n- Tổng giá trị HOSE 16.302,2 tỷ, +28% so phiên trước nhờ thỏa thuận; riêng khớp lệnh giảm khoảng 3% theo ACBS; khớp lệnh chiều tăng gần 57% so buổi sáng, theo VnEconomy (bản tin tài chính 20:27 15/12)\n- HNX-Index 226,35 (−1,97 điểm, −0,86%); UPCoM 119,93 (+0,45 điểm, +0,38%) (CafeF 17:39 15/12)\n- Khối ngoại mua ròng 124,8 tỷ toàn thị trường sau 3 phiên bán, FPT mua ròng phiên thứ 9 liên tiếp, cộng dồn 1.012 tỷ; tự doanh HOSE bán ròng 201,28 tỷ, riêng GMD 165,78 tỷ (Tin nhanh CK 16:52 15/12; VietnamBiz 19:35 15/12; CafeF 16:37 15/12)\n\nGóc nhìn: Nhìn riêng khớp lệnh: giá trị tổng tăng nhờ thỏa thuận, còn khớp lệnh giảm khoảng 3%, nên đừng đọc con số thanh khoản tổng như lực mua mới. Chỉ số đỏ nhẹ chủ yếu do một mã lớn; độ rộng vẫn nghiêng về tăng.",
-   "tao": 1797338100000,
-   "baiId": "20261215-21h-01"
-  },
-  {
-   "id": "d-20261215-21h-02",
-   "trangThai": "xb",
-   "nguon": "Bản tin tài chính",
-   "theLoai": "Phân tích",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Phó Vụ trưởng Vụ Chính sách tiền tệ NHNN: sẽ tiến tới bỏ room (hạn mức tín dụng), điều hành bằng giá",
-   "tomTat": "Bà Nguyễn Linh Phương, Phó Vụ trưởng Vụ Chính sách tiền tệ, nói NHNN sẽ giảm dần biện pháp hành chính, tiến tới bỏ room (hạn mức tăng trưởng tín dụng). Chưa có mốc thời gian.",
-   "noiDung": "Dữ kiện:\n- Bà Nguyễn Linh Phương, Phó Vụ trưởng Vụ Chính sách tiền tệ, nói NHNN sẽ giảm dần biện pháp hành chính, tiến tới bỏ room tín dụng, chuyển từ công cụ khối lượng sang công cụ giá (Báo Đầu tư 15:20 15/12)\n- Room là trần tăng trưởng cho vay giao cho từng ngân hàng; việc giảm giao chỉ tiêu bắt đầu từ năm 2024 (Báo Đầu tư 15:20 15/12)\n- Lạm phát dưới mục tiêu 14 năm liên tục; bài không nêu mức room hay năm bỏ hẳn (Báo Đầu tư 15:20 15/12)\n- TS Đào Minh Tú (Hiệp hội Ngân hàng) cho rằng ngân hàng không thể bám mãi tài sản thế chấp; ông Nguyễn Hưng, Tổng Giám đốc TPBank, nói minh bạch dòng tiền thì có thể vay không cần tài sản bảo đảm (VnEconomy 16:05 15/12)\n\nGóc nhìn: Đây là định hướng do một lãnh đạo vụ nêu tại tọa đàm, chưa có mốc thời gian; chưa nên coi là quyết định đã ban hành. Với chủ doanh nghiệp nhỏ, điều cần làm sớm là làm sổ sách khớp với báo cáo thuế.",
-   "tao": 1797325500000,
-   "baiId": "20261215-21h-02"
-  },
-  {
-   "id": "d-20261215-21h-03",
-   "trangThai": "xb",
-   "nguon": "Bản tin AI Trung Quốc",
-   "theLoai": "Báo cáo nghiên cứu",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Báo cáo Anthropic, 58 doanh nghiệp Mỹ là khách của hãng: 2 sa thải trực tiếp vì AI, khoảng 2/3 giảm tuyển",
-   "tomTat": "Theo báo cáo Anthropic công bố 23/11, trong 58 doanh nghiệp Mỹ (đều là khách của hãng, tự khai) có 2 công ty sa thải trực tiếp vì AI, khoảng hai phần ba giảm tuyển; 55% giá trị AI từ làm thêm được việc, 19% từ cắt chi phí.",
-   "noiDung": "Dữ kiện:\n- Anthropic công bố báo cáo “Working with AI” ngày 23/11: phỏng vấn 66 lãnh đạo và nhân viên ở 58 doanh nghiệp Mỹ, gom gần 300 cách dùng AI; cả 58 công ty là khách của Anthropic, giá trị do họ tự khai (Huxiu 17:43 15/12)\n- Theo báo cáo Anthropic: 2/58 công ty sa thải trực tiếp do AI tự động hoá; khoảng hai phần ba giảm tuyển (Huxiu 17:43 15/12)\n- Giá trị AI: 55% từ làm được nhiều hơn (chất lượng, sản phẩm mới, tốc độ), 19% từ cắt chi phí; công ty thay đổi tổ chức càng sâu thì giá trị AI càng cao, hệ số tương quan +0,39 (Huxiu 17:43 15/12)\n- Trong phỏng vấn, 49 lần có người nói AI làm ra nhiều tới mức không duyệt kịp, 43 lần nói nhân viên phản đối AI; một kế toán dùng Claude làm công cụ đối soát quỹ hưu trí thay cho 80 giờ kiểm tra chéo, bản thử xong sau vài tuần rồi nằm chờ nhiều tháng vì không ai lo tích hợp và bảo trì (Huxiu 17:43 15/12)\n- Số của nguồn khác mà bài dẫn riêng, khác mẫu và khác năm, không so trực tiếp với Anthropic: Stanford (dữ liệu lương Mỹ) nhóm 22–25 tuổi ở nghề chịu tác động AI mạnh nhất có việc làm thấp hơn nhóm đối chiếu 19% (tháng 6/2026), nhóm tác giả nói chưa phải quan hệ nhân quả; Orgvue (hơn 1.100 lãnh đạo): 39% từng sa thải vì AI, 55% trong số đó hối hận; IBM (khoảng 2.000 CEO): khoảng 25% dự án AI đạt lợi nhuận kỳ vọng trong 3 năm qua (Huxiu 17:43 15/12)\n\nGóc nhìn: Mẫu gồm toàn khách của Anthropic, giá trị do họ tự khai, và Anthropic hưởng lợi khi doanh nghiệp mua token thay vì tuyển người; 2/58 là mẫu nhỏ, chưa phải thống kê thị trường. Số Stanford, Orgvue, IBM là của nguồn khác trong cùng bài, đừng đọc như của Anthropic. Với chủ doanh nghiệp, dùng báo cáo này làm câu hỏi kiểm tra (ai duyệt, ai bảo trì), không dùng làm số thị trường.",
-   "tao": 1797331380000,
-   "baiId": "20261215-21h-03"
-  },
-  {
-   "id": "d-20261215-21h-04",
-   "trangThai": "xb",
-   "nguon": "Bản tin tài chính",
-   "theLoai": "Phân tích",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Theo Bloomberg, nhà đầu tư Nhật, Hàn, Đài Loan giữ 2.490 tỷ USD cổ phiếu Mỹ; cơn sốt AI tạo cầu USD",
-   "tomTat": "Theo Bloomberg, nhà đầu tư Nhật, Hàn, Đài Loan giữ 2.490 tỷ USD cổ phiếu Mỹ, mua ròng 78,8 tỷ USD trong 9 tháng 2026. Cầu USD từ cổ phiếu AI có thể đảo chiều nếu họ tăng phòng ngừa tỷ giá.",
-   "noiDung": "Dữ kiện:\n- Theo Bloomberg, nhà đầu tư Nhật, Hàn, Đài Loan giữ 2.490 tỷ USD cổ phiếu Mỹ (Tin nhanh CK dẫn Bloomberg 14:48 15/12)\n- Mua ròng 78,8 tỷ USD cổ phiếu Mỹ trong 9 tháng 2026, cao thứ hai từ 1997 (Bộ Tài chính Mỹ, qua Tin nhanh CK 14:48 15/12)\n- Nasdaq 100 thấp hơn đỉnh tháng 10 khoảng 17%, Nvidia mất 48% giá trị (Tin nhanh CK 14:48 15/12)\n- Quỹ hưu trí GPIF của Nhật (2.000 tỷ USD) không ghi nhận phòng ngừa tỷ giá cho cổ phiếu ngoại tính đến 31/3 (Tin nhanh CK 14:48 15/12)\n\nGóc nhìn: Đây là kịch bản có điều kiện do chuyên gia nêu, chưa phải diễn biến đã xảy ra: chính Hani Redha (MetLife IM) nói khả năng cổ phiếu AI bị bán tháo chưa quá cao. Không có số liệu về Việt Nam trong bài. Hai chiến lược gia của Deutsche Bank từng cảnh báo tương tự (bài đăng 12/12).",
-   "tao": 1797320880000,
-   "baiId": "20261215-21h-04"
-  },
-  {
-   "id": "d-20261215-21h-05",
-   "trangThai": "xb",
-   "nguon": "Bản tin tài chính",
-   "theLoai": "Phân tích",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: trái phiếu doanh nghiệp đáo hạn đỉnh 39.000 tỷ tháng 6/2027; tháng 12/2026 là 28.000 tỷ",
-   "tomTat": "VIS Rating: đáo hạn đỉnh 39.000 tỷ tháng 6/2027; tháng 12/2026 có 28.000 tỷ, trong đó 10.000 tỷ từng chậm trả hoặc gia hạn. Chậm trả gốc 6,4% dư nợ, lãi bất động sản phát hành mới tháng 11 bình quân 11,8%/năm.",
-   "noiDung": "Dữ kiện:\n- Lượng trái phiếu đến hạn 12 tháng tới (12/2026–11/2027) đạt 229.000 tỷ, so 182.000 tỷ của 12 tháng trước; đỉnh tháng 6/2027 39.000 tỷ, tiếp theo tháng 4/2027 24.000 tỷ, tháng 8/2027 23.000 tỷ (CafeF dẫn VIS Rating 14:26 15/12)\n- Tháng 12/2026 có 28.000 tỷ đáo hạn, trong đó 10.000 tỷ từng chậm trả hoặc gia hạn (CafeF dẫn VIS Rating 14:26 15/12)\n- Vingroup 23.000 tỷ, Vinhomes 10.090 tỷ, Hưng Phát Invest Hà Nội 12.650 tỷ đến hạn; chậm trả gốc 6,4% dư nợ, chậm trả lãi 3% (CafeF dẫn VIS Rating 14:26 15/12)\n- Lãi trái phiếu bất động sản phát hành mới tháng 11 bình quân 11,8%/năm; lô của Vinhomes và Trường Hải kỳ đầu 12,5% (CafeF dẫn VIS Rating 14:26 15/12)\n\nGóc nhìn: Số 10.000 tỷ của tháng 12/2026 là phần từng chậm trả hoặc gia hạn, không phải toàn bộ 28.000 tỷ. Nơi có dự án đủ pháp lý và dòng tiền rõ dễ vượt qua hơn (theo bài).",
-   "tao": 1797319560000,
-   "baiId": "20261215-21h-05"
-  },
-  {
-   "id": "d-20261215-21h-06",
-   "trangThai": "xb",
-   "nguon": "Bản tin AI Trung Quốc",
-   "theLoai": "Báo cáo nghiên cứu",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Theo Ebrun: Muse của Meta vào 979 web bán hàng khoảng 308.000 lượt/ngày dịp Black Friday (Clarity), +53%",
-   "tomTat": "Theo Microsoft Clarity, Muse của Meta vào 979 web bán hàng khoảng 308.000 lượt/ngày trong 4 ngày Black Friday–Cyber Monday, +53% so với 9 ngày trước. Bài nói chưa đủ bằng chứng là nguồn đơn ổn định.",
-   "noiDung": "Dữ kiện:\n- Microsoft Clarity, 979 web bán hàng, 4 ngày từ Black Friday tới Cyber Monday: Muse khoảng 308.000 lượt/ngày, đứng đầu các tác tử AI, +53% so với 9 ngày trước; số lượt có dấu hiệu mua hàng gần gấp đôi (Ebrun 15:27 15/12)\n- Meta, quý 3: hơn 10 triệu người Mỹ và Canada đã thiết lập Muse sau khoảng một tháng rưỡi; hơn một phần tư người dùng hằng tuần từng dùng tính năng mua sắm, trung bình trên 200 USD mỗi lần mua (Ebrun 15:27 15/12)\n- Shopify, mùa Black Friday: lượt vào từ các kênh AI gấp 5,8 lần cùng kỳ, số đơn gấp 6,6 lần; đây là mọi kênh AI, không riêng Muse (Ebrun 15:27 15/12)\n- Một người bán quần áo làm GEO (tối ưu để AI nhắc tới hàng của mình): viết kỹ trang sản phẩm và thẻ mô tả, tự dự đoán tỷ trọng đơn từ AI có thể vượt 10%, thậm chí 20%; hậu trường chưa tách được đơn theo từng nền tảng AI (Ebrun 15:27 15/12)\n- Muse vào Singapore tháng 10 cùng Shopee, Lazada, Grab, vào Anh tháng 11, EU ngày 7/12; bài không nhắc Việt Nam và nêu chưa đủ bằng chứng để nói Muse là nguồn tăng trưởng ổn định cho người bán (Ebrun 15:27 15/12)\n\nGóc nhìn: Đây là số đo của Microsoft Clarity trên 979 web trong 4 ngày khuyến mãi; bài nói chưa đủ bằng chứng để coi Muse là nguồn đơn ổn định. Nên sửa trang sản phẩm cho dễ đọc trước, chưa nên dồn ngân sách vào riêng Muse. Theo số Adyen đăng 12/12, giao dịch do tác tử AI hoàn tất còn rất nhỏ, nên đừng đọc lượt vào web như đơn hàng.",
-   "tao": 1797323220000,
-   "baiId": "20261215-21h-06"
-  },
-  {
-   "id": "d-20261215-21h-07",
-   "trangThai": "xb",
-   "nguon": "Bản tin tài chính",
-   "theLoai": "Phân tích",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Khảo sát tháng 10 của WSJ: rủi ro suy thoái Mỹ 24%, so mức thường 15%, khi Fed còn muốn nâng lãi suất",
-   "tomTat": "Theo WSJ, khảo sát tháng 10 ước rủi ro suy thoái Mỹ 24%, so mức thường 15%. Fed vừa nâng lãi suất lên 4–4,25% và dự báo còn tăng; Goldman ước điều kiện tài chính siết lấy đi khoảng 0,7 điểm % tăng trưởng.",
-   "noiDung": "Dữ kiện:\n- Khảo sát tháng 10 của WSJ ước rủi ro suy thoái Mỹ bình quân 24%, so mức thường 15%; nay có thể đã tăng nhưng gần như chắc chắn chưa vượt 50% (VnEconomy dẫn WSJ 16:27 15/12)\n- Fed tuần trước nâng lãi suất lên 4–4,25%, lần thứ hai trong năm, và dự báo cần tăng thêm (VnEconomy dẫn WSJ 16:27 15/12)\n- CPI tháng 11 là 3,7%, CPI lõi 2,9%, mục tiêu 2%; GDP quý III 4,3%, thất nghiệp 4%; chứng khoán Mỹ thấp hơn đỉnh khoảng 10% (VnEconomy dẫn WSJ 16:27 15/12)\n- Lợi suất trái phiếu 10 năm chỉ còn cao hơn 2 năm 0,17 điểm %; Goldman nói điều kiện tài chính siết như hiện nay có thể lấy đi khoảng 0,7 điểm % tăng trưởng (VnEconomy dẫn WSJ 16:27 15/12)\n\nGóc nhìn: Mốc 24% là của khảo sát tháng 10, không phải số hôm nay; bài chỉ nói nay có thể đã tăng. Đây là rủi ro ở thị trường Mỹ, bài không nói về Việt Nam.",
-   "tao": 1797326820000,
-   "baiId": "20261215-21h-07"
-  },
-  {
-   "id": "d-20261215-21h-08",
-   "trangThai": "xb",
-   "nguon": "Bản tin AI Trung Quốc",
-   "theLoai": "Báo cáo nghiên cứu",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Phóng sự Huxiu: công ty AI của Tiago báo giá 50.000 USD cho 100 phút phim; quay thật ít nhất 140.000 USD",
-   "tomTat": "Theo phóng sự Huxiu, công ty AI của Tiago báo giá 500 USD/phút (50.000 USD cho 100 phút), phim quay thật ít nhất 140.000 USD. Theo Cecilia, dự án quay thật ở Mỹ quý 2 giảm ít nhất 30–50% so với cùng kỳ.",
-   "noiDung": "Dữ kiện:\n- Phóng sự kể về du học sinh điện ảnh Trung Quốc sống nhờ quay phim ngắn ở Los Angeles và New York; từ tháng 3 đến tháng 6/2026 họ chuyển từ chọn việc sang xin việc (Huxiu 12:41 15/12)\n- Đỉnh cuối 2025: 20–30 đoàn phim quay cùng lúc ở Los Angeles; quý 2/2026 số dự án quay thật giảm ít nhất 30–50% so với cùng kỳ, theo Cecilia, người phụ trách hãng 疯狂石头影视 ở Mỹ; quý 1 chưa giảm rõ (Huxiu 12:41 15/12)\n- Phim quay thật ít nhất 140.000–150.000 USD; công ty AI của Tiago báo giá 500 USD/phút, tức 50.000 USD cho 100 phút, và đây đã là mức cao cấp (Huxiu 12:41 15/12)\n- Theo công ty chứng khoán Zhongtai (中泰证券): phim ngắn AI cần 3–5 người trong 10 ngày, phim thường cần 40–50 người trong 30 ngày; chi phí giảm 80–90% so với năm trước (Huxiu 12:41 15/12)\n- Theo Owl & Co, trên 20 nền tảng lớn ngoài Trung Quốc: phim AI chiếm 3% số phim dọc mới hồi đầu năm, 28% quý 2, khoảng hai phần ba theo báo cáo quý 3 (Huxiu 12:41 15/12)\n\nGóc nhìn: Giá 50.000 USD là báo giá của một công ty và là mức cao cấp, chưa phải giá thị trường; mức giảm 30–50% là lời một người phụ trách hãng. Bài là phóng sự đăng lại từ WeChat, nhiều lời kể cá nhân. Ý “người xem không quan tâm AI hay người làm” là của Tiago. Làm được phim AI chưa có nghĩa bán được: nhiều người tự làm tại nhà nhưng rất ít người bán được.",
-   "tao": 1797313260000,
-   "baiId": "20261215-21h-08"
-  },
-  {
-   "id": "d-20261215-21h-09",
-   "trangThai": "xb",
-   "nguon": "Bản tin AI Trung Quốc",
-   "theLoai": "Báo cáo nghiên cứu",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Faire, theo Ebrun: 1 người cùng tác tử AI làm xong việc 18 tháng; doanh thu quy năm 750 triệu USD",
-   "tomTat": "Theo Ebrun, một nhân viên Faire chỉ huy nhóm tác tử AI làm xong việc vốn cần cả đội trong 18 tháng. Doanh thu quy năm 750 triệu USD (+49%), chưa kiểm toán; AI chỉ là một phần nguyên nhân.",
-   "noiDung": "Dữ kiện:\n- Faire, sàn bán sỉ Bắc Mỹ, nối khoảng 100.000 thương hiệu nhỏ với hàng trăm nghìn cửa hàng độc lập; công ty khoảng 900 người, chưa niêm yết nên không có số kiểm toán (Ebrun 14:40 15/12)\n- Doanh thu quy năm (lấy một quý nhân lên) 750 triệu USD, +49% so với cùng kỳ; lần đầu hoà vốn theo EBITDA trong một quý (Ebrun 14:40 15/12)\n- Khách lớn dùng danh sách hàng do AI gợi ý có mức tăng giá trị giao dịch cao hơn mức nền khoảng 75% (thử nghiệm với nhóm khách trọng điểm, không phải toàn sàn); xếp loại khoảng 3.000 nhóm hàng: độ chính xác từ khoảng 70% lên 95% (Ebrun 14:40 15/12)\n- Một nhân viên chỉ huy nhóm tác tử AI làm xong việc vốn cần cả đội trong 18 tháng; nội bộ hơn 25 quy trình tự động, hơn 2.000 lượt mỗi tuần; Faire không chấm nhân viên theo số lần dùng AI (Ebrun 14:40 15/12)\n- Bài nêu tăng trưởng còn nhờ loại nhà cung cấp kém, kéo tỷ lệ trả hàng đơn đầu từ khoảng 30% xuống dưới 10%, và mở thêm nhóm khách lớn; Faire chưa công bố chi phí AI đầy đủ (Ebrun 14:40 15/12)\n\nGóc nhìn: Doanh thu quy năm là số một quý nhân lên và chưa kiểm toán; số +75% là thử nghiệm với nhóm khách trọng điểm. Tăng trưởng còn có nguyên nhân khác ngoài AI, và Faire chưa công bố chi phí AI đầy đủ. Điều dùng được là cách làm: không đếm số lần dùng AI mà nâng chuẩn đầu ra, quyền chọn cuối thuộc về người.",
-   "tao": 1797320400000,
-   "baiId": "20261215-21h-09"
-  },
-  {
-   "id": "d-20261215-21h-10",
-   "trangThai": "xb",
-   "nguon": "Bản tin tài chính",
-   "theLoai": "Báo cáo nghiên cứu",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "BCG: 82% nhân sự Đông Nam Á dùng AI thường xuyên, chỉ 19% dùng chuyên sâu; nhóm này tiết kiệm 11,3 giờ/tuần",
-   "tomTat": "BCG khảo sát AI nơi làm việc: ở Đông Nam Á 82% nhân sự dùng AI thường xuyên, 19% dùng chuyên sâu, nhóm này tiết kiệm 11,3 giờ/tuần. Toàn khu vực châu Á – Thái Bình Dương: 85% dùng thường xuyên.",
-   "noiDung": "Dữ kiện:\n- Đông Nam Á: 82% nhân sự dùng AI thường xuyên, 19% dùng chuyên sâu; nhóm dùng chuyên sâu tiết kiệm 11,3 giờ/tuần (Báo Đầu tư 17:37 15/12)\n- Toàn khu vực châu Á – Thái Bình Dương: 85% dùng thường xuyên (2025: 78%), 26% dùng AI cho ít nhất một nửa việc hằng ngày; Nhật từ 51% lên 79% (Báo Đầu tư 17:37 15/12)\n- Toàn khu vực: nhóm dùng nhiều tiết kiệm 14,3 giờ/tuần, so 6,2 giờ ở nhóm dùng ít (Báo Đầu tư 17:37 15/12)\n- Nơi tổ chức lại quy trình quanh AI có 60% ghi nhận hiệu quả đo được, so 43% ở nơi chỉ phát công cụ; bản tin không ghi rõ phạm vi khu vực của số này (Báo Đầu tư 17:37 15/12)\n- Jeff Walters (BCG), đồng tác giả, cho rằng đưa AI cho nhân viên là bước dễ; giá trị đến từ việc sắp xếp lại cách làm (Báo Đầu tư 17:37 15/12)\n\nGóc nhìn: Khoảng cách giữa 82% và 19% nằm ở cách dùng, không nằm ở việc có công cụ hay chưa. Số 60% so 43% bản tin không ghi rõ phạm vi khu vực, nên chỉ dùng làm gợi ý.",
-   "tao": 1797331020000,
-   "baiId": "20261215-21h-10"
-  },
-  {
-   "id": "d-20261215-21h-11",
-   "trangThai": "xb",
-   "nguon": "Bản tin tài chính",
-   "theLoai": "Phân tích",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "LPB 2.606 tỷ, STB 1.123 tỷ, MSB 1.056 tỷ sang tay thỏa thuận; thỏa thuận HOSE 8.755 tỷ, khoảng 54% toàn sàn",
-   "tomTat": "Phiên 15/12 LPB 2.606 tỷ, STB 1.123 tỷ, MSB 1.056 tỷ sang tay thỏa thuận; cả nhóm ngân hàng hơn 6.351 tỷ. Thỏa thuận HOSE 8.755 tỷ, khoảng 54% toàn sàn.",
-   "noiDung": "Dữ kiện:\n- Phiên 15/12 gần 274 triệu cp ngân hàng sang tay thỏa thuận (hai bên tự khớp giá, không qua sổ lệnh); cả nhóm ngân hàng hơn 6.351 tỷ (Vietstock 17:38 15/12)\n- LPB 83,54 triệu cp, 2.606 tỷ, giá 31.200 đồng so giá đóng cửa 33.600; STB 17,22 triệu cp, 1.123 tỷ, giá 65.216 so 69.700; MSB 66,87 triệu cp, 1.056 tỷ, giá 15.796, gần bằng 15.800 (VietnamBiz 16:54 15/12; Vietstock 17:38 15/12)\n- EIB 375 tỷ (giá cao hơn thị trường khoảng 6%), SHB 328 tỷ, VPB 306 tỷ (Vietstock 17:38 15/12)\n- Thỏa thuận HOSE 8.755 tỷ, khoảng 54% giá trị toàn sàn; tổng giá trị HOSE tăng 28% nhưng khớp lệnh không tăng (VietnamBiz 16:54 15/12)\n- Ngày 11/12 LPB sang tay hơn 104 triệu cp, khoảng 3.254 tỷ, cùng giá 31.200 đồng; MSB từ đầu tháng 12 hơn 443 triệu cp (khoảng 9,5% vốn), 7.136 tỷ (VietnamBiz 16:54 15/12)\n\nGóc nhìn: Tổng giá trị HOSE tăng 28% nhưng giao dịch khớp lệnh không tăng, nên con số thanh khoản phiên này không phản ánh lực mua mới. Chưa biết ai mua, ai bán nên chưa nên suy ra ý đồ của các bên.",
-   "tao": 1797331080000,
-   "baiId": "20261215-21h-11"
-  },
-  {
-   "id": "d-20261215-21h-12",
-   "trangThai": "xb",
-   "nguon": "Bản tin tài chính",
-   "theLoai": "Phân tích",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Thương mại Việt Nam – Malaysia 11 tháng đạt 22,49 tỷ USD (+51,8%), nhập siêu 7,35 tỷ USD; số sơ bộ",
-   "tomTat": "Số sơ bộ: thương mại Việt Nam – Malaysia 11 tháng 22,49 tỷ USD (+51,8%), vượt mục tiêu 20 tỷ USD của năm 2030. Xuất 7,57 tỷ, nhập 14,92 tỷ; nhóm máy tính, điện tử xuất gần 2,84 tỷ (+253,4%).",
-   "noiDung": "Dữ kiện:\n- Thương mại Việt Nam – Malaysia 11 tháng đạt 22,49 tỷ USD (+51,8%) theo số sơ bộ của Cục Hải quan do Bộ Công Thương dẫn; Malaysia là đối tác lớn thứ hai trong ASEAN, sau Thái Lan (26,64 tỷ USD) (CafeBiz 15:38 15/12)\n- Mục tiêu năm 2030 là 20 tỷ USD, cả năm 2025 đạt 16,33 tỷ USD; gạo xuất 11 tháng 179,2 triệu USD (−21,2%) (CafeBiz 15:38 15/12)\n- Xuất khẩu 7,57 tỷ USD (+57,2%), nhập khẩu 14,92 tỷ USD (+49,2%); nhập siêu kỷ lục 7,35 tỷ USD (CafeBiz 15:38 15/12)\n- Xuất máy tính, điện tử gần 2,84 tỷ USD (+253,4%); nhập nhóm này 5,87 tỷ USD (+62,1%), nhập xăng dầu 1,95 tỷ USD (+103,1%) (CafeBiz 15:38 15/12)\n- Counterpoint dự báo nguồn cung chip nhớ cải thiện từ nửa cuối 2027, đầu 2028 mới gần bình thường; tin này không nhắc Việt Nam (36Kr tin nhanh ~12:00 15/12)\n\nGóc nhìn: Nhập siêu kỷ lục đi cùng việc nhập máy tính, điện tử 5,87 tỷ USD, lớn hơn chiều xuất gần 2,84 tỷ USD. Bài không nêu nguyên nhân tăng, nên chưa suy ra xu hướng cho cả năm sau.",
-   "tao": 1797323880000,
-   "baiId": "20261215-21h-12"
-  },
-  {
-   "id": "d-20261215-21h-13",
-   "trangThai": "xb",
-   "nguon": "Bản tin AI Trung Quốc",
-   "theLoai": "Phân tích",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Theo Hiệp hội Điện tử Toàn cầu: thiếu PCB ít nhất tới nửa đầu 2027; đơn Bắc Mỹ +56,1%, hàng giao +13,3%",
-   "tomTat": "Theo Hiệp hội Điện tử Toàn cầu, thiếu PCB ít nhất tới nửa đầu 2027; 9 tháng 2026 đơn Bắc Mỹ +56,1% (có thể có phần đặt dư), hàng giao +13,3%. Chỗ thiếu là vải thuỷ tinh đặc biệt và mũi khoan siêu nhỏ.",
-   "noiDung": "Dữ kiện:\n- Hiệp hội Điện tử Toàn cầu (tên cũ IPC) cảnh báo thiếu PCB (bảng mạch in) ít nhất đến nửa đầu 2027, khó dịu hẳn trước giữa 2028 (Huxiu 16:18 15/12)\n- 9 tháng đầu 2026 so với cùng kỳ: đơn đặt PCB ở Bắc Mỹ +56,1%, hàng giao +13,3%; thời gian chờ bảng nhiều lớp loại cao là 16–20 tuần. Hiệp hội khuyên các hãng đừng hoảng loạn đặt trùng đơn, nên bài lưu ý mức +56,1% có thể có phần đặt dư (Huxiu 16:18 15/12)\n- Ngành đã bỏ hơn 20 tỷ USD xây xưởng mới ở Đông Nam Á và Trung Quốc trong 3 năm; chỗ thiếu là hai loại vải thuỷ tinh đặc biệt và mũi khoan siêu nhỏ, vì máy chủ AI cần bảng mạch 40–60 lớp trở lên (Huxiu 16:18 15/12)\n- Nhà máy ưu tiên hàng AI lãi cao nên thiết bị y tế, ô tô, công nghiệp và viễn thông bị đẩy xuống cuối hàng chờ (Huxiu 16:18 15/12)\n- Lãi 9 tháng 2026 của 17 công ty chênh nhau rất xa: Shengyi (生益科技, tấm nền phủ đồng) lãi ròng +175,36%, Olympic Circuit (世运电路, bảng mạch ô tô) −48,78% vì đồng, vàng, nhựa, vải thuỷ tinh tăng giá (Huxiu 16:18 15/12)\n\nGóc nhìn: Số +56,1% là đơn đặt, bài lưu ý có thể có phần đặt dư vì hiệp hội khuyên đừng đặt trùng đơn, trong khi hàng giao chỉ +13,3%. Dự đoán dư thừa từ nửa cuối 2027 đến 2028 là của tác giả bài, không phải của hiệp hội. Bài nói về thị trường toàn cầu và các hãng Trung Quốc, không nhắc Việt Nam.",
-   "tao": 1797326280000,
-   "baiId": "20261215-21h-13"
-  },
-  {
-   "id": "d-20261215-21h-14",
-   "trangThai": "xb",
-   "nguon": "Bản tin tài chính",
-   "theLoai": "Phân tích",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Vĩnh Hoàn: doanh thu tháng 11 đạt 1.407 tỷ (+46%), thị trường Mỹ +87%, Trung Quốc +97%",
-   "tomTat": "Vĩnh Hoàn công bố doanh thu tháng 11 đạt 1.407 tỷ (+46%): Mỹ 505 tỷ (+87%), Trung Quốc 153 tỷ (+97%). Ngày 15/12 cổ phiếu cá tra tăng sau tin Việt – Mỹ xong đàm phán thuế.",
-   "noiDung": "Dữ kiện:\n- Doanh thu tháng 11/2026 của Vĩnh Hoàn 1.407 tỷ (+46%): Mỹ 505 tỷ (+87%), nội địa khoảng 335 tỷ (+21%), EU 222 tỷ (+37%), Trung Quốc 153 tỷ (+97%) (VietnamBiz 14:31 15/12)\n- Riêng cá tra 705 tỷ (khoảng +50%), phụ phẩm 255 tỷ (+37%), sản phẩm chăm sóc sức khỏe 35 tỷ (−51%); 11 tháng khoảng 10.900 tỷ (+11%) (VietnamBiz 14:31 15/12)\n- VASEP: xuất khẩu cá tra 11 tháng 2,2 tỷ USD (+10%); sang Trung Quốc 601 triệu USD (+20%), sang Mỹ 277 triệu USD (−10%) nhưng riêng tháng 11 sang Mỹ 27 triệu USD (+33%) (VietnamBiz 14:31 15/12)\n- Phiên 15/12 ANV trần 17.500 đồng, PAN trần 17.000 đồng, IDI trần 4.440 đồng; VHC tăng gần 4% lên 47.350 đồng sau tin Việt – Mỹ xong đàm phán thuế (VietnamBiz 15:10 15/12)\n\nGóc nhìn: Doanh thu Mỹ tăng 87% là số một tháng của một doanh nghiệp, trong khi số ngành VASEP cho thấy xuất khẩu cá tra sang Mỹ 11 tháng vẫn giảm 10%; không nên suy cho cả ngành.",
-   "tao": 1797322200000,
-   "baiId": "20261215-21h-14"
-  },
-  {
-   "id": "d-20261215-21h-15",
-   "trangThai": "xb",
-   "nguon": "Bản tin AI Trung Quốc",
-   "theLoai": "Phân tích",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Sugon ra tủ máy 192 card AI nội địa, bộ nhớ chung 55,3 TB (số do hãng công bố); Hygon ra GPU DCU-4G",
-   "tomTat": "Sugon ra tủ máy 192 card AI nội địa, bộ nhớ chung 55,3 TB, cùng ngày Hygon ra GPU DCU-4G. Bài giọng quảng bá, số do hãng công bố; không nêu giá, khách mua, loại card.",
-   "noiDung": "Dữ kiện:\n- Ngày 15/12 tại hội nghị HAIC 2026 ở Bắc Kinh, Sugon (中科曙光) ra dòng siêu nút (cách nối nhiều card AI để chạy như một máy) scaleX96 và scaleX192; cùng hội nghị, Hygon (海光) ra GPU Shensuan-4 (DCU-4G) nhưng chỉ nói hiệu năng tăng “đáng kể”, không kèm số (QbitAI 17:59 15/12)\n- scaleX192: 192 card nối thẳng với nhau trong một tủ, bộ nhớ chung 55,3 TB; scaleX96: 96 card, bộ nhớ chung 27,65 TB, băng thông bộ nhớ gộp 690 TB/giây (QbitAI 17:59 15/12)\n- Xây trung tâm dữ liệu cỡ 10.000 card trong 79 ngày (theo QbitAI); cụm 100.000 card mất 90–150 ngày (theo CCTV, 36Kr dẫn); hai quy mô khác nhau (QbitAI 17:59 15/12)\n- Lịch Quân (历军), chủ nhiệm Trung tâm Đổi mới Công nghiệp Tính toán Tiên tiến Quốc gia, nói siêu nút mới bù phần thiếu năng lực cao cấp của mạng tính toán quốc gia và hỗ trợ được mô hình nội địa cỡ 10.000 tỷ tham số (QbitAI 17:59 15/12)\n- Bài được cấp phép đăng, giọng quảng bá, số do hãng công bố; các bài không nêu giá, khách mua, loại card bên trong hay so sánh với hệ thống của Nvidia (QbitAI 17:59 15/12)\n\nGóc nhìn: Mọi số đều do Sugon công bố trong một bài giọng quảng bá; chưa có điểm đo độc lập, chưa có giá, khách mua hay loại card bên trong. Đừng đọc “192 card” như sức mạnh so với hệ thống nước ngoài: bài không so sánh.",
-   "tao": 1797332340000,
-   "baiId": "20261215-21h-15"
-  },
-  {
-   "id": "d-20261215-21h-16",
-   "trangThai": "xb",
-   "nguon": "Bản tin AI Trung Quốc",
-   "theLoai": "Báo cáo nghiên cứu",
-   "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Amazon 2027: người bán Trung Quốc gửi một kho, bán nhiều nước; lượng hàng cao hơn 70% (số của Amazon)",
-   "tomTat": "Amazon công bố chiến lược 2027 cho người bán Trung Quốc: gửi hàng một kho, bán nhiều nước. Người bán nhiều nước có lượng hàng trung bình cao hơn 70% so với bán một nước (số của Amazon, không phải quan hệ nhân quả).",
-   "noiDung": "Dữ kiện:\n- Ngày 15/12 tại Hạ Môn, Amazon công bố chiến lược 2027 “bán là ra toàn cầu” cho người bán Trung Quốc, gồm hơn 20 thay đổi, và lập “Trung tâm ươm tạo ứng dụng AI” đầu tiên ở châu Á – Thái Bình Dương (Ebrun 19:06 15/12)\n- Người bán ở nhiều nước có lượng hàng bán trung bình cao hơn 70% so với người chỉ bán một nước; đây là số của Amazon, không có nghĩa mở thêm nước là tự tăng 70% (Ebrun 19:06 15/12)\n- Bán thử (FFO): người bán báo giá cung cấp, gửi hàng vào kho Đông Quản, Amazon đưa lên nhiều nước, hiện có Nhật, Úc, Anh; mở toàn diện quý 1/2027. Kho nguồn (GWD): gửi vào Thâm Quyến, Thượng Hải hoặc Ninh Ba rồi bổ sung dần kho từng nước, quản lý chung một lượng tồn (Ebrun 19:06 15/12)\n- Một lần kiểm định dùng cho yêu cầu an toàn ở 17 thị trường; tháng 1–10/2026, hơn 40% doanh số sản phẩm mới của người bán Trung Quốc đến từ món giá trên 50 USD (Ebrun 19:06 15/12)\n- Cùng lúc Amazon siết hàng hiệu: người bán DJI, Microsoft, Lenovo, Makita phải nộp hoá đơn VAT trong 180 ngày gần nhất, mỗi món ít nhất 100 chiếc, trước 22/12; quá hạn thì trang sản phẩm bị khoá và không tạo lại được (Ebrun 19:06 15/12)\n\nGóc nhìn: Số 70% là so sánh trung bình giữa hai nhóm người bán do Amazon công bố, không phải quan hệ nhân quả. Chương trình dành cho người bán Trung Quốc và danh sách nước nguồn nêu không có Việt Nam. Việc Amazon siết hàng hiệu cùng lúc cho thấy mở rộng đi kèm kiểm soát chặt hơn.",
-   "tao": 1797336360000,
-   "baiId": "20261215-21h-16"
   }
  ],
  "thongBao": [
   {
    "id": "n1",
    "icon": "bell",
-   "text": "Bản tin 14h 16/12: 16 bài mới",
-   "link": "bai-viet.html?id=20261216-14h-00",
-   "thoiGian": "2026-12-16T14:24:38+07:00"
+   "text": "Bản tin 21h 16/12: 16 bài mới",
+   "link": "bai-viet.html?id=20261216-21h-00",
+   "thoiGian": "2026-12-16T21:23:39+07:00"
   },
   {
    "id": "n2",
    "icon": "chart",
-   "text": "Cập nhật: Dow −786 điểm; Nvidia mất 50,2% từ đỉnh",
-   "link": "bai-viet.html?id=20261216-14h-02",
-   "thoiGian": "2026-12-16T10:35:00+07:00"
+   "text": "VN-Index 1.657,60, khối ngoại bán ròng 568,9 tỷ",
+   "link": "bai-viet.html?id=20261216-21h-01",
+   "thoiGian": "2026-12-16T18:17:00+07:00"
   },
   {
    "id": "n3",
-   "icon": "bars",
-   "text": "NHNN hoán đổi thêm tối đa 1 tỷ USD, kỳ hạn 63 ngày",
-   "link": "bai-viet.html?id=20261216-14h-03",
-   "thoiGian": "2026-12-16T10:58:00+07:00"
+   "icon": "globe",
+   "text": "Trump nói Mỹ sẵn sàng bán thêm chip; chưa gia hạn đình chiến",
+   "link": "bai-viet.html?id=20261216-21h-02",
+   "thoiGian": "2026-12-16T16:16:00+07:00"
   },
   {
    "id": "n4",
    "icon": "target",
    "text": "Cơ hội “Buổi học: từ dùng AI đến giao việc cho AI” vừa cập nhật",
    "link": "co-hoi.html#co-ai-vao-quy-trinh",
-   "thoiGian": "2026-12-16T14:24:38+07:00"
+   "thoiGian": "2026-12-16T21:23:39+07:00"
   }
  ]
 };
