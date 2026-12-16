@@ -514,7 +514,7 @@ window.TNO = {
      "Doanh nghiệp xuất nhập khẩu Mỹ–Trung — thuế quan còn bất định vì đình chiến chưa gia hạn"
     ],
     "dongTien": "Nếu Mỹ cấp phép thêm, vốn có thể quay lại nhóm hạ tầng AI. Nếu đình chiến không được gia hạn khi hết hạn 10/1/2027, doanh nghiệp xuất nhập khẩu có thể giữ tiền lại, chờ rõ thuế rồi mới đặt hàng.",
-    "coHoi": "Trong buổi học AI, cho chủ doanh nghiệp làm bài tập “nếu công cụ AI chính đổi giá hoặc ngừng phục vụ”: liệt kê việc đang phụ thuộc và thử chạy một việc trên mô hình thứ hai."
+    "coHoi": "Mở buổi thực hành AI cho doanh nghiệp xuất nhập khẩu: dùng AI lập hai kịch bản trước hạn 10/1/2027 (đình chiến được gia hạn, không được gia hạn), ghi đơn hàng nào phải đổi lịch."
    },
    "chuoi": [
     "Theo Tân Hoa Xã, Mỹ sẵn sàng xuất thêm chip",
@@ -611,7 +611,7 @@ window.TNO = {
     "coHoi": "Dùng AI dựng một bảng chi phí marketing và quảng cáo theo hai kịch bản lãi vay cao hơn và giữ nguyên, rồi hướng dẫn chủ doanh nghiệp lên ngân sách marketing online có tính tới chi phí vốn trong buổi học AI."
    },
    "chuoi": [
-    "Ngân hàng huy động ròng 20.198 tỷ trái phiếu tháng 11",
+    "Ngân hàng phát hành trái phiếu lãi tới 9,95%/năm",
     "Chi phí vốn của ngân hàng có thể tăng",
     "Lãi suất cho vay có thể bị giữ ở mức cao",
     "Chi phí vay của doanh nghiệp có thể tăng",
@@ -629,8 +629,8 @@ window.TNO = {
    "capNhat": true,
    "tieuDe": "Cập nhật: thu ngân sách 11 tháng 2,673 triệu tỷ; giải ngân đầu tư công đến 10/12 đạt 86,9% kế hoạch",
    "tieuDeNgan": "Thu ngân sách 2,673 triệu tỷ; giải ngân công 86,9%",
-   "phuDe": "Thu vượt dự toán nhưng chi mới bằng 74% dự toán; giải ngân đầu tư công đang tăng tốc, 28 bộ, ngành và 18 địa phương vẫn dưới mức bình quân.",
-   "tomTat": "Theo Bộ Tài chính, thu ngân sách 11 tháng đạt 2,673 triệu tỷ, vượt dự toán khoảng 143.500 tỷ. Giải ngân đầu tư công đến 10/12 đạt 841.960 tỷ, bằng 86,9% kế hoạch, một tuần thêm gần 19.000 tỷ.",
+   "phuDe": "Thu vượt dự toán nhưng chi mới bằng 74% dự toán; 28 bộ, ngành và 18 địa phương giải ngân dưới mức bình quân.",
+   "tomTat": "Theo Bộ Tài chính, thu ngân sách 11 tháng ước đạt 2,673 triệu tỷ, vượt dự toán khoảng 143.500 tỷ. Giải ngân đầu tư công đến 10/12 đạt 841.960 tỷ, bằng 86,9% kế hoạch, một tuần thêm gần 19.000 tỷ.",
    "vung": "vn",
    "chuDe": [
     "vi-mo"
@@ -698,9 +698,9 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Thu ngân sách 11 tháng ước đạt 2,673 triệu tỷ, vượt dự toán cả năm khoảng 143.500 tỷ; chi mới bằng 74% dự toán. Giải ngân đầu tư công đến 10/12 đạt 841.960 tỷ (86,9% kế hoạch), một tuần thêm gần 19.000 tỷ.",
     "taiSao": "Bản tin chưa nêu nguyên nhân thu vượt dự toán, chỉ ghi thu dầu thô bằng 149,6% dự toán. Mục tiêu giải ngân cả năm là 100% và niên hạn ngân sách 2026 kết thúc 31/1/2027.",
-    "kinhTe": "Thu vượt dự toán trong khi chi mới bằng 74% nghĩa là ngân sách còn dư địa chi. Giải ngân tăng đưa vốn nhà nước vào xây dựng và vật liệu, còn phần chậm ở một số bộ, ngành có thể dồn sang những tuần cuối và đầu 2027.",
+    "kinhTe": "Thu vượt dự toán trong khi chi mới bằng 74% nghĩa là ngân sách còn dư địa chi. Vốn đầu tư công đi vào xây dựng và vật liệu; phần chậm ở một số bộ, ngành có thể dồn sang những tuần cuối và đầu 2027.",
     "huongLoi": [
-     "Xây dựng, vật liệu và hạ tầng — giải ngân tăng đưa thêm đơn hàng",
+     "Xây dựng, vật liệu và hạ tầng — có thể có thêm đơn khi các đơn vị chậm phải giải ngân nốt",
      "Nhà thầu ở địa phương giải ngân nhanh như Hà Nội, TP.HCM — dòng vốn đều hơn"
     ],
     "batLoi": [
@@ -723,7 +723,7 @@ window.TNO = {
   {
    "id": "20261216-21h-05",
    "loai": "phan-tich",
-   "noiBat": true,
+   "noiBat": false,
    "tieuDe": "Lite-On (Đài Loan) duyệt mua 100% vốn Hitron Việt Nam ở Hải Phòng, trả tối đa 48 triệu USD",
    "tieuDeNgan": "Lite-On duyệt mua 100% Hitron Việt Nam, tối đa 48 triệu USD",
    "phuDe": "Lite-On chuyển từ thuê sang sở hữu nhà máy ở Hải Phòng, khi mảng đám mây đã chiếm 69% doanh thu tháng 11 của tập đoàn.",
@@ -961,7 +961,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261216-21h-05",
-     "ly": "Chuỗi cung ứng: nếu nhà máy mới của Lite-On chỉ lắp ráp, phần giá trị gia tăng giữ lại ở Việt Nam có thể nhỏ như ví dụ đơn hàng lắp ráp của hiệp hội trong bài này."
+     "ly": "Chuỗi cung ứng: nếu nhà máy Lite-On ở Hải Phòng chủ yếu lắp ráp, phần giá trị giữ lại ở Việt Nam có thể nhỏ như ví dụ đơn hàng lắp ráp trong bài này; bản tin không nêu khâu nào làm tại nhà máy."
     }
    ],
    "tk": [
@@ -1081,8 +1081,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 75,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: anh có sẵn nội dung đào tạo, phải học thêm cách thu phí định kỳ."
+      "gt": 55,
+      "ly": "Cần vốn, đội ngũ hoặc đối tác mới nếu làm phần mềm như TypingMind; phần anh có sẵn là nội dung và học viên."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1096,8 +1096,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 75,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: gom câu lệnh đã dạy, mở bán cho học viên cũ, chưa cần viết phần mềm."
+      "gt": 65,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: bán thử bộ câu lệnh cho học viên cũ để đo nhu cầu trước, chưa viết phần mềm."
      }
     ]
    },
@@ -1132,12 +1132,12 @@ window.TNO = {
    "anh": null,
    "dk": [
     "Nhẫn PNJ hạ thêm 1 triệu mỗi chiều lúc 14:45, còn 125/130 triệu đồng/lượng, rẻ hơn nhẫn SJC 5,3 triệu; mua nhẫn PNJ rồi bán ngay lỗ 5 triệu, khoảng 3,8% (CafeF 15:22 16/12)",
-    "Vàng miếng SJC 131,5/135,5 triệu đồng/lượng, không đổi; vàng thế giới 3.660 USD/ounce cuối ngày ở châu Á, giảm khoảng 43 so chốt phiên Mỹ 15/12 (3.703) (Tin nhanh Chứng khoán 18:05 16/12)",
+    "Vàng thế giới 3.660 USD/ounce cuối ngày ở châu Á, giảm khoảng 43 so chốt phiên Mỹ 15/12 (3.703) (Tin nhanh Chứng khoán 18:05 16/12); vàng miếng SJC 131,5/135,5 triệu đồng/lượng, không đổi (CafeF 12:00 16/12)",
     "Chỉ số sức mạnh đồng USD (DXY) lên 106,02 lúc 12:00 rồi 106,27 cuối ngày, quanh đỉnh 21 tháng; giá sản xuất (PPI) lõi của Mỹ nóng hơn dự báo (Tin nhanh Chứng khoán 18:05 16/12)",
     "Tỷ giá trung tâm NHNN 25.707 đồng/USD (+6); USD ngân hàng mức phổ biến buổi chiều 25.880 mua – 26.260 bán (Tin nhanh Chứng khoán 18:05 16/12)",
     "Vàng miếng SJC cao hơn thế giới 17,51 triệu/lượng tính cả thuế phí theo VnEconomy; VietnamBiz tính 19,2 triệu quy đổi thẳng (VnEconomy 15:21 16/12)"
    ],
-   "bc": "Bản 13h ghi nhẫn PNJ 126/131 và vàng thế giới 3.687,7 USD; phần mới là đợt giảm giá chiều của PNJ, DXY chạm 106,27 và tỷ giá trung tâm. Hai báo vênh nhau về mức giảm của nhẫn SJC và DOJI nên bài chỉ dùng số nhiều báo khớp.",
+   "bc": "Bản 13h ghi nhẫn PNJ 126/131 và vàng thế giới 3.687,7 USD. Phần mới là đợt hạ giá chiều của PNJ và DXY lên 106,27. Các báo vênh nhau về mức giảm của nhẫn SJC và DOJI.",
    "cs": [
     {
      "ten": "Nhẫn PNJ mua/bán",
@@ -1164,7 +1164,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261216-21h-11",
-     "ly": "Chi phí: giá bộ nhớ tăng theo nhu cầu AI; nếu nó còn đẩy giá sản xuất lõi của Mỹ lên, USD có thể mạnh lâu hơn và vàng có thể chịu thêm sức ép."
+     "ly": "Chi phí: bài PPI sáng nay ghi giá linh kiện điện tử ở Mỹ tăng mạnh trong tháng 11. Nếu bộ nhớ đắt còn góp vào đà này, giá sản xuất Mỹ có thể còn nóng và USD có thể mạnh lâu hơn."
     },
     {
      "id": "20261216-07h-01",
@@ -1203,7 +1203,7 @@ window.TNO = {
     ],
     "batLoi": [
      "Nhóm nhập khẩu nguyên liệu bằng USD — chi phí đầu vào có thể tăng khi USD mạnh",
-     "Doanh nghiệp bán lẻ vàng nhẫn — giá hạ, chênh lệch mua bán rộng, người bán lại lỗ khoảng 3,8%"
+     "Người giữ vàng nhẫn — bán lại ngay lỗ khoảng 3,8% nếu mua nhẫn PNJ theo giá chiều 16/12"
     ],
     "dongTien": "Nếu DXY còn quanh đỉnh 21 tháng vì giá sản xuất lõi của Mỹ nóng hơn dự báo, vàng thế giới có thể còn chịu sức ép và tỷ giá trung tâm có thể tiếp tục nhích lên. Nếu DXY quay đầu, vàng thế giới có thể ổn định hơn.",
     "coHoi": "Làm một video AI ngắn \"USD mạnh lên, chủ doanh nghiệp rà lại chi phí công cụ AI và quảng cáo trả bằng USD\", kèm mẫu bảng theo dõi chi phí hằng tháng."
@@ -1412,7 +1412,7 @@ window.TNO = {
     "taiSao": "Theo bài: trung tâm dữ liệu AI hút bộ nhớ; Samsung, SK Hynix và Micron dồn máy cho hàng máy chủ, nên bộ nhớ điện thoại thiếu và tăng giá. Doanh thu bán DRAM toàn cầu quý 3 tăng 369% so cùng kỳ năm trước.",
     "kinhTe": "Giá bộ nhớ tăng chuyển thành lợi nhuận lớn cho nhà sản xuất và thành chi phí cho nhà làm thiết bị: Xiaomi 18 bản thường bán 5.499 NDT, đắt hơn đời trước 1.000 NDT. TrendForce nói ngày 9/12 giá giao ngay của một số loại bộ nhớ bắt đầu chịu sức ép, còn giá hợp đồng cho máy chủ vẫn nhích lên, nên lãi của nhà sản xuất có thể còn cao nếu giá hợp đồng giữ được.",
     "huongLoi": [
-     "Hãng bộ nhớ bán cho máy chủ: giá hợp đồng cho máy chủ vẫn nhích lên, biên lãi gộp quý 3 đạt 89,53%"
+     "Hãng bộ nhớ bán cho máy chủ: giá hợp đồng cho máy chủ vẫn nhích lên; riêng CXMT có biên lãi gộp quý 3 89,53%"
     ],
     "batLoi": [
      "Nhà làm điện thoại: bộ nhớ thiếu và tăng giá, Xiaomi 18 bản thường đắt hơn đời trước 1.000 NDT",
@@ -1493,10 +1493,6 @@ window.TNO = {
     {
      "id": "20261216-21h-16",
      "ly": "Công nghệ: Tinghuadao nêu đạo diễn phim ngắn chỉ có khoảng một tuần nên kịch bản quyết định phần lớn; bài Seedance nêu một đạo diễn ước kỹ xảo rút từ nửa năm còn chưa đến một tháng. Nếu công cụ video AI vào phim ngắn, thời gian quay và dựng có thể rút, khâu kịch bản có thể còn quyết định hơn."
-    },
-    {
-     "id": "20261216-14h-14",
-     "ly": "Chi phí: bài này nêu một phim hit ở nơi khác trả khoảng 90% dòng tiền cho Douyin để mua lượt xem. Nếu Hongguo bớt sống nhờ quảng cáo, cách hãng phim thu tiền có thể phải đổi theo."
     }
    ],
    "tk": [
@@ -1543,8 +1539,7 @@ window.TNO = {
    },
    "phien": "2026-12-16-21h",
    "lq": [
-    "20261216-21h-16",
-    "20261216-14h-14"
+    "20261216-21h-16"
    ]
   },
   {
@@ -1683,10 +1678,10 @@ window.TNO = {
    "anh": null,
    "dk": [
     "Trong ba tháng, đồng nghiệp AI vào làm ở hơn 2.000 doanh nghiệp; Doubao Work có trên 12 triệu người dùng mỗi ngày (Ebrun 14:37 16/12)",
-    "Volcano Engine nói mình chiếm 45,1% doanh thu thị trường cho thuê mô hình qua API ở Trung Quốc; bài không nêu kỳ đo (Ebrun 14:37 16/12)",
+    "Theo điểm tin tối Ebrun, Volcano Engine nói mình chiếm 45,1% doanh thu thị trường cho thuê mô hình qua API ở Trung Quốc; tin không nêu kỳ đo (nguồn: Ebrun điểm tin tối 16/12)",
     "Mỗi đồng nghiệp AI có tài khoản Feishu (飞书), bộ nhớ công việc, phòng ban và cấp trên; nó vào nhóm chat, dự họp, thao tác phần mềm công ty (Ebrun 14:37 16/12)",
     "COSCO Shipping (中远海运), Haidilao (海底捞) và Luckin (瑞幸) đã chạy tác tử cho an toàn lao động, quản lý cửa hàng (Ebrun 14:37 16/12)",
-    "Bài không nêu giá hay kết quả kinh doanh của khách; Doubao Work vừa mở phần tự dựng bàn làm việc theo vị trí (Ebrun 14:37 16/12)"
+    "Bài không nêu giá hay kết quả kinh doanh của khách (Ebrun 14:37 16/12). Ở hãng khác, Baidu đóng nền tảng dựng tác tử Wenxin ngày 31/12/2026, tác tử người dùng đã tạo ở đó sẽ không dùng được (36Kr khoảng 15:00 16/12)"
    ],
    "bc": "Ebrun dự hội nghị FORCE ở Thượng Hải ngày 16/12 và mô tả cách ByteDance bán AI cho doanh nghiệp: từ công cụ cá nhân sang tác tử (AI tự làm nhiều bước) làm việc trong phòng ban. Các bản tin trước đã đưa Doubao Work mở cho khách Feishu và số ARR (doanh thu quy ra cả năm); bài này thêm số doanh nghiệp, cách “biên chế” một tác tử và ba sản phẩm mới.",
    "cs": [
@@ -1718,6 +1713,16 @@ window.TNO = {
      "nguon": "ebrun",
      "tieuDe": "从1.4%视频Token占比到1200万日活，火山引擎正在重写企业AI交付逻辑",
      "url": "https://www.ebrun.com/20261216/728732.shtml"
+    },
+    {
+     "nguon": "ebrun",
+     "tieuDe": "Điểm tin tối Ebrun 16/12",
+     "url": "https://www.ebrun.com/20261216/728743.shtml"
+    },
+    {
+     "nguon": "kr36",
+     "tieuDe": "Baidu đóng nền tảng dựng tác tử Wenxin",
+     "url": "https://36kr.com/newsflashes/4114574908098306"
     }
    ],
    "coHoi": "co-ai-vao-quy-trinh",
@@ -1731,7 +1736,7 @@ window.TNO = {
      "AI Trust kiểm soát quyền"
     ],
     "vietNam": "Nguồn không nói về Việt Nam. Việc anh thử: khi bán tác tử cho khách, viết cho nó một “bản mô tả công việc” gồm thuộc phòng nào, báo cáo ai, được đụng vào phần mềm nào; làm một bản mẫu cho một khách.",
-    "ruiRo": "Bài không nêu giá hay kết quả kinh doanh của khách; 2.000 doanh nghiệp là số lượng, chưa phải hiệu quả. Số 45,1% do Volcano Engine tự nói, bài không nêu kỳ đo. Bản nói chuyện hai chiều vẫn đang thử.",
+    "ruiRo": "Bài không nêu giá hay kết quả kinh doanh của khách; 2.000 doanh nghiệp là số lượng, chưa phải hiệu quả. Số 45,1% do Volcano Engine tự nói, bài không nêu kỳ đo. Bản nói chuyện hai chiều vẫn đang thử. Nền tảng có thể đóng như Wenxin của Baidu, nên giữ bản sao quy trình của khách.",
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
@@ -35467,7 +35472,7 @@ window.TNO = {
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: thu ngân sách 11 tháng 2,673 triệu tỷ; giải ngân đầu tư công đến 10/12 đạt 86,9% kế hoạch",
-   "tomTat": "Theo Bộ Tài chính, thu ngân sách 11 tháng đạt 2,673 triệu tỷ, vượt dự toán khoảng 143.500 tỷ. Giải ngân đầu tư công đến 10/12 đạt 841.960 tỷ, bằng 86,9% kế hoạch, một tuần thêm gần 19.000 tỷ.",
+   "tomTat": "Theo Bộ Tài chính, thu ngân sách 11 tháng ước đạt 2,673 triệu tỷ, vượt dự toán khoảng 143.500 tỷ. Giải ngân đầu tư công đến 10/12 đạt 841.960 tỷ, bằng 86,9% kế hoạch, một tuần thêm gần 19.000 tỷ.",
    "noiDung": "Dữ kiện:\n- Thu ngân sách 11 tháng ước đạt 2,673 triệu tỷ (+11,1% so cùng kỳ), bằng 105,7% dự toán cả năm, vượt khoảng 143.500 tỷ; thu dầu thô 64.300 tỷ, bằng 149,6% dự toán (Tin nhanh Chứng khoán 15:55 16/12)\n- Chi gần 2,338 triệu tỷ (+14%), mới bằng 74% dự toán; chi đầu tư phát triển 810.300 tỷ (Tin nhanh Chứng khoán 15:55 16/12)\n- Giải ngân đầu tư công đến 10/12 đạt 841.960 tỷ, bằng 86,9% kế hoạch; một tuần trước (3/12) tỷ lệ là 85%; tuần qua thêm gần 19.000 tỷ (Báo Đầu tư 16:14 16/12)\n- 28 bộ, ngành và 18 địa phương dưới mức bình quân; Bộ Khoa học và Công nghệ mới 13,4%, Liên minh Hợp tác xã Việt Nam 0%; còn 10.776 tỷ vốn trung ương chưa phân bổ (Báo Đầu tư 16:14 16/12)\n- Hà Nội giải ngân 143.800 tỷ, TP.HCM 134.100 tỷ; mục tiêu cả năm là 100%, niên hạn ngân sách 2026 kết thúc 31/1/2027 (Báo Đầu tư 16:14 16/12)\n\nGóc nhìn: Thu vượt dự toán nên dư địa chi còn; chỗ nghẽn nằm ở các bộ, ngành giải ngân chậm. Doanh nghiệp bán cho nhà thầu nên hỏi dự án thuộc đơn vị nào, vì tốc độ trả tiền có thể rất khác nhau.",
    "tao": 1797431019000,
    "baiId": "20261216-21h-04"
@@ -35528,7 +35533,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: nhẫn PNJ còn 125/130 triệu; vàng thế giới 3.660 USD khi DXY lên 106,27, tỷ giá trung tâm 25.707",
    "tomTat": "Nhẫn PNJ hạ thêm 1 triệu mỗi chiều còn 125/130 triệu đồng/lượng. Vàng thế giới 3.660 USD/ounce khi chỉ số USD (DXY) lên 106,27; tỷ giá trung tâm NHNN 25.707 đồng/USD (+6).",
-   "noiDung": "Dữ kiện:\n- Nhẫn PNJ hạ thêm 1 triệu mỗi chiều lúc 14:45, còn 125/130 triệu đồng/lượng, rẻ hơn nhẫn SJC 5,3 triệu; mua nhẫn PNJ rồi bán ngay lỗ 5 triệu, khoảng 3,8% (CafeF 15:22 16/12)\n- Vàng miếng SJC 131,5/135,5 triệu đồng/lượng, không đổi; vàng thế giới 3.660 USD/ounce cuối ngày ở châu Á, giảm khoảng 43 so chốt phiên Mỹ 15/12 (3.703) (Tin nhanh Chứng khoán 18:05 16/12)\n- Chỉ số sức mạnh đồng USD (DXY) lên 106,02 lúc 12:00 rồi 106,27 cuối ngày, quanh đỉnh 21 tháng; giá sản xuất (PPI) lõi của Mỹ nóng hơn dự báo (Tin nhanh Chứng khoán 18:05 16/12)\n- Tỷ giá trung tâm NHNN 25.707 đồng/USD (+6); USD ngân hàng mức phổ biến buổi chiều 25.880 mua – 26.260 bán (Tin nhanh Chứng khoán 18:05 16/12)\n- Vàng miếng SJC cao hơn thế giới 17,51 triệu/lượng tính cả thuế phí theo VnEconomy; VietnamBiz tính 19,2 triệu quy đổi thẳng (VnEconomy 15:21 16/12)\n\nGóc nhìn: Hai số cần đọc cùng nhau: DXY quanh đỉnh 21 tháng và PPI lõi Mỹ nóng hơn dự báo. Chủ doanh nghiệp có chi phí trả bằng USD nên theo dõi tỷ giá chứ không chỉ giá vàng.",
+   "noiDung": "Dữ kiện:\n- Nhẫn PNJ hạ thêm 1 triệu mỗi chiều lúc 14:45, còn 125/130 triệu đồng/lượng, rẻ hơn nhẫn SJC 5,3 triệu; mua nhẫn PNJ rồi bán ngay lỗ 5 triệu, khoảng 3,8% (CafeF 15:22 16/12)\n- Vàng thế giới 3.660 USD/ounce cuối ngày ở châu Á, giảm khoảng 43 so chốt phiên Mỹ 15/12 (3.703) (Tin nhanh Chứng khoán 18:05 16/12); vàng miếng SJC 131,5/135,5 triệu đồng/lượng, không đổi (CafeF 12:00 16/12)\n- Chỉ số sức mạnh đồng USD (DXY) lên 106,02 lúc 12:00 rồi 106,27 cuối ngày, quanh đỉnh 21 tháng; giá sản xuất (PPI) lõi của Mỹ nóng hơn dự báo (Tin nhanh Chứng khoán 18:05 16/12)\n- Tỷ giá trung tâm NHNN 25.707 đồng/USD (+6); USD ngân hàng mức phổ biến buổi chiều 25.880 mua – 26.260 bán (Tin nhanh Chứng khoán 18:05 16/12)\n- Vàng miếng SJC cao hơn thế giới 17,51 triệu/lượng tính cả thuế phí theo VnEconomy; VietnamBiz tính 19,2 triệu quy đổi thẳng (VnEconomy 15:21 16/12)\n\nGóc nhìn: Hai số cần đọc cùng nhau: DXY quanh đỉnh 21 tháng và PPI lõi Mỹ nóng hơn dự báo. Chủ doanh nghiệp có chi phí trả bằng USD nên theo dõi tỷ giá chứ không chỉ giá vàng.",
    "tao": 1797431019000,
    "baiId": "20261216-21h-09"
   },
@@ -35588,7 +35593,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: theo Ebrun, “đồng nghiệp AI” của ByteDance vào hơn 2.000 doanh nghiệp trong ba tháng",
    "tomTat": "Theo Ebrun, trong ba tháng đồng nghiệp AI của ByteDance vào làm ở hơn 2.000 doanh nghiệp: mỗi tác tử có tài khoản Feishu, bộ nhớ công việc, phòng ban và cấp trên. Volcano Engine nói mình chiếm 45,1% doanh thu thuê mô hình qua API ở Trung Quốc.",
-   "noiDung": "Dữ kiện:\n- Trong ba tháng, đồng nghiệp AI vào làm ở hơn 2.000 doanh nghiệp; Doubao Work có trên 12 triệu người dùng mỗi ngày (Ebrun 14:37 16/12)\n- Volcano Engine nói mình chiếm 45,1% doanh thu thị trường cho thuê mô hình qua API ở Trung Quốc; bài không nêu kỳ đo (Ebrun 14:37 16/12)\n- Mỗi đồng nghiệp AI có tài khoản Feishu (飞书), bộ nhớ công việc, phòng ban và cấp trên; nó vào nhóm chat, dự họp, thao tác phần mềm công ty (Ebrun 14:37 16/12)\n- COSCO Shipping (中远海运), Haidilao (海底捞) và Luckin (瑞幸) đã chạy tác tử cho an toàn lao động, quản lý cửa hàng (Ebrun 14:37 16/12)\n- Bài không nêu giá hay kết quả kinh doanh của khách; Doubao Work vừa mở phần tự dựng bàn làm việc theo vị trí (Ebrun 14:37 16/12)\n\nGóc nhìn: Điểm đáng học là cách “biên chế” tác tử như nhân viên: có tài khoản, phòng ban, cấp trên, quyền hạn. Bài không nêu giá hay kết quả kinh doanh của khách, nên con số 2.000 doanh nghiệp là số lượng, chưa phải số hiệu quả.",
+   "noiDung": "Dữ kiện:\n- Trong ba tháng, đồng nghiệp AI vào làm ở hơn 2.000 doanh nghiệp; Doubao Work có trên 12 triệu người dùng mỗi ngày (Ebrun 14:37 16/12)\n- Theo điểm tin tối Ebrun, Volcano Engine nói mình chiếm 45,1% doanh thu thị trường cho thuê mô hình qua API ở Trung Quốc; tin không nêu kỳ đo (nguồn: Ebrun điểm tin tối 16/12)\n- Mỗi đồng nghiệp AI có tài khoản Feishu (飞书), bộ nhớ công việc, phòng ban và cấp trên; nó vào nhóm chat, dự họp, thao tác phần mềm công ty (Ebrun 14:37 16/12)\n- COSCO Shipping (中远海运), Haidilao (海底捞) và Luckin (瑞幸) đã chạy tác tử cho an toàn lao động, quản lý cửa hàng (Ebrun 14:37 16/12)\n- Bài không nêu giá hay kết quả kinh doanh của khách (Ebrun 14:37 16/12). Ở hãng khác, Baidu đóng nền tảng dựng tác tử Wenxin ngày 31/12/2026, tác tử người dùng đã tạo ở đó sẽ không dùng được (36Kr khoảng 15:00 16/12)\n\nGóc nhìn: Điểm đáng học là cách “biên chế” tác tử như nhân viên: có tài khoản, phòng ban, cấp trên, quyền hạn. Bài không nêu giá hay kết quả kinh doanh của khách, nên con số 2.000 doanh nghiệp là số lượng, chưa phải số hiệu quả.",
    "tao": 1797431019000,
    "baiId": "20261216-21h-14"
   },
