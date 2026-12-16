@@ -197,10 +197,10 @@ window.TNO = {
    "loai": "tong-hop",
    "noiBat": true,
    "capNhat": false,
-   "tieuDe": "Bản tin 07h 16/12: PPI lõi Mỹ +0,4%, gấp đôi dự báo; theo Amazon, 98% người bán Trung Quốc dùng AI",
+   "tieuDe": "Bản tin 07h 16/12: PPI lõi Mỹ +0,4%; theo Amazon, hơn 98% người bán Trung Quốc trên sàn này dùng AI",
    "tieuDeNgan": "Bản tin 07h · 16/12",
    "phuDe": "Tổng Biên Tập tổng hợp 15 bài từ Bản tin tài chính và Bản tin AI Trung Quốc",
-   "tomTat": "Giá sản xuất lõi ở Mỹ tăng gấp đôi dự báo, linh kiện điện tử +12,3% trong tháng. Thủy điện Việt Nam giảm phát giữ nước. Theo khảo sát của Amazon, hơn 98% người bán Trung Quốc dùng AI, chưa đến 1/4 dựng được quy trình.",
+   "tomTat": "Giá sản xuất lõi ở Mỹ tăng gấp đôi dự báo, linh kiện điện tử +12,3% trong tháng. Thủy điện Việt Nam giảm phát giữ nước. Theo Amazon, hơn 98% người bán Trung Quốc trên sàn này dùng AI, chưa đến 1/4 dựng được quy trình.",
    "vung": "vn",
    "chuDe": [
     "vi-mo",
@@ -238,7 +238,7 @@ window.TNO = {
        "id": "20261216-07h-03"
       },
       {
-       "t": "Amazon công bố khảo sát: hơn 98% người bán Trung Quốc dùng AI hằng ngày, chưa đến 1/4 đã dựng quy trình AI. Bài không nêu cỡ mẫu.",
+       "t": "Amazon công bố khảo sát: hơn 98% người bán Trung Quốc trên Amazon dùng AI hằng ngày, chưa đến 1/4 đã dựng quy trình AI. Bài không nêu cỡ mẫu.",
        "id": "20261216-07h-10"
       },
       {
@@ -306,7 +306,7 @@ window.TNO = {
        "id": "20261216-07h-14"
       },
       {
-       "t": "Tuần này: mở bài bán khoá bằng câu “theo Amazon, hơn 98% người bán Trung Quốc dùng AI, chưa đến 1/4 dựng được quy trình”.",
+       "t": "Tuần này: mở bài bán khoá bằng câu “theo Amazon, hơn 98% người bán Trung Quốc trên sàn này dùng AI, chưa đến 1/4 dựng được quy trình”.",
        "id": "20261216-07h-10"
       },
       {
@@ -380,7 +380,7 @@ window.TNO = {
     },
     {
      "id": "20261215-21h-13",
-     "ly": "Chuỗi cung ứng: Hiệp hội Điện tử Toàn cầu cảnh báo thiếu bảng mạch in tới giữa năm 2027 vì máy chủ AI, đơn ở Bắc Mỹ tăng nhanh hơn hàng giao; nếu thiếu kéo dài, giá linh kiện ở Mỹ có thể khó hạ."
+     "ly": "Chuỗi cung ứng: Hiệp hội Điện tử Toàn cầu cảnh báo thiếu bảng mạch in ít nhất đến nửa đầu 2027 vì máy chủ AI; nếu thiếu kéo dài, giá linh kiện điện tử ở Mỹ có thể khó hạ."
     },
     {
      "id": "20261216-07h-04",
@@ -481,7 +481,7 @@ window.TNO = {
      "huong": "giam"
     }
    ],
-   "gn": "Kịch bản xấu chưa xảy ra; điều nguồn nêu chắc là nhiều hồ đang phát ít giờ để giữ nước, trong khi hồ lớn phía Bắc gần đầy. Cơ sở sản xuất dùng nhiều điện nên hỏi nhà cung cấp về lịch cấp điện và kế hoạch dự phòng.",
+   "gn": "Kịch bản xấu chưa xảy ra. Điều đã xảy ra là hồ Đại Ninh thiếu nước, Đồng Nai 3 chỉ phát 4–5 giờ/ngày, còn hồ lớn phía Bắc gần đầy. Cơ sở dùng nhiều điện nên hỏi sớm về lịch cấp điện và phương án dự phòng.",
    "lienHe": [
     {
      "id": "20261213-14h-02",
@@ -521,8 +521,8 @@ window.TNO = {
    "chuoi": [
     "Thủy điện giảm phát để giữ nước cho mùa khô 2027",
     "Nếu nước vẫn thiếu, chi phí phát điện có thể tăng",
-    "Giá thành của doanh nghiệp dùng nhiều điện có thể tăng",
-    "Doanh nghiệp có thể dời việc tốn điện sang giờ khác"
+    "Giá bán điện có thể chịu sức ép tăng",
+    "Giá thành của doanh nghiệp dùng nhiều điện có thể tăng"
    ],
    "tuBanTin": "tai-chinh",
    "anh": null,
@@ -918,14 +918,14 @@ window.TNO = {
     "batLoi": [
      "Nhà bán lẻ có cam kết thu đổi: khi nhiều khách cùng đòi, nhu cầu tiền có thể vượt vốn sẵn có"
     ],
-    "dongTien": "Nếu 80% khách nhận phương án, ban lãnh đạo ước cần khoảng 8.000 tỷ; nếu ít người nhận hơn, nhu cầu vốn có thể lên 10.000–14.000 tỷ. Phần vốn đó có thể phải đến từ thị trường vốn cổ phần.",
+    "dongTien": "Nếu PNJ chào bán được cổ phiếu ở giá cần thiết, tiền có thể đi từ thị trường cổ phiếu sang trả nghĩa vụ với khách mua kim cương, không vào mở rộng. Nếu chào bán không đạt, doanh nghiệp có thể phải tìm vốn vay hoặc bán thêm tài sản.",
     "coHoi": "Làm một ca xử lý khủng hoảng niềm tin khách trong buổi học marketing: soạn mẫu thông báo ba đoạn cho cửa hàng có cam kết thu đổi, nói rõ quyền lợi, hạn chọn phương án và kênh hỏi."
    },
    "chuoi": [
     "PNJ ước cần khoảng 8.000 tỷ cho phương án thu đổi",
-    "PNJ có thể phải chào bán thêm cổ phiếu",
-    "Số cổ phiếu lưu hành có thể tăng",
-    "Phần lãi chia cho mỗi cổ phiếu có thể bị pha loãng"
+    "Nếu thiếu vốn, PNJ có thể thu hẹp hàng tồn, cửa hàng",
+    "Đơn hàng cho xưởng trang sức có thể giảm",
+    "Việc làm ở xưởng gia công có thể giảm theo"
    ],
    "tuBanTin": "tai-chinh",
    "anh": null,
@@ -1173,7 +1173,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261216-07h-10",
-     "ly": "Công nghệ: nếu công cụ AI cơ bản rẻ dần hoặc miễn phí như ở Hàn Quốc, chỗ thiếu có thể là quy trình; theo Amazon, hơn 98% người bán Trung Quốc dùng AI nhưng chưa đến 1/4 dựng được quy trình."
+     "ly": "Công nghệ: nếu công cụ AI cơ bản rẻ dần hoặc miễn phí như ở Hàn Quốc, chỗ thiếu có thể là quy trình; theo Amazon, hơn 98% người bán Trung Quốc trên sàn dùng AI nhưng chưa đến 1/4 dựng được quy trình."
     }
    ],
    "tk": [
@@ -1202,7 +1202,7 @@ window.TNO = {
      },
      {
       "ten": "Khả năng tự động hóa",
-      "gt": 70,
+      "gt": 65,
       "ly": "Tự động phần lớn, người chỉ duyệt: AI nháp thông điệp và bài đăng, anh chốt giọng và ví dụ cho khách."
      },
      {
@@ -1230,10 +1230,10 @@ window.TNO = {
    "loai": "nghien-cuu",
    "noiBat": true,
    "capNhat": true,
-   "tieuDe": "Cập nhật: Amazon khảo sát, hơn 98% người bán Trung Quốc dùng AI nhưng chưa đến 1/4 dựng được quy trình",
+   "tieuDe": "Cập nhật: theo Amazon, hơn 98% người bán Trung Quốc trên sàn dùng AI, chưa đến 1/4 dựng được quy trình",
    "tieuDeNgan": "Amazon: hơn 98% người bán TQ dùng AI, chưa đến 1/4 có quy trình",
    "phuDe": "Khoảng cách giữa dùng AI lẻ tẻ và để AI chạy cả quy trình là chỗ chủ doanh nghiệp cần nhìn kỹ; số do Amazon công bố, không nêu cỡ mẫu.",
-   "tomTat": "Tại Hạ Môn ngày 15/12, Amazon nói hơn 98% người bán Trung Quốc dùng AI hằng ngày, chưa đến 1/4 dựng quy trình AI, triển khai tác tử. Số do Amazon công bố, bài không nêu cỡ mẫu.",
+   "tomTat": "Tại Hạ Môn ngày 15/12, Amazon nói hơn 98% người bán Trung Quốc trên sàn dùng AI hằng ngày, chưa đến 1/4 dựng quy trình AI, triển khai tác tử. Số do Amazon công bố, bài không nêu cỡ mẫu.",
    "vung": "cn",
    "chuDe": [
     "cong-nghe",
@@ -1251,7 +1251,7 @@ window.TNO = {
    "tuBanTin": "ai-tq",
    "anh": null,
    "dk": [
-    "Tại hội nghị ở Hạ Môn ngày 15/12, phó chủ tịch toàn cầu Amazon Cindy Tai (戴竫斐) công bố khảo sát: hơn 98% người bán Trung Quốc dùng AI trong việc hằng ngày, chưa đến 1/4 đã dựng quy trình AI, triển khai tác tử AI; bài không nêu cỡ mẫu (Ebrun 17:01 15/12)",
+    "Tại hội nghị ở Hạ Môn ngày 15/12, phó chủ tịch toàn cầu Amazon Cindy Tai (戴竫斐) công bố khảo sát: hơn 98% người bán Trung Quốc trên Amazon dùng AI trong việc hằng ngày, chưa đến 1/4 đã dựng quy trình AI, triển khai tác tử AI; bài không nêu cỡ mẫu (Ebrun 17:01 15/12)",
     "Tháng 1–10/2026, hơn 1/4 người bán Trung Quốc có doanh số từ 2 lần cùng kỳ trở lên; doanh số tại các thị trường mới nổi của Amazon tăng hơn 35%, tại Úc hơn 45%, nhóm dùng kho FBA trong nước ở Brazil đạt hơn 2 lần cùng kỳ (Ebrun 17:01 15/12)",
     "Hakulamatada (哈库拉玛塔达), đồ mặc mẹ và bé: hơn 430 tác tử AI cho tìm nhu cầu, thiết kế, quảng cáo, chuỗi cung ứng; sau 2,5 năm đứng đầu một ngách ở Mỹ; lợi nhuận 10 tháng 2026 gấp 20 lần cả năm 2025 (Ebrun 17:01 15/12)",
     "Beisiqi (倍思奇) để AI đặt chỗ tàu, khai hải quan, đối chiếu sổ: khối lượng kinh doanh gấp 4 lần, năng suất mỗi người ở nhóm kho vận tăng 5–6 lần, vốn nằm trong hàng tồn thấp hơn mức ngành gần 1/4 (Ebrun 17:01 15/12)",
@@ -1300,7 +1300,7 @@ window.TNO = {
    ],
    "coHoi": "co-ai-vao-quy-trinh",
    "baoCao": {
-    "tomTat": "Ngày 15/12 tại Hạ Môn, Amazon công bố khảo sát: hơn 98% người bán Trung Quốc dùng AI hằng ngày, chưa đến 1/4 dựng quy trình AI, triển khai tác tử. Hai ca Amazon nêu tên: Hakulamatada hơn 430 tác tử, Beisiqi giao AI đặt chỗ tàu, khai hải quan, đối chiếu sổ.",
+    "tomTat": "Ngày 15/12 tại Hạ Môn, Amazon công bố khảo sát: hơn 98% người bán Trung Quốc trên Amazon dùng AI hằng ngày, chưa đến 1/4 dựng quy trình AI, triển khai tác tử. Hai ca Amazon nêu tên: Hakulamatada hơn 430 tác tử, Beisiqi giao AI đặt chỗ tàu, khai hải quan, đối chiếu sổ.",
     "dangQuanTam": "Cặp số cho thấy khoảng cách giữa dùng AI lẻ tẻ và để AI chạy cả quy trình. Hai ca đều kể kết quả sau khi AI vào quy trình (lợi nhuận gấp 20 lần, khối lượng gấp 4 lần), nhưng là ca do Amazon chọn kể.",
     "moHinh": [
      "Gửi hàng vào kho Trung Quốc",
@@ -1308,7 +1308,7 @@ window.TNO = {
      "Hàng chạy mới sang FBA",
      "Tác tử AI làm khâu lặp"
     ],
-    "vietNam": "Nguồn không nói về Việt Nam. Nhóm khách tương ứng là chủ shop và chủ doanh nghiệp đang dùng AI lẻ tẻ cho từng việc. Việc anh làm ngay: lấy câu “theo Amazon, hơn 98% người bán Trung Quốc dùng AI, chưa đến 1/4 để AI chạy cả quy trình” làm câu mở bài bán hàng, rồi dạy một quy trình lặp mẫu: AI soạn nháp, người duyệt.",
+    "vietNam": "Nguồn không nói về Việt Nam. Nhóm khách tương ứng là chủ shop và chủ doanh nghiệp đang dùng AI lẻ tẻ cho từng việc. Việc anh làm ngay: lấy câu “theo Amazon, hơn 98% người bán Trung Quốc trên sàn này dùng AI, chưa đến 1/4 để AI chạy cả quy trình” làm câu mở bài bán hàng, rồi dạy một quy trình lặp mẫu: AI soạn nháp, người duyệt.",
     "ruiRo": "Khảo sát do Amazon công bố, bài không nêu cỡ mẫu nên 98% chưa phải số cả thị trường. Hai ca là ca nổi bật Amazon chọn kể; Amazon không nêu ca thất bại hay chi phí dựng tác tử.",
     "diem": [
      {
@@ -1416,7 +1416,7 @@ window.TNO = {
      "Thuê chuyên gia làm đề, chấm",
      "Bán dữ liệu cho hãng mô hình",
      "Trả phần lớn thu cho chuyên gia",
-     "Bán chấm AI cho doanh nghiệp"
+     "Dự định: chấm AI cho doanh nghiệp"
     ],
     "vietNam": "Nguồn không nói về Việt Nam. Mô hình Mercor cần mạng lưới hàng triệu chuyên gia nên anh không làm lại nguyên bản. Việc nhỏ gắn với anh: khi triển khai AI cho một khách (bán lẻ, dịch vụ), cùng khách soạn “bộ đề chấm AI” riêng cho quy trình của họ, gồm câu hỏi thật và đáp án chuẩn do người trong ngành duyệt.",
     "ruiRo": "Việc Google tạm dừng chỉ do Forbes dẫn người biết chuyện; Google không bình luận, lý do chưa công khai. Lời tố chưng cất mô hình đến từ tài khoản ẩn danh và đã bị CEO phủ nhận. Số doanh thu dẫn The Information, bản tin chỉ đối chiếu bằng mắt.",
@@ -1503,7 +1503,7 @@ window.TNO = {
      "huong": "tang"
     }
    ],
-   "gn": "Số người dùng và dự báo 2027 đều là lời của hai nhà sáng lập, không có doanh thu kèm theo. Phần dùng được ngay là ca khách: công ty nhỏ quản lý bằng Excel, tìm giá rồi điền tay.",
+   "gn": "Số người dùng và dự báo 2027 đều là lời của hai nhà sáng lập, không có doanh thu kèm theo. Phần dùng được ngay là ca khách: công ty nhỏ quản lý bằng Excel, liên tục tìm dữ liệu (CEO nhớ là giá một số sản phẩm) rồi điền vào bảng.",
    "lienHe": [
     {
      "id": "20261216-07h-14",
@@ -1532,7 +1532,7 @@ window.TNO = {
      "Người dùng đề nghị công ty mua",
      "Chọn 10 kết quả không trùng"
     ],
-    "vietNam": "Nguồn không nói về Việt Nam. Ví dụ trong bài là công ty nhỏ vẫn quản lý bằng Excel, liên tục tìm giá sản phẩm rồi điền vào bảng. Việc anh thử: dạy chủ doanh nghiệp bán lẻ, phân phối tự dựng một bảng giá tự cập nhật bằng công cụ tìm kiếm cho tác tử, người duyệt số trước khi dùng.",
+    "vietNam": "Nguồn không nói về Việt Nam. Ví dụ trong bài là công ty nhỏ vẫn quản lý bằng Excel, liên tục tìm dữ liệu (CEO nhớ là giá một số sản phẩm) rồi điền vào bảng. Việc anh thử: dạy chủ doanh nghiệp bán lẻ, phân phối tự dựng một bảng giá tự cập nhật bằng công cụ tìm kiếm cho tác tử, người duyệt số trước khi dùng.",
     "ruiRo": "Số người dùng là lời tự báo, bài không nêu doanh thu. Hai gói giá khác đơn vị (USD trả trước và NDT theo lượt thành công). Dự báo 2027 là giả định của CEO; nếu hãng mô hình tự làm 60–70% thì phần còn lại cho hãng nhỏ hẹp lại. Độ đúng chưa đạt 100%.",
     "diem": [
      {
@@ -1664,8 +1664,8 @@ window.TNO = {
    "loai": "nghien-cuu",
    "noiBat": false,
    "capNhat": false,
-   "tieuDe": "Bài ý kiến 36Kr: GPT-6.3 Astra làm liên tục 24 giờ, kỹ năng viết câu lệnh mất giá",
-   "tieuDeNgan": "36Kr: “biết dùng AI” mất giá, GPT-6.3 Astra tự làm 24 giờ",
+   "tieuDe": "Bài ý kiến 36Kr: GPT-6.3 Astra có thể làm liên tục tới 24 giờ, kỹ năng viết câu lệnh mất giá",
+   "tieuDeNgan": "36Kr: “biết dùng AI” mất giá, GPT-6.3 Astra có thể làm 24 giờ",
    "phuDe": "Nếu bài bình luận đúng, nội dung khoá AI cho chủ doanh nghiệp nên bớt mẹo viết câu lệnh; bài là ý kiến, không kèm số liệu việc làm.",
    "tomTat": "Bài bình luận của 智能相对论 trên 36Kr cho rằng sau GPT-6.3 Astra, phần việc còn lại của người là đặt mục tiêu, giới hạn và chấm kết quả. Astra được nói có thể làm liên tục 24 giờ cho một việc. Bài không kèm số liệu việc làm.",
    "vung": "cn",
@@ -1712,7 +1712,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261216-07h-10",
-     "ly": "Công nghệ: theo Amazon, chưa đến 1/4 người bán Trung Quốc dựng được quy trình AI; nếu AI tự chia việc như bài này nói, phần còn vướng có thể là đặt mục tiêu và chấm kết quả."
+     "ly": "Công nghệ: theo Amazon, chưa đến 1/4 người bán Trung Quốc trên sàn dựng được quy trình AI; nếu AI tự chia việc như bài này nói, phần còn vướng có thể là đặt mục tiêu và chấm kết quả."
     },
     {
      "id": "20261216-07h-11",
@@ -1746,8 +1746,8 @@ window.TNO = {
      },
      {
       "ten": "Khả năng tự động hóa",
-      "gt": 45,
-      "ly": "Chỉ tự động phần phụ, việc chính làm tay: AI nháp bài, anh chọn ví dụ và soạn bảng chấm theo khách."
+      "gt": 65,
+      "ly": "Tự động phần lớn, người chỉ duyệt: AI nháp bài giảng và bảng chấm, anh chọn ví dụ và chốt tiêu chí."
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
@@ -31282,7 +31282,7 @@ window.TNO = {
     "Quy trình"
    ],
    "ngan": "Mục tiêu, giới hạn, bảng chấm kết quả",
-   "bangChung": "Amazon: hơn 98% người bán Trung Quốc dùng AI hằng ngày, chưa đến 1/4 dựng quy trình AI; không nêu cỡ mẫu (Ebrun 17:01 15/12). Bài ý kiến trên 36Kr: phần việc của người là đặt mục tiêu và chấm kết quả (18:07 15/12).",
+   "bangChung": "Amazon: hơn 98% người bán Trung Quốc trên sàn dùng AI hằng ngày, chưa đến 1/4 dựng quy trình AI; không nêu cỡ mẫu (Ebrun 17:01 15/12). Bài ý kiến trên 36Kr: phần việc của người là đặt mục tiêu và chấm kết quả (18:07 15/12).",
    "hanhDong": "Dạy thử một buổi với một việc lặp lại của học viên",
    "buoc": [
     [
@@ -31694,9 +31694,9 @@ window.TNO = {
    "q": "AnySearch"
   },
   {
-   "ten": "Tiêu dùng trong nước Trung Quốc",
-   "muc": "Ổn định",
-   "q": "bán lẻ"
+   "ten": "Đầu tư bất động sản Trung Quốc",
+   "muc": "Giảm",
+   "q": "bất động sản"
   },
   {
    "ten": "Sản lượng thủy điện",
@@ -31755,8 +31755,8 @@ window.TNO = {
    "nguon": "Tổng Biên Tập AI",
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 07h 16/12: PPI lõi Mỹ +0,4%, gấp đôi dự báo; theo Amazon, 98% người bán Trung Quốc dùng AI",
-   "tomTat": "Giá sản xuất lõi ở Mỹ tăng gấp đôi dự báo, linh kiện điện tử +12,3% trong tháng. Thủy điện Việt Nam giảm phát giữ nước. Theo khảo sát của Amazon, hơn 98% người bán Trung Quốc dùng AI, chưa đến 1/4 dựng được quy trình.",
+   "tieuDe": "Bản tin 07h 16/12: PPI lõi Mỹ +0,4%; theo Amazon, hơn 98% người bán Trung Quốc trên sàn này dùng AI",
+   "tomTat": "Giá sản xuất lõi ở Mỹ tăng gấp đôi dự báo, linh kiện điện tử +12,3% trong tháng. Thủy điện Việt Nam giảm phát giữ nước. Theo Amazon, hơn 98% người bán Trung Quốc trên sàn này dùng AI, chưa đến 1/4 dựng được quy trình.",
    "noiDung": "",
    "tao": 1797380640000,
    "baiId": "20261216-07h-00"
@@ -31781,7 +31781,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Thủy điện giảm phát giữ nước: kịch bản xấu 2027 còn 80,1 tỷ kWh, hụt 6,3%",
    "tomTat": "Bộ Công Thương yêu cầu hồ thủy điện tích nước đến hết 2026. Kịch bản cơ sở 2027 là 85,5 tỷ kWh; kịch bản xấu còn 80,1 tỷ kWh (hụt 5,4 tỷ, −6,3%), trong khi nhu cầu điện dự kiến tăng 11,3–14,8%.",
-   "noiDung": "Dữ kiện:\n- Bộ Công Thương yêu cầu các hồ thủy điện tích nước tối đa đến hết 2026; thủy điện chiếm gần 30% quy mô nguồn điện (VnExpress 21:01 15/12)\n- Kịch bản cơ sở 2027 là 85,5 tỷ kWh (NSMO, đơn vị vận hành hệ thống điện, tính); kịch bản xấu sản lượng còn 80,1 tỷ kWh, hụt 5,4 tỷ kWh (−6,3%) (VnExpress 21:01 15/12)\n- Hồ Đại Ninh (300 MW) mới có khoảng 160 trên 252 triệu m³, nước về đầu tháng 12 thấp nhất so cùng kỳ từ 2008; Đồng Nai 3 phát 4–5 giờ/ngày, một tháng trước khoảng 10 giờ (VnExpress 21:01 15/12)\n- Nhu cầu điện 2027 dự kiến tăng 11,3–14,8%; nếu nước vẫn thiếu và nhu cầu ở mức cao nhất, có thể phải chạy nhiệt điện dầu và LNG (VnExpress 21:01 15/12)\n- Các hồ lớn phía Bắc như Sơn La, Lai Châu, Hòa Bình gần đầy; siêu El Niño có thể kéo dài đến tháng 2/2027 (VnExpress 21:01 15/12)\n\nGóc nhìn: Kịch bản xấu chưa xảy ra; điều nguồn nêu chắc là nhiều hồ đang phát ít giờ để giữ nước, trong khi hồ lớn phía Bắc gần đầy. Cơ sở sản xuất dùng nhiều điện nên hỏi nhà cung cấp về lịch cấp điện và kế hoạch dự phòng.",
+   "noiDung": "Dữ kiện:\n- Bộ Công Thương yêu cầu các hồ thủy điện tích nước tối đa đến hết 2026; thủy điện chiếm gần 30% quy mô nguồn điện (VnExpress 21:01 15/12)\n- Kịch bản cơ sở 2027 là 85,5 tỷ kWh (NSMO, đơn vị vận hành hệ thống điện, tính); kịch bản xấu sản lượng còn 80,1 tỷ kWh, hụt 5,4 tỷ kWh (−6,3%) (VnExpress 21:01 15/12)\n- Hồ Đại Ninh (300 MW) mới có khoảng 160 trên 252 triệu m³, nước về đầu tháng 12 thấp nhất so cùng kỳ từ 2008; Đồng Nai 3 phát 4–5 giờ/ngày, một tháng trước khoảng 10 giờ (VnExpress 21:01 15/12)\n- Nhu cầu điện 2027 dự kiến tăng 11,3–14,8%; nếu nước vẫn thiếu và nhu cầu ở mức cao nhất, có thể phải chạy nhiệt điện dầu và LNG (VnExpress 21:01 15/12)\n- Các hồ lớn phía Bắc như Sơn La, Lai Châu, Hòa Bình gần đầy; siêu El Niño có thể kéo dài đến tháng 2/2027 (VnExpress 21:01 15/12)\n\nGóc nhìn: Kịch bản xấu chưa xảy ra. Điều đã xảy ra là hồ Đại Ninh thiếu nước, Đồng Nai 3 chỉ phát 4–5 giờ/ngày, còn hồ lớn phía Bắc gần đầy. Cơ sở dùng nhiều điện nên hỏi sớm về lịch cấp điện và phương án dự phòng.",
    "tao": 1797380640000,
    "baiId": "20261216-07h-02"
   },
@@ -31875,9 +31875,9 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: Amazon khảo sát, hơn 98% người bán Trung Quốc dùng AI nhưng chưa đến 1/4 dựng được quy trình",
-   "tomTat": "Tại Hạ Môn ngày 15/12, Amazon nói hơn 98% người bán Trung Quốc dùng AI hằng ngày, chưa đến 1/4 dựng quy trình AI, triển khai tác tử. Số do Amazon công bố, bài không nêu cỡ mẫu.",
-   "noiDung": "Dữ kiện:\n- Tại hội nghị ở Hạ Môn ngày 15/12, phó chủ tịch toàn cầu Amazon Cindy Tai (戴竫斐) công bố khảo sát: hơn 98% người bán Trung Quốc dùng AI trong việc hằng ngày, chưa đến 1/4 đã dựng quy trình AI, triển khai tác tử AI; bài không nêu cỡ mẫu (Ebrun 17:01 15/12)\n- Tháng 1–10/2026, hơn 1/4 người bán Trung Quốc có doanh số từ 2 lần cùng kỳ trở lên; doanh số tại các thị trường mới nổi của Amazon tăng hơn 35%, tại Úc hơn 45%, nhóm dùng kho FBA trong nước ở Brazil đạt hơn 2 lần cùng kỳ (Ebrun 17:01 15/12)\n- Hakulamatada (哈库拉玛塔达), đồ mặc mẹ và bé: hơn 430 tác tử AI cho tìm nhu cầu, thiết kế, quảng cáo, chuỗi cung ứng; sau 2,5 năm đứng đầu một ngách ở Mỹ; lợi nhuận 10 tháng 2026 gấp 20 lần cả năm 2025 (Ebrun 17:01 15/12)\n- Beisiqi (倍思奇) để AI đặt chỗ tàu, khai hải quan, đối chiếu sổ: khối lượng kinh doanh gấp 4 lần, năng suất mỗi người ở nhóm kho vận tăng 5–6 lần, vốn nằm trong hàng tồn thấp hơn mức ngành gần 1/4 (Ebrun 17:01 15/12)\n- Amazon không nêu các ca thất bại hay chi phí dựng tác tử (Ebrun 17:01 15/12)\n\nGóc nhìn: Cặp số 98% và 1/4 là câu mở bài sẵn có, nhưng chỉ dùng kèm chữ “theo Amazon”: bài không nêu cỡ mẫu, ca thất bại hay chi phí. Khi dạy, tách hai bậc: dùng AI lẻ tẻ và để AI chạy cả quy trình.",
+   "tieuDe": "Cập nhật: theo Amazon, hơn 98% người bán Trung Quốc trên sàn dùng AI, chưa đến 1/4 dựng được quy trình",
+   "tomTat": "Tại Hạ Môn ngày 15/12, Amazon nói hơn 98% người bán Trung Quốc trên sàn dùng AI hằng ngày, chưa đến 1/4 dựng quy trình AI, triển khai tác tử. Số do Amazon công bố, bài không nêu cỡ mẫu.",
+   "noiDung": "Dữ kiện:\n- Tại hội nghị ở Hạ Môn ngày 15/12, phó chủ tịch toàn cầu Amazon Cindy Tai (戴竫斐) công bố khảo sát: hơn 98% người bán Trung Quốc trên Amazon dùng AI trong việc hằng ngày, chưa đến 1/4 đã dựng quy trình AI, triển khai tác tử AI; bài không nêu cỡ mẫu (Ebrun 17:01 15/12)\n- Tháng 1–10/2026, hơn 1/4 người bán Trung Quốc có doanh số từ 2 lần cùng kỳ trở lên; doanh số tại các thị trường mới nổi của Amazon tăng hơn 35%, tại Úc hơn 45%, nhóm dùng kho FBA trong nước ở Brazil đạt hơn 2 lần cùng kỳ (Ebrun 17:01 15/12)\n- Hakulamatada (哈库拉玛塔达), đồ mặc mẹ và bé: hơn 430 tác tử AI cho tìm nhu cầu, thiết kế, quảng cáo, chuỗi cung ứng; sau 2,5 năm đứng đầu một ngách ở Mỹ; lợi nhuận 10 tháng 2026 gấp 20 lần cả năm 2025 (Ebrun 17:01 15/12)\n- Beisiqi (倍思奇) để AI đặt chỗ tàu, khai hải quan, đối chiếu sổ: khối lượng kinh doanh gấp 4 lần, năng suất mỗi người ở nhóm kho vận tăng 5–6 lần, vốn nằm trong hàng tồn thấp hơn mức ngành gần 1/4 (Ebrun 17:01 15/12)\n- Amazon không nêu các ca thất bại hay chi phí dựng tác tử (Ebrun 17:01 15/12)\n\nGóc nhìn: Cặp số 98% và 1/4 là câu mở bài sẵn có, nhưng chỉ dùng kèm chữ “theo Amazon”: bài không nêu cỡ mẫu, ca thất bại hay chi phí. Khi dạy, tách hai bậc: dùng AI lẻ tẻ và để AI chạy cả quy trình.",
    "tao": 1797380640000,
    "baiId": "20261216-07h-10"
   },
@@ -31901,7 +31901,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "AnySearch bán tìm kiếm cho tác tử AI 3 USD mỗi nghìn lượt, tự báo hơn 1 triệu người dùng sau nửa năm",
    "tomTat": "AnySearch (Tế Nam) bán tìm kiếm cho AI dùng: bản Pro 3 USD mỗi nghìn lượt gọi; ra mắt tháng 5/2026, tháng 11 vượt 1 triệu người dùng theo công ty. Tencent bán gói riêng 4 NDT mỗi nghìn lượt.",
-   "noiDung": "Dữ kiện:\n- AnySearch ra mắt tháng 5/2026, tháng đầu vượt 100.000 người dùng, đến tháng 11 vượt 1 triệu người dùng toàn cầu theo hai nhà sáng lập; trong nước và nước ngoài chia khoảng một nửa (Huxiu 14:29 14/12)\n- Bản Pro: 3 USD mỗi nghìn lượt gọi (giá ưu đãi, trả trước). Tencent mở bản phổ thông của Yuanbao Search ngày 3/12, giá 4 NDT mỗi nghìn lượt gọi thành công; hai gói khác nhau, không so thẳng được (Huxiu 14:29 14/12)\n- Từ tháng 8 có vài chục doanh nghiệp hỏi mua, tháng 10 công ty mở bản doanh nghiệp; hai bản trả tiền là nguồn thu chính. Huxiu viết công ty đã có lãi tính đến cuối 2026, không nêu doanh thu (Huxiu 14:29 14/12)\n- CEO Tiết Quán Quần (薛冠群) ước tính năm 2027 lượng tìm và tải dữ liệu bên ngoài của tác tử gấp 10–30 lần cuối 2025; giả định hãng mô hình tự làm 60–70%; doanh thu năm của bên thứ ba khoảng 1,5–4 tỷ USD ở Mỹ và 1,5–5 tỷ NDT ở Trung Quốc (Huxiu 14:29 14/12)\n- Giám đốc kỹ thuật Đồ Quyền (涂权) thừa nhận nối thêm tìm kiếm không đưa độ đúng lên 100% (Huxiu 14:29 14/12)\n\nGóc nhìn: Số người dùng và dự báo 2027 đều là lời của hai nhà sáng lập, không có doanh thu kèm theo. Phần dùng được ngay là ca khách: công ty nhỏ quản lý bằng Excel, tìm giá rồi điền tay.",
+   "noiDung": "Dữ kiện:\n- AnySearch ra mắt tháng 5/2026, tháng đầu vượt 100.000 người dùng, đến tháng 11 vượt 1 triệu người dùng toàn cầu theo hai nhà sáng lập; trong nước và nước ngoài chia khoảng một nửa (Huxiu 14:29 14/12)\n- Bản Pro: 3 USD mỗi nghìn lượt gọi (giá ưu đãi, trả trước). Tencent mở bản phổ thông của Yuanbao Search ngày 3/12, giá 4 NDT mỗi nghìn lượt gọi thành công; hai gói khác nhau, không so thẳng được (Huxiu 14:29 14/12)\n- Từ tháng 8 có vài chục doanh nghiệp hỏi mua, tháng 10 công ty mở bản doanh nghiệp; hai bản trả tiền là nguồn thu chính. Huxiu viết công ty đã có lãi tính đến cuối 2026, không nêu doanh thu (Huxiu 14:29 14/12)\n- CEO Tiết Quán Quần (薛冠群) ước tính năm 2027 lượng tìm và tải dữ liệu bên ngoài của tác tử gấp 10–30 lần cuối 2025; giả định hãng mô hình tự làm 60–70%; doanh thu năm của bên thứ ba khoảng 1,5–4 tỷ USD ở Mỹ và 1,5–5 tỷ NDT ở Trung Quốc (Huxiu 14:29 14/12)\n- Giám đốc kỹ thuật Đồ Quyền (涂权) thừa nhận nối thêm tìm kiếm không đưa độ đúng lên 100% (Huxiu 14:29 14/12)\n\nGóc nhìn: Số người dùng và dự báo 2027 đều là lời của hai nhà sáng lập, không có doanh thu kèm theo. Phần dùng được ngay là ca khách: công ty nhỏ quản lý bằng Excel, liên tục tìm dữ liệu (CEO nhớ là giá một số sản phẩm) rồi điền vào bảng.",
    "tao": 1797380640000,
    "baiId": "20261216-07h-12"
   },
@@ -31923,7 +31923,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bài ý kiến 36Kr: GPT-6.3 Astra làm liên tục 24 giờ, kỹ năng viết câu lệnh mất giá",
+   "tieuDe": "Bài ý kiến 36Kr: GPT-6.3 Astra có thể làm liên tục tới 24 giờ, kỹ năng viết câu lệnh mất giá",
    "tomTat": "Bài bình luận của 智能相对论 trên 36Kr cho rằng sau GPT-6.3 Astra, phần việc còn lại của người là đặt mục tiêu, giới hạn và chấm kết quả. Astra được nói có thể làm liên tục 24 giờ cho một việc. Bài không kèm số liệu việc làm.",
    "noiDung": "Dữ kiện:\n- Tác giả cho rằng kỹ năng “dùng AI giỏi” đang mất giá nhanh sau khi GPT-6.3 Astra ra mắt, vì AI tự lo phần thao tác; đây là bài ý kiến của 智能相对论 (36Kr 18:07 15/12)\n- Khoảng 2023, kỹ sư câu lệnh ở thành phố lớn Trung Quốc được trả 200.000–300.000 NDT/năm; nay Astra có thể làm liên tục 24 giờ cho một việc, theo bài (36Kr 18:07 15/12)\n- Bài kể bốn bước: viết câu lệnh phức tạp bằng tay; kéo thả quy trình trên công cụ như Coze; chỉ đưa link sản phẩm để công cụ tự viết câu lệnh; chỉ nêu mục tiêu và giới hạn, AI tự chia việc, gọi công cụ, thử lại (36Kr 18:07 15/12)\n- Phùng Ký (冯骥), nhà sáng lập Game Science, đưa một yêu cầu duy nhất, không sửa, nhận về một video trọn câu chuyện; anh kết luận: với đa số việc thông thường, ai dùng AI tốt nhất cũng cho kết quả gần như nhau (36Kr 18:07 15/12)\n- Theo bài, các nhóm nội dung đang giảm vị trí chuyên viết câu lệnh, tìm người hiểu ngành và biết chấm kết quả; bài không đưa số liệu cho nhận định này (36Kr 18:07 15/12)\n\nGóc nhìn: Chỉ có một ca (Phùng Ký) và không có số việc làm, nên đừng nói với học viên rằng nghề viết câu lệnh “đã chết”. Phần đáng lấy là bộ ba kỹ năng bài nêu: mục tiêu, giới hạn, chấm kết quả.",
    "tao": 1797380640000,
