@@ -197,7 +197,7 @@ window.TNO = {
    "loai": "tong-hop",
    "noiBat": true,
    "capNhat": false,
-   "tieuDe": "Bản tin 07h 17/12: VIC góp 166 điểm, VN-Index vẫn mất 127; Anthropic đàm phán vay khoảng 17 tỷ USD mua chip",
+   "tieuDe": "Bản tin 07h 17/12: VN-Index −127 điểm từ đầu năm; Anthropic bàn vay khoảng 17 tỷ USD, theo người biết chuyện",
    "tieuDeNgan": "Bản tin 07h · 17/12",
    "phuDe": "Tổng Biên Tập tổng hợp 15 bài từ Bản tin tài chính và Bản tin AI Trung Quốc",
    "tomTat": "Thanh khoản HOSE tháng 12 chưa tới 9.000 tỷ mỗi phiên. Châu Âu và Anh họp lãi suất hôm nay. Theo người biết chuyện, Anthropic đang đàm phán vay khoảng 17 tỷ USD mua chip Nvidia, khoản vay chưa ký.",
@@ -276,7 +276,7 @@ window.TNO = {
        "id": "20261217-07h-08"
       },
       {
-       "t": "Xuất nhập khẩu: theo nhóm Lý Tấn Lôi, chuỗi AI góp 40,8% mức tăng xuất khẩu Trung Quốc 10 tháng. Nếu chi cho AI chậm lại, xuất siêu nước này có thể giảm.",
+       "t": "Chuỗi cung ứng: theo nhóm Lý Tấn Lôi, chuỗi AI góp 40,8% mức tăng xuất khẩu Trung Quốc 10 tháng. Nếu chi cho AI chậm lại, xuất siêu nước này có thể giảm.",
        "id": "20261217-07h-06"
       }
      ]
@@ -285,7 +285,7 @@ window.TNO = {
      "q": "Nó tạo ra cơ hội và rủi ro gì?",
      "y": [
       {
-       "t": "Cơ hội: Bloom ghép xưởng hơn 2.000 lần sau hai năm đầu phần lớn làm tay. Dịch vụ nhỏ có thể học thứ tự này: làm tay trước, gắn AI sau.",
+       "t": "Cơ hội: Bloom đã ghép xưởng hơn 2.000 lần; hai năm đầu phần lớn làm tay. Dịch vụ nhỏ có thể học thứ tự này: làm tay trước, gắn AI sau.",
        "id": "20261217-07h-13"
       },
       {
@@ -297,7 +297,7 @@ window.TNO = {
        "id": "20261217-07h-01"
       },
       {
-       "t": "Rủi ro: theo bài Huxiu, quỹ AI của Leopold Aschenbrenner lỗ khoảng 30 tỷ USD vì vay đòn bẩy và đặt cược một hướng.",
+       "t": "Rủi ro: theo bài Huxiu, quỹ AI của Leopold Aschenbrenner lỗ khoảng 30 tỷ USD khi cổ phiếu phần cứng giảm đúng lúc phần mềm bật lên. Quỹ có dùng vay đòn bẩy.",
        "id": "20261217-07h-12"
       }
      ]
@@ -316,6 +316,9 @@ window.TNO = {
       {
        "t": "Trong tháng: mở ca thực hành AI cho chủ xưởng may, da giày, lập bảng nhà cung cấp cấp 2–3 theo từng mã hàng.",
        "id": "20261217-07h-08"
+      },
+      {
+       "t": "Tuần này: thử một đoạn video AI trên Kling 4.5 ở 480p (0,014 USD mỗi giây), ưng mới làm bản 1080p (0,072 USD mỗi giây)."
       }
      ]
     }
@@ -423,8 +426,8 @@ window.TNO = {
    "loai": "phan-tich",
    "capNhat": true,
    "noiBat": true,
-   "tieuDe": "Cập nhật: euro còn 1,076 USD, mất 11% từ đỉnh tháng 1; ECB được dự báo tăng lãi lên 2,75% hôm nay",
-   "tieuDeNgan": "Euro còn 1,076 USD; ECB được dự báo tăng lãi lên 2,75%",
+   "tieuDe": "Cập nhật: Pháp dự kiến thâm hụt 5,4% GDP, Thủ tướng Bỉ từ chức; euro mất 11% từ đỉnh trước giờ ECB họp",
+   "tieuDeNgan": "Euro mất 11% từ đỉnh; Pháp, Bỉ vướng ngân sách",
    "phuDe": "Euro yếu và cuộc họp lãi suất châu Âu hôm nay ảnh hưởng giá chào và chi phí nhập hàng của doanh nghiệp làm ăn với châu Âu. Kết quả họp chưa có; mức 2,75% mới là dự báo.",
    "tomTat": "Euro 1,076 USD sáng 16/12, giảm 11% từ đỉnh năm 1,208 USD. ECB và Ngân hàng Trung ương Anh họp ngày 17/12, Nhật họp 18/12; ECB được dự báo lên 2,75%. Pháp thâm hụt dự kiến 5,4% GDP.",
    "vung": "qt",
@@ -481,10 +484,11 @@ window.TNO = {
     "coHoi": "Soạn mẫu prompt để AI dựng bảng giá chào hai đồng tiền (USD và euro) với ba mức tỷ giá giả định. Tặng chủ doanh nghiệp xuất khẩu sang châu Âu khi đăng ký buổi học AI."
    },
    "chuoi": [
-    "Euro còn 1,076 USD, mất 11% từ đỉnh tháng 1",
-    "Euro thu về có thể đổi ra ít USD hơn",
-    "Biên lợi nhuận đơn hàng sang châu Âu có thể mỏng đi",
-    "Nhà xuất khẩu có thể nâng giá chào bằng euro"
+    "ECB được dự báo tăng lãi lên 2,75%",
+    "Nếu tăng, vay bằng euro có thể đắt hơn",
+    "Doanh nghiệp châu Âu có thể bớt vay để trữ hàng",
+    "Đơn nhập hàng từ châu Á có thể chậm lại",
+    "Xưởng Việt bán sang châu Âu có thể ít đơn hơn"
    ],
    "gn": "ECB và Ngân hàng Trung ương Anh họp hôm nay 17/12, Nhật họp 18/12; mức 2,75% mới là dự báo. Doanh nghiệp thu bằng euro nên ghi rõ tỷ giá quy đổi trong báo giá, thay vì chờ kết quả cuộc họp.",
    "lienHe": [
@@ -671,7 +675,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261216-21h-09",
-     "ly": "Giá vàng: Bloomberg định giá dự trữ Tether theo giá ngày 5/12; bài kia ghi vàng thế giới 3.660 USD/ounce cuối ngày 16/12, giảm khoảng 43 so với chốt phiên Mỹ 15/12. Giá vàng đổi tiếp thì ước tính này cũng lệch theo."
+     "ly": "Dòng vốn: Bloomberg định giá dự trữ Tether theo giá ngày 5/12; bài kia ghi vàng thế giới 3.660 USD/ounce cuối ngày 16/12, giảm khoảng 43 so với chốt phiên Mỹ 15/12. Giá vàng đổi tiếp thì ước tính này cũng lệch theo."
     }
    ],
    "tk": [
@@ -694,7 +698,7 @@ window.TNO = {
    "noiBat": false,
    "tieuDe": "Thủ tướng yêu cầu nông nghiệp phấn đấu xuất khẩu 80 tỷ USD năm 2027, cao hơn mục tiêu 78 tỷ của Bộ",
    "tieuDeNgan": "Thủ tướng yêu cầu nông nghiệp xuất khẩu 80 tỷ USD năm 2027",
-   "phuDe": "Mục tiêu 80 tỷ USD là mức Thủ tướng yêu cầu phấn đấu; chi phí logistics khoảng 17–18% GDP được nêu là điểm nghẽn so với 10–11% ở các nước được so sánh.",
+   "phuDe": "Mục tiêu 80 tỷ USD là mức Thủ tướng yêu cầu phấn đấu. Logistics Việt Nam khoảng 17–18% GDP, ở các nước được so sánh là 10–11%.",
    "tomTat": "Thủ tướng Lê Minh Hưng yêu cầu phấn đấu xuất khẩu nông nghiệp 80 tỷ USD năm 2027, Bộ đặt 78 tỷ; năm 2026 ước vượt 75 tỷ USD. Logistics khoảng 17–18% GDP, các nước được so sánh là 10–11%.",
    "vung": "vn",
    "chuDe": [
@@ -742,7 +746,7 @@ window.TNO = {
     "kinhTe": "Mục tiêu cao hơn đòi hỏi vốn trung, dài hạn và thị trường mới. Logistics khoảng 17–18% GDP so với 10–11% ở các nước được so sánh có thể làm nông sản Việt kém lợi thế về giá thành. Gói vay theo mùa vụ, nếu được làm, có thể giảm áp lực vốn cho hộ sản xuất và nhà chế biến.",
     "huongLoi": [
      "Doanh nghiệp chế biến sâu nông sản: bài coi chế biến sâu yếu là điểm cần đổi",
-     "Nhóm kho lạnh, logistics nông sản: chi phí cao được nêu là điểm nghẽn nên có thể được ưu tiên đầu tư"
+     "Nhóm kho lạnh, logistics nông sản: có thể thêm đơn nếu xuất khẩu tăng theo mục tiêu"
     ],
     "batLoi": [
      "Hộ sản xuất nhỏ lẻ: bị nêu là điểm yếu, phải liên kết hoặc nâng chuẩn",
@@ -761,7 +765,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261216-21h-03",
-     "ly": "Chi phí vốn: bài 16/12 nêu ngân hàng huy động trái phiếu với lãi cao; nếu vốn đầu vào còn đắt, gói vay trung, dài hạn cho nông nghiệp mà Thủ tướng đề nghị nghiên cứu có thể khó rẻ."
+     "ly": "Chi phí: bài 16/12 nêu ngân hàng huy động trái phiếu với lãi cao; nếu vốn đầu vào còn đắt, gói vay trung, dài hạn cho nông nghiệp mà Thủ tướng đề nghị nghiên cứu có thể khó rẻ."
     }
    ],
    "tk": [
@@ -851,11 +855,11 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261217-07h-11",
-     "ly": "Xuất nhập khẩu: bài này nêu thiết bị năng lượng cho AI làm xuất siêu Trung Quốc tăng; nhóm Lý Tấn Lôi tính chuỗi AI góp 40,8% mức tăng xuất khẩu 10 tháng. Nếu chi cho AI chậm lại, xuất siêu có thể giảm theo."
+     "ly": "Chuỗi cung ứng: bài này nêu thiết bị năng lượng cho AI làm xuất siêu Trung Quốc tăng; nhóm Lý Tấn Lôi tính chuỗi AI góp 40,8% mức tăng xuất khẩu 10 tháng. Nếu chi cho AI chậm lại, xuất siêu có thể giảm theo."
     },
     {
      "id": "20261216-21h-02",
-     "ly": "Chip: nếu Mỹ thật sự bán thêm chip như Tân Hoa Xã thuật lại, tranh chấp quanh chip có thể dịu hơn dự báo của Dan Wang; phía Mỹ chưa xác nhận nội dung này."
+     "ly": "Công nghệ: nếu Mỹ thật sự bán thêm chip như Tân Hoa Xã thuật lại, tranh chấp quanh chip có thể dịu hơn dự báo của Dan Wang; phía Mỹ chưa xác nhận nội dung này."
     },
     {
      "id": "20261217-07h-10",
@@ -1046,7 +1050,7 @@ window.TNO = {
     },
     {
      "id": "20261216-14h-05",
-     "ly": "Thuế: Chủ tịch Vinatex kỳ vọng thuế Mỹ quanh 20%; nếu Mỹ soi xuất xứ chặt hơn, xưởng dệt may phải có hồ sơ sợi, vải thì mới giữ được mức thuế thỏa thuận."
+     "ly": "Thuế: Chủ tịch Vinatex kỳ vọng thuế Mỹ quanh 20%, chưa phải mức đã chốt; nếu Mỹ soi xuất xứ chặt hơn, xưởng dệt may thiếu hồ sơ sợi, vải có thể khó hưởng mức thấp."
     }
    ],
    "tk": [
@@ -1296,8 +1300,8 @@ window.TNO = {
    "bc": "Web đã đăng hai mức khác cho Việt Nam: tối đa 35% trong kết luận sơ bộ Mục 301 (bài 07h ngày 15/12) và kỳ vọng quanh 20% của Chủ tịch Vinatex (bài 14h ngày 16/12); nhóm này ghi 'tăng 7,5 điểm phần trăm, mức trần 20%'. Nguồn không giải thích độ vênh nên bài không chọn bên; đều là đề xuất đang nhận góp ý tới 5/1/2027. Bài gốc có chỗ ghi nhầm 11,9% là của 2026; theo phần mở đầu và phép tính trong bài, đó là số 2027.",
    "cs": [
     {
-     "ten": "Xuất khẩu tính bằng USD 2027 (dự báo)",
-     "gt": "11,9%",
+     "ten": "Mức tăng xuất khẩu 2027 (dự báo, tính bằng USD)",
+     "gt": "+11,9% (2026: khoảng +24%)",
      "huong": "giam"
     },
     {
@@ -1324,7 +1328,7 @@ window.TNO = {
     },
     {
      "id": "20261217-07h-06",
-     "ly": "Xuất nhập khẩu: chuỗi AI góp 40,8% mức tăng xuất khẩu 10 tháng; nếu tranh chấp Mỹ – Trung 2027 xoay quanh chip, AI như Dan Wang dự báo, phần tăng này có thể chậm lại."
+     "ly": "Chuỗi cung ứng: chuỗi AI góp 40,8% mức tăng xuất khẩu 10 tháng; nếu tranh chấp Mỹ – Trung 2027 xoay quanh chip, AI như Dan Wang dự báo, phần tăng này có thể chậm lại."
     },
     {
      "id": "20261215-14h-08",
@@ -1441,7 +1445,7 @@ window.TNO = {
     "taiSao": "Phần cứng giảm đúng lúc cổ phiếu phần mềm bật lên, nên quỹ thua ở cả hai phía. Hai phía này đều dựa trên cùng một phán đoán về AI.",
     "kinhTe": "Nếu quỹ lớn phải bán gấp cổ phiếu phần cứng AI, giá nhóm này có thể chịu thêm sức ép trong ngắn hạn. Quỹ dùng vay đòn bẩy cho thấy một phần dòng vốn vào AI là vốn vay, nên khi giá đảo chiều, lỗ dễ nhân lên.",
     "huongLoi": [
-     "Quỹ có sẵn tiền, ít vay: có thể mua được tài sản giá thấp từ người phải bán gấp",
+     "Quỹ phòng hộ vốn lớn, ít vay: có thể mua cổ phiếu dưới giá thị trường từ bên bán gấp",
      "Dịch vụ quản trị rủi ro: quỹ lớn nhanh có thể phải thuê thêm người có nghề"
     ],
     "batLoi": [
@@ -1453,7 +1457,7 @@ window.TNO = {
    },
    "chuoi": [
     "Quỹ AI lỗ khoảng 30 tỷ USD",
-    "Nhà đầu tư vào quỹ đòn bẩy có thể rút thêm vốn",
+    "Nhà đầu tư của quỹ đòn bẩy có thể rút vốn",
     "Quỹ có thể bán thêm cổ phiếu phần cứng AI",
     "Giá cổ phiếu phần cứng AI có thể chịu thêm sức ép",
     "Hãng phần cứng AI có thể khó gọi vốn hơn"
@@ -1722,7 +1726,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261217-07h-11",
-     "ly": "Chi tiêu: nhóm Lý Tấn Lôi dự báo bán lẻ Trung Quốc chỉ tăng 1,5% năm 2027; nếu người mua còn giữ tiền, thương hiệu mới giá cao hơn như FORMATIX có thể khó bán."
+     "ly": "Dòng vốn: nhóm Lý Tấn Lôi dự báo bán lẻ Trung Quốc chỉ tăng 1,5% năm 2027; nếu người mua còn giữ tiền, thương hiệu mới giá cao hơn như FORMATIX có thể khó bán."
     }
    ],
    "tk": [
@@ -1752,8 +1756,8 @@ window.TNO = {
      },
      {
       "ten": "Khả năng tự động hóa",
-      "gt": 70,
-      "ly": "AI tự động phần lớn việc soạn tên gói và tin nhắn, người chỉ duyệt; chọn giá và trả lời khách do người làm."
+      "gt": 50,
+      "ly": "Chỉ tự động phần phụ: AI soạn tên gói, tin nhắn; chọn giá và trả lời khách vẫn làm tay."
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
@@ -31958,7 +31962,7 @@ window.TNO = {
    "nguon": "Tổng Biên Tập AI",
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 07h 17/12: VIC góp 166 điểm, VN-Index vẫn mất 127; Anthropic đàm phán vay khoảng 17 tỷ USD mua chip",
+   "tieuDe": "Bản tin 07h 17/12: VN-Index −127 điểm từ đầu năm; Anthropic bàn vay khoảng 17 tỷ USD, theo người biết chuyện",
    "tomTat": "Thanh khoản HOSE tháng 12 chưa tới 9.000 tỷ mỗi phiên. Châu Âu và Anh họp lãi suất hôm nay. Theo người biết chuyện, Anthropic đang đàm phán vay khoảng 17 tỷ USD mua chip Nvidia, khoản vay chưa ký.",
    "noiDung": "",
    "tao": 1797467116000,
@@ -31982,7 +31986,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: euro còn 1,076 USD, mất 11% từ đỉnh tháng 1; ECB được dự báo tăng lãi lên 2,75% hôm nay",
+   "tieuDe": "Cập nhật: Pháp dự kiến thâm hụt 5,4% GDP, Thủ tướng Bỉ từ chức; euro mất 11% từ đỉnh trước giờ ECB họp",
    "tomTat": "Euro 1,076 USD sáng 16/12, giảm 11% từ đỉnh năm 1,208 USD. ECB và Ngân hàng Trung ương Anh họp ngày 17/12, Nhật họp 18/12; ECB được dự báo lên 2,75%. Pháp thâm hụt dự kiến 5,4% GDP.",
    "noiDung": "Dữ kiện:\n- Euro 1,076 USD sáng 16/12, giảm 11% từ đỉnh năm 1,208 USD; giảm khoảng 5% so với bảng Anh và hơn 7% so với yên tính từ đỉnh năm (VnEconomy 14:18 16/12)\n- ECB, Ngân hàng Trung ương Anh và Nhật được dự báo tăng lãi lên 2,75%, 4,25% và 1,5% trong ngày 17–18/12; ECB và Anh họp hôm nay 17/12 (VnEconomy 14:18 16/12)\n- Sau đợt tăng tuần này, thị trường chờ ECB lên 3% vào tháng 7/2027; hiện Anh 4%, Mỹ 4–4,25% (VnEconomy 14:18 16/12)\n- Pháp thâm hụt dự kiến 5,4% GDP năm 2026, nợ công khoảng 120% GDP; lợi suất 10 năm từng vượt 5,1% hồi tháng 10, nay khoảng 4,4% (VnEconomy 14:18 16/12)\n- Thủ tướng Bỉ Bart De Wever từ chức vì không chốt được gói cắt 10 tỷ euro thâm hụt (VnEconomy 14:18 16/12)\n\nGóc nhìn: ECB và Ngân hàng Trung ương Anh họp hôm nay 17/12, Nhật họp 18/12; mức 2,75% mới là dự báo. Doanh nghiệp thu bằng euro nên ghi rõ tỷ giá quy đổi trong báo giá, thay vì chờ kết quả cuộc họp.",
    "tao": 1797467116000,
@@ -32571,7 +32575,7 @@ window.TNO = {
   {
    "id": "n3",
    "icon": "bars",
-   "text": "Euro còn 1,076 USD; ECB được dự báo tăng lãi lên 2,75%",
+   "text": "Euro mất 11% từ đỉnh; Pháp, Bỉ vướng ngân sách",
    "link": "bai-viet.html?id=20261217-07h-02",
    "thoiGian": "2026-12-16T14:18:00+07:00"
   },
