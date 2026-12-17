@@ -297,7 +297,7 @@ window.TNO = {
        "id": "20261217-21h-02"
       },
       {
-       "t": "Rủi ro: sàn bị phạt thì quán cũng mất kênh bán. Kuaishou bị phạt 417 triệu NDT, các quán liên quan đã bị gỡ.",
+       "t": "Rủi ro: Kuaishou bị phạt 417 triệu NDT vì không kiểm giấy phép quán ăn, và mọi quán liên quan đã bị gỡ. Quán thiếu giấy tờ có thể mất kênh bán.",
        "id": "20261217-21h-12"
       }
      ]
@@ -314,7 +314,7 @@ window.TNO = {
        "id": "20261217-21h-16"
       },
       {
-       "t": "Tuần này: viết một ca khách hàng theo khuôn Amazon: dùng đủ 3 tháng, tên thật, số trước và sau.",
+       "t": "Trong tháng: chọn một học viên đã dùng AI đủ lâu, xin phép rồi viết ca khách có số trước và sau, như Amazon đòi ở nhà dịch vụ.",
        "id": "20261217-21h-11"
       },
       {
@@ -621,7 +621,7 @@ window.TNO = {
      "Nhà bán lẻ và thương mại điện tử — chi phí giao hàng có thể nhẹ hơn"
     ],
     "batLoi": [
-     "Doanh nghiệp bán lẻ xăng dầu — giá bán tối đa thấp hơn kỳ trước"
+     "Doanh nghiệp bán lẻ xăng dầu: hàng nhập kho ở giá cũ có thể phải bán theo mức tối đa mới thấp hơn"
     ],
     "dongTien": "Nếu giá nhiên liệu giữ thấp, một phần ngân sách chi phí của doanh nghiệp vận tải có thể quay lại giảm cước, tuyển người hoặc quảng bá. Nếu Brent tiếp tục tăng, mức giảm này có thể bị xóa ở kỳ sau.",
     "coHoi": "Làm bảng tính chi phí giao hàng theo hai mức giá diesel, tặng khách làm vận tải hoặc bán online đang dùng dịch vụ marketing của anh."
@@ -668,7 +668,7 @@ window.TNO = {
     "Nghiên cứu nâng ngưỡng nợ và tính theo nợ gốc, cơ chế bảo lãnh nghĩa vụ thuế, xác minh người bị mạo danh lập hộ kinh doanh, doanh nghiệp; Bộ Công an đối soát dữ liệu theo thời gian thực (VnExpress 14:06 17/12)",
     "Bộ Tài chính báo cáo Chính phủ trong tháng 12/2026 (VnExpress 14:06 17/12)"
    ],
-   "bc": "Theo quy định đang áp dụng, trường hợp không còn ở địa chỉ đăng ký thì không xét số tiền nợ.",
+   "bc": "Theo quy định đang áp dụng, trường hợp không còn ở địa chỉ đăng ký thì không xét số tiền nợ. Thiệp News OS đã có bài ngày 12/12 về kết quả kiểm toán biện pháp tạm hoãn xuất cảnh này.",
    "cs": [
     {
      "ten": "Ngưỡng nợ cá nhân kinh doanh, chủ hộ (hiện hành)",
@@ -943,7 +943,7 @@ window.TNO = {
     "Bộ Thương mại cho biết đã truy tố 18 người trong 6 cuộc điều tra, vụ Super Micro là lớn nhất; đang xin Quốc hội ngân sách thực thi cao nhất từ trước đến nay (VietnamNet 18:10 17/12)",
     "Bộ trưởng Thương mại Howard Lutnick sẽ điều trần trước Ủy ban Ngân hàng Thượng viện, bài chưa ghi ngày (VietnamNet 18:10 17/12)"
    ],
-   "bc": "Theo bản tin, vụ việc phơi ra lỗ hổng kiểm soát xuất khẩu, có thể ảnh hưởng kinh doanh của Nvidia. Bài không nêu riêng Việt Nam.",
+   "bc": "Theo bản tin, vụ việc phơi ra lỗ hổng kiểm soát xuất khẩu, có thể ảnh hưởng kinh doanh của Nvidia. Bài không nêu riêng Việt Nam. Bài 14h cùng ngày của Thiệp News OS, theo Huxiu, ghi buổi điều trần của ông Lutnick là 17/12 giờ Mỹ.",
    "cs": [
     {
      "ten": "Chip và công nghệ bị tuồn trong 18 tháng (theo CBS)",
@@ -1064,7 +1064,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261217-07h-14",
-     "ly": "Chuỗi cung ứng: nếu xe tải điện Trung Quốc tăng nhanh như bài ngày 17/12 nêu, cầu pin xe tải có thể tăng, và nhà máy Huế làm pin xe tải bằng công nghệ BYD có thể hưởng cầu đó."
+     "ly": "Công nghệ: pin cho xe tải điện được dùng nhiều ở Trung Quốc (bài sáng 17/12); nếu BYD Battery chuyển giao đủ công nghệ đó, nhà máy Huế có thể làm pin xe tải trong nước thay vì nhập."
     },
     {
      "id": "20261217-21h-16",
@@ -1089,7 +1089,7 @@ window.TNO = {
     "batLoi": [
      "Nhà nhập khẩu pin cho xe thương mại — pin sản xuất trong nước có thể cạnh tranh"
     ],
-    "dongTien": "Nếu giai đoạn hai được làm tiếp như kế hoạch, vốn đầu tư có thể dịch về khu kinh tế Chân Mây – Lăng Cô và nhóm nhà cung ứng pin, linh kiện. Nếu tiến độ chậm, vốn có thể chờ ở các dự án khác.",
+    "dongTien": "Nếu giai đoạn hai được làm tiếp như kế hoạch, vốn có thể dịch về khu kinh tế Chân Mây – Lăng Cô và nhóm cung ứng pin, linh kiện. Nếu xe của hãng bán chậm ở các nước đã ký, vốn cho giai đoạn hai có thể giãn ra.",
     "coHoi": "Làm gói video giới thiệu nhà máy và tuyển thợ cho các nhà cung ứng ở Huế muốn vào chuỗi cung ứng của nhà máy pin, dựng bằng video AI từ ảnh và số liệu thật của doanh nghiệp."
    },
    "chuoi": [
@@ -1189,9 +1189,9 @@ window.TNO = {
    },
    "chuoi": [
     "Doanh nghiệp nhỏ và vừa vẫn chỉ chiếm khoảng 23% dư nợ",
-    "Doanh nghiệp nhỏ có thể phải chậm nhận đơn hàng mới",
-    "Doanh thu và việc làm ở nhóm nhỏ có thể tăng chậm",
-    "Nhà cung ứng nhỏ có thể khó giữ chỗ với hãng lớn"
+    "Doanh nghiệp nhỏ có thể phải từ chối đơn lớn",
+    "Hãng lớn có thể chuyển đơn cho nhà cung ứng khác",
+    "Doanh thu của nhóm nhỏ có thể tăng chậm"
    ],
    "capNhat": false,
    "phien": "2026-12-17-21h",
@@ -1280,8 +1280,7 @@ window.TNO = {
     "moHinh": [
      "Bán chỗ ngồi theo tháng",
      "Thu thêm theo token dùng",
-     "Bán qua đại lý",
-     "Chấm doanh số theo ngày"
+     "Bán qua đại lý"
     ],
     "vietNam": "Nhóm khách tương ứng là chủ doanh nghiệp nhỏ ở Việt Nam chưa quen công cụ AI. Việc thử: gói \"cài đặt, làm cùng một việc thật, kiểm lại sau 30 ngày\". Bản tin không có số liệu riêng về Việt Nam.",
     "ruiRo": "Nhiều ý từ nguồn giấu tên; ARR của ba hãng tính khác nhau nên không so thẳng. Khách có thể rời sau tháng đầu như trường hợp Qwen Office theo một người trong ngành.",
@@ -1368,7 +1367,7 @@ window.TNO = {
      "huong": "ngang"
     }
    ],
-   "gn": "Điều kiện của Amazon là khuôn rõ để viết một ca khách đáng tin: dùng đủ 3 tháng, tên khách thật, số trước và sau. Các ca khách trong bài là số do công ty tự công bố, nên cần đọc như lời của bên bán.",
+   "gn": "Điều kiện của Amazon là khuôn rõ để viết một ca khách đáng tin: chạy ít nhất 3 tháng, ca khách thật, số trước và sau. Các ca trong bài là số do công ty tự công bố, nên đọc như lời của bên bán.",
    "lienHe": [
     {
      "id": "20261217-21h-10",
@@ -1396,7 +1395,7 @@ window.TNO = {
      "Bán cho nhiều khách cùng ngành",
      "Dự định: bán tác tử"
     ],
-    "vietNam": "Nhóm khách tương ứng là agency và đơn vị bán dịch vụ AI quy mô nhỏ ở Việt Nam. Việc thử: dùng bộ điều kiện của Amazon (đủ 3 tháng, tên khách thật, số trước và sau) làm khuôn viết ca khách của anh. Bản tin không có số liệu về Việt Nam.",
+    "vietNam": "Nhóm khách tương ứng là agency và đơn vị bán dịch vụ AI quy mô nhỏ ở Việt Nam. Việc thử: dùng bộ điều kiện của Amazon (chạy ít nhất 3 tháng, ca khách thật, số trước và sau) làm khuôn viết ca khách của anh. Bản tin không có số liệu về Việt Nam.",
     "ruiRo": "Số ca khách do công ty tự công bố. Chỉ 12,6% nhà dịch vụ được khảo sát làm được sản phẩm AI, nên cửa hàng tác tử có thể ít hàng lúc đầu.",
     "diem": [
      {
@@ -1416,8 +1415,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 90,
-      "ly": "làm được ngay tuần này bằng thứ anh đang có: một ca khách, có số trước và sau"
+      "gt": 80,
+      "ly": "làm được trong 1 tháng, cần học thêm một phần: phải có khách dùng đủ lâu và đồng ý cho dùng số thật"
      }
     ]
    },
@@ -1580,7 +1579,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261215-14h-10",
-     "ly": "Công nghệ: nếu kẻ tấn công cũng có AI dò lỗ hổng nhanh như các bài thử này, ngân hàng có thể phải chi thêm cho bảo mật; nỗi lo tấn công mạng từng kéo cổ phiếu ngân hàng Mỹ giảm phiên 14/12 (bài 15/12)."
+     "ly": "Chi phí: tác giả bài lo bên đứng ngoài sẽ hở hơn khi kẻ tấn công cũng dùng AI; nếu đúng, ngân hàng có thể phải chi thêm cho bảo mật, nỗi lo từng kéo cổ phiếu ngân hàng Mỹ giảm (bài 15/12)."
     }
    ],
    "tk": [
@@ -1610,8 +1609,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 90,
-      "ly": "làm được ngay tuần này bằng thứ anh đang có: soạn buổi học ngắn về an toàn tài khoản AI"
+      "gt": 65,
+      "ly": "dùng làm tư liệu: buổi học an toàn tài khoản AI làm được trong 1 tháng, cần học thêm một phần về bảo mật"
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1625,8 +1624,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 85,
-      "ly": "làm được ngay tuần này bằng thứ anh đang có: một buổi học ngắn, không cần công cụ mới"
+      "gt": 70,
+      "ly": "làm được trong 1 tháng, cần học thêm một phần; thử buổi học, không thử được mô hình"
      }
     ]
    },
@@ -1693,7 +1692,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261217-21h-07",
-     "ly": "Chuỗi cung ứng: nếu Mỹ chặn được đường chip Nvidia lậu mà CBS nêu, khách Trung Quốc có thể phải mua chip nội địa nhiều hơn; khi đó số máy quang khắc trong nước quyết định làm được bao nhiêu."
+     "ly": "Chuỗi cung ứng: nếu Mỹ chặn được đường chip Nvidia lậu mà CBS nêu, khách Trung Quốc có thể phải mua chip nội địa nhiều hơn; khi đó máy quang khắc và bộ nhớ có thể là hai giới hạn của sản lượng."
     },
     {
      "id": "20261216-21h-15",
@@ -1820,8 +1819,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 90,
-      "ly": "làm được ngay tuần này bằng thứ anh đang có: một ca thực hành trong lớp AI"
+      "gt": 65,
+      "ly": "dùng làm tư liệu cho lớp AI: làm được trong 1 tháng, cần học thêm một phần về quán đồ uống"
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1835,8 +1834,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 90,
-      "ly": "làm được ngay tuần này bằng thứ anh đang có: một ví dụ, một bảng đơn hàng mẫu"
+      "gt": 75,
+      "ly": "làm được trong 1 tháng, cần học thêm một phần: phải xin được bảng đơn thật của một quán"
      }
     ]
    },
@@ -35078,7 +35077,7 @@ window.TNO = {
     "Bán hàng",
     "Content"
    ],
-   "ngan": "Đủ 3 tháng, tên thật, số trước và sau",
+   "ngan": "Chạy ít nhất 3 tháng, khách thật, có số",
    "bangChung": "Amazon đòi công cụ AI chạy ít nhất 3 tháng, nộp ca khách thật và số so sánh trước, sau khi dùng (Ebrun 17:42 17/12).",
    "hanhDong": "Viết lại một ca học viên cũ theo khuôn này",
    "buoc": [
@@ -35436,7 +35435,7 @@ window.TNO = {
   },
   {
    "id": "g3",
-   "text": "Tuần này: viết lại một ca học viên theo khuôn tên thật, dùng đủ lâu, số trước và sau."
+   "text": "Trong tháng: viết lại một ca học viên đã dùng AI đủ lâu, có sự đồng ý, có số trước và sau."
   }
  ],
  "cauHoiGoiY": [
@@ -35610,7 +35609,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Amazon sắp có cửa hàng tác tử AI cho người bán Trung Quốc; 12,6% nhà dịch vụ được khảo sát có sản phẩm AI",
    "tomTat": "Amazon mở mục \"Công cụ AI\" trong SPN (mạng lưới nhà cung cấp dịch vụ cho người bán) và nêu kế hoạch lập cửa hàng tác tử AI. Chỉ 12,6% nhà dịch vụ được khảo sát biến được AI thành sản phẩm.",
-   "noiDung": "Dữ kiện:\n- Ngày 16/12 tại Hạ Môn, Amazon chính thức mở mục \"Công cụ AI\" trong SPN (mạng lưới nhà cung cấp dịch vụ cho người bán) và nêu kế hoạch lập SPN Agent Store, nơi người bán chọn kỹ năng và tác tử AI (phần mềm AI tự làm việc) do nhà dịch vụ viết (Ebrun 17:42 17/12)\n- SPN có 1.166 nhà dịch vụ tới cuối tháng 11/2026, thêm 202 trong 11 tháng (Ebrun 17:42 17/12)\n- Theo khảo sát của Amazon và viện nghiên cứu của Ebrun, chỉ 12,6% nhà dịch vụ biến được AI thành sản phẩm; 80,6% nhà dịch vụ được hỏi thấy người bán cần giải pháp hợp ngành hàng ở khâu chọn hàng và tiếp thị (Ebrun 17:42 17/12)\n- Công cụ phải chạy ít nhất 3 tháng, nộp ca khách thật và số so sánh trước, sau khi dùng, rồi qua hai bên duyệt (Ebrun 17:42 17/12)\n- Theo lời Khâu Thắng (邱胜), Phó chủ tịch Amazon Trung Quốc, số do công ty tự công bố: một công ty vận hành gian hàng thuê dùng AI lọc quảng cáo bất thường, doanh thu trên mỗi đồng quảng cáo của khách tăng trung bình 50%; một nhà dịch vụ khác rút khâu chọn người ảnh hưởng vòng đầu từ 1–2 ngày xuống khoảng 5 phút (Ebrun 17:42 17/12)\n\nGóc nhìn: Điều kiện của Amazon là khuôn rõ để viết một ca khách đáng tin: dùng đủ 3 tháng, tên khách thật, số trước và sau. Các ca khách trong bài là số do công ty tự công bố, nên cần đọc như lời của bên bán.",
+   "noiDung": "Dữ kiện:\n- Ngày 16/12 tại Hạ Môn, Amazon chính thức mở mục \"Công cụ AI\" trong SPN (mạng lưới nhà cung cấp dịch vụ cho người bán) và nêu kế hoạch lập SPN Agent Store, nơi người bán chọn kỹ năng và tác tử AI (phần mềm AI tự làm việc) do nhà dịch vụ viết (Ebrun 17:42 17/12)\n- SPN có 1.166 nhà dịch vụ tới cuối tháng 11/2026, thêm 202 trong 11 tháng (Ebrun 17:42 17/12)\n- Theo khảo sát của Amazon và viện nghiên cứu của Ebrun, chỉ 12,6% nhà dịch vụ biến được AI thành sản phẩm; 80,6% nhà dịch vụ được hỏi thấy người bán cần giải pháp hợp ngành hàng ở khâu chọn hàng và tiếp thị (Ebrun 17:42 17/12)\n- Công cụ phải chạy ít nhất 3 tháng, nộp ca khách thật và số so sánh trước, sau khi dùng, rồi qua hai bên duyệt (Ebrun 17:42 17/12)\n- Theo lời Khâu Thắng (邱胜), Phó chủ tịch Amazon Trung Quốc, số do công ty tự công bố: một công ty vận hành gian hàng thuê dùng AI lọc quảng cáo bất thường, doanh thu trên mỗi đồng quảng cáo của khách tăng trung bình 50%; một nhà dịch vụ khác rút khâu chọn người ảnh hưởng vòng đầu từ 1–2 ngày xuống khoảng 5 phút (Ebrun 17:42 17/12)\n\nGóc nhìn: Điều kiện của Amazon là khuôn rõ để viết một ca khách đáng tin: chạy ít nhất 3 tháng, ca khách thật, số trước và sau. Các ca trong bài là số do công ty tự công bố, nên đọc như lời của bên bán.",
    "tao": 1797517750000,
    "baiId": "20261217-21h-11"
   },
