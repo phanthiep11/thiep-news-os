@@ -271,7 +271,7 @@ window.TNO = {
        "id": "20261217-14h-14"
       },
       {
-       "t": "Lãi suất: lợi suất trái phiếu Mỹ 10 năm lên 4,899%. Nếu còn cao, bên xây trung tâm dữ liệu AI như TeraWulf, vừa chịu lợi suất gần 11%, có thể phải trả thêm.",
+       "t": "Lãi suất: lợi suất trái phiếu Mỹ 10 năm lên 4,899%. Nếu còn cao, trái phiếu xây trung tâm dữ liệu AI có thể còn đắt hơn; lô 5,25 tỷ USD của TeraWulf đã có lợi suất gần 11%.",
        "id": "20261217-14h-13"
       },
       {
@@ -284,7 +284,7 @@ window.TNO = {
      "q": "Nó tạo ra cơ hội và rủi ro gì?",
      "y": [
       {
-       "t": "Cơ hội: khách Mỹ dùng AI để tìm hàng nhiều hơn để mua hộ. Trang bán trả lời thẳng câu khách hỏi có thể được AI dẫn khách tới.",
+       "t": "Cơ hội: khách Mỹ dùng AI để tìm hiểu hàng, nhưng chưa giao AI trả tiền. Trang bán trả lời thẳng câu khách hỏi có thể được AI dẫn khách tới.",
        "id": "20261217-14h-11"
       },
       {
@@ -558,7 +558,7 @@ window.TNO = {
   {
    "id": "20261217-14h-03",
    "loai": "phan-tich",
-   "noiBat": true,
+   "noiBat": false,
    "capNhat": true,
    "tieuDe": "Cập nhật: phiên 16/12 S&P 500 +1,17%, Dow dứt 5 phiên giảm; AMD +9%, Micron gần +8% dẫn nhóm chip",
    "tieuDeNgan": "Phố Wall 16/12: S&P 500 +1,17%; AMD +9%, Micron gần +8%",
@@ -649,9 +649,9 @@ window.TNO = {
    },
    "chuoi": [
     "Cổ phiếu chip tăng mạnh: AMD +9%, Micron gần +8%",
-    "Hãng chip có thể dễ gọi vốn mở rộng hơn",
-    "Nhà cung cấp thiết bị chip có thể nhận thêm đơn",
-    "Năng lực sản xuất chip có thể tăng về sau"
+    "Tiền ngắn hạn có thể quay lại nhóm chip",
+    "Thanh khoản nhóm chip có thể tăng ở phiên sau",
+    "Giá có thể dao động mạnh khi có tin điều trần"
    ],
    "coHoi": null,
    "phien": "2026-12-17-14h",
@@ -663,7 +663,7 @@ window.TNO = {
   {
    "id": "20261217-14h-04",
    "loai": "phan-tich",
-   "noiBat": true,
+   "noiBat": false,
    "capNhat": true,
    "tieuDe": "Cập nhật: Thượng viện Mỹ thông qua dự luật cấm ô tô Trung Quốc đến ít nhất 2042; phải quay lại Hạ viện",
    "tieuDeNgan": "Thượng viện Mỹ thông qua dự luật cấm ô tô Trung Quốc đến 2042",
@@ -700,9 +700,9 @@ window.TNO = {
      "huong": "ngang"
     },
     {
-     "ten": "Ngưỡng vốn phía Trung Quốc (bản cũ)",
-     "gt": "20% đến hết 2029; 15% sau đó",
-     "huong": "ngang"
+     "ten": "Ngưỡng vốn phía Trung Quốc",
+     "gt": "bản mới nâng thêm 5 điểm % mỗi ngưỡng",
+     "huong": "tang"
     },
     {
      "ten": "Vốn phía Trung Quốc ở Mercedes-Benz",
@@ -764,7 +764,7 @@ window.TNO = {
   {
    "id": "20261217-14h-05",
    "loai": "phan-tich",
-   "noiBat": true,
+   "noiBat": false,
    "capNhat": false,
    "tieuDe": "FPT 11 tháng lãi ròng 9.775 tỷ (+12,3%), tháng 11 chỉ +6%; quỹ PYN Elite xác nhận đã bán hết cổ phiếu",
    "tieuDeNgan": "FPT lãi ròng 9.775 tỷ; quỹ PYN Elite xác nhận bán hết",
@@ -820,7 +820,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261217-14h-01",
-     "ly": "Dòng vốn: khối ngoại mua ròng FPT 80,5 tỷ sáng 17/12 dù bán ròng cả sàn HOSE; nếu lực mua này kéo dài, phần cổ phiếu quỹ PYN Elite đã bán có thể được hấp thụ dễ hơn."
+     "ly": "Dòng vốn: sáng 17/12 khối ngoại mua ròng FPT 80,5 tỷ dù bán ròng cả sàn HOSE; nếu lực mua này giữ được, cổ phiếu FPT có thể đỡ chỉ số khi nhóm Vingroup kéo xuống."
     }
    ],
    "tk": [
@@ -849,7 +849,7 @@ window.TNO = {
      "Nhân lực công nghệ: khối Công nghệ của FPT tăng lên 38.023 người, +6%"
     ],
     "batLoi": [
-     "Doanh nghiệp dịch vụ công nghệ nếu tốc độ chậm như tháng 11 kéo dài: lãi tăng thấp hơn nhịp 11 tháng"
+     "Hãng dịch vụ công nghệ tuyển người nhanh: nếu đơn chậm lại như tháng 11, chi phí nhân sự có thể ăn vào lãi"
     ],
     "dongTien": "Nếu khách nước ngoài còn tăng chi cho AI và dữ liệu, dòng tiền có thể tìm đến nhóm dịch vụ công nghệ xuất khẩu; nếu tốc độ tháng 11 kéo dài, các quỹ có thể so sánh với nơi định giá hấp dẫn hơn như ông Deryng nêu.",
     "coHoi": "Soạn buổi học cho đội bán hàng về gói dịch vụ dữ liệu và AI, lấy mảng AI của FPT làm tình huống (dùng làm tư liệu): khách chi thêm ở chỗ nào (chuyển đổi số 18.034 tỷ, AI và dữ liệu 3.686 tỷ) và đội bán hàng nên hỏi khách điều gì."
@@ -944,7 +944,7 @@ window.TNO = {
      "Nhà cung cấp vật tư, linh kiện cho bán dẫn, điện tử: dòng vốn đang nghiêng về nhóm này"
     ],
     "batLoi": [
-     "Địa phương có vốn giảm như Đồng Nai, Ninh Bình, Tây Ninh: kém hấp dẫn hơn trong kỳ này"
+     "Khu công nghiệp, nhà thầu ở địa phương có vốn giảm như Đồng Nai: ít dự án mới hơn có thể làm đất và nhà xưởng cho thuê chậm lấp đầy"
     ],
     "dongTien": "Nếu vốn đăng ký tiếp tục nghiêng về bán dẫn, điện tử, vốn FDI có thể tập trung ở vài trung tâm như TP.HCM và Thái Nguyên; nếu vốn đăng ký không được giải ngân đúng tiến độ, khoảng cách giữa vốn đăng ký và vốn thực hiện có thể còn lớn.",
     "coHoi": "Làm trang giới thiệu hoặc video song ngữ Việt – Anh để doanh nghiệp địa phương chào các nhà máy ngoại mới ở Thái Nguyên, TP.HCM: nêu năng lực, chứng nhận, cách liên hệ; dùng AI dịch và soát thuật ngữ kỹ thuật."
@@ -966,8 +966,8 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "capNhat": true,
-   "tieuDe": "Cập nhật: ADB dự báo lạm phát Việt Nam 4,6% năm 2026, cảnh báo một phần đà tăng có thể chỉ tạm thời",
-   "tieuDeNgan": "ADB: lạm phát 4,6% năm 2026; một phần đà tăng có thể tạm thời",
+   "tieuDe": "Cập nhật: ADB dự báo lạm phát Việt Nam 2026 là 4,6%; cảnh báo một phần tăng trưởng GDP có thể chỉ tạm thời",
+   "tieuDeNgan": "ADB: lạm phát 2026 là 4,6%; GDP tăng có phần tạm thời",
    "phuDe": "ADB kỳ vọng thuế Mỹ xuống bình quân 20%, nhưng đó là kỳ vọng, chưa phải mức đã chốt; chủ doanh nghiệp nên lập kế hoạch 2027 theo nhiều kịch bản.",
    "tomTat": "Buổi gặp báo chí 16/12, ADB dự báo lạm phát Việt Nam 4,6% năm 2026 và 4,2% năm 2027. ADB cảnh báo đầu tư công và tín dụng tăng nhanh bất thường (tín dụng +16,7% đến tháng 9) và kỳ vọng thuế Mỹ giảm từ 35% xuống bình quân 20%.",
    "vung": "vn",
@@ -986,11 +986,11 @@ window.TNO = {
    "tuBanTin": "tai-chinh",
    "anh": null,
    "dk": [
-    "ADB dự báo lạm phát Việt Nam 4,6% năm 2026 và 4,2% năm 2027 trong buổi gặp báo chí 16/12 (Vietstock 09:37 17/12)",
+    "ADB giữ dự báo GDP tăng 9% năm 2026, 8,2% năm 2027; lạm phát 4,6% rồi 4,2%, nêu tại buổi gặp báo chí 16/12 (Vietstock 09:37 17/12)",
     "ADB cảnh báo một phần đà tăng trưởng có thể chỉ tạm thời vì đầu tư công và tín dụng tăng nhanh bất thường, xuất khẩu có phần được đẩy sớm để ứng phó bất định thương mại (Vietstock 09:37 17/12)",
     "Tín dụng đến tháng 9 tăng 16,7% so cùng kỳ; tỷ lệ tín dụng trên GDP năm 2025 đã 145% (Vietstock 09:37 17/12)",
     "ADB kỳ vọng thuế Mỹ giảm từ mức ban đầu 35% xuống bình quân 20%; doanh nghiệp phải minh bạch xuất xứ, doanh nghiệp nhỏ cần được hỗ trợ (Vietstock 09:37 17/12)",
-    "Chuyên gia kinh tế trưởng Bùi Minh Giáp nói tác động của thỏa thuận thương mại với Mỹ chỉ đánh giá được khi bản cuối cùng được thực thi (Vietstock 09:37 17/12)"
+    "Giám đốc Quốc gia Scott Roberts cho rằng năm 2027 có thể vượt 8,2% khi môi trường rõ ràng hơn; Kinh tế trưởng Bùi Minh Giáp nói tác động của thỏa thuận với Mỹ chỉ đánh giá được khi bản cuối cùng được thực thi (Vietstock 09:37 17/12)"
    ],
    "bc": "Dự báo GDP của ADB đã đăng ngày 09/12 nên bài này chỉ lấy phần mới từ buổi gặp báo chí 16/12. Mức thuế 20% là kỳ vọng của ADB, chưa chốt. Bài gốc có hai số về tỷ trọng khối ngoại trong xuất khẩu, không giải thích, nên không đưa vào.",
    "cs": [
@@ -1015,11 +1015,11 @@ window.TNO = {
      "huong": "ngang"
     }
    ],
-   "gn": "Dự báo lạm phát 4,6% đi cùng cảnh báo đà tăng có thể chỉ tạm thời. Thuế Mỹ bình quân 20% mới là kỳ vọng của ADB, nên kế hoạch 2027 cần có kịch bản thuế cao hơn.",
+   "gn": "ADB giữ dự báo GDP tăng 9% năm 2026 và 8,2% năm 2027, nhưng cảnh báo một phần tăng trưởng có thể chỉ tạm thời. Thuế Mỹ bình quân 20% mới là kỳ vọng của ADB, nên kế hoạch 2027 cần có kịch bản thuế cao hơn.",
    "lienHe": [
     {
      "id": "20261217-07h-11",
-     "ly": "Thuế: ADB kỳ vọng thuế Mỹ với hàng Việt giảm xuống bình quân 20%; bài 07h hôm nay ghi Mỹ đề xuất thuế mới làm tăng thuế với Việt Nam. Nếu đề xuất thành hiện thực, mức cuối có thể khác kỳ vọng của ADB."
+     "ly": "Thuế: mức bình quân 20% ADB kỳ vọng bằng mức trần nhóm Lý Tấn Lôi ghi cho thuế Mỹ đề xuất với Việt Nam (bài 07h hôm nay). Nếu thuế dừng ở đó, nhà xuất khẩu có thể có mốc để tính giá bán 2027."
     },
     {
      "id": "20261217-14h-02",
@@ -1164,7 +1164,7 @@ window.TNO = {
   {
    "id": "20261217-14h-09",
    "loai": "nghien-cuu",
-   "noiBat": true,
+   "noiBat": false,
    "tieuDe": "Theo 36Kr, doanh thu quy năm mảng bán mô hình AI của Alibaba vượt 30 tỷ NDT; HappyWan có bản 4K",
    "tieuDeNgan": "Alibaba: ARR bán mô hình AI vượt 30 tỷ NDT",
    "phuDe": "ARR là doanh thu quy ra một năm từ nhịp hiện tại, chưa phải tiền đã thu; tin cũng không nêu số tiền của mô hình video.",
@@ -1249,8 +1249,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 70,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: tìm cách truy cập HappyWan từ Việt Nam rồi mới dựng cảnh 4K."
+      "gt": 55,
+      "ly": "Cần đối tác mới hoặc tài khoản có quyền dùng: nguồn không nói HappyWan dùng được từ Việt Nam hay không."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1264,8 +1264,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 65,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: tin không nêu giá bản 4K và cách đăng ký."
+      "gt": 50,
+      "ly": "Cần đối tác mới để có quyền dùng; tin không nêu giá bản 4K và cách đăng ký."
      }
     ]
    },
@@ -1278,11 +1278,11 @@ window.TNO = {
   {
    "id": "20261217-14h-10",
    "loai": "nghien-cuu",
-   "noiBat": true,
+   "noiBat": false,
    "tieuDe": "Anthropic: 43.000 tác tử AI cạnh 5.300 nhân viên; một nhóm tác tử xin phép nhau 61.435 lần trong một ngày",
    "tieuDeNgan": "Anthropic: 43.000 tác tử AI cạnh 5.300 nhân viên",
    "phuDe": "Số do chính Anthropic báo cáo. Meta cũng đặt hạn mức AI cho nhân viên từ 1/2027, mức cụ thể chưa chốt, theo tin báo chí.",
-   "tomTat": "Báo cáo nội bộ của Anthropic (15/12): tháng 10 có khoảng 43.000 tác tử chạy cùng lúc, nhân viên khoảng 5.300. Một nhóm tác tử tự đẻ thủ tục, xin quyền nhau 61.435 lần trong một ngày. Meta đặt hạn mức AI từ 1/2027.",
+   "tomTat": "Báo cáo của Anthropic (15/12): tháng 10 có khoảng 43.000 tác tử chạy cùng lúc, nhân viên khoảng 5.300. Một nhóm tác tử tự đẻ thủ tục, xin quyền 61.435 lần trong một ngày. Theo báo chí, Meta sẽ đặt hạn mức AI từ 1/2027.",
    "vung": "qt",
    "chuDe": [
     "cong-nghe",
@@ -1305,7 +1305,7 @@ window.TNO = {
     "Ở kênh chung, tháng 3 có 97% tin nhắn do người gửi hoặc gửi cho người; tháng 10, hơn 99% là của tác tử hoặc gửi cho tác tử (Ebrun 10:35 17/12)",
     "Tỷ lệ việc phức tạp, đề bài mở mà tác tử làm xong tăng từ 5% (tháng 3) lên 41% (tháng 10) (Ebrun 10:35 17/12)",
     "Một nhóm tác tử xin quyền một tác tử khác 61.435 lần trong một ngày và lập thêm 11 tác tử chỉ lo giấy tờ (Ebrun 10:35 17/12)",
-    "Meta đặt hạn mức AI hằng tháng cho từng nhân viên từ tháng 1/2027, chia 5 nhóm việc; mức cụ thể chưa chốt, mục đích là giữ chi phí AI nội bộ (36Kr 08:10 17/12)"
+    "Theo báo chí, Meta đặt hạn mức AI hằng tháng cho từng nhân viên từ tháng 1/2027, chia 5 nhóm việc; mức cụ thể chưa chốt, mục đích là giữ chi phí AI nội bộ (36Kr 08:10 17/12)"
    ],
    "bc": "Anthropic công bố báo cáo ngày 15/12, kể cả phần được lẫn phần hỏng. Báo cáo đo việc nhân đôi số tác tử thì nhanh thêm bao nhiêu: việc chứng minh toán nhanh gấp khoảng 1,9 lần, việc viết phần mềm nhanh gấp khoảng 1,3–1,6 lần. Thử nghiệm của Alana Goyal (sáng lập quỹ Basecase Capital), một tác tử đơn lẻ đấu với nhóm 5 tác tử, là không chính thức; nhóm không thắng, Codex chạy một mình làm tốt nhất.",
    "cs": [
@@ -1352,7 +1352,7 @@ window.TNO = {
    "coHoi": "co-quy-tac-doi-tac-tu",
    "baoCao": {
     "tomTat": "Báo cáo nội bộ của Anthropic (15/12) nói tháng 10/2026 có khoảng 43.000 tác tử chạy cùng lúc, so với khoảng 5.300 nhân viên. Tỷ lệ việc phức tạp tác tử làm xong lên 41%, nhưng một nhóm tác tử tự đẻ thủ tục và xin quyền nhau 61.435 lần trong một ngày.",
-    "dangQuanTam": "Đây là số liệu hiếm về nhiều tác tử làm việc cùng nhau trong một công ty, kể cả phần hỏng. Theo tin báo chí, Meta cũng đặt hạn mức AI cho từng nhân viên từ 1/2027 để giữ chi phí AI nội bộ.",
+    "dangQuanTam": "Báo cáo kể việc nhiều tác tử làm cùng nhau trong một công ty, cả phần được lẫn phần hỏng. Theo tin báo chí, Meta cũng đặt hạn mức AI cho từng nhân viên từ 1/2027 để giữ chi phí AI nội bộ.",
     "moHinh": [
      "Nhiều tác tử làm cùng lúc",
      "Tác tử chủ trì nghiên cứu",
@@ -1554,7 +1554,7 @@ window.TNO = {
      "huong": "tang"
     }
    ],
-   "gn": "Giá chip nhớ ở chợ giao ngay giảm nhưng giá hợp đồng DRAM vẫn tăng, nên đừng đọc đây là chip nhớ đã rẻ lại. Kế hoạch mua thiết bị nên dựa vào giá hợp đồng, không dựa vào giá chợ.",
+   "gn": "Giá chip nhớ ở chợ giao ngay giảm nhưng giá hợp đồng DRAM vẫn tăng, nên đừng đọc đây là chip nhớ đã rẻ lại. Giá máy phổ thông khó rẻ đi trong vài tháng tới.",
    "lienHe": [
     {
      "id": "20261217-14h-03",
@@ -1597,7 +1597,7 @@ window.TNO = {
      "Khách mua máy ít tiền: giá bán trung bình được dự báo lên 636 USD, họ có thể phải dùng máy lâu hơn"
     ],
     "dongTien": "Nếu giá DRAM còn tăng trong nửa đầu 2027, tiền của hãng làm máy có thể chảy nhiều hơn sang chip nhớ và các mẫu máy cao cấp. Nếu giá giao ngay ở Hoa Cường Bắc giảm lan sang giá hợp đồng, sức ép lên hãng làm máy rẻ có thể bớt.",
-    "coHoi": "Lập kế hoạch mua thiết bị quay dựng cho đội (điện thoại quay, máy dựng video) theo giá hợp đồng chứ không theo giá chợ: giá máy phổ thông khó rẻ đi sớm. AI soạn bảng thiết bị cần mua theo từng người, anh duyệt thứ tự ưu tiên."
+    "coHoi": "Lập danh sách thiết bị quay dựng đội cần trong nửa đầu 2027, mua trước món nào đang làm chậm việc vì giá máy phổ thông khó rẻ đi sớm. AI soạn bảng so cấu hình và giá, anh duyệt thứ tự ưu tiên."
    },
    "chuoi": [
     "Sản lượng điện thoại quý 3 giảm 19,9% vì chip nhớ đắt",
@@ -1614,9 +1614,9 @@ window.TNO = {
   {
    "id": "20261217-14h-13",
    "loai": "phan-tich",
-   "noiBat": true,
+   "noiBat": false,
    "tieuDe": "Cập nhật: trái phiếu 5,25 tỷ USD của TeraWulf chịu lợi suất gần 11%; theo báo chí, vòng vốn OpenAI chưa xong",
-   "tieuDeNgan": "TeraWulf trả lợi suất gần 11%; vòng vốn OpenAI chưa xong",
+   "tieuDeNgan": "Trái phiếu TeraWulf lợi suất gần 11%; vốn OpenAI chưa xong",
    "phuDe": "Chi phí vay của ngành AI đang đắt lên, nhưng không phải bên nào cũng khó: Databricks vẫn gọi được 4 tỷ USD.",
    "tomTat": "TeraWulf, bên xây trung tâm dữ liệu cho Anthropic, bán 5,25 tỷ USD trái phiếu với lợi suất gần 11%. Theo báo chí, vòng gọi vốn của OpenAI vẫn chưa xong và một số ngân hàng không muốn nâng hạn mức vay cho hãng.",
    "vung": "qt",
@@ -1745,7 +1745,7 @@ window.TNO = {
    "noiBat": false,
    "tieuDe": "Cập nhật: Bộ trưởng Thương mại Mỹ dự kiến điều trần 17/12 về cấp phép bán chip cho Trung Quốc",
    "tieuDeNgan": "Mỹ điều trần về cấp phép chip bán cho Trung Quốc",
-   "phuDe": "Bài Huxiu viết trước buổi điều trần nên chưa có kết quả; chip vẫn có thể tới Trung Quốc qua thuê máy từ xa ở Đông Nam Á.",
+   "phuDe": "Bài Huxiu viết trước buổi điều trần nên chưa có kết quả; công ty Trung Quốc có thể thuê chip từ xa ở Đông Nam Á, việc này bị quản từ 19/11.",
    "tomTat": "Bộ trưởng Thương mại Howard Lutnick phải điều trần ngày 17/12 (giờ Mỹ) về giấy phép xuất chip, sau khi ông Trump nói Mỹ sẵn lòng xuất thêm chip cho Trung Quốc. Bài Huxiu viết trước buổi điều trần nên chưa có kết quả.",
    "vung": "qt",
    "chuDe": [
@@ -1817,7 +1817,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Tại G20, ông Trump nói Mỹ sẵn lòng xuất thêm chip cho Trung Quốc. Ngày 17/12 (giờ Mỹ), Bộ trưởng Thương mại Howard Lutnick phải ra điều trần trước Ủy ban Ngân hàng Thượng viện về giấy phép xuất chip. Bài viết trước buổi điều trần, chưa có kết quả.",
     "taiSao": "Theo bài, Mỹ theo hai mục tiêu ngược nhau: kìm sức tính toán của Trung Quốc và giữ doanh thu cho hãng chip Mỹ. Quy định cũ thời Biden bị ngừng từ tháng 5/2025, đến tháng 11/2026 mới có bản thay. Cơ quan nghiên cứu của Quốc hội Mỹ (CRS) đặt câu hỏi việc lấy phần trăm doanh thu có trái điều khoản cấm thuế xuất khẩu trong Hiến pháp không.",
-    "kinhTe": "Nếu cấp phép bị siết lại, hãng chip Mỹ có thể mất một phần doanh thu từ khách Trung Quốc, và khoản 25% doanh thu H200 mà chính phủ Mỹ lấy cũng có thể nhỏ đi. Nếu nới, công ty Trung Quốc có thể mua chip dễ hơn. Chip còn tới Trung Quốc qua thuê máy từ xa ở Singapore, Malaysia, Thái Lan, nên giấy phép không phải cửa duy nhất.",
+    "kinhTe": "Nếu cấp phép bị siết lại, hãng chip Mỹ có thể mất một phần doanh thu từ khách Trung Quốc, và khoản 25% doanh thu H200 mà chính phủ Mỹ lấy cũng có thể nhỏ đi. Nếu nới, công ty Trung Quốc có thể mua chip dễ hơn. Công ty Trung Quốc còn thuê máy qua mạng từ Singapore, Malaysia, Thái Lan mà không cần đưa chip về nước; quy định ngày 19/11/2026 đã bắt đầu quản cả việc này.",
     "huongLoi": [
      "Hãng chip Mỹ: nếu cấp phép được nới, bán thêm được cho khách Trung Quốc",
      "Trung tâm dữ liệu cho thuê chip ở Đông Nam Á: khách Trung Quốc có thể thuê máy từ xa, dù từ 19/11/2026 việc này cũng bị quản"
@@ -33683,7 +33683,7 @@ window.TNO = {
   },
   {
    "id": "g3",
-   "text": "Trong tháng: tìm cách truy cập HappyWan, dựng thử một cảnh quảng cáo 4K."
+   "text": "Trong tháng: kiểm xem HappyWan có dùng được từ Việt Nam không; dùng được thì dựng thử một cảnh quảng cáo."
   }
  ],
  "cauHoiGoiY": [
@@ -33807,9 +33807,9 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: ADB dự báo lạm phát Việt Nam 4,6% năm 2026, cảnh báo một phần đà tăng có thể chỉ tạm thời",
+   "tieuDe": "Cập nhật: ADB dự báo lạm phát Việt Nam 2026 là 4,6%; cảnh báo một phần tăng trưởng GDP có thể chỉ tạm thời",
    "tomTat": "Buổi gặp báo chí 16/12, ADB dự báo lạm phát Việt Nam 4,6% năm 2026 và 4,2% năm 2027. ADB cảnh báo đầu tư công và tín dụng tăng nhanh bất thường (tín dụng +16,7% đến tháng 9) và kỳ vọng thuế Mỹ giảm từ 35% xuống bình quân 20%.",
-   "noiDung": "Dữ kiện:\n- ADB dự báo lạm phát Việt Nam 4,6% năm 2026 và 4,2% năm 2027 trong buổi gặp báo chí 16/12 (Vietstock 09:37 17/12)\n- ADB cảnh báo một phần đà tăng trưởng có thể chỉ tạm thời vì đầu tư công và tín dụng tăng nhanh bất thường, xuất khẩu có phần được đẩy sớm để ứng phó bất định thương mại (Vietstock 09:37 17/12)\n- Tín dụng đến tháng 9 tăng 16,7% so cùng kỳ; tỷ lệ tín dụng trên GDP năm 2025 đã 145% (Vietstock 09:37 17/12)\n- ADB kỳ vọng thuế Mỹ giảm từ mức ban đầu 35% xuống bình quân 20%; doanh nghiệp phải minh bạch xuất xứ, doanh nghiệp nhỏ cần được hỗ trợ (Vietstock 09:37 17/12)\n- Chuyên gia kinh tế trưởng Bùi Minh Giáp nói tác động của thỏa thuận thương mại với Mỹ chỉ đánh giá được khi bản cuối cùng được thực thi (Vietstock 09:37 17/12)\n\nGóc nhìn: Dự báo lạm phát 4,6% đi cùng cảnh báo đà tăng có thể chỉ tạm thời. Thuế Mỹ bình quân 20% mới là kỳ vọng của ADB, nên kế hoạch 2027 cần có kịch bản thuế cao hơn.",
+   "noiDung": "Dữ kiện:\n- ADB giữ dự báo GDP tăng 9% năm 2026, 8,2% năm 2027; lạm phát 4,6% rồi 4,2%, nêu tại buổi gặp báo chí 16/12 (Vietstock 09:37 17/12)\n- ADB cảnh báo một phần đà tăng trưởng có thể chỉ tạm thời vì đầu tư công và tín dụng tăng nhanh bất thường, xuất khẩu có phần được đẩy sớm để ứng phó bất định thương mại (Vietstock 09:37 17/12)\n- Tín dụng đến tháng 9 tăng 16,7% so cùng kỳ; tỷ lệ tín dụng trên GDP năm 2025 đã 145% (Vietstock 09:37 17/12)\n- ADB kỳ vọng thuế Mỹ giảm từ mức ban đầu 35% xuống bình quân 20%; doanh nghiệp phải minh bạch xuất xứ, doanh nghiệp nhỏ cần được hỗ trợ (Vietstock 09:37 17/12)\n- Giám đốc Quốc gia Scott Roberts cho rằng năm 2027 có thể vượt 8,2% khi môi trường rõ ràng hơn; Kinh tế trưởng Bùi Minh Giáp nói tác động của thỏa thuận với Mỹ chỉ đánh giá được khi bản cuối cùng được thực thi (Vietstock 09:37 17/12)\n\nGóc nhìn: ADB giữ dự báo GDP tăng 9% năm 2026 và 8,2% năm 2027, nhưng cảnh báo một phần tăng trưởng có thể chỉ tạm thời. Thuế Mỹ bình quân 20% mới là kỳ vọng của ADB, nên kế hoạch 2027 cần có kịch bản thuế cao hơn.",
    "tao": 1797492290000,
    "baiId": "20261217-14h-07"
   },
@@ -33844,8 +33844,8 @@ window.TNO = {
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Anthropic: 43.000 tác tử AI cạnh 5.300 nhân viên; một nhóm tác tử xin phép nhau 61.435 lần trong một ngày",
-   "tomTat": "Báo cáo nội bộ của Anthropic (15/12): tháng 10 có khoảng 43.000 tác tử chạy cùng lúc, nhân viên khoảng 5.300. Một nhóm tác tử tự đẻ thủ tục, xin quyền nhau 61.435 lần trong một ngày. Meta đặt hạn mức AI từ 1/2027.",
-   "noiDung": "Dữ kiện:\n- Tháng 10/2026, khoảng 43.000 tác tử chạy cùng lúc trên nền tảng Anthropic dùng nhiều nhất, so với khoảng 5.300 nhân viên toàn thời gian; số do chính Anthropic báo cáo (Ebrun 10:35 17/12)\n- Ở kênh chung, tháng 3 có 97% tin nhắn do người gửi hoặc gửi cho người; tháng 10, hơn 99% là của tác tử hoặc gửi cho tác tử (Ebrun 10:35 17/12)\n- Tỷ lệ việc phức tạp, đề bài mở mà tác tử làm xong tăng từ 5% (tháng 3) lên 41% (tháng 10) (Ebrun 10:35 17/12)\n- Một nhóm tác tử xin quyền một tác tử khác 61.435 lần trong một ngày và lập thêm 11 tác tử chỉ lo giấy tờ (Ebrun 10:35 17/12)\n- Meta đặt hạn mức AI hằng tháng cho từng nhân viên từ tháng 1/2027, chia 5 nhóm việc; mức cụ thể chưa chốt, mục đích là giữ chi phí AI nội bộ (36Kr 08:10 17/12)\n\nGóc nhìn: Báo cáo cho thấy cả hai mặt: tác tử làm xong nhiều việc khó hơn, nhưng một nhóm tự đẻ thủ tục. Chủ doanh nghiệp nhỏ nên bắt đầu bằng một tác tử làm trọn một việc và đo bằng việc xong, đừng đếm tin nhắn hay báo cáo.",
+   "tomTat": "Báo cáo của Anthropic (15/12): tháng 10 có khoảng 43.000 tác tử chạy cùng lúc, nhân viên khoảng 5.300. Một nhóm tác tử tự đẻ thủ tục, xin quyền 61.435 lần trong một ngày. Theo báo chí, Meta sẽ đặt hạn mức AI từ 1/2027.",
+   "noiDung": "Dữ kiện:\n- Tháng 10/2026, khoảng 43.000 tác tử chạy cùng lúc trên nền tảng Anthropic dùng nhiều nhất, so với khoảng 5.300 nhân viên toàn thời gian; số do chính Anthropic báo cáo (Ebrun 10:35 17/12)\n- Ở kênh chung, tháng 3 có 97% tin nhắn do người gửi hoặc gửi cho người; tháng 10, hơn 99% là của tác tử hoặc gửi cho tác tử (Ebrun 10:35 17/12)\n- Tỷ lệ việc phức tạp, đề bài mở mà tác tử làm xong tăng từ 5% (tháng 3) lên 41% (tháng 10) (Ebrun 10:35 17/12)\n- Một nhóm tác tử xin quyền một tác tử khác 61.435 lần trong một ngày và lập thêm 11 tác tử chỉ lo giấy tờ (Ebrun 10:35 17/12)\n- Theo báo chí, Meta đặt hạn mức AI hằng tháng cho từng nhân viên từ tháng 1/2027, chia 5 nhóm việc; mức cụ thể chưa chốt, mục đích là giữ chi phí AI nội bộ (36Kr 08:10 17/12)\n\nGóc nhìn: Báo cáo cho thấy cả hai mặt: tác tử làm xong nhiều việc khó hơn, nhưng một nhóm tự đẻ thủ tục. Chủ doanh nghiệp nhỏ nên bắt đầu bằng một tác tử làm trọn một việc và đo bằng việc xong, đừng đếm tin nhắn hay báo cáo.",
    "tao": 1797492290000,
    "baiId": "20261217-14h-10"
   },
@@ -33869,7 +33869,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: theo TrendForce, sản lượng điện thoại quý 3 giảm 19,9% vì chip nhớ đắt; DRAM hợp đồng vẫn tăng",
    "tomTat": "Theo TrendForce, quý 3/2026 thế giới làm 263 triệu điện thoại, giảm 19,9% so cùng kỳ vì chip nhớ đắt. Giá giao ngay ở Thâm Quyến đã giảm, vài mã về mức một năm trước; giá hợp đồng DRAM vẫn tăng nhưng chậm lại.",
-   "noiDung": "Dữ kiện:\n- Quý 3/2026 cả thế giới làm 263 triệu điện thoại, giảm 19,9% so cùng kỳ năm trước và giảm khoảng 4,5% so quý 2; cả năm dự kiến 1,06–1,08 tỷ máy, theo TrendForce (36Kr 13:13 17/12)\n- Dự báo 2027: lượng điện thoại xuất xưởng toàn cầu xuống dưới 1 tỷ máy, giá bán trung bình lên 636 USD, cao nhất từ trước tới nay; tin không nêu ai đưa dự báo này (36Kr 13:13 17/12)\n- Theo Omdia, doanh thu ngành chip quý 3/2026 đạt 521,2 tỷ USD, tăng gần 19% so quý trước; cả năm dự kiến 1.900 tỷ USD (36Kr 13:13 17/12)\n- Phóng viên Securities Times đi chợ Hoa Cường Bắc (华强北) ở Thâm Quyến thấy giá giao ngay đã giảm, vài mã về bằng một năm trước (36Kr 13:13 17/12)\n- Giá hợp đồng chip flash NAND đã giảm; giá hợp đồng DRAM vẫn tăng nhưng chậm lại; TrendForce cho rằng giá DRAM có thể còn tăng trong nửa đầu 2027 (36Kr 13:13 17/12)\n\nGóc nhìn: Giá chip nhớ ở chợ giao ngay giảm nhưng giá hợp đồng DRAM vẫn tăng, nên đừng đọc đây là chip nhớ đã rẻ lại. Kế hoạch mua thiết bị nên dựa vào giá hợp đồng, không dựa vào giá chợ.",
+   "noiDung": "Dữ kiện:\n- Quý 3/2026 cả thế giới làm 263 triệu điện thoại, giảm 19,9% so cùng kỳ năm trước và giảm khoảng 4,5% so quý 2; cả năm dự kiến 1,06–1,08 tỷ máy, theo TrendForce (36Kr 13:13 17/12)\n- Dự báo 2027: lượng điện thoại xuất xưởng toàn cầu xuống dưới 1 tỷ máy, giá bán trung bình lên 636 USD, cao nhất từ trước tới nay; tin không nêu ai đưa dự báo này (36Kr 13:13 17/12)\n- Theo Omdia, doanh thu ngành chip quý 3/2026 đạt 521,2 tỷ USD, tăng gần 19% so quý trước; cả năm dự kiến 1.900 tỷ USD (36Kr 13:13 17/12)\n- Phóng viên Securities Times đi chợ Hoa Cường Bắc (华强北) ở Thâm Quyến thấy giá giao ngay đã giảm, vài mã về bằng một năm trước (36Kr 13:13 17/12)\n- Giá hợp đồng chip flash NAND đã giảm; giá hợp đồng DRAM vẫn tăng nhưng chậm lại; TrendForce cho rằng giá DRAM có thể còn tăng trong nửa đầu 2027 (36Kr 13:13 17/12)\n\nGóc nhìn: Giá chip nhớ ở chợ giao ngay giảm nhưng giá hợp đồng DRAM vẫn tăng, nên đừng đọc đây là chip nhớ đã rẻ lại. Giá máy phổ thông khó rẻ đi trong vài tháng tới.",
    "tao": 1797492290000,
    "baiId": "20261217-14h-12"
   },
