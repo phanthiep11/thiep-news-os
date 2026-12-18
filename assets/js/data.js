@@ -281,7 +281,7 @@ window.TNO = {
        "id": "20261218-21h-15"
       },
       {
-       "t": "Chi phí: TrendForce ghi nhận giá RAM giao ngay giảm khoảng 5–18% tùy loại. Nếu giá hợp đồng giảm theo, chi phí máy chủ có thể hạ và giá token có thể còn giảm.",
+       "t": "Chi phí: TrendForce ghi nhận giá RAM giao ngay giảm khoảng 5–18% tùy loại. Nếu giá hợp đồng giảm theo, chi phí máy chủ có thể hạ; nhưng Micron dự báo cung chip nhớ còn căng.",
        "id": "20261218-21h-08"
       }
      ]
@@ -294,7 +294,7 @@ window.TNO = {
        "id": "20261218-21h-10"
       },
       {
-       "t": "Cơ hội: theo tác giả APPSO, 80% công sức làm video nằm ở khâu sửa; dạy sửa video AI khó bị mô hình mới thay hơn bán mẫu dựng sẵn.",
+       "t": "Cơ hội: theo tác giả APPSO, 80% công sức làm video nằm ở khâu sửa. Nếu đúng, nội dung dạy sửa video AI có thể bền hơn bán mẫu dựng sẵn.",
        "id": "20261218-21h-16"
       },
       {
@@ -355,7 +355,7 @@ window.TNO = {
     "VN-Index đóng cửa 1.643,33 điểm (−5,30; −0,32%), giảm phiên thứ tư liên tiếp; cả tuần 14–18/12 mất 16,77 điểm (Tin nhanh CK 15:36 18/12; Vietstock 17:22 18/12)",
     "HOSE có 127 mã tăng, 199 mã giảm; chốt sáng còn tăng 6,88 điểm, hơn 30 phút cuối phiên bị bán dồn vào nhóm vốn hóa lớn và bất động sản theo CafeF (Tin nhanh CK 15:36 18/12; CafeF 18/12)",
     "Tự doanh HOSE mua ròng khoảng 947 tỷ đồng: mua ròng STB gần 577 tỷ, MCH 480 tỷ; bán ròng FRT 109 tỷ (VietnamBiz 18:20 18/12)",
-    "Khối ngoại mua ròng 141,4 tỷ sau 2 phiên bán ròng, nhưng cả tuần vẫn bán ròng khoảng 1.500 tỷ trên HOSE; từ đầu năm bán ròng hơn 138.000 tỷ (Tin nhanh CK 17:21 18/12; Tin nhanh CK 17:38 18/12)",
+    "Khối ngoại mua ròng 141,4 tỷ sau 2 phiên bán ròng, nhưng cả tuần vẫn bán ròng khoảng 1.500 tỷ trên HOSE theo Vietstock; từ đầu năm bán ròng hơn 138.000 tỷ theo Tin nhanh CK (Tin nhanh CK 17:21 18/12; Vietstock 18:17 18/12; Tin nhanh CK 17:38 18/12)",
     "STB có hơn 5.702 tỷ đồng cổ phiếu sang tay qua giao dịch thỏa thuận trong 5 phiên tuần này; bài không nêu bên mua, bên bán (Vietstock 17:26 18/12)"
    ],
    "bc": "Chốt sáng VN-Index còn tăng 6,88 điểm. Cả tuần 14–18/12 chỉ số mất 16,77 điểm, còn HNX-Index tăng 12,92 điểm. Ngày 18/12 cũng là ngày các quỹ ETF cơ cấu danh mục.",
@@ -435,16 +435,16 @@ window.TNO = {
     ],
     "batLoi": [
      "Nhóm bất động sản: khó gọi vốn qua cổ phiếu hơn nếu lực bán còn kéo dài",
-     "Công ty chứng khoán: cho vay ký quỹ có thể chậm lại nếu nhóm vốn hóa lớn tiếp tục bị bán"
+     "Công ty chứng khoán: nhóm cổ phiếu ngành này cũng bị bán, doanh thu dễ chịu ảnh hưởng nếu thị trường còn yếu"
     ],
     "dongTien": "Nếu khối ngoại tiếp tục mua ròng như phiên 18/12 và tự doanh duy trì mua, dòng tiền có thể quay lại nhóm vốn hóa lớn. Nếu xu hướng bán ròng của cả tuần (khoảng 1.500 tỷ đồng trên HOSE) quay lại, tiền có thể tiếp tục xoay sang dầu khí và mã vừa, nhỏ.",
     "coHoi": "Làm một video 60 giây giải thích “giao dịch thỏa thuận là gì” bằng ví dụ STB tuần này, để chủ doanh nghiệp hiểu vì sao thanh khoản có thể lớn mà chưa biết ai mua, ai bán."
    },
    "chuoi": [
     "Cuối phiên 18/12 bán dồn vào vốn hóa lớn, bất động sản",
-    "Cổ phiếu thế chấp vay ký quỹ có thể mất giá",
-    "Công ty chứng khoán có thể siết cho vay ký quỹ",
-    "Lực mua bằng vốn vay có thể yếu đi"
+    "Người mua ngắn hạn có thể dè dặt với hai nhóm này",
+    "Hai nhóm này có thể thiếu lực đỡ đầu phiên sau",
+    "Chỉ số có thể khó hồi nếu thiếu nhóm vốn hóa lớn"
    ],
    "capNhat": true,
    "phien": "2026-12-18-21h",
@@ -552,8 +552,8 @@ window.TNO = {
    "chuoi": [
     "USD Vietcombank giảm 70 đồng trong tuần 14–18/12",
     "Nhà nhập khẩu mua USD có thể tốn ít đồng hơn",
-    "Giá vốn lô hàng nhập cuối năm có thể dịu",
-    "Cửa hàng bán hàng nhập có thể bớt sức ép tăng giá"
+    "Chi phí lô hàng trong tuần có thể nhẹ bớt",
+    "Biên lãi lô hàng đó có thể nhích nhẹ"
    ],
    "capNhat": true,
    "phien": "2026-12-18-21h",
@@ -753,8 +753,8 @@ window.TNO = {
    "id": "20261218-21h-05",
    "loai": "phan-tich",
    "noiBat": false,
-   "tieuDe": "Cập nhật: TP.HCM công nhận Solistia trúng 5 lô Thủ Thiêm hơn 18.313 tỷ, còn phải nộp hơn 14.663 tỷ",
-   "tieuDeNgan": "Solistia trúng 5 lô Thủ Thiêm, còn phải nộp hơn 14.663 tỷ",
+   "tieuDe": "Cập nhật: TP.HCM ra quyết định công nhận Solistia trúng 5 lô đất Thủ Thiêm, giá hơn 18.313 tỷ đồng",
+   "tieuDeNgan": "TP.HCM công nhận Solistia trúng 5 lô đất Thủ Thiêm",
    "phuDe": "Công ty mới lập ngày 3/11/2026, vốn 8.600 tỷ; không nộp đủ tiền đúng hạn thì quyết định công nhận bị hủy.",
    "tomTat": "Quyết định ngày 11/12 của UBND TP.HCM công nhận Solistia trúng 5 lô ở phường An Khánh, hơn 18.313 tỷ đồng, kèm 3.790 căn hộ tái định cư. Công ty đã đặt trước hơn 3.650 tỷ, còn phải nộp hơn 14.663 tỷ.",
    "vung": "vn",
@@ -779,7 +779,7 @@ window.TNO = {
     "Công ty lập ngày 3/11/2026, vốn 8.600 tỷ; cổ đông lớn nhất là ông Nguyễn Văn Hiếu, 30% (VietnamBiz 16:23 18/12)",
     "Không nộp đủ tiền đúng hạn thì quyết định bị hủy, tiền cọc xử lý theo luật (VietnamBiz 16:23 18/12)"
    ],
-   "bc": "Việc Solistia trúng đấu giá đã được đưa ngày 12/12. Bài này bổ sung quyết định công nhận ngày 11/12 và số tiền còn phải nộp.",
+   "bc": "Việc Solistia trúng đấu giá, giá trúng và số tiền còn phải nộp đã được đưa ngày 12/12. Phần mới là quyết định công nhận ngày 11/12 của UBND TP.HCM và tên cổ đông lớn nhất.",
    "cs": [
     {
      "ten": "Giá trúng 5 lô",
@@ -941,7 +941,7 @@ window.TNO = {
    "id": "20261218-21h-07",
    "loai": "phan-tich",
    "noiBat": true,
-   "tieuDe": "Cập nhật: Bộ trưởng Mỹ nói đang soạn quy định chip AI tự khóa; đã cấp phép 879.000 chip cho Trung Quốc",
+   "tieuDe": "Cập nhật: Mỹ soạn quy định chip AI tự khóa; theo Hạ viện Mỹ, đã cấp phép 879.000 chip đến tháng 5/2026",
    "tieuDeNgan": "Mỹ soạn quy định chip AI tự khóa; cấp phép 879.000 chip",
    "phuDe": "Quy định còn đang soạn; ngân hàng Singapore mất 44 tỷ USD vốn hoá vì lo khoản vay trung tâm dữ liệu sau khi Mỹ siết xuất khẩu chip.",
    "tomTat": "Bộ trưởng Thương mại Mỹ Howard Lutnick nói đang soạn quy định buộc chip vào Trung Quốc tự khóa. Mỹ đã cấp phép 879.000 chip Nvidia và AMD từ 12/2025 đến 5/2026. Ba ngân hàng lớn nhất Singapore mất 44 tỷ USD vốn hoá.",
@@ -969,7 +969,7 @@ window.TNO = {
     "Theo Reuters ngày 15/12, Nvidia tạm ngừng giao 4 dòng chip cho khách Trung Quốc (GenK 13:56 18/12)",
     "Ba ngân hàng lớn nhất Singapore mất 44 tỷ USD vốn hoá từ giữa tháng 11 vì nhà đầu tư lo khoản cho vay xây trung tâm dữ liệu ở Đông Nam Á sau khi Mỹ siết xuất khẩu chip; một chiến lược gia Longbridge cho rằng áp lực bán có thể kéo tới đầu 2027 (36Kr dẫn 财联社 17:40 18/12)"
    ],
-   "bc": "Quy định đang soạn, chưa ban hành; việc truy tố mới là lời ông Lutnick. TechCrunch cảnh báo chip tắt nhầm có thể gây thiệt hại tài chính lớn cho người dùng hợp pháp. Ngày 16/12 Bộ Ngoại giao Trung Quốc nói hai nước nhất trí làm việc cùng nhau về bán dẫn.",
+   "bc": "Quy định đang soạn, dự kiến lộ diện tháng tới; việc truy tố mới là lời ông Lutnick. TechCrunch cảnh báo chip tắt nhầm có thể gây thiệt hại tài chính lớn cho người dùng hợp pháp. Ngày 16/12 Bộ Ngoại giao Trung Quốc nói hai nước nhất trí làm việc cùng nhau về bán dẫn.",
    "cs": [
     {
      "ten": "Chip Nvidia, AMD được cấp phép (12/2025–5/2026)",
@@ -1037,7 +1037,7 @@ window.TNO = {
      "Nhà phân phối, trung gian chip: rủi ro pháp lý khi hàng bị đưa lậu",
      "Ngân hàng cho vay trung tâm dữ liệu Đông Nam Á: khoản vay có thể khó thu nếu dự án thiếu chip"
     ],
-    "dongTien": "Nếu quy định được ban hành và chip bị khóa nhầm gây thiệt hại, doanh nghiệp xây trung tâm dữ liệu có thể chuyển sang nguồn cung hợp pháp nhưng đắt hơn. Nếu áp lực bán kéo dài như chiến lược gia Longbridge nói, vốn có thể rút bớt khỏi cổ phiếu ngân hàng khu vực.",
+    "dongTien": "Nếu quy định được ban hành, hãng chip có thể phải chi thêm cho định vị và kiểm tra, còn chủ trung tâm dữ liệu có thể cân nhắc rủi ro chip tắt nhầm trước khi đặt hàng. Nếu áp lực bán kéo dài như chiến lược gia Longbridge nói, vốn có thể rút bớt khỏi cổ phiếu ngân hàng khu vực.",
     "coHoi": "Soạn checklist “công cụ dự phòng” cho buổi học AI: chủ doanh nghiệp liệt kê công cụ AI đang dùng, nhà cung cấp phần cứng phía sau và phương án thay thế khi nguồn cung hoặc quy định đổi."
    },
    "chuoi": [
@@ -1084,7 +1084,7 @@ window.TNO = {
     "Nhà sản xuất thiết bị xả hàng tồn; nhu cầu máy tính, điện thoại chững lại nửa cuối 2026 (GenK 14:16 18/12)",
     "TrendForce dự báo giá hợp đồng có thể chững trong 2027 và quay xuống cuối 2027; giá bán lẻ chưa giảm vì giá cửa hàng đi sau chuỗi cung ứng (GenK 14:16 18/12)"
    ],
-   "bc": "Bài 14h ngày 17/12 dẫn TrendForce nói giá hợp đồng DRAM còn tăng và có thể tăng tiếp trong nửa đầu 2027; bài này nói giá giao ngay đã giảm. Hai loại giá khác nhau: giao ngay là mua bán lẻ từng lô, hợp đồng là giá ký trước với khách lớn. Giá DDR5 máy chủ giảm đã được nhắc ngày 12/12.",
+   "bc": "Bài 14h ngày 17/12 dẫn TrendForce nói giá hợp đồng DRAM còn tăng và có thể tăng tiếp trong nửa đầu 2027; bài này nói giá giao ngay đã giảm. Hai loại giá khác nhau: giao ngay là mua bán lẻ từng lô, hợp đồng là giá ký trước với khách lớn. Giá DDR5 máy chủ giảm đã được nhắc ngày 12/12. Ở chiều ngược lại, bài 7h ngày 18/12 nêu Micron dự báo cung cầu chip nhớ các năm tới vẫn căng.",
    "cs": [
     {
      "ten": "RAM giao ngay (khoảng)",
@@ -1619,7 +1619,7 @@ window.TNO = {
      "huong": "ngang"
     }
    ],
-   "gn": "Theo Financial Times, ai nắm chip nắm tốc độ ra mô hình. Đây là chuyện nội bộ Google được thuật lại qua hai bài tiếng Trung, nên đọc như tường thuật gián tiếp; Huxiu và QbitAI cũng không kể giống hệt nhau.",
+   "gn": "Đây là chuyện nội bộ Google, thuật lại qua hai bài tiếng Trung dẫn Financial Times, nên đọc như tường thuật gián tiếp; Huxiu và QbitAI cũng không kể giống hệt nhau. Doanh nghiệp đang thuê mô hình của một hãng lớn nên có sẵn phương án thay thế khi hãng đổi ưu tiên.",
    "lienHe": [
     {
      "id": "20261218-14h-06",
@@ -1654,10 +1654,10 @@ window.TNO = {
     "coHoi": "Viết một bài fanpage cho chủ doanh nghiệp: 'Sức tính toán (chip) là gì và vì sao hãng AI giành nhau', kể chuyện Google theo Financial Times, ghi rõ đây là tường thuật qua báo Trung Quốc chưa kiểm bản gốc."
    },
    "chuoi": [
-    "Theo Financial Times, Brin dồn chip cho huấn luyện Gemini",
-    "Đối thủ có thể tăng đơn đặt chip để theo kịp",
-    "Nguồn chip có thể căng, giá thuê sức tính toán khó giảm",
-    "Chi phí dùng AI qua đám mây có thể khó giảm nhanh"
+    "Theo Financial Times, Brin ủng hộ chia thêm TPU cho đám mây",
+    "Khách trả giá cao có thể được ưu tiên chip trước",
+    "Công ty AI nhỏ có thể khó thuê sức tính toán hơn",
+    "Họ có thể chuyển sang nhà cung cấp đám mây khác"
    ],
    "phien": "2026-12-18-21h",
    "lq": [
@@ -35525,7 +35525,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: VN-Index đóng cửa 1.643,33 (−5,30), phiên giảm thứ tư; tự doanh mua ròng khoảng 947 tỷ",
    "tomTat": "VN-Index đóng cửa 1.643,33 điểm (−5,30) sau khi chốt sáng còn tăng 6,88 điểm; hơn 30 phút cuối bị bán dồn vào vốn hóa lớn, bất động sản. Tự doanh mua ròng khoảng 947 tỷ đồng, khối ngoại mua ròng 141,4 tỷ.",
-   "noiDung": "Dữ kiện:\n- VN-Index đóng cửa 1.643,33 điểm (−5,30; −0,32%), giảm phiên thứ tư liên tiếp; cả tuần 14–18/12 mất 16,77 điểm (Tin nhanh CK 15:36 18/12; Vietstock 17:22 18/12)\n- HOSE có 127 mã tăng, 199 mã giảm; chốt sáng còn tăng 6,88 điểm, hơn 30 phút cuối phiên bị bán dồn vào nhóm vốn hóa lớn và bất động sản theo CafeF (Tin nhanh CK 15:36 18/12; CafeF 18/12)\n- Tự doanh HOSE mua ròng khoảng 947 tỷ đồng: mua ròng STB gần 577 tỷ, MCH 480 tỷ; bán ròng FRT 109 tỷ (VietnamBiz 18:20 18/12)\n- Khối ngoại mua ròng 141,4 tỷ sau 2 phiên bán ròng, nhưng cả tuần vẫn bán ròng khoảng 1.500 tỷ trên HOSE; từ đầu năm bán ròng hơn 138.000 tỷ (Tin nhanh CK 17:21 18/12; Tin nhanh CK 17:38 18/12)\n- STB có hơn 5.702 tỷ đồng cổ phiếu sang tay qua giao dịch thỏa thuận trong 5 phiên tuần này; bài không nêu bên mua, bên bán (Vietstock 17:26 18/12)\n\nGóc nhìn: Đọc phiên này theo ba lớp: chỉ số giảm nhẹ, độ rộng nghiêng về mã giảm, còn tự doanh mua ròng lớn dồn vào hai mã. Giao dịch thỏa thuận STB chưa rõ bên mua, bên bán nên chưa gắn nó với dòng tiền tự doanh.",
+   "noiDung": "Dữ kiện:\n- VN-Index đóng cửa 1.643,33 điểm (−5,30; −0,32%), giảm phiên thứ tư liên tiếp; cả tuần 14–18/12 mất 16,77 điểm (Tin nhanh CK 15:36 18/12; Vietstock 17:22 18/12)\n- HOSE có 127 mã tăng, 199 mã giảm; chốt sáng còn tăng 6,88 điểm, hơn 30 phút cuối phiên bị bán dồn vào nhóm vốn hóa lớn và bất động sản theo CafeF (Tin nhanh CK 15:36 18/12; CafeF 18/12)\n- Tự doanh HOSE mua ròng khoảng 947 tỷ đồng: mua ròng STB gần 577 tỷ, MCH 480 tỷ; bán ròng FRT 109 tỷ (VietnamBiz 18:20 18/12)\n- Khối ngoại mua ròng 141,4 tỷ sau 2 phiên bán ròng, nhưng cả tuần vẫn bán ròng khoảng 1.500 tỷ trên HOSE theo Vietstock; từ đầu năm bán ròng hơn 138.000 tỷ theo Tin nhanh CK (Tin nhanh CK 17:21 18/12; Vietstock 18:17 18/12; Tin nhanh CK 17:38 18/12)\n- STB có hơn 5.702 tỷ đồng cổ phiếu sang tay qua giao dịch thỏa thuận trong 5 phiên tuần này; bài không nêu bên mua, bên bán (Vietstock 17:26 18/12)\n\nGóc nhìn: Đọc phiên này theo ba lớp: chỉ số giảm nhẹ, độ rộng nghiêng về mã giảm, còn tự doanh mua ròng lớn dồn vào hai mã. Giao dịch thỏa thuận STB chưa rõ bên mua, bên bán nên chưa gắn nó với dòng tiền tự doanh.",
    "tao": 1797604246000,
    "baiId": "20261218-21h-01"
   },
@@ -35571,7 +35571,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: TP.HCM công nhận Solistia trúng 5 lô Thủ Thiêm hơn 18.313 tỷ, còn phải nộp hơn 14.663 tỷ",
+   "tieuDe": "Cập nhật: TP.HCM ra quyết định công nhận Solistia trúng 5 lô đất Thủ Thiêm, giá hơn 18.313 tỷ đồng",
    "tomTat": "Quyết định ngày 11/12 của UBND TP.HCM công nhận Solistia trúng 5 lô ở phường An Khánh, hơn 18.313 tỷ đồng, kèm 3.790 căn hộ tái định cư. Công ty đã đặt trước hơn 3.650 tỷ, còn phải nộp hơn 14.663 tỷ.",
    "noiDung": "Dữ kiện:\n- Quyết định ngày 11/12 của UBND TP.HCM công nhận CTCP Đầu tư và Phát triển Bất động sản Solistia trúng 5 lô ở phường An Khánh, diện tích 78.823 m², kèm 3.790 căn hộ tái định cư Bình Khánh (VietnamBiz 16:23 18/12)\n- Giá khởi điểm hơn 18.253 tỷ, giá trúng hơn 18.313 tỷ; thời hạn sử dụng đất 50 năm (VietnamBiz 16:23 18/12)\n- Đã đặt trước hơn 3.650 tỷ, còn phải nộp hơn 14.663 tỷ; bài không nêu hạn nộp (VietnamBiz 16:23 18/12)\n- Công ty lập ngày 3/11/2026, vốn 8.600 tỷ; cổ đông lớn nhất là ông Nguyễn Văn Hiếu, 30% (VietnamBiz 16:23 18/12)\n- Không nộp đủ tiền đúng hạn thì quyết định bị hủy, tiền cọc xử lý theo luật (VietnamBiz 16:23 18/12)\n\nGóc nhìn: Chỗ cần theo dõi là khả năng thu xếp phần còn lại: công ty mới lập, vốn 8.600 tỷ, còn phải nộp hơn 14.663 tỷ. Bài chưa nêu hạn nộp nên chưa thể nói mốc rủi ro cụ thể.",
    "tao": 1797604246000,
@@ -35595,7 +35595,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: Bộ trưởng Mỹ nói đang soạn quy định chip AI tự khóa; đã cấp phép 879.000 chip cho Trung Quốc",
+   "tieuDe": "Cập nhật: Mỹ soạn quy định chip AI tự khóa; theo Hạ viện Mỹ, đã cấp phép 879.000 chip đến tháng 5/2026",
    "tomTat": "Bộ trưởng Thương mại Mỹ Howard Lutnick nói đang soạn quy định buộc chip vào Trung Quốc tự khóa. Mỹ đã cấp phép 879.000 chip Nvidia và AMD từ 12/2025 đến 5/2026. Ba ngân hàng lớn nhất Singapore mất 44 tỷ USD vốn hoá.",
    "noiDung": "Dữ kiện:\n- Ngày 17/12, Bộ trưởng Thương mại Mỹ Howard Lutnick nói đang soạn quy định buộc nhà sản xuất chip gắn định vị kiểu GPS, chip vào Trung Quốc thì tự khóa; áp cho mọi hãng chip, gồm Intel và AMD (VietnamNet 10:54 18/12)\n- Ông Lutnick nói bà Alice Huang và ông Kang Wei, liên quan công ty Singapore Megaspeed, sẽ bị truy tố “rất sớm”; bài chưa nêu cáo trạng nào đã nộp (VietnamNet 13:45 18/12)\n- Từ 12/2025 đến 5/2026 Bộ Thương mại Mỹ cấp phép 879.000 chip Nvidia và AMD trong hơn 3,4 triệu chip xin phép, theo Ủy ban Đối ngoại Hạ viện Mỹ (GenK 13:56 18/12)\n- Theo Reuters ngày 15/12, Nvidia tạm ngừng giao 4 dòng chip cho khách Trung Quốc (GenK 13:56 18/12)\n- Ba ngân hàng lớn nhất Singapore mất 44 tỷ USD vốn hoá từ giữa tháng 11 vì nhà đầu tư lo khoản cho vay xây trung tâm dữ liệu ở Đông Nam Á sau khi Mỹ siết xuất khẩu chip; một chiến lược gia Longbridge cho rằng áp lực bán có thể kéo tới đầu 2027 (36Kr dẫn 财联社 17:40 18/12)\n\nGóc nhìn: Cần tách ba mức chắc chắn: quy định mới đang soạn, việc truy tố mới là lời ông Lutnick, còn số chip được cấp phép là số của Ủy ban Đối ngoại Hạ viện Mỹ. Với chủ doanh nghiệp dùng AI, đây là rủi ro nguồn cung cần theo dõi, chưa phải quy định có hiệu lực.",
    "tao": 1797604246000,
@@ -35669,7 +35669,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Theo Financial Times, Sergey Brin nắm quyền chia chip ở Google; ba người dẫn dắt Gemini rời đi",
    "tomTat": "Theo Financial Times, Sergey Brin họp gấp một thứ Bảy để chia lại chip; Jeff Dean, Noam Shazeer, Oriol Vinyals vắng mặt, sau đó đều rời Google. Brin và Larry Page giữ cộng lại 52% quyền biểu quyết Alphabet.",
-   "noiDung": "Dữ kiện:\n- Theo Financial Times, một thứ Bảy đầu năm nay Brin họp gấp chia lại chip; Jeff Dean, Noam Shazeer, Oriol Vinyals vắng mặt, tuần sau mới biết dự án bị cắt sức tính toán (QbitAI 16:32 18/12)\n- Theo Financial Times, Brin giữ khoảng 25% quyền biểu quyết của Alphabet, Larry Page 27%, cộng lại 52% (QbitAI 16:32 18/12)\n- Theo Financial Times, Google từng chi 2,7 tỷ USD để đưa Shazeer trở lại; vài ngày sau cuộc họp ông nghỉ và sang OpenAI (QbitAI 16:32 18/12)\n- Theo Financial Times, Dean làm ở Google 27 năm, nghỉ cùng Vinyals; QbitAI ghi là tháng 8 (QbitAI 16:32 18/12)\n- Theo Financial Times, doanh thu Google Cloud ba quý đầu 2026 đạt 75,5 tỷ USD, tăng 84% so cùng kỳ năm trước (QbitAI 16:32 18/12)\n\nGóc nhìn: Theo Financial Times, ai nắm chip nắm tốc độ ra mô hình. Đây là chuyện nội bộ Google được thuật lại qua hai bài tiếng Trung, nên đọc như tường thuật gián tiếp; Huxiu và QbitAI cũng không kể giống hệt nhau.",
+   "noiDung": "Dữ kiện:\n- Theo Financial Times, một thứ Bảy đầu năm nay Brin họp gấp chia lại chip; Jeff Dean, Noam Shazeer, Oriol Vinyals vắng mặt, tuần sau mới biết dự án bị cắt sức tính toán (QbitAI 16:32 18/12)\n- Theo Financial Times, Brin giữ khoảng 25% quyền biểu quyết của Alphabet, Larry Page 27%, cộng lại 52% (QbitAI 16:32 18/12)\n- Theo Financial Times, Google từng chi 2,7 tỷ USD để đưa Shazeer trở lại; vài ngày sau cuộc họp ông nghỉ và sang OpenAI (QbitAI 16:32 18/12)\n- Theo Financial Times, Dean làm ở Google 27 năm, nghỉ cùng Vinyals; QbitAI ghi là tháng 8 (QbitAI 16:32 18/12)\n- Theo Financial Times, doanh thu Google Cloud ba quý đầu 2026 đạt 75,5 tỷ USD, tăng 84% so cùng kỳ năm trước (QbitAI 16:32 18/12)\n\nGóc nhìn: Đây là chuyện nội bộ Google, thuật lại qua hai bài tiếng Trung dẫn Financial Times, nên đọc như tường thuật gián tiếp; Huxiu và QbitAI cũng không kể giống hệt nhau. Doanh nghiệp đang thuê mô hình của một hãng lớn nên có sẵn phương án thay thế khi hãng đổi ưu tiên.",
    "tao": 1797604246000,
    "baiId": "20261218-21h-13"
   },
