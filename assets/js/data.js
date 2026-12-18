@@ -279,6 +279,10 @@ window.TNO = {
       {
        "t": "Đơn hàng: CafeF nêu quỹ PYN lo AI ảnh hưởng dự án khách hàng FPT; khảo sát cho thấy 21% doanh nghiệp đã tự làm một phần phần mềm bằng AI. Nếu xu hướng lan, đơn thuê ngoài có thể chịu sức ép.",
        "id": "20261218-07h-06"
+      },
+      {
+       "t": "Chuỗi cung ứng: Micron dự báo chip nhớ căng tới 2028, trong khi chip AI nội Trung Quốc thiếu HBM cỡ một triệu chiếc theo TrendForce. HBM nội chỉ dự kiến có sản lượng từ 2027.",
+       "id": "20261218-07h-07"
       }
      ]
     },
@@ -499,6 +503,10 @@ window.TNO = {
     {
      "id": "20261218-07h-03",
      "ly": "Dòng vốn: bài MSCI nêu tiền rút khỏi tài sản rủi ro vì nghi hiệu quả đầu tư AI; Micron báo doanh thu quý 63,61 tỷ USD so với 13,64 tỷ USD cùng kỳ và dự báo máy chủ xuất xưởng còn tăng — nếu kết quả kiểu này lặp lại ở nhiều hãng, nỗi nghi đó trên thị trường Mỹ có thể dịu bớt."
+    },
+    {
+     "id": "20261218-07h-07",
+     "ly": "Chuỗi cung ứng: Micron mở cơ sở đóng gói HBM đầu tiên ở Mỹ và dự báo DRAM 2027 còn căng hơn 2026; cùng lúc, Hứa Gia Nguyên (TrendForce) nói chip AI nội Trung Quốc thiếu HBM cỡ một triệu chiếc — nếu chip nhớ toàn cầu căng như Micron dự báo, phần thiếu của Trung Quốc có thể chỉ trông vào HBM nội từ 2027."
     }
    ],
    "tk": [
@@ -526,7 +534,7 @@ window.TNO = {
     "kinhTe": "Nếu dự báo của Micron đúng, giá chip nhớ khó hạ sớm, nên chi phí mua máy chủ và thiết bị chứa chip nhớ của doanh nghiệp có thể cao hơn trong 2027. Tin không nói giá cổ phiếu Micron sau công bố, nên chưa thể suy ra phản ứng của thị trường chứng khoán.",
     "huongLoi": [
      "Hãng sản xuất chip nhớ: doanh thu quý tăng so cùng kỳ và hãng dự báo cung cầu còn căng",
-     "Lao động ở bang New York: cơ sở mới tạo khoảng 18.000 việc làm"
+     "Nhà cung cấp thiết bị đóng gói, xây dựng nhà máy ở Mỹ: cơ sở 25 tỷ USD ở New York cần phòng sạch mới"
     ],
     "batLoi": [
      "Hãng làm máy chủ, máy tính, điện thoại: chip nhớ căng thì chi phí linh kiện có thể cao hơn",
@@ -545,7 +553,8 @@ window.TNO = {
    "lq": [
     "20261218-07h-05",
     "20261217-14h-12",
-    "20261218-07h-03"
+    "20261218-07h-03",
+    "20261218-07h-07"
    ]
   },
   {
@@ -637,9 +646,9 @@ window.TNO = {
    },
    "chuoi": [
     "Chứng khoán toàn cầu gần mất hết mức tăng năm 2026",
-    "Nhà đầu tư có thể đòi kết quả AI rõ hơn",
-    "Báo cáo quý hãng chip có thể làm giá dao động mạnh",
-    "Thanh khoản ngắn hạn có thể dồn quanh ngày công bố"
+    "Tài sản của quỹ và nhà đầu tư có thể co lại",
+    "Quỹ có thể giữ thêm tiền mặt, ngại vốn rủi ro",
+    "Công ty công nghệ gọi vốn có thể khó và đắt hơn"
    ],
    "coHoi": null,
    "phien": "2026-12-18-07h",
@@ -1023,6 +1032,10 @@ window.TNO = {
     {
      "id": "20261215-21h-15",
      "ly": "Công nghệ: bài 15/12 đưa thông số DCU-4G và scaleX do Hygon, Sugon công bố ở hội nghị HAIC; bài này là diễn biến sau của chính hội nghị đó, thêm nhận định thiếu HBM và tiến độ Moore Threads."
+    },
+    {
+     "id": "20261218-07h-02",
+     "ly": "Chuỗi cung ứng: chip AI nội Trung Quốc thiếu HBM cỡ một triệu chiếc (Hứa Gia Nguyên, TrendForce), HBM nội dự kiến có sản lượng từ 2027; Micron, hãng HBM của Mỹ, dự báo chip nhớ còn căng tới 2028 — nguồn bộ nhớ ngoài Trung Quốc cũng không dư."
     }
    ],
    "tk": [
@@ -1057,7 +1070,8 @@ window.TNO = {
    ],
    "phien": "2026-12-18-07h",
    "lq": [
-    "20261215-21h-15"
+    "20261215-21h-15",
+    "20261218-07h-02"
    ]
   },
   {
@@ -1349,9 +1363,9 @@ window.TNO = {
    },
    "chuoi": [
     "Palm City phát hành 1.900 tỷ trái phiếu lãi 11%",
-    "Chủ đầu tư có thể cần giá bán đủ cao bù lãi",
-    "Nếu cầu mua yếu, dòng tiền trả lãi có thể căng",
-    "Nhà đầu tư trái phiếu có thể đòi lãi cao hơn"
+    "Chi phí lãi của chủ đầu tư có thể tăng trước khi mở bán",
+    "Chủ đầu tư có thể cần giá bán cao hơn để bù lãi",
+    "Người mua nhà ở phân khu mới có thể chịu giá cao hơn"
    ],
    "coHoi": null,
    "phien": "2026-12-18-07h",
@@ -1539,7 +1553,7 @@ window.TNO = {
    ],
    "cauHoi": {
     "xayRa": "Chứng khoán SHS (SHS Research) dự báo sản lượng container cảng biển 2027 theo ba kịch bản +6% / +10% / +14%, kịch bản cơ sở là 41,2 triệu TEU (+10%); doanh thu chuyển phát 2027 dự báo 121.100 tỷ đồng (+12%). Số thực 9 tháng 2026: doanh số 4 sàn thương mại điện tử gần 442.000 tỷ (+44,5%).",
-    "taiSao": "Theo bài, cảng nước sâu, chuyển phát và hàng không tiếp tục tăng nhưng lợi nhuận phân hóa. Cụm Cái Mép – Thị Vải và Lạch Huyện góp gần 69% mức tăng sản lượng 10 tháng 2026 dù chỉ chiếm 39% sản lượng; thương mại điện tử tăng 44,5% kéo nhu cầu chuyển phát.",
+    "taiSao": "Theo bài, cảng nước sâu, chuyển phát và hàng không tiếp tục tăng nhưng lợi nhuận phân hóa. Cụm Cái Mép – Thị Vải và Lạch Huyện góp gần 69% mức tăng sản lượng 10 tháng 2026 dù chỉ chiếm 39% sản lượng; bài nêu thêm doanh số 4 sàn thương mại điện tử 9 tháng tăng 44,5%.",
     "kinhTe": "Nếu dự báo của SHS đúng, lượng hàng qua cảng, bưu gửi và hành khách, hàng hóa đường không đều tăng, kéo nhu cầu kho bãi, vận tải nội địa. Nhưng SHS nêu lợi nhuận phân hóa, nên sản lượng tăng chưa chắc làm mọi doanh nghiệp logistics lãi tăng. Đây là dự báo, chưa phải kết quả.",
     "huongLoi": [
      "Cảng nước sâu, chuyển phát: nếu dự báo của SHS đúng, sản lượng container và bưu gửi tăng",
@@ -1750,8 +1764,7 @@ window.TNO = {
     "taiSao": "Theo bài, tác giả bắt đầu chạy 32 tác tử từ ngày GPT-6.3 Astra ra (11/12). Bản tin nêu bối cảnh: 11 ngày trước ngày đăng, OpenAI và Anthropic ra tuyên bố chung về điểm yếu toán học trong một phần hệ mật mã trên Internet; bài báo của tác giả không nói đây là lý do làm nghiên cứu.",
     "kinhTe": "Nếu bản thảo được soát độc lập và đứng vững, các tổ chức dùng chữ ký đường cong elliptic có thể phải rà lại kế hoạch chuyển sang mật mã hậu lượng tử, như OpenAI và Anthropic đã làm. Với khoá 256 bit, thuật toán mới còn tốn nhiều phép tính hơn cách cũ, nên bản thảo chưa tạo tác động tức thời; Scott Aaronson nói Bitcoin hiện chưa nguy hiểm.",
     "huongLoi": [
-     "Ngành bảo mật và mật mã hậu lượng tử: bản thảo có thể làm tăng mối quan tâm tới nâng cấp hệ mật mã",
-     "Công cụ kiểm chứng toán bằng máy: một kết luận cốt lõi của bài đã có chứng minh hình thức bằng Lean 4"
+     "Ngành bảo mật và mật mã hậu lượng tử: bản thảo có thể làm tăng mối quan tâm tới nâng cấp hệ mật mã"
     ],
     "batLoi": [
      "Tổ chức dùng chữ ký đường cong elliptic (sàn tiền mã hoá, dịch vụ HTTPS): có thể phải rà lại kế hoạch mật mã nếu bản thảo đứng vững",
