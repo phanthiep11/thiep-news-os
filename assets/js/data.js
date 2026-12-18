@@ -1363,9 +1363,9 @@ window.TNO = {
    },
    "chuoi": [
     "Palm City phát hành 1.900 tỷ trái phiếu lãi 11%",
-    "Chi phí lãi của chủ đầu tư có thể tăng trước khi mở bán",
-    "Chủ đầu tư có thể cần giá bán cao hơn để bù lãi",
-    "Người mua nhà ở phân khu mới có thể chịu giá cao hơn"
+    "Chi phí lãi trước khi mở bán có thể tăng",
+    "Chủ đầu tư có thể cần giá bán cao hơn",
+    "Giá căn hộ phân khu mới có thể cao hơn"
    ],
    "coHoi": null,
    "phien": "2026-12-18-07h",
