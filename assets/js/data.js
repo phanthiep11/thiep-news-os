@@ -277,7 +277,7 @@ window.TNO = {
        "id": "20261218-14h-13"
       },
       {
-       "t": "Chi phí: Mỹ cấp phép SpaceX đưa tối đa 1 triệu trung tâm dữ liệu lên quỹ đạo. Nếu làm được, nguồn máy có thể tăng và giá thuê GPU có thể giảm.",
+       "t": "Chi phí: Mỹ cấp phép SpaceX đưa tối đa 1 triệu trung tâm dữ liệu lên quỹ đạo; một cựu chuyên gia NOAA cho rằng khó khả thi. Nếu làm được, giá thuê GPU có thể giảm.",
        "id": "20261218-14h-12"
       },
       {
@@ -417,16 +417,16 @@ window.TNO = {
     ],
     "batLoi": [
      "Nhóm vận tải, hàng không: giá dầu tăng có thể đẩy chi phí nhiên liệu",
-     "Nhóm ngân hàng: phân hóa, một số mã tăng 1–2%, một số giảm nhẹ"
+     "Nhóm ngân hàng đang phân hóa: lực đỡ có thể yếu nếu tiền tiếp tục nghiêng về dầu khí"
     ],
     "dongTien": "Nếu giá dầu còn đỡ, dòng tiền ngắn hạn có thể nghiêng thêm về nhóm dầu khí; nếu khối ngoại giữ mua ròng đến hết phiên, nhóm vốn hóa lớn có thêm lực đỡ. Ngược lại, nếu 154 mã giảm không thu hẹp, đà tăng của chỉ số có thể mỏng.",
     "coHoi": "Quay video AI 60 giây ‘Vì sao giá dầu kéo cổ phiếu dầu khí?’ đăng fanpage để chủ doanh nghiệp chưa quen đọc bảng điện hiểu giá dầu chạm tới thị trường thế nào."
    },
    "chuoi": [
-    "Phiên sáng 18/12 khối ngoại chuyển sang mua ròng 148,31 tỷ",
-    "Nhóm vốn hóa lớn có thể có thêm người mua",
-    "Thanh khoản phiên chiều có thể nhích lên",
-    "Phí môi giới của công ty chứng khoán có thể tăng"
+    "Giá dầu tăng, nhóm dầu khí dẫn phiên sáng 18/12",
+    "Người mua ngắn hạn có thể dồn vào nhóm dầu khí",
+    "Các nhóm khác có thể thiếu lực mua",
+    "Chỉ số có thể tăng hẹp, dựa vào vài mã lớn"
    ],
    "phien": "2026-12-18-14h",
    "lq": [
@@ -840,7 +840,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Phiên 17/12 Dow tăng 1.057,37 điểm (+2,21%) lên 48.973,79. Cả ba chỉ số tăng phiên thứ hai liên tiếp; S&P 500 có chuỗi hai phiên mạnh nhất từ tháng 4/2025. Nvidia và AMD cùng tăng hơn 11%.",
     "taiSao": "Theo Jim Cramer (CNBC), nhà đầu tư đã quá bi quan nên chỉ cần vắng tin xấu là đủ bật: báo cáo của Oracle không tệ như lo ngại và không có vụ tấn công mạng lớn mới. Đây là ý kiến của ông Cramer, bản tin không dẫn nguyên nhân từ nguồn khác.",
-    "kinhTe": "Hai phiên tăng mạnh đưa S&P 500 còn thấp hơn đỉnh khoảng 8%. Cổ phiếu công nghệ được mua mạnh cho thấy dòng tiền đang quay lại nhóm chip và AI. Bill Fitzpatrick nhắc biến động vẫn cao nên đà tăng chưa chắc kéo dài.",
+    "kinhTe": "Hai phiên tăng mạnh đưa S&P 500 còn thấp hơn đỉnh khoảng 8%. Cổ phiếu công nghệ được mua mạnh nhưng nguồn chưa có số dòng tiền, nên chưa đủ để nói vốn đã quay lại nhóm chip và AI. Bill Fitzpatrick nhắc biến động vẫn cao nên đà tăng chưa chắc kéo dài.",
     "huongLoi": [
      "Nhóm chip và công nghệ: có thể hút thêm vốn nếu tâm lý bi quan tiếp tục lùi",
      "Nhóm hạ tầng đám mây, AI: bớt sức ép khi báo cáo của Oracle không tệ như lo ngại"
@@ -854,8 +854,8 @@ window.TNO = {
    "chuoi": [
     "Phiên 17/12 Dow +1.057 điểm, Nvidia và AMD hơn +11%",
     "Người bán khống cổ phiếu chip có thể phải mua lại",
-    "Thanh khoản nhóm chip có thể tăng trong vài phiên",
-    "Công ty chứng khoán Mỹ có thể thu thêm phí giao dịch"
+    "Giá nhóm chip có thể được đỡ thêm vài phiên",
+    "Quỹ nắm nhiều cổ phiếu chip có thể bớt lỗ"
    ],
    "phien": "2026-12-18-14h",
    "lq": [
@@ -1190,10 +1190,10 @@ window.TNO = {
    "tomTat": "Ngày 18/12 Tasco báo Lotus Digital Platform (LDP) đã hoàn tất mua 100% vốn Cốc Cốc và 100% vốn VTII (công ty có bản đồ số Goong). Cốc Cốc có khoảng 30 triệu người dùng; thông cáo không nêu giá trị thương vụ.",
    "vung": "vn",
    "chuDe": [
-    "cong-nghe",
-    "chung-khoan"
+    "chung-khoan",
+    "cong-nghe"
    ],
-   "nhan": "Công nghệ AI",
+   "nhan": "Chứng khoán",
    "the": [
     "Tasco",
     "Cốc Cốc",
@@ -1550,7 +1550,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261218-14h-06",
-     "ly": "Chi phí: nếu đặt được máy chủ ngoài mặt đất, nguồn máy cho thuê có thể tăng và giá thuê GPU, gốc để chia tiền trong đề xuất của Nvidia, có thể giảm."
+     "ly": "Chi phí: ý tưởng bị một cựu chuyên gia NOAA coi là khó khả thi; nếu vẫn làm được, nguồn máy cho thuê có thể tăng và giá thuê GPU, gốc để chia tiền trong đề xuất của Nvidia, có thể giảm."
     }
    ],
    "tk": [
@@ -1709,12 +1709,12 @@ window.TNO = {
    "tuBanTin": "ai-tq",
    "anh": null,
    "dk": [
-    "Tiêu đề bài nêu quy tắc: sản phẩm mới không giao đủ 10.000 đơn vị trong 90 ngày thì cân nhắc bỏ; bản tin chưa nêu cách tính (Ebrun 10:46 18/12)",
+    "Theo bản tin nguồn, sản phẩm mới không giao đủ 10.000 đơn vị trong 90 ngày thì cân nhắc bỏ; bản tin chưa nêu cách tính, tiêu đề gốc của Ebrun không nhắc quy tắc này (Ebrun 10:46 18/12)",
     "Ngày 17/12, Phó Kiếm Hiệp (傅剑侠), giám đốc thương hiệu tập đoàn Haini (海尼集团), công ty mẹ của Dr.Wen (温博士) và KAZOO (可逐), kể cách chọn và loại sản phẩm mỹ phẩm (Ebrun 10:46 18/12)",
     "Tập đoàn có 3 thương hiệu cỡ 1 tỷ NDT, mỗi năm ra hơn 10 sản phẩm bán chạy; bộ tiêu chí tách thương hiệu riêng loại khoảng 50% yêu cầu sản phẩm mới (Ebrun 10:46 18/12)",
     "Chỉ vào ngành hàng có quy mô trên 200 triệu NDT và năm thương hiệu đầu chiếm dưới 50% thị phần; mỗi lần ra hàng chỉ đổi một thứ: người mua, tình huống dùng hoặc mức giá (Ebrun 10:46 18/12)"
    ],
-   "bc": "Đây là lời kể của chính người trong tập đoàn, không có số liệu đối chiếu độc lập. Bản tin chỉ nêu mốc 10.000 đơn vị trong 90 ngày ở tiêu đề, chưa nêu đơn vị là gì và tính từ lúc nào.",
+   "bc": "Đây là lời kể của chính người trong tập đoàn, không có số liệu đối chiếu độc lập. Mốc 10.000 đơn vị trong 90 ngày lấy theo bản tin nguồn, chưa rõ đơn vị là gì và tính từ lúc nào.",
    "cs": [
     {
      "ten": "Thương hiệu cỡ 1 tỷ NDT",
@@ -1873,7 +1873,7 @@ window.TNO = {
      "Người săn đầu người vào nghề muộn — theo Kevin, bên kiếm tiền thật là người vào từ sớm, sống nhờ ứng viên cũ giới thiệu",
      "Ứng viên chỉ có bằng cấp và bài báo — theo bài, tiêu chí tuyển không còn chỉ nhìn các thứ này"
     ],
-    "dongTien": "Nếu vốn khởi nghiệp quý 4 còn chậm như bài mô tả, tiền có thể dồn về các công ty đã có máy chạy thật thay vì rải cho nhiều đội mới. Nếu gói trên 5 triệu NDT/năm tiếp tục khó, quỹ lương của công ty AI có thể chuyển sang nhóm ứng viên gói khoảng 3 triệu NDT.",
+    "dongTien": "Nếu vốn khởi nghiệp quý 4 còn chậm như bài mô tả, công ty AI và robot có thể siết quỹ lương. Nếu gói trên 5 triệu NDT/năm tiếp tục khó, quỹ lương có thể chuyển sang nhóm ứng viên gói khoảng 3 triệu NDT.",
     "coHoi": "Cho học viên khoá AI chủ doanh nghiệp nộp một quy trình AI đang chạy thật trong công ty làm bài cuối khoá, rồi dùng chính các bài đó làm bằng chứng bán hàng thay cho bằng cấp."
    },
    "chuoi": [
@@ -33893,7 +33893,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Giám đốc thương hiệu chủ Dr.Wen: sản phẩm mới không giao đủ 10.000 đơn vị trong 90 ngày thì cân nhắc bỏ",
    "tomTat": "Phó Kiếm Hiệp (tập đoàn Haini, công ty mẹ Dr.Wen) kể: sản phẩm mới không giao đủ 10.000 đơn vị trong 90 ngày thì cân nhắc bỏ; mỗi lần ra hàng chỉ đổi một thứ. Bộ tiêu chí loại khoảng 50% yêu cầu sản phẩm mới.",
-   "noiDung": "Dữ kiện:\n- Tiêu đề bài nêu quy tắc: sản phẩm mới không giao đủ 10.000 đơn vị trong 90 ngày thì cân nhắc bỏ; bản tin chưa nêu cách tính (Ebrun 10:46 18/12)\n- Ngày 17/12, Phó Kiếm Hiệp (傅剑侠), giám đốc thương hiệu tập đoàn Haini (海尼集团), công ty mẹ của Dr.Wen (温博士) và KAZOO (可逐), kể cách chọn và loại sản phẩm mỹ phẩm (Ebrun 10:46 18/12)\n- Tập đoàn có 3 thương hiệu cỡ 1 tỷ NDT, mỗi năm ra hơn 10 sản phẩm bán chạy; bộ tiêu chí tách thương hiệu riêng loại khoảng 50% yêu cầu sản phẩm mới (Ebrun 10:46 18/12)\n- Chỉ vào ngành hàng có quy mô trên 200 triệu NDT và năm thương hiệu đầu chiếm dưới 50% thị phần; mỗi lần ra hàng chỉ đổi một thứ: người mua, tình huống dùng hoặc mức giá (Ebrun 10:46 18/12)\n\nGóc nhìn: Đây là lời kể một phía của người trong tập đoàn, và mốc 10.000 đơn vị trong 90 ngày chưa kèm cách tính. Phần dùng được ngay là nguyên tắc: mỗi lần chỉ đổi một yếu tố và đặt tên bằng lời khách hay nói.",
+   "noiDung": "Dữ kiện:\n- Theo bản tin nguồn, sản phẩm mới không giao đủ 10.000 đơn vị trong 90 ngày thì cân nhắc bỏ; bản tin chưa nêu cách tính, tiêu đề gốc của Ebrun không nhắc quy tắc này (Ebrun 10:46 18/12)\n- Ngày 17/12, Phó Kiếm Hiệp (傅剑侠), giám đốc thương hiệu tập đoàn Haini (海尼集团), công ty mẹ của Dr.Wen (温博士) và KAZOO (可逐), kể cách chọn và loại sản phẩm mỹ phẩm (Ebrun 10:46 18/12)\n- Tập đoàn có 3 thương hiệu cỡ 1 tỷ NDT, mỗi năm ra hơn 10 sản phẩm bán chạy; bộ tiêu chí tách thương hiệu riêng loại khoảng 50% yêu cầu sản phẩm mới (Ebrun 10:46 18/12)\n- Chỉ vào ngành hàng có quy mô trên 200 triệu NDT và năm thương hiệu đầu chiếm dưới 50% thị phần; mỗi lần ra hàng chỉ đổi một thứ: người mua, tình huống dùng hoặc mức giá (Ebrun 10:46 18/12)\n\nGóc nhìn: Đây là lời kể một phía của người trong tập đoàn, và mốc 10.000 đơn vị trong 90 ngày chưa kèm cách tính. Phần dùng được ngay là nguyên tắc: mỗi lần chỉ đổi một yếu tố và đặt tên bằng lời khách hay nói.",
    "tao": 1797578976000,
    "baiId": "20261218-14h-14"
   },
