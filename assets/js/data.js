@@ -256,10 +256,6 @@ window.TNO = {
        "id": "20261219-21h-02"
       },
       {
-       "t": "Cổ phiếu: ông Phan Quốc Bửu (BSC) cho rằng giá đang ở mức của 1–2 năm trước trong khi doanh nghiệp vẫn lớn lên.",
-       "id": "20261219-21h-03"
-      },
-      {
        "t": "McDonald's Trung Quốc: theo tin thị trường, có khoản vay 5,5 tỷ HKD đến hạn cuối tháng 12; 36Kr dẫn báo nước ngoài nói chỉ khoảng 50 triệu USD tiền bán được dùng trả nợ.",
        "id": "20261219-21h-08"
       }
@@ -269,7 +265,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Lãi suất: Mỹ tăng lãi ngày 10/12, hôm sau ngân hàng lớn ở Hồng Kông tăng theo, lãi vay mua nhà lên 3,375%. Nếu Fed tăng tiếp, nhà cũ ở đây có thể càng khó bán.",
+       "t": "Lãi suất: Mỹ tăng lãi ngày 10/12, hôm sau ngân hàng lớn ở Hồng Kông tăng theo. Thị trường đang đặt cược Fed còn tăng (bài 14h); nếu vậy, nhà cũ ở Hồng Kông có thể càng khó bán.",
        "id": "20261219-21h-10"
       },
       {
@@ -315,7 +311,7 @@ window.TNO = {
        "id": "20261219-21h-06"
       },
       {
-       "t": "Tuần này: soạn bảng ROAS hai cột, một cột bỏ đơn được trợ giá, để dạy chủ shop chạy quảng cáo.",
+       "t": "Trong tháng này: soạn bảng ROAS hai cột, một cột bỏ đơn được trợ giá, để dạy chủ shop chạy quảng cáo.",
        "id": "20261219-21h-11"
       }
      ]
@@ -505,7 +501,7 @@ window.TNO = {
     "taiSao": "Theo ước tính của một lãnh đạo hãng chip nhớ, máy chủ AI ít ngại giá cao nên hút hơn 30–40% lượng chip. Các hãng gom mạnh từ giữa 2025; đến giữa 2026 kho của kênh bán đầy mà khách không chịu mua giá mới. Trợ giá của nhà nước mấy năm trước cũng khiến nhiều người đổi máy sớm.",
     "kinhTe": "Chip nhớ chiếm hơn 40% chi phí linh kiện nên hãng cắt cấu hình để giữ giá; một số máy tính rẻ giảm ổ cứng từ 512GB về 256GB. Một chủ xưởng ở Thâm Quyến có đơn nhiều hơn khoảng 30% nhưng không mấy muốn nhận thêm. Nhà phân tích Ivan Lam (Counterpoint) dự đoán điện thoại dưới 2.000 NDT sẽ co lại rõ.",
     "huongLoi": [
-     "Hãng chip nhớ — giá chip lưu trữ hàng tiêu dùng tăng hơn 300% trong 2026, máy chủ AI hút 30–40% lượng chip",
+     "Hãng chip nhớ — giá chip lưu trữ hàng tiêu dùng tăng hơn 300% trong 2026; một lãnh đạo hãng chip nhớ ước máy chủ AI hút hơn 30–40% lượng chip",
      "Hãng điện thoại tầm cao — Ivan Lam (Counterpoint) dự đoán Apple và Huawei được thêm thị phần"
     ],
     "batLoi": [
@@ -518,8 +514,8 @@ window.TNO = {
    "chuoi": [
     "Điện thoại xuất ra thị trường Trung Quốc tháng 11 giảm 30,7%",
     "Hãng điện thoại có thể đặt gia công ít máy rẻ hơn",
-    "Xưởng gia công có thể tranh đơn, lãi mỏng thêm",
-    "Xưởng nhỏ có thể chuyển sang làm nhóm hàng khác"
+    "Nhà cung cấp linh kiện máy rẻ có thể bán chậm hơn",
+    "Họ có thể giảm giá hoặc chuyển sang nhóm hàng khác"
    ],
    "phien": "2026-12-19-21h",
    "lq": [
@@ -778,8 +774,8 @@ window.TNO = {
    "gn": "Ngày 16/3/2027 và danh sách 8 nhóm dị ứng là yêu cầu bài nêu. Bài không nêu chi phí đổi bao bì, nên chưa thể tính tác động lên giá hàng.",
    "lienHe": [
     {
-     "id": "20261219-21h-13",
-     "ly": "Chuỗi cung ứng: nếu tài khoản khai báo chưa làm sạch bị kiểm soát chặt từ 1/1/2027, lô hàng dùng bao bì cũ có thể khó kịp sang Trung Quốc trước mốc 16/3/2027."
+     "id": "20261219-21h-16",
+     "ly": "Cầu tiêu dùng: nếu người mua Trung Quốc nghiêng thêm về hàng nội đáng tiền, nhà xuất khẩu thực phẩm Việt có thể khó cộng chi phí đổi bao bì vào giá bán."
     }
    ],
    "tk": [
@@ -813,7 +809,7 @@ window.TNO = {
    ],
    "phien": "2026-12-19-21h",
    "lq": [
-    "20261219-21h-13"
+    "20261219-21h-16"
    ]
   },
   {
@@ -1096,7 +1092,7 @@ window.TNO = {
     "taiSao": "Báo chưa nêu nguyên nhân chính thức. Theo tin thị trường, hãng có khoản vay trả góp 5,5 tỷ HKD đến hạn cuối tháng 12; 36Kr dẫn báo nước ngoài nói chỉ khoảng 50 triệu USD tiền bán được dùng trả nợ. Hai số có thể nói về hai việc khác nhau.",
     "kinhTe": "Nếu tin thị trường này thành thật, đây là vụ mới trong chuỗi đổi chủ thương hiệu ăn uống nước ngoài. Trước đó là Starbucks và Burger King ở Trung Quốc. Chuỗi có khoảng 8.400 quán, hơn 90% đơn đến từ kênh số, theo Huxiu.",
     "huongLoi": [
-     "Chuỗi ăn uống mở quán ở thành phố nhỏ — nếu tin thị trường này thành thật, chuỗi có thể có thêm vốn mở rộng"
+     "Bên mua tiềm năng — có thể có lợi thế trả giá nếu bên bán cần tiền trước cuối tháng 12"
     ],
     "batLoi": [
      "Bên giữ cổ phần cần tiền trước cuối tháng 12 — theo tin thị trường, hạn vay có thể ép về thời gian đàm phán"
@@ -1106,9 +1102,9 @@ window.TNO = {
    },
    "chuoi": [
     "CITIC Capital được cho là muốn bán bớt cổ phần McDonald's",
-    "Nếu thương vụ thành, nhà đầu tư mới có thể vào chuỗi",
-    "Chuỗi có thể có thêm vốn mở quán ở thành phố nhỏ",
-    "Chủ mặt bằng ở đó có thể có thêm khách thuê"
+    "Nếu thương vụ thành, tiền bán có thể về nhóm CITIC",
+    "Nhóm này có thể bớt áp lực khoản vay đến hạn",
+    "CITIC có thể đỡ phải bán thêm tài sản khác"
    ],
    "phien": "2026-12-19-21h",
    "lq": [
@@ -1327,8 +1323,8 @@ window.TNO = {
    "id": "20261219-21h-11",
    "loai": "nghien-cuu",
    "noiBat": false,
-   "tieuDe": "Roblox thử quảng cáo video trước khi vào game; Meta từng hoàn 25 USD cho đơn mua qua Muse",
-   "tieuDeNgan": "Roblox thử quảng cáo video trước game; Meta hoàn 25 USD qua Muse",
+   "tieuDe": "Roblox thử quảng cáo video trước khi vào game, bỏ qua được sau 5 giây; Meta hướng tới thu phí mỗi đơn qua Muse",
+   "tieuDeNgan": "Roblox thử quảng cáo video trước game; Meta hướng tới phí mỗi đơn",
    "phuDe": "Roblox đặt quảng cáo ngay cửa vào game, Meta hướng tới thu phí mỗi đơn chốt qua trợ lý AI; tiền nền tảng tự bù có thể làm chỉ số quảng cáo đẹp hơn thật.",
    "tomTat": "Roblox từ 15/12 thử quảng cáo video trước khi vào game, bỏ qua được sau 5 giây. Meta từng hoàn 25 USD cho đơn đầu mua qua Muse; AdExchanger cảnh báo ROAS bị méo.",
    "vung": "qt",
@@ -1406,8 +1402,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 85,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: một bảng tính mẫu và một phần bài dạy marketing."
+      "gt": 80,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: mẫu bảng thì dễ, cách nhận ra đơn được trợ giá phải tìm hiểu từng nền tảng."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1421,8 +1417,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 85,
-      "ly": "Làm được ngay tuần này: thử bảng hai cột với số quảng cáo của một học viên."
+      "gt": 75,
+      "ly": "Làm được trong 1 tháng: cần xin số quảng cáo thật của một học viên để thử bảng hai cột."
      }
     ]
    },
@@ -1589,10 +1585,6 @@ window.TNO = {
     {
      "id": "20261219-07h-10",
      "ly": "Công nghệ: hải quan sẽ giám sát khu thương mại tự do chủ yếu qua dữ liệu (bài 07h). Nếu tài khoản khai báo còn sai, doanh nghiệp có thể bị hệ thống chặn lại dù hàng không có lỗi."
-    },
-    {
-     "id": "20261219-21h-05",
-     "ly": "Chuỗi cung ứng: nếu thông quan chậm vì tài khoản chưa làm sạch, hàng thực phẩm dùng bao bì cũ có thể khó kịp sang Trung Quốc trước mốc 16/3/2027."
     }
    ],
    "tk": [
@@ -1626,8 +1618,7 @@ window.TNO = {
    ],
    "phien": "2026-12-19-21h",
    "lq": [
-    "20261219-07h-10",
-    "20261219-21h-05"
+    "20261219-07h-10"
    ]
   },
   {
@@ -35950,7 +35941,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Roblox thử quảng cáo video trước khi vào game; Meta từng hoàn 25 USD cho đơn mua qua Muse",
+   "tieuDe": "Roblox thử quảng cáo video trước khi vào game, bỏ qua được sau 5 giây; Meta hướng tới thu phí mỗi đơn qua Muse",
    "tomTat": "Roblox từ 15/12 thử quảng cáo video trước khi vào game, bỏ qua được sau 5 giây. Meta từng hoàn 25 USD cho đơn đầu mua qua Muse; AdExchanger cảnh báo ROAS bị méo.",
    "noiDung": "Dữ kiện:\n- Roblox từ 15/12 thử quảng cáo video trước khi vào game với một nhóm nhỏ người chơi miễn phí trên di động, bỏ qua được sau 5 giây (GenK 18:27 19/12)\n- Nhà làm game nhận 70% doanh thu nhưng không được từ chối định dạng này; 15/2/2027 Roblox áp cho các game cần chỉnh lại luồng vào sảnh (GenK 18:27 19/12)\n- Meta hoàn 25 USD cho đơn đầu tiên từ 100 USD mua qua Muse, chương trình chạy tới 30/11; hướng thu tiền là lấy phí doanh nghiệp mỗi khi chốt được đơn (GenK 18:27 19/12)\n- Trang AdExchanger cho rằng Meta tự bù tiền làm méo chỉ số ROAS, khó biết đơn nào là khách mua thật (GenK 18:27 19/12)\n\nGóc nhìn: Roblox mới thử với một nhóm nhỏ người chơi; chương trình hoàn tiền của Meta đã chạy tới 30/11. Cảnh báo ROAS là ý kiến của trang AdExchanger.",
    "tao": 1797690543000,
