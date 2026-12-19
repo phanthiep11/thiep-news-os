@@ -280,7 +280,7 @@ window.TNO = {
        "id": "20261219-07h-03"
       },
       {
-       "t": "Chi phí điện: IEA dự báo điện cho trung tâm dữ liệu toàn cầu lên 950 TWh năm 2030. Nếu Việt Nam cũng xây thêm, dự thảo giá điện sản xuất cho trung tâm dữ liệu có thể giảm giá vốn nhà vận hành.",
+       "t": "Chi phí: theo tác giả Huxiu, vốn đổ về Mỹ làm đồng, máy biến áp đắt lên ở nơi khác. Nếu đúng, chi phí xây trung tâm dữ liệu ở Việt Nam có thể tăng, ăn bớt phần lợi từ dự thảo giá điện.",
        "id": "20261219-07h-08"
       }
      ]
@@ -361,7 +361,7 @@ window.TNO = {
    "bc": "Bài 18/12 dẫn báo cáo SHS ghi khai thác thương mại từ đầu 2028; đề xuất mới của ACV là tháng 10/2027 cho chuyến nội địa — hai mốc khác nhau của hai nguồn. Cục Hàng không cùng ACV sẽ hoàn thiện phương án; sân bay xong mới mời hãng quốc tế khảo sát. Vietstock 22:43 18/12 cùng đưa tin.",
    "cs": [
     {
-     "ten": "Gói thầu dự án thành phần 3",
+     "ten": "Quy mô dự án thành phần 3 (đường băng, nhà ga)",
      "gt": "hơn 99.000 tỷ đồng",
      "huong": "ngang"
     },
@@ -405,22 +405,22 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "ACV, chủ đầu tư, đề xuất dời ngày khai thác thương mại sân bay Long Thành từ 24/12/2026 sang tháng 10/2027, bay nội địa trước theo lịch bay mùa đông 2027–2028. Bộ Xây dựng đã báo cáo Chính phủ, chưa có quyết định.",
     "taiSao": "Một số gói thầu của dự án thành phần 3 (đường băng, nhà ga, hơn 99.000 tỷ đồng) không thể xong trong 2026, cần thêm thời gian chạy thử và làm thủ tục.",
-    "kinhTe": "Nếu đề xuất được duyệt, khai thác thương mại lùi gần một năm: chủ đầu tư thu tiền khai thác muộn hơn, hãng bay phải dời kế hoạch chuyển chuyến. Bộ Xây dựng coi việc lùi là cần thiết nhưng phương án còn thiếu mốc dời chuyến quốc tế khỏi Tân Sơn Nhất.",
+    "kinhTe": "Nếu đề xuất được duyệt, chủ đầu tư thu tiền khai thác muộn hơn, còn dịch vụ kho bãi quanh sân bay phải chờ khách lâu hơn. Phía hãng bay ít bị động: nhiều hãng đã tự xin lùi. Bộ Xây dựng coi việc lùi là cần thiết nhưng phương án còn thiếu mốc dời chuyến quốc tế khỏi Tân Sơn Nhất.",
     "huongLoi": [
      "Nhóm dịch vụ quanh Tân Sơn Nhất — chuyến quốc tế chưa có mốc chuyển nên còn khai thác tại đây"
     ],
     "batLoi": [
-     "Hãng bay đã xin chuyển sang Long Thành — phải dời kế hoạch",
-     "Nhóm đầu tư kho, dịch vụ quanh Long Thành — doanh thu phải chờ lâu hơn"
+     "Nhóm đầu tư kho, khách sạn, dịch vụ quanh Long Thành: doanh thu phải chờ lâu hơn",
+     "Chủ đầu tư sân bay: tiền thu từ khai thác đến muộn hơn"
     ],
     "dongTien": "Nếu việc lùi được duyệt, vốn đầu tư dịch vụ, kho bãi quanh Long Thành có thể giải ngân chậm hơn; phần chi cho chuyến quốc tế có thể còn ở khu vực Tân Sơn Nhất lâu hơn.",
     "coHoi": "Viết một bài fanpage cho chủ doanh nghiệp vận tải, du lịch: danh sách câu hỏi cần hỏi đối tác về lịch chuyến khi Long Thành lùi mốc; đăng khi Chính phủ có quyết định."
    },
    "chuoi": [
     "ACV đề xuất lùi khai thác Long Thành sang tháng 10/2027",
-    "Nếu được duyệt, hãng bay có thể dời kế hoạch khai thác",
-    "Doanh thu khai thác của chủ đầu tư có thể đến muộn",
-    "Đầu tư dịch vụ quanh sân bay có thể chậm lại"
+    "Nếu được duyệt, khách qua sân bay có thể đến muộn",
+    "Kho bãi, dịch vụ quanh sân bay có thể chậm có doanh thu",
+    "Nhà đầu tư có thể giãn vốn vào dịch vụ quanh đó"
    ],
    "phien": "2026-12-19-07h",
    "lq": [
@@ -552,7 +552,7 @@ window.TNO = {
     "Doanh thu trên mỗi USD tính toán 1,72 USD, giảm khoảng 17,3% so quý 2; khoảng 5 tỷ USD là sức tính mua gấp theo hợp đồng ngắn hạn (Huxiu 06:21 18/12)",
     "Khoản vay khoảng 17 tỷ USD còn đang bàn, có thể chốt sớm nhất đầu 2027; lãi suất, kỳ hạn, tài sản thế chấp chưa công bố (Huxiu 06:21 18/12)"
    ],
-   "bc": "Bài ngày 17/12 đưa việc Anthropic đàm phán khoản vay; bài 17/12 buổi chiều nêu lợi suất trái phiếu TeraWulf. Bản tin mới ghi trái phiếu TeraWulf lãi 10,25% theo Financial Times, là lãi danh nghĩa, khác đại lượng lợi suất của bài trước. Phần 88,6 triệu USD mỗi năm là Huxiu tự ước.",
+   "bc": "Bài ngày 17/12 đưa việc Anthropic đàm phán khoản vay; bài 17/12 buổi chiều nêu lợi suất trái phiếu TeraWulf. Bản tin mới ghi trái phiếu TeraWulf lãi 10,25% theo Financial Times, còn bài trước ghi lợi suất; hai số không so trực tiếp được. Phần 88,6 triệu USD mỗi năm là Huxiu tự ước.",
    "cs": [
     {
      "ten": "Tiền mặt (cuối tháng 9/2026)",
@@ -702,13 +702,13 @@ window.TNO = {
      "Ngân hàng chưa bổ sung vốn — hạn mức cho vay có thể bị giữ thấp hơn theo cách tính LDR mới"
     ],
     "dongTien": "Nếu các đợt tăng vốn hoàn tất, nguồn vốn chủ sở hữu mới của ngân hàng có thể chuyển thành hạn mức cho vay doanh nghiệp; ngân hàng chưa tăng vốn có thể chậm mở rộng tín dụng.",
-    "coHoi": "Soạn một mẫu tin nhắn để chủ doanh nghiệp gửi ngân hàng hỏi hạn mức tín dụng và lãi vay năm sau, kèm giải thích ngắn LDR là gì, làm tài liệu cho học viên."
+    "coHoi": "Làm một buổi thực hành AI cho chủ doanh nghiệp: giao AI gom báo cáo bán hàng, dòng tiền thành bộ hồ sơ vay một trang, người kiểm lại từng số trước khi gửi ngân hàng."
    },
    "chuoi": [
     "Vietcombank chào bán riêng lẻ, Agribank nhận vốn ngân sách",
     "Dư địa cho vay của hai ngân hàng có thể rộng hơn",
-    "Hai ngân hàng có thể giảm lãi vay để hút khách",
-    "Ngân hàng vốn mỏng có thể mất khách vay tốt"
+    "Ngân hàng có thể nhận thêm hồ sơ vay của doanh nghiệp",
+    "Doanh nghiệp đủ hồ sơ có thể vay dễ hơn"
    ],
    "phien": "2026-12-19-07h",
    "lq": [
@@ -823,8 +823,8 @@ window.TNO = {
    "id": "20261219-07h-06",
    "loai": "phan-tich",
    "noiBat": false,
-   "tieuDe": "Bkav: lỗ hổng NemesIIS 9,8/10 bị khai thác, ít nhất 11.627 máy chủ Việt Nam chưa vá, thứ 7 trong 186 nước",
-   "tieuDeNgan": "Bkav: 11.627 máy chủ Việt Nam chưa vá NemesIIS",
+   "tieuDe": "Cập nhật: Bkav báo ít nhất 11.627 máy chủ Việt Nam chưa vá lỗ hổng NemesIIS, tin tặc đã khai thác",
+   "tieuDeNgan": "Cập nhật: 11.627 máy chủ Việt Nam chưa vá NemesIIS",
    "phuDe": "Tin tặc chạy được mã từ xa mà không cần đăng nhập; doanh nghiệp thuê máy chủ Windows để chạy web hay phần mềm bán hàng nên hỏi nhà cung cấp đã vá chưa.",
    "tomTat": "Bkav cảnh báo lỗ hổng CVE-2026-142748 trên máy chủ web Microsoft IIS, mức 9,8/10, công bố ngày 8/12 và bị khai thác chưa đầy 15 giờ sau khi có mã mẫu; ít nhất 11.627 máy chủ Việt Nam chưa vá (Censys, tính đến 17/12).",
    "vung": "vn",
@@ -847,7 +847,7 @@ window.TNO = {
     "Việt Nam có ít nhất 11.627 máy chủ chưa vá (Censys, tính đến 17/12), thứ 7 trong 186 quốc gia (CafeF 20:57 18/12)",
     "Ảnh hưởng máy Windows chạy IIS với .NET Framework, kể cả cấu hình mặc định; hệ thống dùng .NET Core không bị ảnh hưởng. Ông Nguyễn Đình Thủy (Bkav) khuyên vá ngay và rà soát toàn bộ; đã bị xâm nhập thì vá muộn là không đủ (CafeF 20:57 18/12)"
    ],
-   "bc": "Bài của CafeF dẫn Nhịp sống thị trường; số máy chủ là của Censys, số cơ quan Mỹ theo Reuters dẫn dữ liệu nhóm tin tặc để lộ.",
+   "bc": "Bài 10/12 buổi tối đã đăng việc một nhà nghiên cứu dùng mô hình của OpenAI tìm ra chính lỗ hổng này, kèm điểm nguy hiểm và bản vá. Phần mới là lỗ hổng đã bị khai thác và số máy chủ chưa vá ở Việt Nam. Bài của CafeF dẫn Nhịp sống thị trường; số máy chủ là của Censys, số cơ quan Mỹ theo Reuters dẫn dữ liệu nhóm tin tặc để lộ.",
    "cs": [
     {
      "ten": "Mức nghiêm trọng của lỗ hổng",
@@ -874,7 +874,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261217-21h-13",
-     "ly": "Công nghệ: bài 17/12 nêu mô hình AI chuyên an ninh mạng của Google, chỉ cấp cho nhóm được duyệt; nếu công cụ dò lỗ hổng bằng AI phổ biến hơn, thời gian doanh nghiệp có để vá có thể còn ngắn hơn mức chưa đầy 15 giờ của ca NemesIIS."
+     "ly": "Công nghệ: theo bài 10/12, AI của OpenAI đã giúp tìm ra chính NemesIIS; Google cũng có mô hình AI chuyên an ninh mạng, chỉ cấp cho nhóm được duyệt. Nếu công cụ này phổ biến hơn, thời gian để doanh nghiệp kịp vá có thể ngắn lại."
     }
    ],
    "tk": [
@@ -885,7 +885,7 @@ window.TNO = {
     }
    ],
    "coHoi": null,
-   "capNhat": false,
+   "capNhat": true,
    "cauHoi": {
     "xayRa": "Bkav cảnh báo lỗ hổng NemesIIS (CVE-2026-142748, mức 9,8/10) trên máy chủ web Microsoft IIS: tin tặc chạy được mã độc từ xa không cần đăng nhập. Ít nhất 11.627 máy chủ ở Việt Nam chưa vá (Censys, đến 17/12), thứ 7 trong 186 nước.",
     "taiSao": "Lỗ hổng công bố ngày 8/12 và bị khai thác chưa đầy 15 giờ sau khi có mã mẫu; nhiều máy chủ chưa vá. Báo chưa nêu vì sao Việt Nam đứng thứ 7.",
@@ -1068,7 +1068,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261219-07h-11",
-     "ly": "Chi phí: IEA dự báo điện cho trung tâm dữ liệu toàn cầu từ khoảng 485 TWh lên 950 TWh năm 2030; nếu Việt Nam cũng xây thêm, chênh lệch giữa giá điện sản xuất và giá kinh doanh có thể nặng hơn trong giá vốn nhà vận hành."
+     "ly": "Chi phí: theo tác giả Huxiu, vốn đổ về Mỹ làm đồng, máy biến áp và tiền vay đắt lên ở nơi khác; nếu vậy, chi phí xây trung tâm dữ liệu ở Việt Nam có thể tăng, bù mất một phần lợi ích nếu dự thảo giá điện được ban hành."
     }
    ],
    "tk": [
@@ -1273,7 +1273,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Nghị định 378/2026 hướng dẫn Luật Phát triển đô thị, đặt luật chơi riêng cho khu thương mại tự do, khu logistics tích hợp, khu phi thuế quan và khu cảng mở. Tờ khai đơn giản chỉ cần hải quan nhận và cấp số; hải quan phải xong hệ thống trước 1/3/2027.",
     "taiSao": "Báo chưa nêu nguyên nhân ban hành riêng; nghị định là văn bản hướng dẫn Luật Phát triển đô thị.",
-    "kinhTe": "Thủ tục thông quan trong khu có thể nhanh hơn, đổi lại chủ khu phải đầu tư và giữ hàng rào, camera, cân điện tử nối hải quan. Bài không nêu số khu hay khối lượng hàng, nên tác động chung với nền kinh tế còn hạn chế.",
+    "kinhTe": "Thủ tục thông quan trong khu có thể nhanh hơn, đổi lại chủ khu phải đầu tư và giữ hàng rào, camera, cân điện tử nối hải quan. Bài không nêu số khu hay khối lượng hàng, nên chưa đánh giá được tác động chung với nền kinh tế.",
     "huongLoi": [
      "Doanh nghiệp xuất nhập khẩu, logistics đặt kho trong khu — thủ tục đơn giản hơn, ít bước phê duyệt"
     ],
@@ -1352,7 +1352,7 @@ window.TNO = {
     },
     {
      "id": "20261219-07h-08",
-     "ly": "Chi phí: theo IEA, điện cho trung tâm dữ liệu toàn cầu có thể lên 950 TWh năm 2030; nếu nhu cầu này tăng cả ở Việt Nam, việc được tính giá điện sản xuất hay giá kinh doanh (bài 08) có thể quyết định giá vốn của nhà vận hành."
+     "ly": "Chi phí: theo tác giả Huxiu, vốn đổ về Mỹ làm đồng, máy biến áp và tiền vay đắt lên ở nơi khác; nếu vậy, chi phí xây trung tâm dữ liệu ở Việt Nam có thể tăng, bù mất một phần lợi ích nếu dự thảo giá điện được ban hành."
     },
     {
      "id": "20261217-07h-07",
@@ -1907,9 +1907,9 @@ window.TNO = {
    },
    "chuoi": [
     "REDMI 43 inch giữ giá nhưng cắt nửa bộ nhớ",
-    "Người mua có thể chuyển sang cỡ lớn hơn",
+    "Người mua thấy máy kém hơn có thể hoãn đổi tivi",
     "Đơn đặt tấm nền cỡ nhỏ có thể giảm",
-    "Nhà máy tấm nền có thể dồn sang cỡ lớn"
+    "Nhà máy tấm nền có thể cắt sản lượng cỡ nhỏ"
    ],
    "phien": "2026-12-19-07h",
    "lq": [
@@ -32403,7 +32403,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bkav: lỗ hổng NemesIIS 9,8/10 bị khai thác, ít nhất 11.627 máy chủ Việt Nam chưa vá, thứ 7 trong 186 nước",
+   "tieuDe": "Cập nhật: Bkav báo ít nhất 11.627 máy chủ Việt Nam chưa vá lỗ hổng NemesIIS, tin tặc đã khai thác",
    "tomTat": "Bkav cảnh báo lỗ hổng CVE-2026-142748 trên máy chủ web Microsoft IIS, mức 9,8/10, công bố ngày 8/12 và bị khai thác chưa đầy 15 giờ sau khi có mã mẫu; ít nhất 11.627 máy chủ Việt Nam chưa vá (Censys, tính đến 17/12).",
    "noiDung": "Dữ kiện:\n- Bkav cảnh báo lỗ hổng CVE-2026-142748 (NemesIIS) trên máy chủ web Microsoft IIS: tin tặc chạy được mã độc từ xa mà không cần đăng nhập, mức nghiêm trọng 9,8/10 (CafeF 20:57 18/12)\n- Lỗ hổng công bố ngày 8/12, bị khai thác chưa đầy 15 giờ sau khi có mã mẫu; gần 80 cơ quan chính phủ Mỹ là nạn nhân theo Reuters, dựa trên dữ liệu nhóm tin tặc để lộ (CafeF 20:57 18/12)\n- Việt Nam có ít nhất 11.627 máy chủ chưa vá (Censys, tính đến 17/12), thứ 7 trong 186 quốc gia (CafeF 20:57 18/12)\n- Ảnh hưởng máy Windows chạy IIS với .NET Framework, kể cả cấu hình mặc định; hệ thống dùng .NET Core không bị ảnh hưởng. Ông Nguyễn Đình Thủy (Bkav) khuyên vá ngay và rà soát toàn bộ; đã bị xâm nhập thì vá muộn là không đủ (CafeF 20:57 18/12)\n\nGóc nhìn: Nếu website hay phần mềm bán hàng chạy trên máy chủ Windows thuê ngoài, hãy hỏi nhà cung cấp đã vá lỗ hổng này chưa và yêu cầu rà soát cả khi đã vá — theo ông Thủy (Bkav), đã bị xâm nhập thì vá muộn là không đủ.",
    "tao": 1797640199000,
