@@ -367,7 +367,7 @@ window.TNO = {
      "huong": "tang"
     },
     {
-     "ten": "Số bị đưa vào năm 2026 (theo ông Van Hollen)",
+     "ten": "Số bị đưa vào năm 2026, tính tới trước đợt này (ông Van Hollen)",
      "gt": "7",
      "huong": "ngang"
     },
@@ -412,7 +412,7 @@ window.TNO = {
      "Doanh nghiệp thuê máy chủ AI ở Đông Nam Á — phải kiểm tra thêm nguồn chip",
      "Trung tâm dữ liệu trung gian cùng khu vực — bị soi kỹ hơn"
     ],
-    "dongTien": "Nếu các cuộc điều tra mở rộng, vốn đầu tư máy chủ AI ở Đông Nam Á có thể dịch về nhà cung cấp có nguồn chip minh bạch.",
+    "dongTien": "Nếu Mỹ tiếp tục thêm công ty Đông Nam Á vào danh sách, tiền thuê máy chủ AI có thể chuyển sang các hãng đám mây lớn. Nếu đợt siết dừng ở đây, kênh thuê trong vùng có thể giữ như cũ.",
     "coHoi": "Viết một bài fanpage cho chủ doanh nghiệp: thuê máy chủ AI nước ngoài cần hỏi nhà cung cấp những gì về nguồn chip."
    },
    "chuoi": [
@@ -717,8 +717,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 60,
-      "ly": "Nguồn không nói Helium dùng được từ Việt Nam nên chưa chắc thử được ngay; nếu truy cập được thì cần học thêm một phần để dùng cho trang trình chiếu."
+      "gt": 50,
+      "ly": "Có thể cần đối tác mới hoặc kênh truy cập riêng: nguồn không nói Helium dùng được từ Việt Nam."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -732,8 +732,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 60,
-      "ly": "Nguồn không nói dùng được từ Việt Nam nên chưa chắc thử được ngay; cần kiểm tra truy cập và học cách chọn mức suy nghĩ."
+      "gt": 50,
+      "ly": "Có thể cần đối tác mới để truy cập; phải kiểm tra được quyền dùng từ Việt Nam rồi mới thử trang trình chiếu."
      }
     ]
    },
@@ -818,7 +818,7 @@ window.TNO = {
     "batLoi": [
      "Doanh nghiệp xuất vượt hạn ngạch — chịu thuế 50%"
     ],
-    "dongTien": "Nếu doanh nghiệp dùng hết hạn ngạch mới, dòng hàng và nguồn thu ngoại tệ từ EU có thể tăng. Nếu đơn hàng vượt hạn ngạch, phần vượt có thể dịch sang thị trường khác vì thuế 50%.",
+    "dongTien": "Nếu đơn hàng EU tăng theo hạn ngạch mới, ngoại tệ thu về từ EU có thể tăng và vốn lưu động của ngành thép có thể dồn vào hai nhóm thép mạ và cán nóng. Nếu vượt hạn ngạch, thuế 50% có thể làm phần hàng thêm mất lãi.",
     "coHoi": "Làm một buổi học AI ngắn cho doanh nghiệp xuất khẩu: dùng AI soạn thư chào hàng tiếng Anh gửi khách EU."
    },
    "chuoi": [
@@ -916,7 +916,7 @@ window.TNO = {
      "Nhà sản xuất chip nhớ: kỳ vọng doanh thu bị soi kỹ hơn sau khi Micron giảm hơn 6%"
     ],
     "dongTien": "Nếu Iran còn tấn công tàu dầu như ông Kinnear dự đoán, tiền có thể nghiêng về nhóm năng lượng. Nếu tình hình dịu lại, cổ phiếu công nghệ có thể tiếp tục giữ được dòng tiền.",
-    "coHoi": "Làm một bộ ảnh lướt (carousel) cho fanpage: tóm tắt tuần thị trường Mỹ bằng ba ý dễ nhớ cho chủ doanh nghiệp."
+    "coHoi": "Dựng một video AI ngắn cho chủ shop: khi giá dầu lên, cách xem lại phí giao hàng đang tính trong giá bán."
    },
    "chuoi": [
     "Dầu Brent tăng hơn 5% trong tuần, lên 90,02 USD",
@@ -1203,7 +1203,7 @@ window.TNO = {
      "Nhà cung cấp chip, máy chủ AI: đơn hàng có thể tăng nếu hãng AI gọi vốn dễ hơn"
     ],
     "batLoi": [
-     "Hãng AI nhỏ: khó cạnh tranh vốn và khách lớn hơn"
+     "Hãng AI chưa niêm yết, quy mô nhỏ: khó cạnh tranh vốn và khách chi lớn"
     ],
     "dongTien": "Nếu Anthropic vào Nasdaq-100 như dự kiến, quỹ theo chỉ số có thể phải mua thêm cổ phiếu này. Nếu doanh thu tăng chậm lại, tiền có thể rời nhóm AI đang lỗ.",
     "coHoi": "Làm một buổi học AI cho chủ doanh nghiệp: chọn gói và mô hình AI theo từng việc trong công ty, cân nhắc chi phí cho mỗi việc."
@@ -1294,6 +1294,11 @@ window.TNO = {
      "nguon": "cafef",
      "tieuDe": "Quan chức Fed phát tín hiệu tiếp tục tăng lãi suất",
      "url": "https://cafef.vn/quan-chuc-fed-phat-tin-hieu-tiep-tuc-tang-lai-suat-188261219000526314.chn"
+    },
+    {
+     "nguon": "vneconomy",
+     "tieuDe": "Giá vàng giảm hai tuần liên tiếp, SPDR Gold Trust bất ngờ mua ròng 14 tấn vàng trong một phiên",
+     "url": "https://vneconomy.vn/gia-vang-giam-hai-tuan-lien-tiep-spdr-gold-trust-bat-ngo-mua-rong-14-tan-vang-trong-mot-phien.htm"
     }
    ],
    "coHoi": null,
@@ -1308,7 +1313,7 @@ window.TNO = {
      "Doanh nghiệp, ngân hàng vay USD lãi thả nổi: tiền lãi có thể tăng"
     ],
     "dongTien": "Nếu Fed tăng thêm, dòng vốn có thể nghiêng về tài sản USD có lợi suất. Nếu Citigroup đúng và Fed phải giảm lãi suất sau đó, dòng vốn có thể quay lại nhóm tài sản tăng trưởng.",
-    "coHoi": "Viết bản tin email hàng tuần cho khách khóa học: tóm tắt biến động lãi suất USD và việc cần soát trong khoản vay ngoại tệ của doanh nghiệp."
+    "coHoi": "Thêm một ca thực hành vào buổi học AI: đưa hợp đồng vay mẫu cho AI, nhờ tìm điều khoản lãi thả nổi và lập bảng tiền lãi theo hai kịch bản; người học tự kiểm lại với hợp đồng."
    },
    "chuoi": [
     "Fed giữ lập trường lãi suất USD cao",
@@ -1404,7 +1409,7 @@ window.TNO = {
      "Hạ giá thành mỗi việc",
      "Chip suy luận tự thiết kế"
     ],
-    "vietNam": "Anh có thể viết một bài fanpage cho chủ doanh nghiệp Việt: khách đang hỏi AI về sức khoẻ và tiền nong trước khi hỏi người bán, kèm ghi chú đây là số OpenAI tự công bố. Nhóm khách tương ứng là chủ doanh nghiệp bán sản phẩm, dịch vụ liên quan sức khoẻ và tiền nong cá nhân; nguồn không có số liệu Việt Nam.",
+    "vietNam": "Anh có thể viết một bài fanpage cho chủ doanh nghiệp Việt: 300 triệu người mỗi tuần hỏi ChatGPT về sức khoẻ, theo số OpenAI tự công bố; khách của họ cũng có thể đang hỏi AI. Nhóm khách tương ứng là người bán sản phẩm, dịch vụ về sức khoẻ và tiền nong cá nhân; nguồn không có số liệu Việt Nam.",
     "ruiRo": "Mọi số do OpenAI tự công bố, mỗi số có mốc tháng riêng (tháng 3, tháng 5, tháng 10). Hãng thừa nhận vẫn rà soát tổng điện và nước của toàn mạng vì phần lớn chạy ở trung tâm dữ liệu của đối tác. Về toán, báo cáo chỉ nói có bản thảo chứng minh bài Navier–Stokes, chưa nói đã giải xong.",
     "diem": [
      {
@@ -1492,10 +1497,6 @@ window.TNO = {
    "gn": "Hai báo ghi khác nhau ở giá nhẫn PNJ và giá USD Vietcombank. Khi đưa số cho khách, ghi kèm nguồn và giờ lấy giá.",
    "lienHe": [
     {
-     "id": "20261219-14h-04",
-     "ly": "Tỷ giá: phí gọi mô hình AI như Gemini Helium niêm yết bằng USD; nếu giá bán USD ở ngân hàng không tăng, doanh nghiệp Việt trả bằng đồng có thể giữ được chi phí."
-    },
-    {
      "id": "20261219-14h-10",
      "ly": "Lãi suất: vàng giảm khi thị trường đặt cược Fed tăng lãi suất; nếu Citigroup đúng và Fed giảm ba lần trong 2027, sức ép này có thể bớt."
     }
@@ -1534,7 +1535,7 @@ window.TNO = {
      "Tiệm vàng giữ nhiều hàng tồn: giá trị hàng giảm theo giá bán"
     ],
     "dongTien": "Nếu USD còn mạnh và Fed tiếp tục tăng lãi suất, dòng vốn có thể nghiêng về tài sản USD thay vì vàng. Nếu quỹ SPDR còn mua ròng, một phần dòng vốn có thể ở lại vàng.",
-    "coHoi": "Làm một ảnh bảng so sánh giá vàng các thương hiệu (infographic) cho fanpage, ghi rõ nguồn và giờ lấy giá."
+    "coHoi": "Soạn một mẫu câu lệnh cho tiệm vàng, cửa hàng trang sức: AI viết tin đăng bảng giá mỗi ngày từ số chủ tiệm nhập, luôn kèm nguồn và giờ lấy giá."
    },
    "chuoi": [
     "Vàng miếng SJC giảm 500.000 đồng mỗi lượng",
@@ -1544,7 +1545,6 @@ window.TNO = {
    ],
    "phien": "2026-12-19-14h",
    "lq": [
-    "20261219-14h-04",
     "20261219-14h-10"
    ]
   },
@@ -1553,10 +1553,10 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "capNhat": true,
-   "tieuDe": "Cập nhật: Ngân hàng Việt vay vốn ngoại: VPBank 1,44 tỷ USD, HDBank 721 triệu USD, MB 550 triệu USD",
+   "tieuDe": "Cập nhật: ngân hàng Việt vay vốn ngoại: VPBank 1,44 tỷ USD (cuối tháng 6), HDBank 721 triệu, MB 550 triệu USD",
    "tieuDeNgan": "Cập nhật: VPBank, HDBank, MB vay vốn nước ngoài",
    "phuDe": "Ngân hàng Việt vay thêm vốn ngoại tệ để bù vốn dài hạn, khi tín dụng tăng nhanh hơn tiền gửi.",
-   "tomTat": "HDBank vay hợp vốn xã hội 721 triệu USD, VPBank 1,44 tỷ USD từ 15 tổ chức, MB 550 triệu USD trong nửa đầu năm (gồm cả vay hợp vốn và vay song phương).",
+   "tomTat": "HDBank vay hợp vốn xã hội 721 triệu USD. VPBank vay 1,44 tỷ USD từ 15 tổ chức, cuối tháng 6/2026. MB vay 550 triệu USD trong nửa đầu năm, gồm cả vay song phương.",
    "vung": "vn",
    "chuDe": [
     "tai-chinh"
@@ -1616,7 +1616,7 @@ window.TNO = {
    ],
    "coHoi": null,
    "cauHoi": {
-    "xayRa": "HDBank vay hợp vốn xã hội 721 triệu USD, VPBank vay 1,44 tỷ USD từ 15 tổ chức, MB vay 550 triệu USD trong nửa đầu năm, gồm cả vay hợp vốn và vay song phương.",
+    "xayRa": "HDBank có khoản vay hợp vốn xã hội 721 triệu USD. VPBank vay 1,44 tỷ USD từ 15 tổ chức, cuối tháng 6/2026. MB vay 550 triệu USD trong nửa đầu năm, gồm cả vay hợp vốn và vay song phương.",
     "taiSao": "Theo nguồn, tín dụng tăng nhanh hơn tiền gửi; vốn ngân hàng chủ yếu ngắn hạn trong khi dự án hạ tầng cần vốn dài. Ông Hàn Ngọc Vũ (Tổng giám đốc VIB) nói ngân hàng chú trọng chi phí vốn, kỳ hạn và đa dạng đối tác.",
     "kinhTe": "Vay ngoại tệ bổ sung vốn dài hạn cho ngân hàng, nhưng khoản nợ bằng USD chịu biến động tỷ giá và lãi suất USD. Khoản vay của HDBank gắn với doanh nghiệp nhỏ và vừa.",
     "huongLoi": [
@@ -1883,8 +1883,8 @@ window.TNO = {
    "gn": "Viết ra thì rẻ, kiểm và hiểu thì chậm. Điều đáng học là cách nhóm Bhargava làm: đưa hướng đi và bản nháp của mình cho AI trước, rồi mới nhờ AI hoàn tất phần còn thiếu.",
    "lienHe": [
     {
-     "id": "20261219-14h-04",
-     "ly": "Chi phí: nếu mô hình rẻ như Helium làm lượng nội dung tăng nhanh, khâu người đọc và kiểm có thể thành chỗ nghẽn."
+     "id": "20261219-07h-13",
+     "ly": "Công nghệ: bài sáng 19/12 nêu lệnh ghi rõ từng bước làm điểm của AI cao hơn; nếu đưa cả bản nháp và hướng đi như nhóm Bhargava, người dùng có thể nhận kết quả sát ý hơn."
     }
    ],
    "tk": [
@@ -1931,7 +1931,7 @@ window.TNO = {
    },
    "phien": "2026-12-19-14h",
    "lq": [
-    "20261219-14h-04"
+    "20261219-07h-13"
    ]
   },
   {
@@ -34033,7 +34033,7 @@ window.TNO = {
   },
   {
    "id": "g3",
-   "text": "Tuần này: viết bài fanpage về việc khách hỏi AI trước khi hỏi người bán, ghi rõ số do OpenAI tự công bố."
+   "text": "Tuần này: viết bài fanpage về 300 triệu người mỗi tuần hỏi ChatGPT về sức khoẻ (số OpenAI tự công bố); khách của anh cũng có thể đang hỏi AI."
   }
  ],
  "cauHoiGoiY": [
@@ -34229,8 +34229,8 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: Ngân hàng Việt vay vốn ngoại: VPBank 1,44 tỷ USD, HDBank 721 triệu USD, MB 550 triệu USD",
-   "tomTat": "HDBank vay hợp vốn xã hội 721 triệu USD, VPBank 1,44 tỷ USD từ 15 tổ chức, MB 550 triệu USD trong nửa đầu năm (gồm cả vay hợp vốn và vay song phương).",
+   "tieuDe": "Cập nhật: ngân hàng Việt vay vốn ngoại: VPBank 1,44 tỷ USD (cuối tháng 6), HDBank 721 triệu, MB 550 triệu USD",
+   "tomTat": "HDBank vay hợp vốn xã hội 721 triệu USD. VPBank vay 1,44 tỷ USD từ 15 tổ chức, cuối tháng 6/2026. MB vay 550 triệu USD trong nửa đầu năm, gồm cả vay song phương.",
    "noiDung": "Dữ kiện:\n- HDBank: khoản vay hợp vốn xã hội 721 triệu USD, vượt 60% quy mô ban đầu; tiền dành cho doanh nghiệp nhỏ và vừa, ưu tiên nơi do phụ nữ làm chủ (Tin nhanh CK 07:08 19/12)\n- VPBank: 1,44 tỷ USD từ 15 tổ chức, cuối tháng 6/2026 (Tin nhanh CK 07:08 19/12)\n- MB: 550 triệu USD trong nửa đầu năm, gồm cả vay hợp vốn và vay song phương (Tin nhanh CK 07:08 19/12)\n- Ông Hàn Ngọc Vũ, Tổng giám đốc VIB, nói ngân hàng chú trọng chi phí vốn, kỳ hạn và đa dạng đối tác (Tin nhanh CK 07:08 19/12)\n\nGóc nhìn: Số của MB gồm cả vay song phương, nên không so thẳng với số vay hợp vốn của hai ngân hàng kia. Vốn ngoại bổ sung vốn dài hạn nhưng đi kèm rủi ro tỷ giá và lãi suất USD.",
    "tao": 1797665339000,
    "baiId": "20261219-14h-13"
