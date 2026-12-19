@@ -419,7 +419,7 @@ window.TNO = {
    "chuoi": [
     "ACV đề xuất lùi khai thác Long Thành sang tháng 10/2027",
     "Nếu được duyệt, khách qua sân bay có thể đến muộn",
-    "Kho bãi, dịch vụ quanh sân bay có thể chậm có doanh thu",
+    "Kho bãi, dịch vụ quanh sân bay có thể thiếu khách",
     "Nhà đầu tư có thể giãn vốn vào dịch vụ quanh đó"
    ],
    "phien": "2026-12-19-07h",
