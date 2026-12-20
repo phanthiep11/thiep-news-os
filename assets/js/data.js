@@ -487,7 +487,7 @@ window.TNO = {
    "coHoi": null,
    "baoCao": {
     "tomTat": "Seedance 2.6 của ByteDance và HappyWan của Alibaba được nhóm viết bài chấm bằng cùng bốn đề. Clip 30 giây khoảng 45 NDT so khoảng 18 NDT; Seedance thường xong trong 8–10 phút, HappyWan khoảng nửa tiếng.",
-    "dangQuanTam": "Theo bài, chất lượng hai bên không cách xa. Seedance hơn ở diễn xuất người thật; HappyWan hơn ở hoạt hình và cảnh đánh nhau. Ưu điểm hãng vừa khoe có thể sớm thành mức chung của ngành.",
+    "dangQuanTam": "Theo bài, chất lượng hai bên không cách xa. Seedance hơn ở diễn xuất người thật; HappyWan hơn ở diễn xuất hoạt hình và độ hoành tráng của cảnh đánh nhau. Ưu điểm hãng vừa khoe có thể sớm thành mức chung của ngành.",
     "moHinh": [
      "Giá API theo giây video",
      "Seedance: giá cao, chờ ngắn",
@@ -705,8 +705,8 @@ window.TNO = {
      },
      {
       "ten": "Khả năng tự động hóa",
-      "gt": 60,
-      "ly": "Chỉ tự động phần phụ, việc chính làm tay: máy dựng nháp bài và bảng, người chọn giả định về giá lượt xem. Chỗ khó: giá kéo người xem ở Việt Nam bài không nêu."
+      "gt": 70,
+      "ly": "Tự động phần lớn, người chỉ duyệt: máy soạn nháp bài và dựng bảng tính, người nhập giá kéo người xem thật. Chỗ khó: bài không nêu giá này ở Việt Nam."
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
@@ -799,11 +799,11 @@ window.TNO = {
      "Nhóm cổ phiếu vốn hóa lớn nhưng khớp rất thấp: khó thu hút quỹ nếu thanh khoản không cải thiện"
     ],
     "dongTien": "Nếu quỹ chỉ số chỉ mua theo danh mục như TCBS nêu, thì tiền mới có thể chưa vào mạnh nhóm này. Nếu kỳ rà soát tháng 1/2027 đưa một số mã vào VN30, VN100, thì tiền có thể chảy vào nhóm đó sau. Đây là kịch bản, chưa phải kết quả.",
-    "coHoi": "Soạn mẫu câu lệnh AI cho đội chăm sóc khách viết thư báo về những ngày không giao dịch (24–27/12). Thư nêu rõ ngày nghỉ và ngày giao dịch trở lại ở HOSE."
+    "coHoi": "Mở một ca thực hành AI cho đội chăm sóc khách ở công ty chứng khoán: viết câu lệnh soạn thư báo những ngày không giao dịch (24–27/12) và ngày mở lại ở HOSE, người phụ trách duyệt trước khi gửi."
    },
    "chuoi": [
-    "299 mã HNX sang HOSE, chỉ 4,1% giá trị giao dịch",
-    "Quỹ lớn có thể khó mua bán mã khớp thấp",
+    "Chỉ 4 trong 12 mã lớn khớp trên 30 tỷ/phiên",
+    "Quỹ lớn có thể khó mua bán các mã còn lại",
     "Vốn tổ chức có thể dồn vào vài mã khớp cao",
     "Doanh nghiệp có mã khớp thấp có thể khó huy động vốn"
    ],
@@ -1170,7 +1170,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261217-14h-15",
-     "ly": "Dòng vốn: bài 17/12 nói Meituan thử bán phiếu ngay từ bài viết. Nếu phiếu trả trước dễ bán hơn, app thuê ngoài như Dajingxi có thể ôm thêm tiền của khách trước khi trả xưởng."
+     "ly": "Dòng vốn: bài 17/12 nêu Meituan thử kín việc bán phiếu ăn từ bài viết. Nếu cách này mở sang phiếu dịch vụ, app thuê ngoài như Dajingxi có thể thu trước nhiều tiền hơn rồi mới trả xưởng."
     }
    ],
    "tk": [
@@ -1223,7 +1223,7 @@ window.TNO = {
   {
    "tieuDe": "Quảng Trị nêu 134 người nộp thuế nợ 2.065,8 tỷ đồng, riêng FLC nợ 693 tỷ",
    "tieuDeNgan": "Quảng Trị nêu 134 người nộp thuế nợ 2.065,8 tỷ đồng",
-   "phuDe": "Nợ thuế và nợ tiền đất kéo dài có thể bị xem xét thu hồi đất. Chủ doanh nghiệp nên có lịch nhắc hạn nộp.",
+   "phuDe": "Dự án chậm triển khai và nợ tiền đất kéo dài có thể bị xem xét thu hồi đất. Chủ doanh nghiệp nên có lịch nhắc hạn nộp.",
    "tomTat": "Thuế Quảng Trị công bố 134 người nộp thuế còn nợ tính đến 30/11/2026, tổng 2.065,8 tỷ đồng; FLC nợ 693 tỷ, Sơn Hải Riverside 368,6 tỷ.",
    "vung": "vn",
    "chuDe": [
@@ -1261,7 +1261,7 @@ window.TNO = {
      "huong": "ngang"
     }
    ],
-   "gn": "Danh sách công khai là lời nhắc cho chủ doanh nghiệp. Tiền thuế và tiền đất chậm có thể bị xem xét thu hồi đất.",
+   "gn": "Danh sách công khai là lời nhắc cho chủ doanh nghiệp. Theo bài, dự án chậm triển khai và nợ tiền đất kéo dài có thể bị xem xét thu hồi đất.",
    "lienHe": [
     {
      "id": "20261217-21h-04",
@@ -1365,8 +1365,8 @@ window.TNO = {
    "gn": "Số 56% là hãng tự đo, nên đọc như lời quảng bá có số, không phải kiểm định. Khi chọn công cụ AI cho khách, hỏi tỷ lệ làm xong trên dữ liệu của chính khách.",
    "lienHe": [
     {
-     "id": "20261220-07h-09",
-     "ly": "Công nghệ: bài sáng nay kể một người thử AI trên ca đã biết đáp án. Nếu chủ doanh nghiệp làm vậy với dữ liệu của mình, họ có thể biết tỷ lệ làm xong thật trước khi mua công cụ."
+     "id": "20261217-21h-16",
+     "ly": "Chi phí: bài 17/12 nêu dự báo của a16z về việc làm bản mẫu cùng khách và ký khách trả tiền dùng thử trước. Nếu nhà cung cấp làm vậy, khách có thể đo tỷ lệ làm xong trước khi chi lớn."
     }
    ],
    "tk": [
@@ -1412,7 +1412,7 @@ window.TNO = {
    },
    "phien": "2026-12-20-14h",
    "lq": [
-    "20261220-07h-09"
+    "20261217-21h-16"
    ]
   },
   {
@@ -1486,7 +1486,7 @@ window.TNO = {
      "Nhóm trái phiếu doanh nghiệp: có thể có thêm lô lãi cố định cao hơn lô cũ"
     ],
     "batLoi": [
-     "Mảng đường của công ty: giá bán bình quân giảm khoảng 12%, biên lãi gộp từ 8,2% xuống 5,6%, theo TCBS",
+     "Ngành đường: biên lãi có thể mỏng đi nếu giá bán còn giảm; TCBS nêu giá đường bán bình quân của công ty giảm khoảng 12%",
      "Doanh nghiệp có nợ ngắn hạn lớn: lãi vay mới cao hơn có thể làm chi phí lãi vay tăng"
     ],
     "dongTien": "Nếu lô mới bán được, thì tiền có thể chảy từ nhà đầu tư trái phiếu về bên được trả nợ. Nếu lãi cố định 11,8% thu hút, thì tiền có thể dịch sang nhóm trái phiếu lãi cao. Bài chưa nêu ngày phát hành.",
@@ -1649,8 +1649,8 @@ window.TNO = {
    "gn": "Dự án chưa khởi công; nhà thầu phụ địa phương có thể dùng thời gian đến tháng 6/2027 để chuẩn bị hồ sơ năng lực.",
    "lienHe": [
     {
-     "id": "20261217-21h-08",
-     "ly": "Dòng vốn: bài 17/12 nêu nhà máy pin ở Huế dùng công nghệ BYD. Nếu cả hai dự án chạy đúng hẹn, hãng Trung Quốc có thể có thêm chỗ đứng trong chuỗi thiết bị năng lượng ở Việt Nam."
+     "id": "20261219-21h-01",
+     "ly": "Lãi suất: bài tối 19/12 nêu ngân hàng trả lãi cao cho chứng chỉ tiền gửi. Nếu vốn đầu vào của ngân hàng còn đắt, dự án vay 70% vốn có thể tốn thêm tiền lãi."
     }
    ],
    "tk": [
@@ -1670,7 +1670,7 @@ window.TNO = {
     ],
     "batLoi": [
      "Chủ dự án vay 70% vốn: chịu chi phí lãi vay lớn nếu lãi suất tăng",
-     "Chủ đầu tư có dự án trước chậm hoàn tất: Ia Le 1 mới có 52,8 MW trên 100 MW được công nhận chạy thương mại đến 31/5/2025"
+     "Nhà đầu tư điện gió: thủ tục kéo dài thì ngày có doanh thu có thể lùi theo"
     ],
     "dongTien": "Nếu dự án giữ tỷ lệ vay 70%, thì tiền ngân hàng có thể chảy vào điện gió ở Gia Lai. Nếu khởi công đúng tháng 6/2027, thì tiền xây lắp có thể về nhà thầu và nhà cung cấp thiết bị. Nếu thủ tục chậm, dòng tiền có thể đến muộn.",
     "coHoi": "Làm video AI dựng hồ sơ năng lực cho nhà thầu phụ địa phương. Video giới thiệu năng lực, dự án đã làm, thiết bị, để chào nhà đầu tư và nhà thầu lớn."
@@ -1690,7 +1690,7 @@ window.TNO = {
    "id": "20261220-14h-14",
    "phien": "2026-12-20-14h",
    "lq": [
-    "20261217-21h-08"
+    "20261219-21h-01"
    ]
   },
   {
@@ -1752,7 +1752,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261219-21h-14",
-     "ly": "Chuỗi cung ứng: bài tối 19/12 về triệu hồi giá đỡ bàn đạp phanh; nếu lỗi nằm ở khâu JAC phát triển và sản xuất, thương hiệu do Huawei bán có thể bị liên đới."
+     "ly": "Chuỗi cung ứng: bài tối 19/12 nêu lỗi do JAC sửa thiết kế mà chưa đánh giá đủ sức chịu lực. Nếu khách chỉ nhớ tên thương hiệu, bên bán là Huawei có thể mất thêm đơn."
     }
    ],
    "tk": [
@@ -1835,7 +1835,7 @@ window.TNO = {
      "huong": "tang"
     }
    ],
-   "gn": "Không phải vụ nào cũng do AI; nhiều vụ chỉ vì chưa vá lỗi đã biết. Doanh nghiệp nhỏ nên luyện cho nhân viên thói quen gọi lại số đã lưu trước khi làm theo thư lạ.",
+   "gn": "Không phải vụ nào cũng do AI; có vụ chỉ vì hệ thống chưa vá lỗi đã biết. Doanh nghiệp nhỏ nên luyện cho nhân viên thói quen gọi lại số đã lưu trước khi làm theo thư lạ.",
    "lienHe": [
     {
      "id": "20261219-07h-06",
@@ -35121,7 +35121,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Quảng Trị nêu 134 người nộp thuế nợ 2.065,8 tỷ đồng, riêng FLC nợ 693 tỷ",
    "tomTat": "Thuế Quảng Trị công bố 134 người nộp thuế còn nợ tính đến 30/11/2026, tổng 2.065,8 tỷ đồng; FLC nợ 693 tỷ, Sơn Hải Riverside 368,6 tỷ.",
-   "noiDung": "Dữ kiện:\n- Thuế tỉnh Quảng Trị công bố 134 người nộp thuế còn nợ tính đến 30/11/2026, tổng nợ 2.065,8 tỷ đồng (Báo Đầu tư 08:06 20/12)\n- FLC nợ 693 tỷ đồng, Sơn Hải Riverside 368,6 tỷ, Việt Group 115,665 tỷ, Trường Thịnh 99,4 tỷ; FLC Faros nợ thêm 21,49 tỷ (Báo Đầu tư 08:06 20/12)\n- Phó Chủ tịch tỉnh Lê Văn Bảo yêu cầu phân loại từng khoản nợ, tập trung thu khoản còn thu được (Báo Đầu tư 08:06 20/12)\n- Theo nguồn, dự án chậm triển khai và nợ tiền đất kéo dài có thể bị xem xét thu hồi đất; bài không nêu hạn chót (Báo Đầu tư 08:06 20/12)\n\nGóc nhìn: Danh sách công khai là lời nhắc cho chủ doanh nghiệp. Tiền thuế và tiền đất chậm có thể bị xem xét thu hồi đất.",
+   "noiDung": "Dữ kiện:\n- Thuế tỉnh Quảng Trị công bố 134 người nộp thuế còn nợ tính đến 30/11/2026, tổng nợ 2.065,8 tỷ đồng (Báo Đầu tư 08:06 20/12)\n- FLC nợ 693 tỷ đồng, Sơn Hải Riverside 368,6 tỷ, Việt Group 115,665 tỷ, Trường Thịnh 99,4 tỷ; FLC Faros nợ thêm 21,49 tỷ (Báo Đầu tư 08:06 20/12)\n- Phó Chủ tịch tỉnh Lê Văn Bảo yêu cầu phân loại từng khoản nợ, tập trung thu khoản còn thu được (Báo Đầu tư 08:06 20/12)\n- Theo nguồn, dự án chậm triển khai và nợ tiền đất kéo dài có thể bị xem xét thu hồi đất; bài không nêu hạn chót (Báo Đầu tư 08:06 20/12)\n\nGóc nhìn: Danh sách công khai là lời nhắc cho chủ doanh nghiệp. Theo bài, dự án chậm triển khai và nợ tiền đất kéo dài có thể bị xem xét thu hồi đất.",
    "tao": 1797751777000,
    "baiId": "20261220-14h-10"
   },
@@ -35193,7 +35193,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Changi lộ hộ chiếu khoảng 1,7 triệu khách; CrowdStrike cáo buộc nhóm tin tặc nhắm khoảng 290 tổ chức",
    "tomTat": "Sân bay Changi bị lấy thông tin hộ chiếu khoảng 1,7 triệu khách. CrowdStrike cáo buộc nhóm Vapor Panda nhắm khoảng 290 tổ chức ở gần 60 nước và vùng lãnh thổ.",
-   "noiDung": "Dữ kiện:\n- Tập đoàn Sân bay Changi bị lấy thông tin hộ chiếu khoảng 1,7 triệu hành khách (GenK dẫn VTC News 08:14 20/12)\n- Hãng bảo mật CrowdStrike cáo buộc nhóm Vapor Panda nhắm khoảng 290 tổ chức ở gần 60 nước và vùng lãnh thổ, có Việt Nam (GenK dẫn VTC News 08:14 20/12)\n- Tuần trước tin tặc chỉ mất 13 giờ để vào hơn 80 máy chủ của cơ quan công qua một lỗ hổng phần mềm Microsoft (GenK dẫn VTC News 08:14 20/12)\n- Hồng Kông ghi nhận 339 thông báo lộ dữ liệu từ tháng 1 đến cuối tháng 11, tăng 51%; Nhật khoảng 600 vụ trong ba quý đầu năm (GenK dẫn VTC News 08:14 20/12)\n- Bà Asha Hemrajani (Trường Nghiên cứu Quốc tế S. Rajaratnam, Singapore) lưu ý không phải vụ nào cũng do AI, có vụ chỉ vì hệ thống chưa vá lỗi đã biết (GenK dẫn VTC News 08:14 20/12)\n\nGóc nhìn: Không phải vụ nào cũng do AI; nhiều vụ chỉ vì chưa vá lỗi đã biết. Doanh nghiệp nhỏ nên luyện cho nhân viên thói quen gọi lại số đã lưu trước khi làm theo thư lạ.",
+   "noiDung": "Dữ kiện:\n- Tập đoàn Sân bay Changi bị lấy thông tin hộ chiếu khoảng 1,7 triệu hành khách (GenK dẫn VTC News 08:14 20/12)\n- Hãng bảo mật CrowdStrike cáo buộc nhóm Vapor Panda nhắm khoảng 290 tổ chức ở gần 60 nước và vùng lãnh thổ, có Việt Nam (GenK dẫn VTC News 08:14 20/12)\n- Tuần trước tin tặc chỉ mất 13 giờ để vào hơn 80 máy chủ của cơ quan công qua một lỗ hổng phần mềm Microsoft (GenK dẫn VTC News 08:14 20/12)\n- Hồng Kông ghi nhận 339 thông báo lộ dữ liệu từ tháng 1 đến cuối tháng 11, tăng 51%; Nhật khoảng 600 vụ trong ba quý đầu năm (GenK dẫn VTC News 08:14 20/12)\n- Bà Asha Hemrajani (Trường Nghiên cứu Quốc tế S. Rajaratnam, Singapore) lưu ý không phải vụ nào cũng do AI, có vụ chỉ vì hệ thống chưa vá lỗi đã biết (GenK dẫn VTC News 08:14 20/12)\n\nGóc nhìn: Không phải vụ nào cũng do AI; có vụ chỉ vì hệ thống chưa vá lỗi đã biết. Doanh nghiệp nhỏ nên luyện cho nhân viên thói quen gọi lại số đã lưu trước khi làm theo thư lạ.",
    "tao": 1797751777000,
    "baiId": "20261220-14h-16"
   },
