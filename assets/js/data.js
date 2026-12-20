@@ -269,15 +269,15 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Dòng vốn: theo báo chí, OpenAI còn thiếu khoảng 9 tỷ USD tới 16/12. Nếu thiếu lâu, các khách lớn của Nvidia có thể càng cần trả chậm.",
+       "t": "Dòng vốn: Nvidia bảo lãnh tối đa 105 tỷ USD gắn với trung tâm dữ liệu cho OpenAI. Nếu hãng này, theo báo chí còn thiếu khoảng 9 tỷ USD, hụt vốn lâu, rủi ro có thể dồn về Nvidia.",
        "id": "20261220-07h-07"
       },
       {
-       "t": "Lãi suất: theo khảo sát, Trung Quốc có thể giữ lãi suất cho vay ngày 21/12. Nếu nới thêm, tiền có thể chảy sang tài sản Mỹ, gồm cổ phiếu AI.",
-       "id": "20261220-07h-11"
+       "t": "Thuế: Mỹ vừa chốt thuế lốp, và theo bài ngày 17/12 còn đề xuất thêm thuế với hàng Việt Nam. Nếu được áp, hai khoản có thể cộng dồn.",
+       "id": "20261220-07h-04"
       },
       {
-       "t": "Chuỗi cung ứng: điện đang là chỗ nghẽn của trung tâm dữ liệu. Nếu kéo dài, nhà thầu trạm điện Việt Nam có thể có thêm việc.",
+       "t": "Chuỗi cung ứng: điện, đế chip cho trung tâm dữ liệu thế giới đang thiếu. Nếu hãng thiết bị kín đơn, dự án ở Việt Nam có thể chờ hàng lâu hơn.",
        "id": "20261220-07h-12"
       }
      ]
@@ -473,15 +473,11 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261220-07h-07",
-     "ly": "Dòng vốn: nếu vòng gọi vốn của OpenAI còn thiếu khoảng 9 tỷ USD (theo báo chí, tới 16/12) kéo dài, các khách lớn của chip AI có thể càng cần Nvidia cho trả chậm."
+     "ly": "Dòng vốn: Nvidia đứng ra bảo lãnh trung tâm dữ liệu cho OpenAI; nếu OpenAI, theo báo chí còn thiếu khoảng 9 tỷ USD, hụt vốn kéo dài, Nvidia có thể vừa chờ tiền khách vừa gánh phần bảo lãnh."
     },
     {
      "id": "20261217-14h-13",
      "ly": "Chi phí: nếu chi đầu tư vượt dòng tiền buộc các hãng vay thêm, giá vay có thể đắt như khoản trái phiếu cho trung tâm dữ liệu đã đăng ngày 17/12."
-    },
-    {
-     "id": "20261220-07h-12",
-     "ly": "Chuỗi cung ứng: nếu điện, trạm biến áp còn là chỗ nghẽn của trung tâm dữ liệu như bài nêu, nhà thầu trạm điện ở Việt Nam có thể có thêm việc."
     }
    ],
    "tk": [
@@ -521,8 +517,7 @@ window.TNO = {
    "phien": "2026-12-20-07h",
    "lq": [
     "20261220-07h-07",
-    "20261217-14h-13",
-    "20261220-07h-12"
+    "20261217-14h-13"
    ]
   },
   {
@@ -577,7 +572,7 @@ window.TNO = {
     {
      "ten": "Lợi nhuận toàn thị trường 2027 (dự báo)",
      "gt": "+6%",
-     "huong": "giam"
+     "huong": "tang"
     }
    ],
    "gn": "Đây là nhận định của Maybank, không phải khuyến nghị mua bán. P/E 10,6 lần tính đến 30/11 và P/E của BSC tính đến 8/12 sau khi bỏ nhóm Vingroup là hai phép đo khác nhau, không so thẳng.",
@@ -615,10 +610,10 @@ window.TNO = {
     "coHoi": "Dựng một buổi học AI cho chủ doanh nghiệp lập kế hoạch ngân sách marketing 2027 theo ba kịch bản (lãi suất còn cao, lãi suất hạ dần, lợi nhuận ngành tăng thấp), để AI dựng bảng giả định chi phí quảng cáo và doanh thu của từng kịch bản."
    },
    "chuoi": [
-    "Lãi suất trong nước còn cao trong nửa đầu 2027",
-    "Doanh nghiệp có thể hoãn kế hoạch vay mở rộng",
-    "Đơn hàng thiết bị, xây dựng của doanh nghiệp có thể chậm",
-    "Nhà thầu, nhà cung cấp có thể khó tăng lợi nhuận nhanh"
+    "Theo Maybank, lãi suất còn cao nửa đầu 2027",
+    "Doanh nghiệp tư nhân có thể hoãn vay mở rộng",
+    "Đơn mua máy móc của nhóm này có thể chậm",
+    "Nhà cung cấp máy móc có thể tăng doanh thu chậm"
    ],
    "phien": "2026-12-20-07h",
    "lq": [
@@ -709,7 +704,7 @@ window.TNO = {
     "Mỹ chốt thuế chống trợ cấp lốp Việt Nam 3,55%, 3,61%, 6,46%",
     "Giá chào lốp sang Mỹ có thể lệch giữa các nhà máy",
     "Đơn hàng có thể dịch về nhà máy chịu thuế thấp hơn",
-    "Nhà máy chịu 6,46% có thể giảm giá, bớt xuất khẩu"
+    "Nhà máy chịu 6,46% có thể bớt hàng sang Mỹ"
    ],
    "phien": "2026-12-20-07h",
    "lq": [
@@ -801,13 +796,13 @@ window.TNO = {
      "Ngân hàng lớn định chào bán cổ phiếu: giá chịu sức ép thì có thể thu về ít vốn hơn"
     ],
     "dongTien": "Nếu khối ngoại còn bán ròng nhiều hơn tuần trước, dòng vốn có thể rời nhóm ngân hàng vốn hóa lớn; nếu lực mua trong nước ở nhóm mã nhỏ giữ được, dòng tiền có thể dồn vào nhóm này và chênh lệch tăng giảm giữa hai nhóm có thể rộng thêm.",
-    "coHoi": "Soạn mẫu câu lệnh để chủ doanh nghiệp nhờ AI tách số tổng theo nhóm lớn – nhỏ trước khi kết luận (ví dụ doanh thu chung đứng yên nhưng một dòng sản phẩm nhỏ tăng mạnh), áp cho doanh thu, đơn hàng, lượt xem của chính doanh nghiệp."
+    "coHoi": "Viết một bài fanpage “số tổng đứng yên, bên trong đang chia đôi”: lấy chỉ số ngành ngân hàng −0,04% làm ví dụ, mời chủ doanh nghiệp tách doanh thu theo nhóm khách lớn, khách nhỏ."
    },
    "chuoi": [
     "Khối ngoại bán ròng 1.286 tỷ đồng cổ phiếu ngân hàng",
     "Giá cổ phiếu ngân hàng lớn có thể chịu sức ép",
-    "Ngân hàng có thể lùi kế hoạch phát hành cổ phiếu",
-    "Chi phí vốn của ngân hàng có thể cao hơn"
+    "Vốn trong nước có thể dồn sang ngân hàng nhỏ",
+    "Chênh lệch giá giữa hai nhóm có thể rộng thêm"
    ],
    "phien": "2026-12-20-07h",
    "lq": [
@@ -980,19 +975,15 @@ window.TNO = {
      "huong": "ngang"
     }
    ],
-   "gn": "Đợt bật lại là lời Nomura về dòng tiền cuối năm; chuyện OpenAI gọi vốn là theo báo chí, giá thuê chip là điều khoản đề xuất Bloomberg thấy được. Chủ doanh nghiệp mua dịch vụ AI nên hỏi nhà cung cấp: nếu vốn của họ căng, giá và gói dùng có đổi không.",
+   "gn": "Đợt bật lại là lời Nomura về dòng tiền cuối năm; chuyện OpenAI gọi vốn là theo báo chí. Chủ doanh nghiệp mua dịch vụ AI nên hỏi nhà cung cấp: nếu vốn của họ căng, giá và gói dùng có đổi không.",
    "lienHe": [
     {
      "id": "20261220-07h-02",
      "ly": "Dòng vốn: Nvidia đứng ra bảo lãnh trung tâm dữ liệu cho OpenAI; nếu OpenAI còn thiếu vốn, rủi ro đó có thể dồn về Nvidia, nơi bài về khoản phải thu nêu tiền từ khách lớn về chậm."
     },
     {
-     "id": "20261220-07h-11",
-     "ly": "Dòng vốn: bài về lãi suất cho vay Trung Quốc nêu Fed vừa tăng lãi suất và nếu Trung Quốc nới thêm thì tiền dễ chảy sang tài sản Mỹ; nếu một phần dòng tiền đó vào cổ phiếu AI Mỹ, đợt bật của nhóm chip có thể kéo dài thêm."
-    },
-    {
      "id": "20261220-07h-12",
-     "ly": "Chuỗi cung ứng: nếu nhu cầu trung tâm dữ liệu vượt phần điện và đế chip hiện có như bài này nêu, nhu cầu xây trạm biến áp và cấp điện có thể tăng, nơi nhà thầu điện Việt Nam như bài về R.E.E đang có việc."
+     "ly": "Chuỗi cung ứng: nếu nhu cầu trung tâm dữ liệu thế giới vượt phần điện và đế chip hiện có như bài này nêu, dự án ở Việt Nam có thể chờ máy chủ, thiết bị điện lâu hơn."
     },
     {
      "id": "20261219-14h-10",
@@ -1031,7 +1022,6 @@ window.TNO = {
    "phien": "2026-12-20-07h",
    "lq": [
     "20261220-07h-02",
-    "20261220-07h-11",
     "20261220-07h-12",
     "20261219-14h-10"
    ]
@@ -1222,8 +1212,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 60,
-      "ly": "Dùng làm tư liệu cho buổi học nên không quá 65; muốn tự bán như CarNoise thì cần vốn, đội ngũ hoặc đối tác mới có file tiếng máy kèm đáp án thật."
+      "gt": 65,
+      "ly": "Ca thực hành với 5–10 ca đã biết đáp án làm được trong 1 tháng, cần học thêm một phần: phải gom tiếng máy hoặc ảnh kèm đáp án thật."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1237,8 +1227,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 55,
-      "ly": "Cùng việc thử 5–10 ca: cần vốn, đội ngũ hoặc đối tác mới (thợ hoặc xưởng đưa file đã biết đáp án), và nguồn không nói công cụ dùng được từ Việt Nam."
+      "gt": 65,
+      "ly": "Cùng ca thực hành đó: làm được trong 1 tháng, cần học thêm một phần; phải thử trước công cụ AI nào nghe được âm thanh và dùng được ở Việt Nam."
      }
     ]
    },
@@ -1402,10 +1392,6 @@ window.TNO = {
     {
      "id": "20261219-14h-10",
      "ly": "Lãi suất: bài ngày 19/12 nêu Fed giữ lập trường lãi suất cao; nếu Fed còn tăng, Trung Quốc có thể giữ lãi suất lâu hơn để tránh tiền chảy sang tài sản Mỹ."
-    },
-    {
-     "id": "20261220-07h-07",
-     "ly": "Dòng vốn: nếu Trung Quốc nới thêm, một phần tiền có thể chảy sang tài sản Mỹ như bài nêu, và nhóm cổ phiếu AI Mỹ vừa bật mạnh có thể là một nơi nhận."
     }
    ],
    "tk": [
@@ -1421,7 +1407,7 @@ window.TNO = {
     "taiSao": "Theo bài, Fed vừa tăng lãi suất và còn muốn tăng tiếp; Trung Quốc nới thêm thì tiền dễ chảy sang tài sản Mỹ. Lợi suất trái phiếu Chính phủ 10 năm của Trung Quốc kém Mỹ 350 điểm cơ bản (3,5 điểm %) ngày 18/12.",
     "kinhTe": "Lãi suất giữ nguyên nghĩa là doanh nghiệp Trung Quốc chưa được vay rẻ hơn, trong khi mức chênh lợi suất với Mỹ vẫn rộng. Nhà cung cấp Trung Quốc có thể ít dư địa giảm giá chào. Bài không nói về Việt Nam.",
     "huongLoi": [
-     "Tài sản định giá bằng NDT: bớt áp lực dòng vốn chảy ra khi Trung Quốc chưa nới thêm"
+     "Ngân hàng Trung Quốc: nếu lãi suất cho vay giữ nguyên, biên lãi có thể bớt chịu sức ép"
     ],
     "batLoi": [
      "Doanh nghiệp Trung Quốc cần vay rẻ hơn: lãi suất chưa hạ"
@@ -1437,8 +1423,7 @@ window.TNO = {
    ],
    "phien": "2026-12-20-07h",
    "lq": [
-    "20261219-14h-10",
-    "20261220-07h-07"
+    "20261219-14h-10"
    ]
   },
   {
@@ -1501,11 +1486,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261220-07h-02",
-     "ly": "Chuỗi cung ứng: bài Nvidia cùng bản tin nêu điện, trạm biến áp còn là chỗ nghẽn của trung tâm dữ liệu; nếu thiếu đó kéo dài, nhà thầu trạm điện ở Việt Nam có thể có thêm việc."
-    },
-    {
-     "id": "20261220-07h-07",
-     "ly": "Chuỗi cung ứng: tin cổ phiếu AI Mỹ cùng bản tin nêu nhu cầu dựng trung tâm dữ liệu năm 2027 vượt khả năng vốn, điện, đế chip; nếu điện là chỗ nghẽn, nhà thầu điện ở Việt Nam có thể có thêm việc."
+     "ly": "Chuỗi cung ứng: bài Nvidia nêu trạm biến áp, làm mát không theo kịp trung tâm dữ liệu AI; nếu hãng thiết bị toàn cầu kín đơn, dự án ở Việt Nam có thể phải chờ hàng lâu hơn."
     }
    ],
    "tk": [
@@ -1538,8 +1519,7 @@ window.TNO = {
    ],
    "phien": "2026-12-20-07h",
    "lq": [
-    "20261220-07h-02",
-    "20261220-07h-07"
+    "20261220-07h-02"
    ]
   },
   {
@@ -1805,7 +1785,7 @@ window.TNO = {
     "dangQuanTam": "Anh Bộc đoán khi công cụ AI chín muồi, vài trăm nghìn NDT là đủ làm một game hình ảnh khá; lúc đó cuộc đua chuyển sang thương hiệu nội dung, kênh và lượt xem, nên phải có thương hiệu trước.",
     "moHinh": [
      "Bán game chơi một mình",
-     "Thuê ngoài mỹ thuật, 3D",
+     "Thuê ngoài, công cụ 3D",
      "Dựng cộng đồng trước ngày bán",
      "Đoạn giới thiệu gây bàn tán"
     ],
@@ -1819,8 +1799,8 @@ window.TNO = {
      },
      {
       "ten": "Khả năng tự động hóa",
-      "gt": 55,
-      "ly": "Mã do AI viết 100% (lời người sáng lập) nhưng chỉ tự động phần phụ, việc chính làm tay: kịch bản và mỹ thuật vẫn do người làm."
+      "gt": 70,
+      "ly": "Với bài nội dung này, AI viết nháp nên tự động phần lớn, người chỉ duyệt; anh chọn góc nhìn và soát lại lời người sáng lập."
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
@@ -1921,13 +1901,13 @@ window.TNO = {
      "Hãng chế biến cau: kế hoạch mua và bán có thể bị đảo khi quy định địa phương đổi"
     ],
     "dongTien": "Nếu nhiều địa phương mở rộng lệnh cấm, vốn của bên thu mua cau có thể dịch sang đầu ra hoặc ngành khác; nếu quy định giữ như hiện nay, các hãng có thể tiếp tục mua ở mức giá cao hơn đáy như ngày 4/12.",
-    "coHoi": "Soạn một mẫu tin nhắn gửi khách bán nông sản sang Trung Quốc để hỏi đầu mối thu mua về quy định mới và đơn dự kiến, kèm bảng ba cột (đầu mối mua, quy định nước mua, đầu ra thay thế) do AI dựng nháp để khách điền."
+    "coHoi": "Mở một ca thực hành AI ngắn cho người bán nông sản: học viên nhờ AI lập bảng ba cột (đầu mối mua, quy định nước mua, đầu ra thay thế), rồi tự điền phần của mình."
    },
    "chuoi": [
-    "Giá cau tươi rơi khi vài hãng lớn ngừng mua",
-    "Người trồng có thể dè dặt đầu tư thêm cho vườn cau",
-    "Cửa hàng phân bón, cây giống có thể bớt đơn",
-    "Nhà cung cấp vật tư nông nghiệp có thể nhập ít"
+    "Vài hãng lớn ngừng mua, giá cau tươi rơi",
+    "Người cần bán ngay có thể chịu giá thấp",
+    "Thu nhập vụ này của họ có thể hụt",
+    "Người trồng có thể tìm thêm đầu mối thu mua"
    ],
    "phien": "2026-12-20-07h",
    "lq": [
@@ -33412,7 +33392,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: chip Philadelphia +15,3% trong ba ngày; theo báo chí, OpenAI còn thiếu khoảng 9 tỷ USD (tới 16/12)",
    "tomTat": "Chỉ số chip Philadelphia tăng 15,3% trong ba ngày; Nvidia về lại 3.400 tỷ USD. Theo báo chí, OpenAI muốn gọi 20 tỷ USD và tới 16/12 còn thiếu khoảng 9 tỷ USD.",
-   "noiDung": "Dữ kiện:\n- Chỉ số chip Philadelphia tăng 15,3% trong ba ngày; Nvidia về lại 3.400 tỷ USD sau khi mất khoảng 2.900 tỷ USD vốn hoá trong 49 phiên tính tới 15/12 (Huxiu 16:18 19/12)\n- Nomura cho rằng đợt bật lại do quỹ hưu trí cân lại danh mục, quỹ chỉ số mua theo và bên bán khống mua lại; Morgan Stanley tính quỹ hưu trí Mỹ cần mua 63 tỷ USD cổ phiếu trước hết tháng, các quỹ theo S&P 500 và Nasdaq cân lại khoảng 182 tỷ USD (Huxiu 16:18 19/12)\n- Theo báo chí, OpenAI muốn gọi 20 tỷ USD, định giá hạ từ 1.400 tỷ xuống 1.250 tỷ USD; tới 16/12 còn thiếu khoảng 9 tỷ USD (Huxiu 16:18 19/12)\n- Nvidia đứng ra bảo lãnh tối đa 118 tỷ USD tính tới cuối quý III, trong đó 105 tỷ gắn với trung tâm dữ liệu cho OpenAI; trái phiếu 2032 của CoreWeave được cho là có lợi suất khoảng 15,7% (Huxiu 16:18 19/12)\n- Khách muốn dựng hơn 50 GW trong năm 2027, nhưng theo khảo sát, vốn, điện, đế chip và năng lực gia công chỉ đủ cho khoảng 20–25 GW (Huxiu 16:18 19/12)\n\nGóc nhìn: Đợt bật lại là lời Nomura về dòng tiền cuối năm; chuyện OpenAI gọi vốn là theo báo chí, giá thuê chip là điều khoản đề xuất Bloomberg thấy được. Chủ doanh nghiệp mua dịch vụ AI nên hỏi nhà cung cấp: nếu vốn của họ căng, giá và gói dùng có đổi không.",
+   "noiDung": "Dữ kiện:\n- Chỉ số chip Philadelphia tăng 15,3% trong ba ngày; Nvidia về lại 3.400 tỷ USD sau khi mất khoảng 2.900 tỷ USD vốn hoá trong 49 phiên tính tới 15/12 (Huxiu 16:18 19/12)\n- Nomura cho rằng đợt bật lại do quỹ hưu trí cân lại danh mục, quỹ chỉ số mua theo và bên bán khống mua lại; Morgan Stanley tính quỹ hưu trí Mỹ cần mua 63 tỷ USD cổ phiếu trước hết tháng, các quỹ theo S&P 500 và Nasdaq cân lại khoảng 182 tỷ USD (Huxiu 16:18 19/12)\n- Theo báo chí, OpenAI muốn gọi 20 tỷ USD, định giá hạ từ 1.400 tỷ xuống 1.250 tỷ USD; tới 16/12 còn thiếu khoảng 9 tỷ USD (Huxiu 16:18 19/12)\n- Nvidia đứng ra bảo lãnh tối đa 118 tỷ USD tính tới cuối quý III, trong đó 105 tỷ gắn với trung tâm dữ liệu cho OpenAI; trái phiếu 2032 của CoreWeave được cho là có lợi suất khoảng 15,7% (Huxiu 16:18 19/12)\n- Khách muốn dựng hơn 50 GW trong năm 2027, nhưng theo khảo sát, vốn, điện, đế chip và năng lực gia công chỉ đủ cho khoảng 20–25 GW (Huxiu 16:18 19/12)\n\nGóc nhìn: Đợt bật lại là lời Nomura về dòng tiền cuối năm; chuyện OpenAI gọi vốn là theo báo chí. Chủ doanh nghiệp mua dịch vụ AI nên hỏi nhà cung cấp: nếu vốn của họ căng, giá và gói dùng có đổi không.",
    "tao": 1797726685000,
    "baiId": "20261220-07h-07"
   },
