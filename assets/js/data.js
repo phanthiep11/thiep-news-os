@@ -268,7 +268,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Doanh số: cạnh tranh ở Trung Quốc làm lãi Volkswagen mỏng. Nếu xe liên doanh ở đó còn bán giảm như bài trưa 19/12 nêu, biên lãi của hãng có thể khó hồi.",
+       "t": "Cạnh tranh: BYD đã vượt Volkswagen thành hãng xe lớn nhất Trung Quốc. Nếu hãng nội còn giành khách, lãi Volkswagen có thể mỏng thêm, còn Toyota có thể phải học cách làm nhanh hơn.",
        "id": "20261220-21h-07"
       },
       {
@@ -276,8 +276,8 @@ window.TNO = {
        "id": "20261220-21h-15"
       },
       {
-       "t": "Dòng vốn: Anthropic vào chỉ số Nasdaq 100 ngày 21/12. Nếu quỹ theo chỉ số mua vào, giá cổ phiếu hãng có thể được đỡ thêm.",
-       "id": "20261220-21h-04"
+       "t": "Công nghệ: bài 18/12 nêu AI tìm ra thuật toán giải mật mã, còn chậm hơn cách cũ nhiều. Nếu được cải tiến, sức ép nâng lớp mật mã của ví Bitcoin có thể đến sớm hơn.",
+       "id": "20261220-21h-12"
       }
      ]
     },
@@ -289,7 +289,7 @@ window.TNO = {
        "id": "20261220-21h-02"
       },
       {
-       "t": "Cơ hội: cửa hàng có nhiều khách chờ, như cửa hàng xăng có cổng sạc, có thể làm nội dung và dịch vụ cho lúc chờ.",
+       "t": "Cơ hội: nơi có khách chờ, như cửa hàng xăng có cổng sạc, có thể làm video và dịch vụ cho lúc chờ.",
        "id": "20261220-21h-06"
       },
       {
@@ -556,7 +556,7 @@ window.TNO = {
     "Lãi huy động dự kiến đạt đỉnh trong 6 tháng đầu 2027; lãi cho vay giữ quanh mức hiện nay đến giữa năm rồi mới giảm (CafeBiz 18:46 20/12)",
     "Tín dụng 2027 dự báo tăng 15% (CafeBiz 18:46 20/12)"
    ],
-   "bc": "Đây là dự báo của Chứng khoán Mirae Asset, CafeBiz dẫn lại từ An ninh tiền tệ. Con số khoảng 3,5% tính cho nhóm ngân hàng Mirae theo dõi, còn 3,02% tính cho các ngân hàng niêm yết. Hai nhóm khác nhau.",
+   "bc": "Đây là dự báo của Chứng khoán Mirae Asset, CafeBiz dẫn lại từ An ninh tiền tệ. Con số khoảng 3,5% tính cho nhóm ngân hàng Mirae theo dõi, còn 3,02% tính cho các ngân hàng niêm yết. Hai nhóm khác nhau. Bài ngày 08/12 dẫn một báo cáo khác của Mirae Asset, nói áp lực lãi huy động có thể kéo dài đến cuối 2027; hai báo cáo lệch nhau về thời điểm.",
    "cs": [
     {
      "ten": "NIM 2027 (dự báo của Mirae Asset)",
@@ -699,9 +699,9 @@ window.TNO = {
    },
    "chuoi": [
     "Nghiên cứu tiền huấn luyện bị chuyển về mô hình cũ",
-    "Nhóm nghiên cứu ngoài hãng có thể tìm nhà cung cấp khác",
-    "Doanh nghiệp có thể chia việc cho nhiều nhà cung cấp",
-    "Nhà cung cấp mô hình khác có thể có thêm đơn hàng"
+    "Nhóm nghiên cứu ngoài hãng có thể tìm mô hình khác",
+    "Hãng mô hình khác có thể thêm khách nghiên cứu",
+    "Các hãng có thể cạnh tranh mạnh hơn ở nhóm khách này"
    ],
    "phien": "2026-12-20-21h",
    "lq": [
@@ -732,7 +732,7 @@ window.TNO = {
    "tuBanTin": "tai-chinh",
    "anh": null,
    "dk": [
-    "VN-Index đóng tuần 14–18/12 ở 1.643,33, mất 16,77 điểm (−1,01%); theo FILI, riêng VIC và VPL đã lấy đi 10,81 điểm (FILI 19:30 20/12)",
+    "VN-Index đóng tuần 14–18/12 ở 1.643,33, mất 16,77 điểm (−1,01%); Beta tính riêng VIC và VPL đã lấy đi 10,81 điểm (FILI 19:30 20/12)",
     "Khớp lệnh HOSE bình quân khoảng 7.890 tỷ/phiên, giảm khoảng 11,8% so tuần trước, theo ông Huỳnh Anh Huy (Chứng khoán Kafi); CafeF ghi khoảng 7.800 tỷ, giảm 9% (Tin nhanh CK 16:58 20/12; CafeF 14:25 20/12)",
     "Cùng nêu mốc đỡ quanh 1.630: Yuanta, TPS, VCBS, SSI, Kafi; thêm BSC, Aseansc, SHS, Thiên Việt và OCBS (FILI 19:30 20/12; Báo Đầu tư 15:14 20/12; VnEconomy 10:27 20/12)",
     "Yuanta tính tới khả năng VN-Index về 1.600 nếu nhóm ngân hàng không hồi; Pinetree, theo ông Nguyễn Đức Anh, thấy chỉ số dao động 1.600–1.700 (FILI 19:30 20/12; CafeF 14:25 20/12)",
@@ -798,7 +798,7 @@ window.TNO = {
    "coHoi": null,
    "cauHoi": {
     "xayRa": "VN-Index đóng tuần 14–18/12 ở 1.643,33, giảm 1,01%. Khớp lệnh HOSE bình quân khoảng 7.890 tỷ/phiên, giảm khoảng 11,8% so tuần trước, theo ông Huỳnh Anh Huy (Chứng khoán Kafi). CafeF ghi khoảng 7.800 tỷ, giảm 9%. Ít nhất 8 công ty chứng khoán lấy quanh 1.630 điểm làm mốc đỡ cho tuần 21–25/12.",
-    "taiSao": "Báo chưa nêu nguyên nhân thanh khoản giảm. Về mức giảm của chỉ số, theo FILI, riêng VIC và VPL đã lấy đi 10,81 điểm.",
+    "taiSao": "Báo chưa nêu nguyên nhân thanh khoản giảm. Về mức giảm của chỉ số, Chứng khoán Beta tính riêng VIC và VPL đã lấy đi 10,81 điểm.",
     "kinhTe": "Thanh khoản thấp nghĩa là ít tiền vào sàn mỗi phiên. Vì vậy giá có thể biến động mạnh hơn khi có tin, và huy động vốn qua cổ phiếu có thể khó hơn. Bên trong có khá hơn chút: tỷ lệ cổ phiếu trên giá trung bình 20 phiên từ 30% lên 37%, theo Pinetree. Yuanta tính tới khả năng về 1.600 nếu nhóm ngân hàng không hồi.",
     "huongLoi": [
      "Ngân hàng nhận tiền gửi: nếu tiền còn đứng ngoài cổ phiếu, vốn huy động có thể dồi dào hơn."
@@ -904,8 +904,8 @@ window.TNO = {
     "batLoi": [
      "Nhà bán lẻ xăng dầu nhỏ: khó theo kịp mạng lưới có thêm cổng sạc và tủ đổi pin."
     ],
-    "dongTien": "Nếu lãi công bố sau này cao theo hướng doanh thu, dòng tiền có thể chú ý hơn tới nhóm bán lẻ xăng dầu. Nếu lãi thấp hơn kỳ vọng, dòng tiền có thể quay về nhóm có biên lợi nhuận rõ.",
-    "coHoi": "Soạn chuỗi bài fanpage địa phương cho cửa hàng xăng có cổng sạc: khách chờ sạc làm gì trong lúc chờ. Mỗi bài một tình huống thật, như nghỉ chân, uống nước, làm việc nhỏ."
+    "dongTien": "Nếu lãi công bố sau này tăng theo doanh thu, doanh nghiệp xăng dầu có thể rót thêm vốn vào cửa hàng và trạm sạc. Nếu lãi mỏng, vốn mở cửa hàng mới có thể chậm lại.",
+    "coHoi": "Làm mẫu video AI dài 30 giây cho chủ cửa hàng có khách chờ, như cửa hàng xăng có cổng sạc: khách làm gì trong lúc chờ. Dùng làm bài tập trong lớp video AI."
    },
    "chuoi": [
     "PV OIL bán khoảng 7 triệu m³ xăng dầu, tăng 16%",
@@ -982,6 +982,10 @@ window.TNO = {
     {
      "id": "20261220-21h-10",
      "ly": "Lãi suất EUR: nếu nguồn cung trái phiếu Đức tăng, hãng xe châu Âu vay euro có thể chịu thêm sức ép chi phí vay."
+    },
+    {
+     "id": "20261220-21h-08",
+     "ly": "Cạnh tranh: bài Toyota nêu BYD đã vượt Volkswagen thành hãng xe lớn nhất Trung Quốc. Nếu hãng nội còn giành khách, lãi của Volkswagen ở đó có thể mỏng thêm."
     }
    ],
    "tk": [
@@ -1015,7 +1019,8 @@ window.TNO = {
    "phien": "2026-12-20-21h",
    "lq": [
     "20261219-14h-14",
-    "20261220-21h-10"
+    "20261220-21h-10",
+    "20261220-21h-08"
    ]
   },
   {
@@ -1026,7 +1031,7 @@ window.TNO = {
    "tieuDe": "Toyota chi 2 tỷ USD làm nhà máy Lexus gần Thượng Hải, công suất tối đa 100.000 xe/năm, chạy từ 2027",
    "tieuDeNgan": "Toyota chi 2 tỷ USD làm nhà máy Lexus gần Thượng Hải",
    "phuDe": "Toyota muốn học cách làm xe điện của Trung Quốc và rút ngắn thời gian ra mẫu xe mới.",
-   "tomTat": "Toyota dành 2 tỷ USD cho nhà máy xe điện Lexus gần Thượng Hải, công suất tối đa 100.000 xe/năm, chạy từ 2027. Mục tiêu ra một mẫu xe trong khoảng 18 tháng, so với hơn 3 năm hiện nay.",
+   "tomTat": "Toyota dành 2 tỷ USD cho nhà máy xe điện Lexus gần Thượng Hải, công suất tối đa 100.000 xe/năm, chạy từ 2027. Mục tiêu ra một mẫu xe trong khoảng 18 tháng, trong khi có mẫu hiện mất hơn 3 năm.",
    "vung": "cn",
    "chuDe": [
     "thuong-mai",
@@ -1046,7 +1051,7 @@ window.TNO = {
     "Toyota xây nhà máy Lexus mới gần Thượng Hải, dùng làm nơi thử thế hệ xe điện và cách sản xuất tiếp theo (GenK 16:26 20/12)",
     "Vốn 2 tỷ USD, công suất tối đa 100.000 xe/năm, ban đầu khoảng 200 người rồi tăng lên khoảng 1.000 (GenK 16:26 20/12)",
     "Mục tiêu phát triển một mẫu xe trong khoảng 18 tháng, trong khi có mẫu hiện mất hơn 3 năm (GenK 16:26 20/12)",
-    "Doanh số Toyota ở Trung Quốc giảm 20% trong 10 tháng đầu 2026, dù hãng bán hơn 11 triệu xe toàn cầu năm ngoái (GenK 16:26 20/12)",
+    "Doanh số Toyota ở Trung Quốc giảm 20% trong 10 tháng đầu 2026, dù hãng bán hơn 11 triệu xe toàn cầu năm ngoái; BYD đã vượt Volkswagen thành hãng xe lớn nhất Trung Quốc (GenK 16:26 20/12)",
     "Nhà máy chạy từ năm 2027; hãng mua linh kiện từ nhà cung cấp trong bán kính 90 phút lái xe, rời dần mô hình dựa vào Denso, Aisin (GenK 16:26 20/12)"
    ],
    "bc": "GenK dẫn lại từ Nhịp sống thị trường. Công suất 100.000 xe/năm là mức tối đa, không phải sản lượng dự kiến từng năm. Nhà máy chỉ chạy từ năm 2027.",
@@ -1063,7 +1068,7 @@ window.TNO = {
     },
     {
      "ten": "Thời gian ra một mẫu xe (mục tiêu)",
-     "gt": "khoảng 18 tháng, so với hơn 3 năm hiện nay",
+     "gt": "khoảng 18 tháng; có mẫu hiện mất hơn 3 năm",
      "huong": "giam"
     },
     {
@@ -1072,11 +1077,15 @@ window.TNO = {
      "huong": "giam"
     }
    ],
-   "gn": "Bài học dùng được ngay là thời gian ra sản phẩm: mục tiêu khoảng 18 tháng so với hơn 3 năm. Nhà máy chỉ chạy từ 2027 nên chưa có kết quả để đánh giá.",
+   "gn": "Bài học dùng được ngay là thời gian ra sản phẩm: mục tiêu khoảng 18 tháng trong khi có mẫu hiện mất hơn 3 năm. Nhà máy chỉ chạy từ 2027 nên chưa có kết quả để đánh giá.",
    "lienHe": [
     {
      "id": "20261219-14h-14",
      "ly": "Chi phí linh kiện: bài trưa 19/12 nêu Toyota đã dùng nhiều nhà cung cấp Trung Quốc cho một mẫu xe. Nếu hãng mở rộng cách này sang nhà máy mới, chi phí linh kiện có thể thấp hơn."
+    },
+    {
+     "id": "20261220-21h-07",
+     "ly": "Chi phí: Volkswagen mỏng lãi một phần vì cạnh tranh ở Trung Quốc. Nếu sức ép giá đó kéo dài, Toyota có thể càng cần linh kiện rẻ hơn từ nhà cung cấp gần nhà máy."
     }
    ],
    "tk": [
@@ -1109,14 +1118,15 @@ window.TNO = {
    ],
    "phien": "2026-12-20-21h",
    "lq": [
-    "20261219-14h-14"
+    "20261219-14h-14",
+    "20261220-21h-07"
    ]
   },
   {
    "id": "20261220-21h-09",
    "loai": "nghien-cuu",
    "noiBat": false,
-   "tieuDe": "Game nộp lên TapTap từ hơn 500 lên hơn 5.000, gần 4.000 có dùng AI; quảng cáo chuyển sang phim ngắn",
+   "tieuDe": "Game nộp lên TapTap từ hơn 500 lên hơn 5.000, gần 4.000 có dùng AI; một hãng làm quảng cáo thành phim ngắn",
    "tieuDeNgan": "Game nộp TapTap từ hơn 500 lên hơn 5.000, gần 4.000 dùng AI",
    "phuDe": "Làm game và phim quảng cáo bằng AI rẻ đi, nhưng theo người của TapTap, lên 90 điểm vẫn cần gu và hiểu người chơi.",
    "tomTat": "Nửa đầu 2026, hơn 5.000 game được nộp lên TapTap, cùng kỳ năm trước hơn 500; gần 4.000 có dùng AI. Một game ước thu hơn 100 triệu NDT sau khi làm quảng cáo phim ngắn AI; bài không chứng minh nhờ phim.",
@@ -1393,9 +1403,9 @@ window.TNO = {
    },
    "chuoi": [
     "Một cuốc qua bốn nền tảng, tổng thu hơn 35%",
-    "Nếu tính trần trên cả chuỗi, nền tảng có thể giảm phí",
-    "Tài xế có thể giữ nhiều tiền hơn mỗi cuốc",
-    "Tài xế có thể bớt nhận cuốc giá rẻ"
+    "Tài xế có thể phải chạy nhiều giờ hơn để đủ sống",
+    "Tài xế có thể bỏ nghề hoặc chọn cuốc",
+    "Giờ cao điểm khách có thể khó gọi xe hơn"
    ],
    "phien": "2026-12-20-21h",
    "lq": [
@@ -1406,9 +1416,9 @@ window.TNO = {
    "id": "20261220-21h-12",
    "loai": "phan-tich",
    "noiBat": false,
-   "capNhat": false,
-   "tieuDe": "Bitcoin mất khoảng 46% trong năm 2026; quỹ ETF Bitcoin ở Mỹ bị rút 8,2 tỷ USD chỉ trong hơn một tháng",
-   "tieuDeNgan": "Bitcoin mất khoảng 46% năm 2026, ETF Mỹ bị rút 8,2 tỷ USD",
+   "capNhat": true,
+   "tieuDe": "Cập nhật: quỹ ETF Bitcoin ở Mỹ bị rút 8,2 tỷ USD trong hơn một tháng; giá giảm khoảng 46% từ đầu năm",
+   "tieuDeNgan": "Cập nhật: ETF Bitcoin ở Mỹ bị rút 8,2 tỷ USD",
    "phuDe": "Bài nêu hai lý do: Fed tăng lãi suất và nỗi lo máy tính lượng tử phá được mật mã của ví.",
    "tomTat": "Giá Bitcoin quanh 46.000 USD, giảm khoảng 46% từ đầu năm. Từ 30/10 đến 4/12, nhà đầu tư rút 8,2 tỷ USD khỏi quỹ ETF Bitcoin ở Mỹ. Hai ngày 7 và 8/12 có khoảng 632 triệu USD quay lại.",
    "vung": "qt",
@@ -1432,7 +1442,7 @@ window.TNO = {
     "Lý do bài nêu: Fed tăng lãi suất trong tháng 12 và báo hiệu tăng tiếp, cộng nỗi lo máy tính lượng tử phá được lớp mật mã của ví (Tin nhanh CK 09:11 20/12)",
     "Nick Forster, CEO Derive, thấy người giao dịch nghiêng về kịch bản giá chịu áp lực kéo dài hơn là thêm một cú sập (Tin nhanh CK 09:11 20/12)"
    ],
-   "bc": "Tin nhanh CK dẫn báo chí nước ngoài. Xác suất 74–81% là cách thị trường quyền chọn định giá, không phải dự báo của tòa soạn. Máy tính lượng tử phá mật mã ví mới là nỗi lo, chưa phải sự cố đã xảy ra.",
+   "bc": "Giá quanh mức này và tiền rút khỏi ETF theo tuần đã có ở bài ngày 07/12 và 08/12. Phần mới là tổng tiền rút từ 30/10 đến 4/12 và xác suất trên sàn Derive. Máy tính lượng tử phá mật mã ví mới là nỗi lo, chưa phải sự cố đã xảy ra.",
    "cs": [
     {
      "ten": "Giá Bitcoin",
@@ -1489,10 +1499,10 @@ window.TNO = {
     "coHoi": "Viết một bài fanpage cảnh báo tin nhắn mời \"gỡ lỗ tiền số\", kèm ba dấu hiệu nhận ra. Ví dụ: hứa chắc có lãi, đòi chuyển tiền trước, giục quyết định nhanh."
    },
    "chuoi": [
-    "Bitcoin mất khoảng 46%, quỹ ETF Mỹ bị rút 8,2 tỷ USD",
+    "Quỹ ETF Bitcoin ở Mỹ bị rút 8,2 tỷ USD",
     "Phí quản lý của nhà phát hành quỹ có thể giảm",
     "Nhà phát hành có thể thu hẹp sản phẩm tiền số",
-    "Doanh nghiệp tiền số có thể khó huy động vốn mới"
+    "Bên lưu ký, sàn phục vụ quỹ có thể ít việc hơn"
    ],
    "phien": "2026-12-20-21h",
    "lq": [
@@ -1682,8 +1692,8 @@ window.TNO = {
     "batLoi": [
      "Nhà đầu tư cần quy trình nhanh: cấp phép thận trọng và quản lý dòng ngoại tệ có thể làm thủ tục dài hơn."
     ],
-    "dongTien": "Nếu trung tâm đạt mục tiêu 2027, dòng vốn có thể đi qua Đà Nẵng nhiều hơn. Nếu giải ngân vẫn chậm, dòng vốn có thể dừng ở mức cam kết.",
-    "coHoi": "Làm mẫu hồ sơ giới thiệu song ngữ do AI dịch cho công ty dịch vụ ở Đà Nẵng. Họ có sẵn tài liệu khi gặp khách nước ngoài."
+    "dongTien": "Nếu trung tâm có thêm công ty quản lý vốn như mục tiêu 2027, vốn ngoại có thể vào quỹ đầu tư và dịch vụ tài chính ở Đà Nẵng. Nếu việc quản lý ngoại tệ chưa rõ, vốn có thể chưa chuyển vào.",
+    "coHoi": "Mở một ca thực hành AI cho công ty dịch vụ ở Đà Nẵng: dùng AI dịch và dựng video giới thiệu song ngữ một phút, người duyệt lại thuật ngữ."
    },
    "chuoi": [
     "VIFC-DN có 19 thành viên, vốn đăng ký hơn 35 triệu USD",
@@ -1862,7 +1872,7 @@ window.TNO = {
    "capNhat": false,
    "baoCao": {
     "tomTat": "Từ 10/9, FamilyMart (全家) mở cửa hàng \"đời thứ sáu\" ở Thượng Hải rồi Quảng Châu. Cửa hàng có quầy cơm, mì, đồ chiên, góc cà phê và ít mặt hàng hơn. Suất cơm, nước và món phụ giá 16,8 NDT. Cửa hàng thử Mai Viên Lộ tăng doanh số khoảng 12% (hãng tự công bố).",
-    "dangQuanTam": "Lợi thế \"gần nhà\" mất giá. Kho giao nhanh có 5.000–10.000 mặt hàng giao trong nửa giờ; hai chuỗi đồ ăn vặt giá rẻ có hơn 60.000 cửa hàng. Cả ngành tiện lợi năm 2025 có lượt khách mỗi ngày giảm 8,7% và số đóng cửa hàng cao nhất từ 2020.",
+    "dangQuanTam": "Lợi thế \"gần nhà\" mất giá. Kho giao nhanh có 5.000–10.000 mặt hàng giao trong nửa giờ; hai chuỗi đồ ăn vặt giá rẻ có hơn 60.000 cửa hàng. Trong mẫu khảo sát của CCFA và KPMG năm 2025, lượt khách mỗi ngày giảm 8,7% và số đóng cửa hàng cao nhất từ 2020.",
     "moHinh": [
      "Quầy cơm, mì, đồ chiên",
      "Suất cơm giá 16,8 NDT",
@@ -1880,12 +1890,12 @@ window.TNO = {
      },
      {
       "ten": "Khả năng tự động hóa",
-      "gt": 70,
-      "ly": "Máy soạn bảng và ví dụ, chủ quán tự điền số của cửa hàng mình: tự động phần lớn, người chỉ duyệt; chỗ khó là bài chưa có số lãi sau khi trừ người."
+      "gt": 50,
+      "ly": "Máy soạn bảng và ví dụ; chủ quán phải tự đo số cửa hàng mình, nên chỉ tự động phần phụ, việc chính làm tay."
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 80,
+      "gt": 70,
       "ly": "Chủ quán, chủ cửa hàng là nhóm khách Việt Nam tương ứng rõ, chưa có số."
      },
      {
@@ -36767,7 +36777,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: ít nhất 8 công ty chứng khoán lấy quanh 1.630 điểm làm mốc đỡ VN-Index tuần 21–25/12",
    "tomTat": "VN-Index đóng tuần 14–18/12 ở 1.643,33, giảm 1,01%. Khớp lệnh HOSE bình quân khoảng 7.890 tỷ/phiên (CafeF ghi khoảng 7.800 tỷ). Ít nhất 8 công ty chứng khoán nêu mốc đỡ quanh 1.630.",
-   "noiDung": "Dữ kiện:\n- VN-Index đóng tuần 14–18/12 ở 1.643,33, mất 16,77 điểm (−1,01%); theo FILI, riêng VIC và VPL đã lấy đi 10,81 điểm (FILI 19:30 20/12)\n- Khớp lệnh HOSE bình quân khoảng 7.890 tỷ/phiên, giảm khoảng 11,8% so tuần trước, theo ông Huỳnh Anh Huy (Chứng khoán Kafi); CafeF ghi khoảng 7.800 tỷ, giảm 9% (Tin nhanh CK 16:58 20/12; CafeF 14:25 20/12)\n- Cùng nêu mốc đỡ quanh 1.630: Yuanta, TPS, VCBS, SSI, Kafi; thêm BSC, Aseansc, SHS, Thiên Việt và OCBS (FILI 19:30 20/12; Báo Đầu tư 15:14 20/12; VnEconomy 10:27 20/12)\n- Yuanta tính tới khả năng VN-Index về 1.600 nếu nhóm ngân hàng không hồi; Pinetree, theo ông Nguyễn Đức Anh, thấy chỉ số dao động 1.600–1.700 (FILI 19:30 20/12; CafeF 14:25 20/12)\n- Tỷ lệ cổ phiếu nằm trên giá trung bình 20 phiên từ 30% lên 37% sau một tuần, theo Pinetree (CafeF 14:25 20/12)\n\nGóc nhìn: Mốc 1.630 do các công ty chứng khoán nêu, chưa có gì bảo đảm chỉ số giữ được. Số thanh khoản có hai nguồn lệch nhau, nên đọc như số khoảng, không phải số chính xác.",
+   "noiDung": "Dữ kiện:\n- VN-Index đóng tuần 14–18/12 ở 1.643,33, mất 16,77 điểm (−1,01%); Beta tính riêng VIC và VPL đã lấy đi 10,81 điểm (FILI 19:30 20/12)\n- Khớp lệnh HOSE bình quân khoảng 7.890 tỷ/phiên, giảm khoảng 11,8% so tuần trước, theo ông Huỳnh Anh Huy (Chứng khoán Kafi); CafeF ghi khoảng 7.800 tỷ, giảm 9% (Tin nhanh CK 16:58 20/12; CafeF 14:25 20/12)\n- Cùng nêu mốc đỡ quanh 1.630: Yuanta, TPS, VCBS, SSI, Kafi; thêm BSC, Aseansc, SHS, Thiên Việt và OCBS (FILI 19:30 20/12; Báo Đầu tư 15:14 20/12; VnEconomy 10:27 20/12)\n- Yuanta tính tới khả năng VN-Index về 1.600 nếu nhóm ngân hàng không hồi; Pinetree, theo ông Nguyễn Đức Anh, thấy chỉ số dao động 1.600–1.700 (FILI 19:30 20/12; CafeF 14:25 20/12)\n- Tỷ lệ cổ phiếu nằm trên giá trung bình 20 phiên từ 30% lên 37% sau một tuần, theo Pinetree (CafeF 14:25 20/12)\n\nGóc nhìn: Mốc 1.630 do các công ty chứng khoán nêu, chưa có gì bảo đảm chỉ số giữ được. Số thanh khoản có hai nguồn lệch nhau, nên đọc như số khoảng, không phải số chính xác.",
    "tao": 1797777058000,
    "baiId": "20261220-21h-05"
   },
@@ -36802,8 +36812,8 @@ window.TNO = {
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Toyota chi 2 tỷ USD làm nhà máy Lexus gần Thượng Hải, công suất tối đa 100.000 xe/năm, chạy từ 2027",
-   "tomTat": "Toyota dành 2 tỷ USD cho nhà máy xe điện Lexus gần Thượng Hải, công suất tối đa 100.000 xe/năm, chạy từ 2027. Mục tiêu ra một mẫu xe trong khoảng 18 tháng, so với hơn 3 năm hiện nay.",
-   "noiDung": "Dữ kiện:\n- Toyota xây nhà máy Lexus mới gần Thượng Hải, dùng làm nơi thử thế hệ xe điện và cách sản xuất tiếp theo (GenK 16:26 20/12)\n- Vốn 2 tỷ USD, công suất tối đa 100.000 xe/năm, ban đầu khoảng 200 người rồi tăng lên khoảng 1.000 (GenK 16:26 20/12)\n- Mục tiêu phát triển một mẫu xe trong khoảng 18 tháng, trong khi có mẫu hiện mất hơn 3 năm (GenK 16:26 20/12)\n- Doanh số Toyota ở Trung Quốc giảm 20% trong 10 tháng đầu 2026, dù hãng bán hơn 11 triệu xe toàn cầu năm ngoái (GenK 16:26 20/12)\n- Nhà máy chạy từ năm 2027; hãng mua linh kiện từ nhà cung cấp trong bán kính 90 phút lái xe, rời dần mô hình dựa vào Denso, Aisin (GenK 16:26 20/12)\n\nGóc nhìn: Bài học dùng được ngay là thời gian ra sản phẩm: mục tiêu khoảng 18 tháng so với hơn 3 năm. Nhà máy chỉ chạy từ 2027 nên chưa có kết quả để đánh giá.",
+   "tomTat": "Toyota dành 2 tỷ USD cho nhà máy xe điện Lexus gần Thượng Hải, công suất tối đa 100.000 xe/năm, chạy từ 2027. Mục tiêu ra một mẫu xe trong khoảng 18 tháng, trong khi có mẫu hiện mất hơn 3 năm.",
+   "noiDung": "Dữ kiện:\n- Toyota xây nhà máy Lexus mới gần Thượng Hải, dùng làm nơi thử thế hệ xe điện và cách sản xuất tiếp theo (GenK 16:26 20/12)\n- Vốn 2 tỷ USD, công suất tối đa 100.000 xe/năm, ban đầu khoảng 200 người rồi tăng lên khoảng 1.000 (GenK 16:26 20/12)\n- Mục tiêu phát triển một mẫu xe trong khoảng 18 tháng, trong khi có mẫu hiện mất hơn 3 năm (GenK 16:26 20/12)\n- Doanh số Toyota ở Trung Quốc giảm 20% trong 10 tháng đầu 2026, dù hãng bán hơn 11 triệu xe toàn cầu năm ngoái; BYD đã vượt Volkswagen thành hãng xe lớn nhất Trung Quốc (GenK 16:26 20/12)\n- Nhà máy chạy từ năm 2027; hãng mua linh kiện từ nhà cung cấp trong bán kính 90 phút lái xe, rời dần mô hình dựa vào Denso, Aisin (GenK 16:26 20/12)\n\nGóc nhìn: Bài học dùng được ngay là thời gian ra sản phẩm: mục tiêu khoảng 18 tháng trong khi có mẫu hiện mất hơn 3 năm. Nhà máy chỉ chạy từ 2027 nên chưa có kết quả để đánh giá.",
    "tao": 1797777058000,
    "baiId": "20261220-21h-08"
   },
@@ -36813,7 +36823,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Game nộp lên TapTap từ hơn 500 lên hơn 5.000, gần 4.000 có dùng AI; quảng cáo chuyển sang phim ngắn",
+   "tieuDe": "Game nộp lên TapTap từ hơn 500 lên hơn 5.000, gần 4.000 có dùng AI; một hãng làm quảng cáo thành phim ngắn",
    "tomTat": "Nửa đầu 2026, hơn 5.000 game được nộp lên TapTap, cùng kỳ năm trước hơn 500; gần 4.000 có dùng AI. Một game ước thu hơn 100 triệu NDT sau khi làm quảng cáo phim ngắn AI; bài không chứng minh nhờ phim.",
    "noiDung": "Dữ kiện:\n- Doanh thu thị trường game Trung Quốc 371,419 tỷ NDT, +5,88%; người chơi 687 triệu, +0,55%, đều so năm trước (Huxiu 14:16 20/12)\n- Nửa đầu 2026, hơn 5.000 game nộp lên TapTap, cùng kỳ năm trước hơn 500; gần 4.000 game có dùng AI (Huxiu 14:16 20/12)\n- Một hãng game (bài không nêu tên) làm quảng cáo thành phim ngắn AI nhiều tập; game ước thu hơn 100 triệu NDT trên di động toàn cầu tháng 10, +50% so tháng 9; bài không tách phần nào nhờ phim (Huxiu 14:16 20/12)\n- Gần 60% người được khảo sát thích quảng cáo game kiểu phim ngắn hoặc phim hoạt hình ngắn (Huxiu 14:16 20/12)\n- Sanqi Huyu: hơn 80% hình 2D ở khâu phát hành có AI hỗ trợ, khoảng 70% mẫu quảng cáo do AI tạo (hãng tự công bố) (Huxiu 14:16 20/12)\n\nGóc nhìn: Hơn 5.000 là game nộp lên, chưa phải game đã ra mắt. Doanh thu hơn 100 triệu NDT là ước của một hãng, bài không chứng minh nhờ phim ngắn.",
    "tao": 1797777058000,
@@ -36849,7 +36859,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bitcoin mất khoảng 46% trong năm 2026; quỹ ETF Bitcoin ở Mỹ bị rút 8,2 tỷ USD chỉ trong hơn một tháng",
+   "tieuDe": "Cập nhật: quỹ ETF Bitcoin ở Mỹ bị rút 8,2 tỷ USD trong hơn một tháng; giá giảm khoảng 46% từ đầu năm",
    "tomTat": "Giá Bitcoin quanh 46.000 USD, giảm khoảng 46% từ đầu năm. Từ 30/10 đến 4/12, nhà đầu tư rút 8,2 tỷ USD khỏi quỹ ETF Bitcoin ở Mỹ. Hai ngày 7 và 8/12 có khoảng 632 triệu USD quay lại.",
    "noiDung": "Dữ kiện:\n- Giá Bitcoin quanh 46.000 USD, giảm khoảng 46% từ đầu năm, tệ nhất kể từ 2022 (Tin nhanh CK 09:11 20/12)\n- Từ 30/10 đến 4/12, nhà đầu tư rút 8,2 tỷ USD khỏi quỹ ETF (quỹ hoán đổi danh mục) Bitcoin ở Mỹ; hai ngày 7 và 8/12 có khoảng 632 triệu USD quay lại (Tin nhanh CK 09:11 20/12)\n- Sàn Derive tính xác suất 74–81% Bitcoin dưới 50.000 USD ngày 25/12, nhưng chỉ khoảng 10–15% rơi dưới 40.000 USD (Tin nhanh CK 09:11 20/12)\n- Lý do bài nêu: Fed tăng lãi suất trong tháng 12 và báo hiệu tăng tiếp, cộng nỗi lo máy tính lượng tử phá được lớp mật mã của ví (Tin nhanh CK 09:11 20/12)\n- Nick Forster, CEO Derive, thấy người giao dịch nghiêng về kịch bản giá chịu áp lực kéo dài hơn là thêm một cú sập (Tin nhanh CK 09:11 20/12)\n\nGóc nhìn: Giá giảm mạnh là lúc lời mời \"gỡ lỗ\" có thể xuất hiện nhiều hơn. Điều đáng làm là cảnh báo người đọc, không phải đoán giá.",
    "tao": 1797777058000,
