@@ -265,7 +265,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Chi phí vốn: Goldman Sachs dự kiến hãng đám mây lớn của Mỹ vay 440 tỷ USD năm 2027. Nếu tranh vốn gay gắt hơn, bên cho vay có thể càng siết điều kiện với hãng AI như OpenAI.",
+       "t": "Chi phí vốn: Goldman dự kiến hãng đám mây lớn Mỹ vay 440 tỷ USD năm 2027. Theo người biết chuyện (bài sáng nay), bên cho vay muốn rút kỳ hạn nợ của OpenAI; nếu tranh vốn gay gắt, lãi vay có thể tăng.",
        "id": "20261221-21h-05"
       },
       {
@@ -273,8 +273,8 @@ window.TNO = {
        "id": "20261221-21h-11"
       },
       {
-       "t": "Chuỗi cung ứng: theo nguồn tin, một số khách của Huawei phải tự mang bộ nhớ HBM. Nếu thiếu kéo dài, các cụm máy AI dùng chip nội ở Trung Quốc có thể giao chậm và đắt hơn.",
-       "id": "20261221-21h-08"
+       "t": "Lãi suất: lợi suất trái phiếu Mỹ 10 năm đã vượt 5% hồi tháng 10, một lý do vay nhiều là đầu tư AI. Nếu lãi Mỹ còn cao, Trung Quốc có thể khó hạ lãi suất hơn vì lo tiền chảy ra ngoài.",
+       "id": "20261221-21h-11"
       }
      ]
     },
@@ -311,12 +311,8 @@ window.TNO = {
        "id": "20261221-21h-10"
       },
       {
-       "t": "Trong tháng này: đưa vào buổi học AI ca thực hành hỏi nhiều câu về một tài liệu dài trong cùng một cuộc trò chuyện.",
+       "t": "Tuần này: soạn cho buổi học AI một ca thực hành hỏi nhiều câu về một tài liệu dài trong cùng một cuộc trò chuyện.",
        "id": "20261221-21h-03"
-      },
-      {
-       "t": "Khi kiểm được LibTV dùng từ Việt Nam: thử một video chữ chạy 30 giây ở mức vừa, ghi số điểm tốn rồi mới tính giá.",
-       "id": "20261221-21h-07"
       }
      ]
     }
@@ -347,7 +343,7 @@ window.TNO = {
     "Thanh khoản"
    ],
    "nguon": "tinnhanhck",
-   "thoiGian": "2026-12-21T16:51:00+07:00",
+   "thoiGian": "2026-12-21T18:47:00+07:00",
    "dk": [
     "VN-Index đóng cửa 1.618,66, −24,67 điểm (−1,5%), thấp nhất gần 9 tháng, phiên giảm thứ 5 liên tiếp; HOSE có 270 mã giảm, 63 mã tăng (Tin nhanh CK 16:01 21/12; VnExpress 16:06 21/12)",
     "Khối ngoại bán ròng khoảng 765 tỷ trên HOSE; VJC bị bán ròng khoảng 525 tỷ, phần lớn qua thỏa thuận: 4,1 triệu cp, 533 tỷ, bình quân 130.000 đồng so với giá đóng cửa 137.500 đồng (Tin nhanh CK 16:51 21/12; VietnamBiz 15:56 21/12)",
@@ -378,7 +374,7 @@ window.TNO = {
      "huong": "giam"
     }
    ],
-   "gn": "Khoảng 525 tỷ trong số bán ròng khoảng 765 tỷ đồng nằm ở một mã, phần lớn qua thỏa thuận. Nhưng từ đầu năm khối ngoại đã bán ròng khoảng 5,4 tỷ USD trên HOSE, và phiên này có 270 mã giảm so với 63 mã tăng, nên không chỉ là chuyện của một mã. Dự báo một tháng tới vẫn giảm là ý kiến của Yuanta.",
+   "gn": "Khoảng 525 tỷ trong số bán ròng khoảng 765 tỷ đồng nằm ở một mã, phần lớn qua thỏa thuận. Nhưng từ đầu năm khối ngoại đã bán ròng khoảng 5,4 tỷ USD trên HOSE, và phiên này có 270 mã giảm so với 63 mã tăng, nên không chỉ là chuyện của một mã. Thanh khoản thấp so với giữa năm, dù tính cả thỏa thuận vẫn tăng 8,96% so với phiên trước. Dự báo một tháng tới vẫn giảm là ý kiến của Yuanta.",
    "cauHoi": {
     "xayRa": "VN-Index đóng cửa 21/12 ở 1.618,66, giảm 24,67 điểm (−1,5%), thấp nhất gần 9 tháng, phiên giảm thứ 5 liên tiếp. HOSE có 270 mã giảm, 63 mã tăng. Khối ngoại bán ròng khoảng 765 tỷ trên HOSE, riêng VJC khoảng 525 tỷ, phần lớn qua thỏa thuận.",
     "taiSao": "Theo bà Đỗ Minh Trang, Chuyên gia Kinh tế trưởng Chứng khoán ACB (ACBS): lãi huy động tăng làm gửi tiết kiệm hấp dẫn hơn; khối ngoại bán ròng và kinh tế thế giới bất định khiến tiền trong nước dè dặt.",
@@ -500,12 +496,12 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Ngày 21/12 Thủ tướng Lê Minh Hưng nói đưa thuế xăng dầu về 0 để giữ giá khiến ngân sách năm nay hụt thu trên 10 tỷ USD. Thủ tướng cũng nói hiệp định thương mại với Mỹ đã qua 7 vòng đàm phán chính thức nhưng chưa ký; Chính phủ sẽ thúc đẩy ký sớm. Bài không nêu mức thuế quan.",
     "taiSao": "Theo bài, thuế xăng dầu được đưa về 0 để giữ giá xăng dầu. Bài không nêu vì sao hiệp định chưa ký.",
-    "kinhTe": "Thuế xăng dầu về 0 giữ chi phí nhiên liệu của vận tải, sản xuất, nhưng làm thu ngân sách thấp hơn dự kiến trên 10 tỷ USD. Hiệp định với Mỹ chưa ký và mức thuế chưa nêu nên doanh nghiệp xuất khẩu sang Mỹ chưa có cơ sở tính giá dài hạn. Khối vốn nước ngoài chiếm trên 81% kim ngạch và nội địa hóa điện tử chỉ 5–10%, nên phần giá trị giữ lại trong nước còn mỏng.",
+    "kinhTe": "Thuế xăng dầu về 0 giữ chi phí nhiên liệu của vận tải, sản xuất, nhưng làm thu ngân sách thấp hơn dự kiến trên 10 tỷ USD. Hiệp định với Mỹ chưa ký và mức thuế sau khi ký chưa nêu nên doanh nghiệp xuất khẩu sang Mỹ chưa có cơ sở tính giá dài hạn. Khối vốn nước ngoài chiếm trên 81% kim ngạch và nội địa hóa điện tử chỉ 5–10%, nên phần giá trị giữ lại trong nước còn mỏng.",
     "huongLoi": [
      "Vận tải, sản xuất dùng nhiều xăng dầu: giá nhiên liệu được giữ nhờ thuế về 0"
     ],
     "batLoi": [
-     "Doanh nghiệp xuất khẩu sang Mỹ: chưa có mức thuế để tính giá và chốt đơn dài hạn",
+     "Doanh nghiệp xuất khẩu sang Mỹ: chưa biết mức thuế sau khi ký nên khó tính giá và chốt đơn dài hạn",
      "Ngân sách nhà nước: hụt thu trên 10 tỷ USD năm nay"
     ],
     "dongTien": "Nếu hiệp định được ký sớm và mức thuế rõ, đơn xuất khẩu sang Mỹ có thể được chốt dài hơn và vốn đầu tư sản xuất có thể tăng. Nếu chưa ký, doanh nghiệp có thể giữ đơn ngắn hạn và giữ tiền mặt. Nếu thuế xăng dầu còn ở mức 0, thu ngân sách còn thấp hơn dự kiến.",
@@ -618,13 +614,13 @@ window.TNO = {
      "Dự định: giá theo giá API",
      "Nhớ đệm 72 giờ, tác tử"
     ],
-    "vietNam": "Việc làm được trong tháng: soạn một ca thực hành cho buổi học AI, cho học viên hỏi nhiều câu về cùng một tài liệu dài trong một cuộc trò chuyện, thay vì mở cuộc mới mỗi câu, rồi ghi lại số lần phải dán lại tài liệu. Nhóm khách Việt Nam tương ứng: chủ doanh nghiệp cho nhân viên dùng AI đọc báo cáo dài. Nguồn không nói về Việt Nam.",
+    "vietNam": "Việc làm được ngay tuần này: soạn một ca thực hành cho buổi học AI, cho học viên hỏi nhiều câu về cùng một tài liệu dài trong một cuộc trò chuyện, thay vì mở cuộc mới mỗi câu, rồi ghi lại số lần phải dán lại tài liệu. Nhóm khách Việt Nam tương ứng: chủ doanh nghiệp cho nhân viên dùng AI đọc báo cáo dài. Nguồn không nói về Việt Nam.",
     "ruiRo": "Tin thu phí do LatePost đưa, hãng chưa nêu ngày mở, hạn mức miễn phí hay giá. Số nhớ đệm do hãng công bố. Bài chưa nói người trả tiền được thêm quyền lợi gì, cũng chưa nói người dùng chỉnh được gì ở nhớ đệm.",
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 80,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: tự thử cách hỏi liền một cuộc trò chuyện rồi viết thành ca thực hành. Chỗ khó: hãng chưa nêu giá nên chưa tính được tiền tiết kiệm."
+      "gt": 85,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: tự thử cách hỏi liền một cuộc trò chuyện rồi viết thành ca thực hành. Chỗ khó: hãng chưa nêu giá nên chưa tính được tiền tiết kiệm."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -638,8 +634,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 80,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: cần một tài liệu dài và vài câu hỏi nối tiếp. Chỗ khó: tính năng trả phí chưa mở nên chưa thử được phần tính tiền."
+      "gt": 90,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: chỉ cần một tài liệu dài và vài câu hỏi nối tiếp. Chỗ khó: tính năng trả phí chưa mở nên chưa thử được phần tính tiền."
      }
     ]
    },
@@ -810,7 +806,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Theo Debtwire, chính phủ và doanh nghiệp dự kiến phát hành 22.000 tỷ USD trái phiếu năm 2027, khoảng 17% GDP toàn cầu, so với 21.000 tỷ USD năm 2026. Theo Goldman Sachs, các hãng điện toán đám mây lớn của Mỹ dự kiến vay 440 tỷ USD, năm nay khoảng 300 tỷ USD.",
     "taiSao": "Theo bài, nguồn cung trái phiếu lớn vì cần bù thâm hụt ngân sách, chi quốc phòng và đầu tư AI.",
-    "kinhTe": "Nhu cầu vay kỷ lục của chính phủ và hãng AI làm vốn cạnh tranh hơn: ông RJ Gallo (Federated Hermes) cho rằng việc tranh nhau vốn là có thật và ảnh hưởng chi phí vay cả trong lẫn ngoài mảng AI. Bài nêu lãi suất có thể ở mức cao lâu hơn, bên vay yếu chịu thêm áp lực. Tin Nscale cho thấy hạ tầng AI xây bằng vốn vay có thể gặp điều kiện chặt về vốn và bàn giao. Bài không nói về Việt Nam.",
+    "kinhTe": "Nhu cầu vay kỷ lục của chính phủ và hãng AI làm vốn cạnh tranh hơn: ông RJ Gallo (Federated Hermes) cho rằng việc tranh nhau vốn là có thật và ảnh hưởng chi phí vay cả trong lẫn ngoài mảng AI. Bài nêu lãi suất có thể ở mức cao lâu hơn, bên vay yếu chịu thêm áp lực. Tin Nscale cho thấy hợp đồng hạ tầng AI có điều kiện về hạn vốn và hạn bàn giao. Bài không nói về Việt Nam.",
     "huongLoi": [
      "Người mua trái phiếu: ông Ales Koutny (Vanguard) thấy trái phiếu đang hấp dẫn hơn với người mua"
     ],
@@ -1086,7 +1082,7 @@ window.TNO = {
    "nguon": "cafebiz",
    "thoiGian": "2026-12-21T18:01:00+07:00",
    "dk": [
-    "Theo nguồn trong chuỗi cung ứng, Huawei muốn xuất xưởng hơn 2 triệu chip AI năm 2027, so với hơn 1 triệu năm 2026; Huawei chưa công bố trong bài (CafeBiz 18:01 21/12)",
+    "Theo nguồn trong chuỗi cung ứng, Huawei muốn xuất xưởng hơn 2 triệu chip AI năm 2027, so với hơn 1 triệu năm 2026; Huawei chưa công bố trong bài (CafeBiz dẫn New Straits Times 18:01 21/12)",
     "Chỗ nghẽn là bộ nhớ băng thông cao (HBM): một số khách doanh nghiệp được yêu cầu tự mang HBM đến lắp; hàng nội địa của CXMT được dự báo chưa đủ (CafeBiz 18:01 21/12)",
     "Vài dòng chip sắp ra có thể dùng HBM đời cũ (HBM2, HBM2E); chip làm trên dây chuyền 7 nanomet ở Thâm Quyến (CafeBiz 18:01 21/12)",
     "Theo bài, Huawei tăng nhanh vì Nvidia bị Mỹ siết xuất khẩu, để lại khoảng trống ở Trung Quốc (CafeBiz 18:01 21/12)"
@@ -1109,7 +1105,7 @@ window.TNO = {
      "huong": "ngang"
     }
    ],
-   "gn": "Đây là tin từ nguồn trong chuỗi cung ứng, Huawei chưa công bố trong bài; con số hơn 2 triệu là mục tiêu, chưa phải sản lượng. Điều chắc nhất trong bài là chỗ nghẽn: một số khách đang được yêu cầu tự mang HBM.",
+   "gn": "Đây là tin từ nguồn trong chuỗi cung ứng, Huawei chưa công bố trong bài; con số hơn 2 triệu là mục tiêu, chưa phải sản lượng. Cũng theo nguồn này, chỗ nghẽn là bộ nhớ: một số khách được yêu cầu tự mang HBM.",
    "cauHoi": {
     "xayRa": "Theo nguồn trong chuỗi cung ứng, Huawei muốn xuất xưởng hơn 2 triệu chip AI năm 2027, so với hơn 1 triệu năm 2026; Huawei chưa công bố trong bài. Một số khách doanh nghiệp được yêu cầu tự mang bộ nhớ băng thông cao (HBM) đến lắp.",
     "taiSao": "Theo bài, Huawei tăng nhanh vì Nvidia bị Mỹ siết xuất khẩu, để lại khoảng trống ở Trung Quốc. Chỗ nghẽn là HBM: hàng nội địa của CXMT được dự báo chưa đủ.",
@@ -1225,7 +1221,7 @@ window.TNO = {
    "coHoi": null,
    "baoCao": {
     "tomTat": "Theo tác giả bài ý kiến, hơn 11.000 trò chơi lên Steam trong tháng 11/2026, so với khoảng 1.900 mỗi tháng năm 2021. Steam hủy đợt giới thiệu trò mới đầu năm 2027 vì hàng chờ duyệt dài. Tác giả cho rằng AI làm khâu sản xuất rẻ đi, nên tiền dồn sang mua lượt xem.",
-    "dangQuanTam": "Khi ai cũng làm được hàng, tác giả nói tiền chuyển sang mua lượt xem; ông so với phim ngắn, nơi nhiều công ty chi mua lượt xem cao hơn hẳn chi làm phim. Doanh thu trung vị trò độc lập đã rơi từ 110.000 USD (2013) xuống 1.400 USD (2019), trước làn sóng AI.",
+    "dangQuanTam": "Khi ai cũng làm được hàng, tác giả nói tiền chuyển sang mua lượt xem; tác giả so với phim ngắn, nơi nhiều công ty chi mua lượt xem cao hơn hẳn chi làm phim. Doanh thu trung vị trò độc lập đã rơi từ 110.000 USD (2013) xuống 1.400 USD (2019), trước làn sóng AI.",
     "moHinh": [
      "Chơi thử xin ủng hộ sớm",
      "Hãng vốn bỏ bản chơi thử",
@@ -1366,8 +1362,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 80,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: cần ít nhất một khách có đủ đơn lặp để so. Chỗ khó: tách đơn đầu và đơn lặp trong báo cáo quảng cáo."
+      "gt": 85,
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: thêm một ô vào mẫu báo cáo của một khách. Chỗ khó: tách đơn đầu và đơn lặp nếu khách ghi đơn không đủ."
      }
     ]
    },
@@ -1570,7 +1566,6 @@ window.TNO = {
     "Sáu hãng đầu ngành lỗ ròng 24,977 tỷ NDT",
     "Các hãng có thể cắt đơn mua silic, thiết bị",
     "Nhà máy silic, thiết bị có thể giảm công suất",
-    "Lao động ở các nhà máy này có thể mất việc",
     "Địa phương có nhà máy có thể hụt thu ngân sách"
    ],
    "phien": "2026-12-21-21h",
@@ -1705,7 +1700,7 @@ window.TNO = {
     "China Mobile công bố danh sách đề cử trúng thầu đợt hai cho “siêu nút” AI, tức cụm nhiều chip nối với nhau để chạy như một máy, giai đoạn 2026–2027; Huakun Zhenyu (华鲲振宇, Tứ Xuyên) đứng thứ hai trong danh sách (36Kr khoảng 14:30 21/12)",
     "Phần của Huakun ở đợt này là 17,54%, khoảng 4,676 tỷ NDT chưa thuế; cộng hai đợt khoảng 8,8 tỷ NDT; danh sách mới ở bước công bố đề cử (36Kr khoảng 14:30 21/12)",
     "Một công ty khác, Tianyang (天阳科技), báo hợp đồng cho thuê sức mạnh tính toán 694 triệu NDT gồm thuế, mỗi đơn chạy liên tục 60 tháng, khách là Yunli Zhihui (云粒智慧) trả phí theo tháng; Tianyang nói hợp đồng cho doanh thu đều nhưng không ảnh hưởng lớn tới lãi năm nay (36Kr khoảng 14:30 21/12)",
-    "Ở Hàn Quốc, theo Korea Economic Daily, Samsung định chi ít nhất 20.000 tỷ won (khoảng 14,9 tỷ USD) làm dây chuyền bộ nhớ HBM4E, công suất cao nhất 160.000 tấn wafer mỗi tháng khi xong hết; đặt ở nhà máy P4, P5 tại Pyeongtaek và cải tạo một phần P3, bài không nêu ngày chạy (36Kr khoảng 14:30 21/12)"
+    "Ở Hàn Quốc, theo Korea Economic Daily, Samsung định chi ít nhất 20.000 tỷ won (khoảng 14,9 tỷ USD) làm dây chuyền bộ nhớ HBM4E, công suất cao nhất 160.000 tấm wafer mỗi tháng khi xong hết; đặt ở nhà máy P4, P5 tại Pyeongtaek và cải tạo một phần P3, bài không nêu ngày chạy (36Kr khoảng 14:30 21/12)"
    ],
    "bc": "Bài ghép ba tin nhanh của 36Kr về ba công ty khác nhau (Huakun Zhenyu, Tianyang, Samsung), không cộng dồn các số: Huakun bán máy, Tianyang cho thuê giờ máy.  Bài 18/12 đã nêu chip AI nội thiếu HBM.",
    "cs": [
@@ -36913,7 +36908,7 @@ window.TNO = {
   },
   {
    "id": "g3",
-   "text": "Trong tháng này: thử ca thực hành hỏi nhiều câu về một tài liệu dài trong cùng một cuộc trò chuyện AI."
+   "text": "Tuần này: thử ca thực hành hỏi nhiều câu về một tài liệu dài trong cùng một cuộc trò chuyện AI."
   }
  ],
  "cauHoiGoiY": [
@@ -36967,7 +36962,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: VN-Index đóng cửa 1.618,66 (−1,5%), thấp nhất gần 9 tháng; khối ngoại bán ròng HOSE khoảng 765 tỷ",
    "tomTat": "VN-Index đóng cửa 21/12 ở 1.618,66, −24,67 điểm, thấp nhất gần 9 tháng, phiên giảm thứ 5 liên tiếp. Khối ngoại bán ròng khoảng 765 tỷ trên HOSE, riêng VJC khoảng 525 tỷ, phần lớn qua thỏa thuận.",
-   "noiDung": "Dữ kiện:\n- VN-Index đóng cửa 1.618,66, −24,67 điểm (−1,5%), thấp nhất gần 9 tháng, phiên giảm thứ 5 liên tiếp; HOSE có 270 mã giảm, 63 mã tăng (Tin nhanh CK 16:01 21/12; VnExpress 16:06 21/12)\n- Khối ngoại bán ròng khoảng 765 tỷ trên HOSE; VJC bị bán ròng khoảng 525 tỷ, phần lớn qua thỏa thuận: 4,1 triệu cp, 533 tỷ, bình quân 130.000 đồng so với giá đóng cửa 137.500 đồng (Tin nhanh CK 16:51 21/12; VietnamBiz 15:56 21/12)\n- Từ đầu năm khối ngoại đã bán ròng khoảng 5,4 tỷ USD trên HOSE (Vietstock 16:47 và 18:47 21/12)\n- VN-Index thấp hơn đỉnh lịch sử giữa năm hơn 300 điểm (16%); cả phiên khoảng 15.000 tỷ, so với bình quân 25.000 tỷ/phiên hồi giữa năm (VnExpress 16:06 21/12)\n- Yuanta Việt Nam: P/E 10,4 lần so với trung bình 1 năm là 13,5 lần, dự báo một tháng tới vẫn giảm; bà Đỗ Minh Trang (ACBS) cho rằng lãi huy động tăng làm gửi tiết kiệm hấp dẫn hơn (VnExpress 16:06 21/12)\n\nGóc nhìn: Khoảng 525 tỷ trong số bán ròng khoảng 765 tỷ đồng nằm ở một mã, phần lớn qua thỏa thuận. Nhưng từ đầu năm khối ngoại đã bán ròng khoảng 5,4 tỷ USD trên HOSE, và phiên này có 270 mã giảm so với 63 mã tăng, nên không chỉ là chuyện của một mã. Dự báo một tháng tới vẫn giảm là ý kiến của Yuanta.",
+   "noiDung": "Dữ kiện:\n- VN-Index đóng cửa 1.618,66, −24,67 điểm (−1,5%), thấp nhất gần 9 tháng, phiên giảm thứ 5 liên tiếp; HOSE có 270 mã giảm, 63 mã tăng (Tin nhanh CK 16:01 21/12; VnExpress 16:06 21/12)\n- Khối ngoại bán ròng khoảng 765 tỷ trên HOSE; VJC bị bán ròng khoảng 525 tỷ, phần lớn qua thỏa thuận: 4,1 triệu cp, 533 tỷ, bình quân 130.000 đồng so với giá đóng cửa 137.500 đồng (Tin nhanh CK 16:51 21/12; VietnamBiz 15:56 21/12)\n- Từ đầu năm khối ngoại đã bán ròng khoảng 5,4 tỷ USD trên HOSE (Vietstock 16:47 và 18:47 21/12)\n- VN-Index thấp hơn đỉnh lịch sử giữa năm hơn 300 điểm (16%); cả phiên khoảng 15.000 tỷ, so với bình quân 25.000 tỷ/phiên hồi giữa năm (VnExpress 16:06 21/12)\n- Yuanta Việt Nam: P/E 10,4 lần so với trung bình 1 năm là 13,5 lần, dự báo một tháng tới vẫn giảm; bà Đỗ Minh Trang (ACBS) cho rằng lãi huy động tăng làm gửi tiết kiệm hấp dẫn hơn (VnExpress 16:06 21/12)\n\nGóc nhìn: Khoảng 525 tỷ trong số bán ròng khoảng 765 tỷ đồng nằm ở một mã, phần lớn qua thỏa thuận. Nhưng từ đầu năm khối ngoại đã bán ròng khoảng 5,4 tỷ USD trên HOSE, và phiên này có 270 mã giảm so với 63 mã tăng, nên không chỉ là chuyện của một mã. Thanh khoản thấp so với giữa năm, dù tính cả thỏa thuận vẫn tăng 8,96% so với phiên trước. Dự báo một tháng tới vẫn giảm là ý kiến của Yuanta.",
    "tao": 1797863856000,
    "baiId": "20261221-21h-01"
   },
@@ -37051,7 +37046,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Theo nguồn trong chuỗi cung ứng, Huawei nhắm hơn 2 triệu chip AI năm 2027; một số khách phải tự mang HBM",
    "tomTat": "Theo nguồn trong chuỗi cung ứng, Huawei muốn xuất xưởng hơn 2 triệu chip AI năm 2027, so với hơn 1 triệu năm 2026. Một số khách doanh nghiệp được yêu cầu tự mang bộ nhớ HBM đến lắp; Huawei chưa công bố trong bài.",
-   "noiDung": "Dữ kiện:\n- Theo nguồn trong chuỗi cung ứng, Huawei muốn xuất xưởng hơn 2 triệu chip AI năm 2027, so với hơn 1 triệu năm 2026; Huawei chưa công bố trong bài (CafeBiz 18:01 21/12)\n- Chỗ nghẽn là bộ nhớ băng thông cao (HBM): một số khách doanh nghiệp được yêu cầu tự mang HBM đến lắp; hàng nội địa của CXMT được dự báo chưa đủ (CafeBiz 18:01 21/12)\n- Vài dòng chip sắp ra có thể dùng HBM đời cũ (HBM2, HBM2E); chip làm trên dây chuyền 7 nanomet ở Thâm Quyến (CafeBiz 18:01 21/12)\n- Theo bài, Huawei tăng nhanh vì Nvidia bị Mỹ siết xuất khẩu, để lại khoảng trống ở Trung Quốc (CafeBiz 18:01 21/12)\n\nGóc nhìn: Đây là tin từ nguồn trong chuỗi cung ứng, Huawei chưa công bố trong bài; con số hơn 2 triệu là mục tiêu, chưa phải sản lượng. Điều chắc nhất trong bài là chỗ nghẽn: một số khách đang được yêu cầu tự mang HBM.",
+   "noiDung": "Dữ kiện:\n- Theo nguồn trong chuỗi cung ứng, Huawei muốn xuất xưởng hơn 2 triệu chip AI năm 2027, so với hơn 1 triệu năm 2026; Huawei chưa công bố trong bài (CafeBiz dẫn New Straits Times 18:01 21/12)\n- Chỗ nghẽn là bộ nhớ băng thông cao (HBM): một số khách doanh nghiệp được yêu cầu tự mang HBM đến lắp; hàng nội địa của CXMT được dự báo chưa đủ (CafeBiz 18:01 21/12)\n- Vài dòng chip sắp ra có thể dùng HBM đời cũ (HBM2, HBM2E); chip làm trên dây chuyền 7 nanomet ở Thâm Quyến (CafeBiz 18:01 21/12)\n- Theo bài, Huawei tăng nhanh vì Nvidia bị Mỹ siết xuất khẩu, để lại khoảng trống ở Trung Quốc (CafeBiz 18:01 21/12)\n\nGóc nhìn: Đây là tin từ nguồn trong chuỗi cung ứng, Huawei chưa công bố trong bài; con số hơn 2 triệu là mục tiêu, chưa phải sản lượng. Cũng theo nguồn này, chỗ nghẽn là bộ nhớ: một số khách được yêu cầu tự mang HBM.",
    "tao": 1797863856000,
    "baiId": "20261221-21h-08"
   },
@@ -37123,7 +37118,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "China Mobile mua siêu nút AI đợt hai: Huakun Zhenyu được đề cử 17,54%, khoảng 4,676 tỷ NDT chưa thuế",
    "tomTat": "China Mobile công bố danh sách đề cử trúng thầu đợt hai cho siêu nút AI 2026–2027; Huakun Zhenyu được đề cử 17,54%, khoảng 4,676 tỷ NDT chưa thuế, cộng hai đợt khoảng 8,8 tỷ NDT. Tianyang và Samsung là hai tin của hai công ty khác.",
-   "noiDung": "Dữ kiện:\n- China Mobile công bố danh sách đề cử trúng thầu đợt hai cho “siêu nút” AI, tức cụm nhiều chip nối với nhau để chạy như một máy, giai đoạn 2026–2027; Huakun Zhenyu (华鲲振宇, Tứ Xuyên) đứng thứ hai trong danh sách (36Kr khoảng 14:30 21/12)\n- Phần của Huakun ở đợt này là 17,54%, khoảng 4,676 tỷ NDT chưa thuế; cộng hai đợt khoảng 8,8 tỷ NDT; danh sách mới ở bước công bố đề cử (36Kr khoảng 14:30 21/12)\n- Một công ty khác, Tianyang (天阳科技), báo hợp đồng cho thuê sức mạnh tính toán 694 triệu NDT gồm thuế, mỗi đơn chạy liên tục 60 tháng, khách là Yunli Zhihui (云粒智慧) trả phí theo tháng; Tianyang nói hợp đồng cho doanh thu đều nhưng không ảnh hưởng lớn tới lãi năm nay (36Kr khoảng 14:30 21/12)\n- Ở Hàn Quốc, theo Korea Economic Daily, Samsung định chi ít nhất 20.000 tỷ won (khoảng 14,9 tỷ USD) làm dây chuyền bộ nhớ HBM4E, công suất cao nhất 160.000 tấn wafer mỗi tháng khi xong hết; đặt ở nhà máy P4, P5 tại Pyeongtaek và cải tạo một phần P3, bài không nêu ngày chạy (36Kr khoảng 14:30 21/12)\n\nGóc nhìn: Ba con số của ba công ty khác nhau không cộng với nhau: Huakun bán máy, Tianyang cho thuê giờ máy, Samsung chi cho dây chuyền bộ nhớ. Danh sách của China Mobile mới là đề cử, chưa phải hợp đồng. Số của Samsung do báo Hàn nêu và bài không nêu ngày dây chuyền chạy.",
+   "noiDung": "Dữ kiện:\n- China Mobile công bố danh sách đề cử trúng thầu đợt hai cho “siêu nút” AI, tức cụm nhiều chip nối với nhau để chạy như một máy, giai đoạn 2026–2027; Huakun Zhenyu (华鲲振宇, Tứ Xuyên) đứng thứ hai trong danh sách (36Kr khoảng 14:30 21/12)\n- Phần của Huakun ở đợt này là 17,54%, khoảng 4,676 tỷ NDT chưa thuế; cộng hai đợt khoảng 8,8 tỷ NDT; danh sách mới ở bước công bố đề cử (36Kr khoảng 14:30 21/12)\n- Một công ty khác, Tianyang (天阳科技), báo hợp đồng cho thuê sức mạnh tính toán 694 triệu NDT gồm thuế, mỗi đơn chạy liên tục 60 tháng, khách là Yunli Zhihui (云粒智慧) trả phí theo tháng; Tianyang nói hợp đồng cho doanh thu đều nhưng không ảnh hưởng lớn tới lãi năm nay (36Kr khoảng 14:30 21/12)\n- Ở Hàn Quốc, theo Korea Economic Daily, Samsung định chi ít nhất 20.000 tỷ won (khoảng 14,9 tỷ USD) làm dây chuyền bộ nhớ HBM4E, công suất cao nhất 160.000 tấm wafer mỗi tháng khi xong hết; đặt ở nhà máy P4, P5 tại Pyeongtaek và cải tạo một phần P3, bài không nêu ngày chạy (36Kr khoảng 14:30 21/12)\n\nGóc nhìn: Ba con số của ba công ty khác nhau không cộng với nhau: Huakun bán máy, Tianyang cho thuê giờ máy, Samsung chi cho dây chuyền bộ nhớ. Danh sách của China Mobile mới là đề cử, chưa phải hợp đồng. Số của Samsung do báo Hàn nêu và bài không nêu ngày dây chuyền chạy.",
    "tao": 1797863856000,
    "baiId": "20261221-21h-14"
   },
@@ -37561,7 +37556,7 @@ window.TNO = {
    "icon": "chart",
    "text": "Cập nhật: VN-Index đóng cửa 1.618,66, giảm phiên thứ 5",
    "link": "bai-viet.html?id=20261221-21h-01",
-   "thoiGian": "2026-12-21T16:51:00+07:00"
+   "thoiGian": "2026-12-21T18:47:00+07:00"
   },
   {
    "id": "n3",
