@@ -273,7 +273,7 @@ window.TNO = {
        "id": "20261221-07h-10"
       },
       {
-       "t": "Chi phí: bài 20/12 nêu giá hợp đồng thanh nhớ máy chủ tháng 9 cao hơn nhiều so một năm trước. Nếu linh kiện Việt Nam nhập về cũng đắt theo, kim ngạch nhập khẩu có thể phình lên theo giá.",
+       "t": "Chi phí: giá hợp đồng thanh nhớ máy chủ tháng 9 cao hơn nhiều so một năm trước, giá giao ngay giữa tháng 12 đã giảm. Nếu giá hợp đồng giảm theo, sức ép lên kim ngạch nhập linh kiện có thể dịu bớt.",
        "id": "20261221-07h-01"
       }
      ]
@@ -379,7 +379,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261220-14h-06",
-     "ly": "Chi phí: bài 20/12 nêu giá hợp đồng thanh nhớ máy chủ tháng 9 cao hơn nhiều so một năm trước; nếu linh kiện Việt Nam nhập về cũng đắt theo, kim ngạch nhập khẩu có thể phình lên theo giá."
+     "ly": "Chi phí: giá hợp đồng thanh nhớ máy chủ tháng 9 cao hơn nhiều so một năm trước (bài 20/12), nhưng giá giao ngay giữa tháng 12 đã giảm (bài 18/12); nếu giá hợp đồng giảm theo, sức ép lên kim ngạch nhập linh kiện có thể dịu bớt."
     }
    ],
    "tk": [
@@ -773,7 +773,7 @@ window.TNO = {
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 90,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: một phiếu một trang hỏi dự án AI đổi được đơn hàng hay chi phí nào."
+      "ly": "Chấm cho việc làm phiếu, không chấm việc rót vốn robot: làm được ngay tuần này bằng thứ anh đang có, một trang câu hỏi về đơn hàng và chi phí."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -788,7 +788,7 @@ window.TNO = {
      {
       "ten": "Dễ thử nghiệm",
       "gt": 90,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: đưa phiếu cho vài chủ doanh nghiệp quen dùng thử."
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: đưa phiếu cho vài chủ doanh nghiệp quen; chỗ khó là họ có chịu ghi số thật không."
      }
     ]
    },
@@ -885,7 +885,7 @@ window.TNO = {
      "Nhà máy nhiệt điện than và tuabin khí chu trình hỗn hợp: doanh thu và khả năng thu hồi vốn có thể giảm nếu giá trần thấp đi"
     ],
     "dongTien": "Nếu thông số không sát thực tế kéo giá trần xuống như Petrovietnam cảnh báo, vốn mới có thể ít chảy vào nhiệt điện than và điện khí; nếu các bên thống nhất được thông số, vốn có thể đỡ dè dặt.",
-    "coHoi": "Bài giải thích ngắn khung giá điện cho nhà xưởng: khung giá là gì, ai lập, vì sao EVN và NSMO bất đồng, nhà xưởng cần theo dõi điều gì khi hợp đồng điện được đàm phán."
+    "coHoi": "Mẫu câu lệnh AI “hai bên nói gì”: đưa một đề xuất chính sách, nhờ AI lập bảng ý kiến EVN, Petrovietnam, Bộ Công Thương; dùng làm bài tập đọc tài liệu trong khoá."
    },
    "chuoi": [
     "Petrovietnam cảnh báo giá trần phát điện giảm khoảng 7–10%",
@@ -909,10 +909,11 @@ window.TNO = {
    "tieuDe": "Hàn Quốc: 87,9% trong 662 doanh nghiệp được hỏi thích “tân binh đã có kinh nghiệm”, theo khảo sát Saramin",
    "tieuDeNgan": "Hàn Quốc: 87,9% trong 662 doanh nghiệp thích người có kinh nghiệm",
    "phuDe": "Doanh nghiệp ưa người có kinh nghiệm thì người mới khó kiếm chỗ học việc; chủ doanh nghiệp nhỏ có thể là bên chịu dạy.",
-   "tomTat": "Theo Ngân hàng Trung ương Hàn Quốc, khả năng thanh niên 23–28 tuổi lên vị trí dài hạn ở công ty lớn giảm từ khoảng 3,5% xuống 1,6% mỗi năm. Trong 662 doanh nghiệp Saramin hỏi, 87,9% thích người đã đi làm. Bài đăng lại từ WeChat.",
+   "tomTat": "Theo ước tính của Ngân hàng Trung ương Hàn Quốc, xác suất thanh niên 23–28 tuổi từ công ty nhỏ lên vị trí dài hạn ở công ty lớn giảm từ khoảng 3,5% xuống 1,6% mỗi năm. Trong 662 doanh nghiệp được hỏi, 87,9% thích người đã đi làm.",
    "vung": "qt",
    "chuDe": [
-    "cong-nghe"
+    "cong-nghe",
+    "vi-mo"
    ],
    "nhan": "Báo cáo nghiên cứu",
    "the": [
@@ -923,7 +924,7 @@ window.TNO = {
    "nguon": "huxiu",
    "thoiGian": "2026-12-21T00:49:00+07:00",
    "dk": [
-    "Theo Ngân hàng Trung ương Hàn Quốc, khả năng mỗi năm thanh niên 23–28 tuổi lên vị trí dài hạn ở công ty lớn giảm từ khoảng 3,5% (2014–2019) xuống 1,6% (2023–2024); hai kỳ khảo sát đổi mẫu, 1,6% không phải tỷ lệ trúng tuyển (Huxiu 00:49 21/12)",
+    "Theo ước tính của Ngân hàng Trung ương Hàn Quốc, xác suất mỗi năm thanh niên 23–28 tuổi đã rời trường chuyển từ việc ở công ty nhỏ lên vị trí dài hạn ở công ty lớn giảm từ khoảng 3,5% (2014–2019) xuống 1,6% (2023–2024); hai kỳ khảo sát đổi mẫu, 1,6% không phải tỷ lệ trúng tuyển (Huxiu 00:49 21/12)",
     "Trong 662 doanh nghiệp Saramin hỏi (10/2025), 87,9% thích người đã đi làm; kinh nghiệm lý tưởng bình quân 1,9 năm (Huxiu 00:49 21/12)",
     "Việc làm thanh niên 15–29 tuổi tháng 11/2026 còn 3,345 triệu, giảm 146.000 so cùng kỳ, giảm 49 tháng liên tiếp (Huxiu 00:49 21/12)",
     "Theo Ngân hàng Trung ương (8/2026), từ 6/2022 tới 6/2026 việc làm thanh niên giảm ròng 285.000, trong đó 268.000 ở ngành phơi nhiễm AI cao; tác giả nhắc chưa đủ để quy hết cho AI (Huxiu 00:49 21/12)",
@@ -937,7 +938,7 @@ window.TNO = {
      "huong": "ngang"
     },
     {
-     "ten": "Khả năng thanh niên 23–28 tuổi lên công ty lớn mỗi năm (ước tính của Ngân hàng Trung ương)",
+     "ten": "Xác suất mỗi năm từ công ty nhỏ lên công ty lớn, 23–28 tuổi (ước tính của Ngân hàng Trung ương)",
      "gt": "1,6% (từ khoảng 3,5%)",
      "huong": "giam"
     },
@@ -954,7 +955,7 @@ window.TNO = {
    ],
    "gn": "Đây là bộ số của Hàn Quốc từ bài đăng lại; dùng làm bối cảnh cho chủ doanh nghiệp, không dùng để nói AI đã lấy mất việc của người mới.",
    "baoCao": {
-    "tomTat": "Theo Ngân hàng Trung ương Hàn Quốc, khả năng thanh niên 23–28 tuổi lên vị trí dài hạn ở công ty lớn giảm từ khoảng 3,5% xuống 1,6% mỗi năm. Trong 662 doanh nghiệp Saramin hỏi, 87,9% thích người đã đi làm. Bài đăng lại từ WeChat; chưa thể quy hết cho AI.",
+    "tomTat": "Theo ước tính của Ngân hàng Trung ương Hàn Quốc, xác suất thanh niên 23–28 tuổi từ công ty nhỏ lên vị trí dài hạn ở công ty lớn giảm từ khoảng 3,5% xuống 1,6% mỗi năm. Trong 662 doanh nghiệp được hỏi, 87,9% thích người đã đi làm. Bài đăng lại từ WeChat; chưa thể quy hết cho AI.",
     "dangQuanTam": "Nếu mọi doanh nghiệp đều muốn người có hai năm kinh nghiệm, ai cho người trẻ hai năm đầu tiên? Tác giả bài đặt câu hỏi này và nhắc xu hướng chuộng người có kinh nghiệm có từ trước ChatGPT.",
     "moHinh": [
      "Đào tạo miễn phí một năm",
@@ -1079,7 +1080,7 @@ window.TNO = {
     "taiSao": "Theo Maybank, áp lực bán tạm dịu trong tháng 8 và 9 nhờ kỳ vọng nâng hạng FTSE, sau đó vốn ngoại lại rút; lãi suất cao gây sức ép lên dòng vốn.",
     "kinhTe": "Vốn ngoại rút mạnh nhất khỏi ngân hàng, bất động sản nhà ở và công nghệ thông tin. Nếu lãi suất còn cao, dòng vốn ngoại có thể khó quay lại nhanh. Thép được mua dù lợi nhuận 2027 dự báo chỉ tăng 0,5%.",
     "huongLoi": [
-     "Ngành thép: còn người mua ngoại, nhưng lợi nhuận 2027 dự báo gần như đi ngang"
+     "Ngành thép: huy động vốn qua cổ phiếu có thể đỡ khó hơn nhóm bị bán ròng, dù lợi nhuận 2027 dự báo chỉ +0,5%"
     ],
     "batLoi": [
      "Ngân hàng, bất động sản nhà ở, công nghệ thông tin: huy động vốn mới qua cổ phiếu có thể khó hơn"
@@ -1103,10 +1104,10 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "capNhat": false,
-   "tieuDe": "Vingroup đề nghị mua khoảng 550 MW từ Nhơn Trạch 3&4; điện khí LNG chờ cơ chế bán trực tiếp",
+   "tieuDe": "Vingroup từng đề nghị mua khoảng 550 MW từ Nhơn Trạch 3&4; điện khí LNG chờ cơ chế bán trực tiếp",
    "tieuDeNgan": "Điện khí LNG chờ cơ chế bán điện trực tiếp",
    "phuDe": "Khách dùng điện lớn và nhà máy điện khí LNG đang chờ khung pháp lý chung để mua bán điện trực tiếp.",
-   "tomTat": "Cơ chế mua bán điện trực tiếp (DPPA) hiện chỉ áp cho năng lượng tái tạo trên 10 MW. Vingroup đề nghị mua khoảng 550 MW từ Nhơn Trạch 3&4; Luật Điện lực (sửa đổi) hiệu lực 1/6/2027.",
+   "tomTat": "Cơ chế mua bán điện trực tiếp (DPPA) hiện chỉ áp cho năng lượng tái tạo trên 10 MW. Khoảng 5 tháng trước, Vingroup đề nghị mua khoảng 550 MW từ Nhơn Trạch 3&4; Luật Điện lực (sửa đổi) hiệu lực 1/6/2027.",
    "vung": "vn",
    "chuDe": [
     "vi-mo"
@@ -1167,7 +1168,7 @@ window.TNO = {
    ],
    "coHoi": null,
    "cauHoi": {
-    "xayRa": "Vingroup đề nghị mua khoảng 550 MW từ Nhơn Trạch 3&4 để cấp điện cho Cần Giờ. TP HCM đã cho phép nhà máy điện khí LNG bán điện trực tiếp qua lưới riêng; ở cấp quốc gia, DPPA hiện chỉ áp cho năng lượng tái tạo trên 10 MW.",
+    "xayRa": "Khoảng 5 tháng trước, Vingroup gửi văn bản đề nghị mua khoảng 550 MW từ Nhơn Trạch 3&4 để cấp điện cho Cần Giờ. TP HCM đã cho phép nhà máy điện khí LNG bán điện trực tiếp qua lưới riêng; ở cấp quốc gia, DPPA hiện chỉ áp cho năng lượng tái tạo trên 10 MW.",
     "taiSao": "Theo nguồn, vì nhu cầu điện lớn, ổn định từ trung tâm dữ liệu, bán dẫn, AI. Doanh nghiệp đã kiến nghị Bộ Công Thương đưa điện khí LNG vào đối tượng DPPA.",
     "kinhTe": "Nếu điện khí LNG được bán trực tiếp, nhà máy có thêm đầu ra ngoài kênh mua buôn, khách lớn có thêm nguồn điện ổn định. Việc này phụ thuộc văn bản hướng dẫn Luật Điện lực (sửa đổi), hiệu lực 1/6/2027.",
     "huongLoi": [
@@ -1178,10 +1179,10 @@ window.TNO = {
      "Đơn vị bán lẻ điện hiện hữu: khách lớn có thể chuyển sang mua trực tiếp"
     ],
     "dongTien": "Nếu cơ chế bán trực tiếp được mở cho điện khí LNG, vốn có thể chảy nhiều hơn vào dự án LNG có sẵn khách lớn; nếu chưa có khung chung, dự án có thể vẫn dựa vào cơ chế địa phương như TP HCM.",
-    "coHoi": "Video AI giải thích cơ chế mua điện trực tiếp cho khu công nghiệp: lấy ví dụ 550 MW cho Cần Giờ để giải thích bên mua, bên bán và lưới riêng."
+    "coHoi": "Ca thực hành AI trong lớp chủ doanh nghiệp: dán văn bản về mua điện trực tiếp, nhờ AI tách điều kiện, bên tham gia và câu cần hỏi luật sư."
    },
    "chuoi": [
-    "Vingroup đề nghị mua khoảng 550 MW từ Nhơn Trạch 3&4",
+    "Vingroup từng đề nghị mua khoảng 550 MW điện khí LNG",
     "Nếu được duyệt, nhà máy LNG có thể có khách lớn",
     "Ngân hàng có thể dễ cho vay dự án LNG hơn",
     "Chủ đầu tư điện khí LNG có thể đẩy nhanh tiến độ"
@@ -1392,8 +1393,8 @@ window.TNO = {
    },
    "lienHe": [
     {
-     "id": "20261218-21h-08",
-     "ly": "Chi phí: bài 18/12 nêu giá RAM giao ngay giảm giữa tháng 12; nếu giảm tiếp trong lúc khách ET5T chờ xe, áp lực giá linh kiện lên mức giá Nio đã báo trước có thể nhẹ hơn."
+     "id": "20261219-14h-14",
+     "ly": "Cạnh tranh: bài 19/12 nêu xe liên doanh ở Trung Quốc bán ít đi; nếu các hãng này giảm giá để giữ khách, người đã đặt cọc ET5T có thể rút cọc trong ba tháng rưỡi chờ."
     }
    ],
    "tk": [
@@ -1410,7 +1411,7 @@ window.TNO = {
    ],
    "phien": "2026-12-21-07h",
    "lq": [
-    "20261218-21h-08"
+    "20261219-14h-14"
    ]
   },
   {
@@ -1424,10 +1425,10 @@ window.TNO = {
    "tomTat": "Valve thêm Việt Nam vào danh sách thu thuế giá trị gia tăng 10% từ 4/1/2027, thuế đã gồm trong giá bán. Steam vẫn bị chặn từ tháng 5/2024; Valve chưa công bố đổi giá cho người dùng Việt.",
    "vung": "vn",
    "chuDe": [
-    "cong-nghe",
-    "tai-chinh"
+    "vi-mo",
+    "cong-nghe"
    ],
-   "nhan": "Công nghệ AI",
+   "nhan": "Kinh tế vĩ mô",
    "the": [
     "Steam",
     "Thuế VAT",
@@ -1494,9 +1495,9 @@ window.TNO = {
    },
    "chuoi": [
     "Valve ghi thu thuế 10% ở Việt Nam từ 4/1/2027",
-    "Nhà làm game bán qua Steam có thể nhận ít hơn",
-    "Nhà làm game có thể nâng giá hoặc tìm kênh bán thêm",
-    "Studio game Việt có thể tăng chi cho giới thiệu"
+    "Nếu giữ giá, nhà làm game có thể nhận ít hơn",
+    "Nhà làm game có thể nâng giá bán ở Việt Nam",
+    "Người chơi Việt có thể mua ít game hơn"
    ],
    "phien": "2026-12-21-07h",
    "lq": [
@@ -1575,21 +1576,21 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Trong báo cáo ngày 7/12, J.P. Morgan hạ dự báo bạc bình quân 2027 còn 50,5 USD/ounce, thấp hơn 41,1% so với dự báo tháng 5. Ngân hàng dự báo vàng bình quân 2027 là 4.100 USD/ounce.",
     "taiSao": "Theo bài, nhu cầu bạc từ điện mặt trời năm 2026 có thể giảm khoảng 30%, và Viện Bạc dự báo nhu cầu công nghiệp toàn cầu giảm 3%. J.P. Morgan cũng giả định Fed tăng lãi suất đến tháng 3/2027, lên 4,5–4,75%.",
-    "kinhTe": "Bạc là nguyên liệu của ngành điện mặt trời, nên dự báo giá thấp hơn có thể làm chi phí kim loại của ngành nhẹ hơn. Nếu Fed tăng lãi suất như giả định, bài nêu bạc có nguy cơ giảm sâu hơn vàng.",
+    "kinhTe": "Bạc là nguyên liệu của ngành điện mặt trời, nên dự báo thấp hơn có thể làm hãng trong ngành sửa kế hoạch chi phí. Nguồn không so dự báo với giá bạc hiện tại, nên chưa kết luận được chi phí sẽ giảm.",
     "huongLoi": [
-     "Ngành điện mặt trời: chi phí nguyên liệu bạc có thể nhẹ hơn nếu dự báo đúng"
+     "Ngành điện mặt trời: có thể có thêm thời gian đàm phán giá bạc nếu dự báo đúng"
     ],
     "batLoi": [
-     "Doanh nghiệp khai thác, kinh doanh bạc: giá bình quân dự báo thấp hơn dự báo tháng 5 khoảng 41,1%"
+     "Doanh nghiệp khai thác, kinh doanh bạc: có thể khó chốt hợp đồng dài hạn ở giá cao"
     ],
     "dongTien": "Nếu Fed tăng lãi suất như giả định, dòng tiền có thể nghiêng sang tài sản có lãi suất hơn là vàng, bạc không sinh lãi; nếu lãi suất dừng, kim loại quý có thể bớt áp lực.",
     "coHoi": "Bài fanpage giải thích vì sao dự báo giá đổi nhiều lần (dự báo của cùng một ngân hàng đổi từ tháng 5 sang tháng 8 rồi tháng 12) và cách lập kịch bản cao, thấp cho chủ doanh nghiệp."
    },
    "chuoi": [
     "J.P. Morgan hạ dự báo bạc bình quân 2027 còn 50,5 USD/ounce",
-    "Nếu đúng, hãng pin mặt trời có thể bớt chi phí bạc",
-    "Hãng có thể chào giá tấm pin mềm hơn",
-    "Nhà lắp điện mặt trời có thể giảm chi phí đầu vào"
+    "Hãng pin mặt trời có thể sửa kế hoạch chi phí",
+    "Hãng có thể bớt gấp ký mua bạc giá cố định",
+    "Bên bán bạc có thể khó chốt hợp đồng dài hạn"
    ],
    "phien": "2026-12-21-07h",
    "lq": [
@@ -33494,8 +33495,8 @@ window.TNO = {
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Hàn Quốc: 87,9% trong 662 doanh nghiệp được hỏi thích “tân binh đã có kinh nghiệm”, theo khảo sát Saramin",
-   "tomTat": "Theo Ngân hàng Trung ương Hàn Quốc, khả năng thanh niên 23–28 tuổi lên vị trí dài hạn ở công ty lớn giảm từ khoảng 3,5% xuống 1,6% mỗi năm. Trong 662 doanh nghiệp Saramin hỏi, 87,9% thích người đã đi làm. Bài đăng lại từ WeChat.",
-   "noiDung": "Dữ kiện:\n- Theo Ngân hàng Trung ương Hàn Quốc, khả năng mỗi năm thanh niên 23–28 tuổi lên vị trí dài hạn ở công ty lớn giảm từ khoảng 3,5% (2014–2019) xuống 1,6% (2023–2024); hai kỳ khảo sát đổi mẫu, 1,6% không phải tỷ lệ trúng tuyển (Huxiu 00:49 21/12)\n- Trong 662 doanh nghiệp Saramin hỏi (10/2025), 87,9% thích người đã đi làm; kinh nghiệm lý tưởng bình quân 1,9 năm (Huxiu 00:49 21/12)\n- Việc làm thanh niên 15–29 tuổi tháng 11/2026 còn 3,345 triệu, giảm 146.000 so cùng kỳ, giảm 49 tháng liên tiếp (Huxiu 00:49 21/12)\n- Theo Ngân hàng Trung ương (8/2026), từ 6/2022 tới 6/2026 việc làm thanh niên giảm ròng 285.000, trong đó 268.000 ở ngành phơi nhiễm AI cao; tác giả nhắc chưa đủ để quy hết cho AI (Huxiu 00:49 21/12)\n- Học viện SSAFY của Samsung (từ 2018): học miễn phí một năm, trợ cấp 1 triệu won/tháng; 13 khoá đầu khoảng 11.000 người, 9.396 người có việc (Huxiu 00:49 21/12)\n\nGóc nhìn: Đây là bộ số của Hàn Quốc từ bài đăng lại; dùng làm bối cảnh cho chủ doanh nghiệp, không dùng để nói AI đã lấy mất việc của người mới.",
+   "tomTat": "Theo ước tính của Ngân hàng Trung ương Hàn Quốc, xác suất thanh niên 23–28 tuổi từ công ty nhỏ lên vị trí dài hạn ở công ty lớn giảm từ khoảng 3,5% xuống 1,6% mỗi năm. Trong 662 doanh nghiệp được hỏi, 87,9% thích người đã đi làm.",
+   "noiDung": "Dữ kiện:\n- Theo ước tính của Ngân hàng Trung ương Hàn Quốc, xác suất mỗi năm thanh niên 23–28 tuổi đã rời trường chuyển từ việc ở công ty nhỏ lên vị trí dài hạn ở công ty lớn giảm từ khoảng 3,5% (2014–2019) xuống 1,6% (2023–2024); hai kỳ khảo sát đổi mẫu, 1,6% không phải tỷ lệ trúng tuyển (Huxiu 00:49 21/12)\n- Trong 662 doanh nghiệp Saramin hỏi (10/2025), 87,9% thích người đã đi làm; kinh nghiệm lý tưởng bình quân 1,9 năm (Huxiu 00:49 21/12)\n- Việc làm thanh niên 15–29 tuổi tháng 11/2026 còn 3,345 triệu, giảm 146.000 so cùng kỳ, giảm 49 tháng liên tiếp (Huxiu 00:49 21/12)\n- Theo Ngân hàng Trung ương (8/2026), từ 6/2022 tới 6/2026 việc làm thanh niên giảm ròng 285.000, trong đó 268.000 ở ngành phơi nhiễm AI cao; tác giả nhắc chưa đủ để quy hết cho AI (Huxiu 00:49 21/12)\n- Học viện SSAFY của Samsung (từ 2018): học miễn phí một năm, trợ cấp 1 triệu won/tháng; 13 khoá đầu khoảng 11.000 người, 9.396 người có việc (Huxiu 00:49 21/12)\n\nGóc nhìn: Đây là bộ số của Hàn Quốc từ bài đăng lại; dùng làm bối cảnh cho chủ doanh nghiệp, không dùng để nói AI đã lấy mất việc của người mới.",
    "tao": 1797812960000,
    "baiId": "20261221-07h-07"
   },
@@ -33517,8 +33518,8 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Vingroup đề nghị mua khoảng 550 MW từ Nhơn Trạch 3&4; điện khí LNG chờ cơ chế bán trực tiếp",
-   "tomTat": "Cơ chế mua bán điện trực tiếp (DPPA) hiện chỉ áp cho năng lượng tái tạo trên 10 MW. Vingroup đề nghị mua khoảng 550 MW từ Nhơn Trạch 3&4; Luật Điện lực (sửa đổi) hiệu lực 1/6/2027.",
+   "tieuDe": "Vingroup từng đề nghị mua khoảng 550 MW từ Nhơn Trạch 3&4; điện khí LNG chờ cơ chế bán trực tiếp",
+   "tomTat": "Cơ chế mua bán điện trực tiếp (DPPA) hiện chỉ áp cho năng lượng tái tạo trên 10 MW. Khoảng 5 tháng trước, Vingroup đề nghị mua khoảng 550 MW từ Nhơn Trạch 3&4; Luật Điện lực (sửa đổi) hiệu lực 1/6/2027.",
    "noiDung": "Dữ kiện:\n- Cơ chế mua bán điện trực tiếp (DPPA) hiện chỉ áp cho dự án năng lượng tái tạo trên 10 MW; TP HCM đã cho phép nhà máy điện khí LNG bán điện trực tiếp qua lưới riêng theo Nghị quyết 47/2026/NQ-HĐND ngày 22/9/2026 (VietnamBiz 21:12 20/12)\n- Khoảng 5 tháng trước, Vingroup gửi văn bản đề nghị mua khoảng 550 MW từ Nhơn Trạch 3&4 để cấp điện cho Cần Giờ (VietnamBiz 21:12 20/12)\n- Đối tác SK Innovation (Hàn Quốc) của dự án LNG Quỳnh Lập cũng muốn có cơ chế này (VietnamBiz 21:12 20/12)\n- Ông Nguyễn Duy Giang, Phó Tổng Giám đốc PV Power kiêm Chủ tịch Điện LNG Quỳnh Lập: địa phương gỡ được một phần nhưng cần khung pháp lý thống nhất ở trung ương (VietnamBiz 21:12 20/12)\n- Luật Điện lực (sửa đổi) có hiệu lực 1/6/2027; doanh nghiệp chờ văn bản hướng dẫn đi kèm (VietnamBiz 21:12 20/12)\n\nGóc nhìn: TP HCM mở được một phần; muốn điện khí LNG bán trực tiếp ở nơi khác vẫn cần khung chung ở trung ương và văn bản hướng dẫn luật mới.",
    "tao": 1797812960000,
    "baiId": "20261221-07h-09"
