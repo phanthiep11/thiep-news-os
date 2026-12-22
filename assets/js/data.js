@@ -235,6 +235,10 @@ window.TNO = {
       {
        "t": "OpenAI mở Voyager cho khách được duyệt dùng mô hình chưa phát hành. Theo số OpenAI công bố, GPT-Ada đạt 91% ở một bài thử viết phần mềm.",
        "id": "20261222-07h-10"
+      },
+      {
+       "t": "Theo một nhân viên giấu tên, Dreame (Trung Quốc) còn khoảng 6.000 người từ 23.000, dù robot hút bụi xuất xưởng tăng 82,8% (IDC).",
+       "id": "20261222-07h-12"
       }
      ]
     },
@@ -248,10 +252,6 @@ window.TNO = {
       {
        "t": "Dreame: theo bài, một số địa phương duyệt và rót vốn chậm lại từ tháng 1, tới tháng 6 việc gọi vốn khựng hẳn.",
        "id": "20261222-07h-12"
-      },
-      {
-       "t": "Trạm sạc xe tải nặng Trung Quốc: các trạm đua giảm giá, nên phí dịch vụ ở các trạm lấy mẫu còn khoảng 0,17 NDT/kWh.",
-       "id": "20261222-07h-13"
       }
      ]
     },
@@ -267,8 +267,8 @@ window.TNO = {
        "id": "20261222-07h-04"
       },
       {
-       "t": "Dòng vốn: tiền lên sàn ở Hồng Kông quý này giảm mạnh so với quý trước (bài 21/12). Nếu còn chậm, hãng robot hút bụi đang gọi vốn như Dreame có thể khó hơn.",
-       "id": "20261222-07h-12"
+       "t": "Dòng vốn: theo người biết chuyện, bên cho vay muốn rút kỳ hạn nợ của OpenAI (bài 21/12). Nếu Voyager kéo thêm khách lớn, hãng có thể dễ thuyết phục bên cho vay hơn.",
+       "id": "20261222-07h-10"
       }
      ]
     },
@@ -305,7 +305,7 @@ window.TNO = {
        "id": "20261222-07h-11"
       },
       {
-       "t": "Tuần này: mở “sổ lỗi sai” cho câu lệnh AI của đội nội dung, ghi lỗi và cách sửa để dùng lại.",
+       "t": "Trong tháng: lập “sổ lỗi sai” cho câu lệnh AI của đội nội dung, ghi lỗi và cách sửa để dùng lại.",
        "id": "20261222-07h-16"
       }
      ]
@@ -339,7 +339,7 @@ window.TNO = {
    "tuBanTin": "ca-hai",
    "anh": null,
    "dk": [
-    "Hạ viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip, chuyển tới ông Trump; tin chỉ có một câu, chưa nêu nội dung hay ngày ký (36Kr 06:27 22/12)",
+    "Hạ viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip, chuyển tới ông Trump; tin chỉ có một câu, chưa nêu nội dung hay ngày ký (36Kr khoảng 06:27 22/12)",
     "Bản đăng tối 21/12 còn ghi Hạ viện dự kiến bỏ phiếu theo thủ tục rút gọn, cần ít nhất 2/3 số nghị sĩ ủng hộ (GenK 20:45 21/12)",
     "Từ 19/11 Mỹ đòi giấy phép khi gửi một số chip Nvidia cao cấp tới Malaysia, Thái Lan, Singapore, Indonesia và Brazil; Việt Nam không nằm trong 5 nước này (GenK 20:45 21/12)",
     "Theo báo cáo bài dẫn lại, Asus, Gigabyte và ASRock Rack đã tạm dừng giao máy chủ AI tới cả 5 nước; Asus và Compal phủ nhận việc Nvidia yêu cầu ngừng giao hàng (GenK 20:45 21/12)"
@@ -627,7 +627,7 @@ window.TNO = {
     "S&P 500 tăng 0,66% lên 7.349 điểm, phiên tăng thứ 4 liên tiếp; Nasdaq +0,52% lên 25.017; Dow Jones +225 điểm lên 49.800 (VietnamBiz 06:31 22/12)",
     "Alphabet và Broadcom tăng hơn 2%; Meta, Microsoft, Palantir tăng hơn 1% (VietnamBiz 06:31 22/12)",
     "Lợi suất trái phiếu Mỹ 10 năm trên 5%; FedWatch cho 85% khả năng Fed tăng thêm 0,25 điểm % trong tháng 1, lên 4,25–4,5% (VietnamBiz 06:31 22/12)",
-    "Anthropic giảm hơn 4%; XPeng tăng hơn 7%, iQiyi hơn 5%, Li Auto hơn 4% (36Kr 06:01 22/12)"
+    "Anthropic giảm hơn 4%; XPeng tăng hơn 7%, iQiyi hơn 5%, Li Auto hơn 4% (36Kr khoảng 06:01 22/12)"
    ],
    "bc": "Nasdaq còn thấp hơn đỉnh 52 tuần khoảng 9%. Ngày 23/12 có PCE, 24/12 thị trường Mỹ đóng cửa sớm, 25/12 nghỉ.",
    "cs": [
@@ -769,7 +769,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Chứng khoán KB Việt Nam (KBSV) dự báo Vietcombank năm 2027 lãi trước thuế 58.504 tỷ đồng, tăng 8,5%. Cũng theo dự báo này, lãi trên mỗi cổ phiếu giảm 7,3%, về 4.779 đồng.",
     "taiSao": "Theo KBSV, một lý do là đợt bán riêng lẻ cho 6 nhà đầu tư dự kiến làm tăng số cổ phiếu. NIM được dự báo giảm do lãi cho vay chịu áp lực giảm và chi phí giấy tờ có giá cao hơn.",
-    "kinhTe": "Nếu dự báo đúng, ngân hàng lớn có thêm vốn dày hơn nhưng biên lãi hẹp đi. Tăng trưởng lợi nhuận có thể phải dựa nhiều hơn vào quy mô và nguồn thu ngoài lãi.",
+    "kinhTe": "Nếu dự báo đúng, ngân hàng lớn có thêm vốn dày hơn nhưng biên lãi hẹp đi. KBSV dự báo thu ngoài lãi giảm 8,2% còn 17.012 tỷ; bỏ khoản bất thường năm 2026 thì tăng khoảng 9%. Tăng trưởng lợi nhuận có thể phải dựa nhiều hơn vào quy mô cho vay.",
     "huongLoi": [
      "Nhóm vay vốn ngân hàng: lãi cho vay có thể chịu áp lực giảm theo dự báo KBSV",
      "Ngân hàng đầu tư, tư vấn phát hành: có thêm việc nếu các đợt bán riêng lẻ diễn ra"
@@ -778,14 +778,14 @@ window.TNO = {
      "Nhóm cổ phiếu ngân hàng phát hành thêm: lãi mỗi cổ phiếu có thể bị pha loãng theo dự báo",
      "Ngân hàng dựa nhiều vào lãi vay: biên có thể co"
     ],
-    "dongTien": "Nếu biên lãi co như KBSV dự báo, vốn đầu tư có thể phân hóa sang ngân hàng có nguồn thu ngoài lãi tốt. Nếu khoản hoàn nhập dự phòng diễn ra, bức tranh có thể sáng hơn dự báo.",
+    "dongTien": "Nếu biên lãi co như KBSV dự báo, vốn đầu tư có thể phân hóa giữa các ngân hàng theo khả năng giữ biên lãi. Nếu khoản hoàn nhập dự phòng diễn ra, kết quả có thể tốt hơn dự báo.",
     "coHoi": "Làm video AI ngắn giải thích “lãi tăng mà phần mỗi người giảm”: một chiếc bánh to hơn nhưng chia cho thêm người, rồi nêu rõ đây là dự báo của KBSV."
    },
    "chuoi": [
-    "KBSV công bố dự báo lãi mỗi cổ phiếu Vietcombank giảm",
-    "Nếu đúng, ngân hàng có thể chịu sức ép dùng vốn",
-    "Họ có thể đẩy mạnh nguồn thu ngoài lãi",
-    "Cạnh tranh dịch vụ thu phí giữa ngân hàng có thể tăng"
+    "KBSV dự báo biên lãi Vietcombank giảm còn 3,05%",
+    "Nếu đúng, ngân hàng có thể đẩy mạnh cho vay",
+    "Cạnh tranh giành khách vay tốt có thể tăng",
+    "Doanh nghiệp hồ sơ tốt có thể dễ thương lượng lãi vay"
    ],
    "phien": "2026-12-22-07h",
    "lq": [
@@ -861,7 +861,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "KBSV dự báo lãi sau thuế PV Power giảm từ 6.242 tỷ đồng năm 2026 xuống 4.273 tỷ năm 2027, tức −31,5%. Sản lượng điện được dự báo vẫn tăng khoảng 3%.",
     "taiSao": "Theo KBSV, năm 2026 có các khoản không lặp lại như quyết toán cụm Cà Mau, hoàn nhập dự phòng và lãi tỷ giá. Mỏ khí PM3-CAA cũng đang cạn dần.",
-    "kinhTe": "Ví dụ này cho thấy nguồn khí cũ cạn có thể làm ngành điện khí đổi cơ cấu nhiên liệu. Theo dự báo, công suất mới gánh phần lớn hơn của doanh thu.",
+    "kinhTe": "Nguồn khí cũ cạn dần có thể làm ngành điện khí đổi cơ cấu nhiên liệu. KBSV dự báo riêng Nhơn Trạch 3 và 4 chiếm khoảng 32% doanh thu công ty năm 2027.",
     "huongLoi": [
      "Nhà cung cấp khí LNG: nhu cầu nhiên liệu nhà máy mới có thể tăng",
      "Đơn vị bảo trì, dịch vụ cho nhà máy điện mới: thêm việc"
@@ -874,10 +874,10 @@ window.TNO = {
     "coHoi": "Làm bài tập cho học viên: đưa báo cáo của chính doanh nghiệp mình cho AI, yêu cầu tách khoản thu một lần khỏi lợi nhuận thường xuyên, rồi tự kiểm lại."
    },
    "chuoi": [
-    "KBSV dự báo lãi PV Power 2027 giảm 31,5%",
-    "Nếu đúng, công ty có thể dựa nhiều hơn nhà máy mới",
-    "Nhà máy mới có thể cần thêm nhiên liệu LNG",
-    "Chi phí điện khí có thể nhạy hơn với giá LNG"
+    "Mỏ khí PM3-CAA đang cạn dần",
+    "Nhà máy dùng khí mỏ này có thể thiếu nhiên liệu",
+    "Ngành điện khí có thể cần thêm LNG",
+    "Chi phí phát điện có thể nhạy hơn với giá LNG"
    ],
    "phien": "2026-12-22-07h",
    "lq": [
@@ -927,7 +927,7 @@ window.TNO = {
      "huong": "ngang"
     },
     {
-     "ten": "Hiệu lực dự kiến",
+     "ten": "Nghị định dự kiến có hiệu lực",
      "gt": "1/7/2027",
      "huong": "ngang"
     }
@@ -1024,8 +1024,8 @@ window.TNO = {
    "gn": "Vụ kiện chưa có phán quyết. Doanh nghiệp bán sang Mỹ nên sẵn hồ sơ nói rõ ai sở hữu và kiểm soát công ty.",
    "lienHe": [
     {
-     "id": "20261222-07h-13",
-     "ly": "Chuỗi cung ứng: nếu cửa bán sang Mỹ hẹp lại, CATL có thể dồn pin sang nơi khác, kể cả xe tải điện trong nước, và trạm sạc có thể thêm khách."
+     "id": "20261221-14h-04",
+     "ly": "Chuỗi cung ứng: Mỹ vừa giữ CATL trong danh sách hạn chế vừa siết chip AI → nếu cả hai cùng kéo dài, hãng Mỹ dùng linh kiện Trung Quốc có thể phải tính thêm chi phí đổi nguồn."
     }
    ],
    "tk": [
@@ -1059,7 +1059,7 @@ window.TNO = {
    ],
    "phien": "2026-12-22-07h",
    "lq": [
-    "20261222-07h-13"
+    "20261221-14h-04"
    ]
   },
   {
@@ -1174,11 +1174,11 @@ window.TNO = {
    "tuBanTin": "ai-tq",
    "anh": null,
    "dk": [
-    "OpenAI công bố chương trình Voyager vào thứ Hai 21/12 (giờ Mỹ); công ty và viện nghiên cứu được duyệt dùng các mô hình còn đang phát triển, đầu tiên là GPT-Ada (36Kr 06:17 22/12)",
-    "Theo số OpenAI công bố, ở bài thử Mirrorcode của Epoch AI, GPT-Ada đạt 91%, GPT-6.2 Astra đạt 68% (36Kr 06:35 22/12)",
-    "Một số khách đã thử GPT-Ada để thiết kế chip, làm kỹ thuật ô tô và phát triển trò chơi điện tử (36Kr 06:17 22/12)",
-    "OpenAI nói các nhà vật lý dùng GPT-Ada đã tiến triển ở 2 bài toán; cả hai mới là bản thảo, chưa qua phản biện (36Kr 06:15 22/12)",
-    "Ba tin nhanh không nêu giá, số khách được duyệt, ngày mở rộng rãi; cũng không nói khách Việt Nam dùng được (36Kr 06:35 22/12)"
+    "OpenAI công bố chương trình Voyager vào thứ Hai 21/12 (giờ Mỹ); công ty và viện nghiên cứu được duyệt dùng các mô hình còn đang phát triển, đầu tiên là GPT-Ada (36Kr khoảng 06:17 22/12)",
+    "Theo số OpenAI công bố, ở bài thử Mirrorcode của Epoch AI, GPT-Ada đạt 91%, GPT-6.2 Astra đạt 68% (36Kr khoảng 06:35 22/12)",
+    "Một số khách đã thử GPT-Ada để thiết kế chip, làm kỹ thuật ô tô và phát triển trò chơi điện tử (36Kr khoảng 06:17 22/12)",
+    "OpenAI nói các nhà vật lý dùng GPT-Ada đã tiến triển ở 2 bài toán; cả hai mới là bản thảo, chưa qua phản biện (36Kr khoảng 06:15 22/12)",
+    "Ba tin nhanh không nêu giá, số khách được duyệt, ngày mở rộng rãi; cũng không nói khách Việt Nam dùng được (36Kr khoảng 06:35 22/12)"
    ],
    "bc": "Bản tin ghép từ ba tin nhanh, chưa có bài dài.",
    "cs": [
@@ -1235,8 +1235,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 90,
-      "ly": "Lập nhóm học viên thử sớm là việc làm được ngay tuần này bằng thứ anh đang có; khó ở chỗ chọn người chịu góp ý thật."
+      "gt": 75,
+      "ly": "Chỉ mượn cách làm, không dùng được GPT-Ada: làm được trong 1 tháng, cần học thêm một phần về chọn người và gom góp ý."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1250,8 +1250,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 85,
-      "ly": "Mời vài học viên cũ là làm được ngay tuần này bằng thứ anh đang có; khó là giữ họ góp ý đều."
+      "gt": 65,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: phải có bài học mới còn thô và nhóm học viên chịu góp ý đều."
      }
     ]
    },
@@ -1290,7 +1290,7 @@ window.TNO = {
     "Lãi hoạt động cốt lõi quý 3 giảm 43–57,3% so cùng kỳ; nửa đầu năm doanh thu tăng 21,8%, chi phí bán hàng tăng 24,6% (Huxiu 19:03 21/12)",
     "Mở một tiệm ở Bắc Kinh: bên tuyển nói vốn khoảng 250.000 NDT, hoàn vốn 1–1,5 năm; một chủ tiệm nói ít nhất 500.000 NDT, hai, ba năm vẫn khó (Huxiu 19:03 21/12)",
     "Nửa đầu năm khoảng 80% doanh thu đến từ bán hàng cho chủ tiệm nhượng quyền; biên lãi gộp đơn mạng của chủ tiệm khoảng 15–20% (Huxiu 19:03 21/12)",
-    "Báo tính tiệm vốn 500.000 NDT, lãi gộp 25%, chủ tự bán phải bán khoảng 4.780 NDT mỗi ngày để hoàn vốn trong hai năm (Huxiu 19:03 21/12)"
+    "Báo tính tiệm vốn 500.000 NDT, thuê nhà 120.000 NDT/năm, điện 5.000 NDT/tháng, lãi gộp 25%, chủ tự bán, phải bán khoảng 4.780 NDT mỗi ngày để hoàn vốn trong hai năm (Huxiu 19:03 21/12)"
    ],
    "bc": "Hãng nói nền so sánh cao và năm nay chi trước cho thương hiệu, mảng mới. Tác giả bài thì cho rằng lợi thế quy mô đã chạm trần. Cổ phiếu Guoquan ở 0,845 HKD ngày 18/12, thấp hơn giá phát hành khoảng 85,9%.",
    "cs": [
@@ -1396,7 +1396,7 @@ window.TNO = {
     "Theo một nhân viên giấu tên, nhóm chat toàn công ty có 23.000 người quanh 10/5, nay khoảng 6.000, không tính công nhân (Huxiu 17:04 21/12)",
     "Theo IDC, ba quý đầu năm Dreame xuất xưởng 4,2 triệu robot hút bụi, chiếm 19,4% toàn cầu, tăng 82,8% so cùng kỳ (Huxiu 17:04 21/12)",
     "Công ty con giữ mảng làm sạch có lãi bị phong toả thêm 12 khoản cổ phần, tổng hơn 610 triệu NDT (Huxiu 17:04 21/12)",
-    "Dreame tách hơn 200 nhóm kinh doanh; phần lớn quỹ góp vốn theo tỷ lệ hãng 20%, vốn nhà nước địa phương 80% (Huxiu 17:04 21/12)",
+    "Dreame từng tách hơn 200 nhóm kinh doanh, giữa và cuối tháng 6 gom về bốn mảng, ngừng sản xuất ô tô, điện thoại; phần lớn quỹ góp vốn theo tỷ lệ hãng 20%, vốn nhà nước địa phương 80% (Huxiu 17:04 21/12)",
     "Ngày 21/12 hãng trả lời rằng đang trả nợ dần và gọi vốn; hãng nói con số nợ 20 tỷ NDT là sai nhưng không nêu số đúng (Huxiu 17:04 21/12)"
    ],
    "bc": "Dreame (追觅) là hãng robot hút bụi ở Tô Châu, từng mở mảng từ ô tô tới trang sức và lẩu.",
@@ -1515,8 +1515,8 @@ window.TNO = {
    "gn": "Thị trường xe điện lớn lên không tự làm trạm sạc có lãi. Ai biết trước khách của mình là ai thì tính được vốn chắc hơn.",
    "lienHe": [
     {
-     "id": "20261222-07h-08",
-     "ly": "Chuỗi cung ứng: nếu CATL khó bán sang Mỹ và dồn pin về trong nước, giá pin xe tải điện có thể giảm, trạm sạc có thể bán được thêm điện."
+     "id": "20261221-21h-12",
+     "ly": "Chi phí: trạm sạc phải bỏ vốn lớn cho lưới điện khi phí đang giảm → nếu ngân hàng siết vay sau thua lỗ ở điện mặt trời, chủ trạm yếu vốn có thể khó mở thêm."
     }
    ],
    "tk": [
@@ -1549,7 +1549,7 @@ window.TNO = {
    ],
    "phien": "2026-12-22-07h",
    "lq": [
-    "20261222-07h-08"
+    "20261221-21h-12"
    ]
   },
   {
@@ -1654,7 +1654,7 @@ window.TNO = {
    "loai": "nghien-cuu",
    "noiBat": false,
    "capNhat": false,
-   "tieuDe": "Wigglitz (Mỹ) chạy khoảng 2.700 máy in 3D, chủ yếu dùng máy Trung Quốc: in ít bán thử rồi in tiếp",
+   "tieuDe": "Wigglitz (Mỹ) có khoảng 2.700 máy in 3D hồi tháng 10/2025, chủ yếu máy Trung Quốc: in ít bán thử trước",
    "tieuDeNgan": "Wigglitz: khoảng 2.700 máy in 3D, thử ít rồi in tiếp",
    "phuDe": "Máy in 3D giúp xưởng nhỏ thử hàng với khách thật trước khi tăng sản lượng",
    "tomTat": "Xưởng đồ chơi Wigglitz của vợ chồng Bailey ở Mỹ có khoảng 2.700 máy in 3D vào tháng 10/2025, chủ yếu dùng X1 Carbon của Bambu Lab: in ít bán thử, chạy hàng in tiếp.",
@@ -1756,7 +1756,7 @@ window.TNO = {
    "loai": "nghien-cuu",
    "noiBat": false,
    "capNhat": false,
-   "tieuDe": "Zidong Taichu mở mã mô hình robot 4 tỷ tham số: RoboDojo 38,77 điểm, GPT-6 Astra 28,97",
+   "tieuDe": "Zidong Taichu mở mã mô hình robot 4 tỷ tham số; theo bài quảng bá, hơn GPT-6 Astra ở một bài mô phỏng",
    "tieuDeNgan": "Trung Quốc mở mã \"bộ não\" robot 4 tỷ tham số",
    "phuDe": "Một mô hình nhỏ, chạy được trên chip nội địa Trung Quốc, lưu lỗi sai để học lại",
    "tomTat": "Theo bài giọng quảng bá, ZDTaichu5.1-4B đạt 38,77 điểm RoboDojo (mô phỏng), GPT-6 Astra 28,97; tỷ lệ thành công trung bình của mô hình là 34,17%.",
@@ -1832,8 +1832,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 85,
-      "ly": "Sổ lỗi cho câu lệnh của đội nội dung là việc làm được ngay tuần này bằng thứ anh đang có; khó ở chỗ cả đội chịu ghi lỗi."
+      "gt": 80,
+      "ly": "Mượn cách ghi lỗi, không dùng mô hình robot: làm được trong 1 tháng, cần học thêm một phần để phân loại lỗi."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1847,8 +1847,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 90,
-      "ly": "Mở một bảng ghi lỗi là việc làm được ngay tuần này bằng thứ anh đang có; khó là đo được bản sửa có tốt hơn không."
+      "gt": 75,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: phải gom đủ lỗi mới đo được câu lệnh sửa có tốt hơn."
      }
     ]
    },
@@ -33212,7 +33212,7 @@ window.TNO = {
   },
   {
    "id": "g3",
-   "text": "Tuần này: mở “sổ lỗi sai” cho câu lệnh AI của đội nội dung."
+   "text": "Trong tháng: lập “sổ lỗi sai” cho câu lệnh AI của đội nội dung."
   }
  ],
  "cauHoiGoiY": [
@@ -33266,7 +33266,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: Hạ viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip, chuyển tới ông Trump",
    "tomTat": "Theo 36Kr, Hạ viện Mỹ đã thông qua dự luật kiểm soát xuất khẩu chip và chuyển tới ông Trump. Tin chỉ có một câu, chưa nêu nội dung hay ngày ký.",
-   "noiDung": "Dữ kiện:\n- Hạ viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip, chuyển tới ông Trump; tin chỉ có một câu, chưa nêu nội dung hay ngày ký (36Kr 06:27 22/12)\n- Bản đăng tối 21/12 còn ghi Hạ viện dự kiến bỏ phiếu theo thủ tục rút gọn, cần ít nhất 2/3 số nghị sĩ ủng hộ (GenK 20:45 21/12)\n- Từ 19/11 Mỹ đòi giấy phép khi gửi một số chip Nvidia cao cấp tới Malaysia, Thái Lan, Singapore, Indonesia và Brazil; Việt Nam không nằm trong 5 nước này (GenK 20:45 21/12)\n- Theo báo cáo bài dẫn lại, Asus, Gigabyte và ASRock Rack đã tạm dừng giao máy chủ AI tới cả 5 nước; Asus và Compal phủ nhận việc Nvidia yêu cầu ngừng giao hàng (GenK 20:45 21/12)\n\nGóc nhìn: Đừng coi luật đã có hiệu lực: tin mới nhất chỉ nói đã chuyển tới ông Trump. Hợp đồng máy chủ AI nên ghi rõ xử lý ra sao nếu giao trễ vì giấy phép.",
+   "noiDung": "Dữ kiện:\n- Hạ viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip, chuyển tới ông Trump; tin chỉ có một câu, chưa nêu nội dung hay ngày ký (36Kr khoảng 06:27 22/12)\n- Bản đăng tối 21/12 còn ghi Hạ viện dự kiến bỏ phiếu theo thủ tục rút gọn, cần ít nhất 2/3 số nghị sĩ ủng hộ (GenK 20:45 21/12)\n- Từ 19/11 Mỹ đòi giấy phép khi gửi một số chip Nvidia cao cấp tới Malaysia, Thái Lan, Singapore, Indonesia và Brazil; Việt Nam không nằm trong 5 nước này (GenK 20:45 21/12)\n- Theo báo cáo bài dẫn lại, Asus, Gigabyte và ASRock Rack đã tạm dừng giao máy chủ AI tới cả 5 nước; Asus và Compal phủ nhận việc Nvidia yêu cầu ngừng giao hàng (GenK 20:45 21/12)\n\nGóc nhìn: Đừng coi luật đã có hiệu lực: tin mới nhất chỉ nói đã chuyển tới ông Trump. Hợp đồng máy chủ AI nên ghi rõ xử lý ra sao nếu giao trễ vì giấy phép.",
    "tao": 1797899064000,
    "baiId": "20261222-07h-01"
   },
@@ -33302,7 +33302,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: S&P 500 tăng phiên thứ tư liền lên 7.349 điểm; Anthropic giảm hơn 4%",
    "tomTat": "Phiên 21/12, S&P 500 tăng 0,66% lên 7.349 điểm, Nasdaq +0,52%, Dow +0,45%. Alphabet tăng hơn 2%, còn Anthropic giảm hơn 4% theo 36Kr.",
-   "noiDung": "Dữ kiện:\n- S&P 500 tăng 0,66% lên 7.349 điểm, phiên tăng thứ 4 liên tiếp; Nasdaq +0,52% lên 25.017; Dow Jones +225 điểm lên 49.800 (VietnamBiz 06:31 22/12)\n- Alphabet và Broadcom tăng hơn 2%; Meta, Microsoft, Palantir tăng hơn 1% (VietnamBiz 06:31 22/12)\n- Lợi suất trái phiếu Mỹ 10 năm trên 5%; FedWatch cho 85% khả năng Fed tăng thêm 0,25 điểm % trong tháng 1, lên 4,25–4,5% (VietnamBiz 06:31 22/12)\n- Anthropic giảm hơn 4%; XPeng tăng hơn 7%, iQiyi hơn 5%, Li Auto hơn 4% (36Kr 06:01 22/12)\n\nGóc nhìn: Chỉ số tăng không có nghĩa mọi tên tuổi AI cùng tăng. Lợi suất cao vẫn là trở ngại mà chính giới phân tích trong bài nêu.",
+   "noiDung": "Dữ kiện:\n- S&P 500 tăng 0,66% lên 7.349 điểm, phiên tăng thứ 4 liên tiếp; Nasdaq +0,52% lên 25.017; Dow Jones +225 điểm lên 49.800 (VietnamBiz 06:31 22/12)\n- Alphabet và Broadcom tăng hơn 2%; Meta, Microsoft, Palantir tăng hơn 1% (VietnamBiz 06:31 22/12)\n- Lợi suất trái phiếu Mỹ 10 năm trên 5%; FedWatch cho 85% khả năng Fed tăng thêm 0,25 điểm % trong tháng 1, lên 4,25–4,5% (VietnamBiz 06:31 22/12)\n- Anthropic giảm hơn 4%; XPeng tăng hơn 7%, iQiyi hơn 5%, Li Auto hơn 4% (36Kr khoảng 06:01 22/12)\n\nGóc nhìn: Chỉ số tăng không có nghĩa mọi tên tuổi AI cùng tăng. Lợi suất cao vẫn là trở ngại mà chính giới phân tích trong bài nêu.",
    "tao": 1797899064000,
    "baiId": "20261222-07h-04"
   },
@@ -33374,7 +33374,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "OpenAI mở Voyager cho khách được chọn dùng mô hình chưa phát hành; GPT-Ada đạt 91% (số OpenAI công bố)",
    "tomTat": "OpenAI công bố Voyager ngày 21/12 (giờ Mỹ). Theo số OpenAI công bố, GPT-Ada đạt 91% ở bài thử viết phần mềm dài hơi Mirrorcode, GPT-6.2 Astra đạt 68%.",
-   "noiDung": "Dữ kiện:\n- OpenAI công bố chương trình Voyager vào thứ Hai 21/12 (giờ Mỹ); công ty và viện nghiên cứu được duyệt dùng các mô hình còn đang phát triển, đầu tiên là GPT-Ada (36Kr 06:17 22/12)\n- Theo số OpenAI công bố, ở bài thử Mirrorcode của Epoch AI, GPT-Ada đạt 91%, GPT-6.2 Astra đạt 68% (36Kr 06:35 22/12)\n- Một số khách đã thử GPT-Ada để thiết kế chip, làm kỹ thuật ô tô và phát triển trò chơi điện tử (36Kr 06:17 22/12)\n- OpenAI nói các nhà vật lý dùng GPT-Ada đã tiến triển ở 2 bài toán; cả hai mới là bản thảo, chưa qua phản biện (36Kr 06:15 22/12)\n- Ba tin nhanh không nêu giá, số khách được duyệt, ngày mở rộng rãi; cũng không nói khách Việt Nam dùng được (36Kr 06:35 22/12)\n\nGóc nhìn: Đây là số do hãng công bố, chưa đủ để đổi công cụ. Điều học được ngay là cách làm: cho một nhóm nhỏ thử trước rồi mới mở rộng.",
+   "noiDung": "Dữ kiện:\n- OpenAI công bố chương trình Voyager vào thứ Hai 21/12 (giờ Mỹ); công ty và viện nghiên cứu được duyệt dùng các mô hình còn đang phát triển, đầu tiên là GPT-Ada (36Kr khoảng 06:17 22/12)\n- Theo số OpenAI công bố, ở bài thử Mirrorcode của Epoch AI, GPT-Ada đạt 91%, GPT-6.2 Astra đạt 68% (36Kr khoảng 06:35 22/12)\n- Một số khách đã thử GPT-Ada để thiết kế chip, làm kỹ thuật ô tô và phát triển trò chơi điện tử (36Kr khoảng 06:17 22/12)\n- OpenAI nói các nhà vật lý dùng GPT-Ada đã tiến triển ở 2 bài toán; cả hai mới là bản thảo, chưa qua phản biện (36Kr khoảng 06:15 22/12)\n- Ba tin nhanh không nêu giá, số khách được duyệt, ngày mở rộng rãi; cũng không nói khách Việt Nam dùng được (36Kr khoảng 06:35 22/12)\n\nGóc nhìn: Đây là số do hãng công bố, chưa đủ để đổi công cụ. Điều học được ngay là cách làm: cho một nhóm nhỏ thử trước rồi mới mở rộng.",
    "tao": 1797899064000,
    "baiId": "20261222-07h-10"
   },
@@ -33386,7 +33386,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Guoquan: lãi hoạt động cốt lõi quý 3 giảm 43–57,3%; một chủ tiệm nói vốn ít nhất 500.000 NDT",
    "tomTat": "Lãi hoạt động cốt lõi quý 3 của chuỗi đồ lẩu Guoquan giảm 43–57,3%. Bên tuyển nhượng quyền nói vốn khoảng 250.000 NDT, một chủ tiệm Bắc Kinh nói ít nhất 500.000 NDT.",
-   "noiDung": "Dữ kiện:\n- Guoquan (锅圈) có 12.142 cửa hàng tới 30/9; quý 3 bớt ròng 56 tiệm, lần đầu giảm trong một quý (Huxiu 19:03 21/12)\n- Lãi hoạt động cốt lõi quý 3 giảm 43–57,3% so cùng kỳ; nửa đầu năm doanh thu tăng 21,8%, chi phí bán hàng tăng 24,6% (Huxiu 19:03 21/12)\n- Mở một tiệm ở Bắc Kinh: bên tuyển nói vốn khoảng 250.000 NDT, hoàn vốn 1–1,5 năm; một chủ tiệm nói ít nhất 500.000 NDT, hai, ba năm vẫn khó (Huxiu 19:03 21/12)\n- Nửa đầu năm khoảng 80% doanh thu đến từ bán hàng cho chủ tiệm nhượng quyền; biên lãi gộp đơn mạng của chủ tiệm khoảng 15–20% (Huxiu 19:03 21/12)\n- Báo tính tiệm vốn 500.000 NDT, lãi gộp 25%, chủ tự bán phải bán khoảng 4.780 NDT mỗi ngày để hoàn vốn trong hai năm (Huxiu 19:03 21/12)\n\nGóc nhìn: Ý kiến của vài chủ tiệm không đại diện cả chuỗi, còn phép tính hoàn vốn là của báo. Trước khi ký nhượng quyền, hãy tự tính số phải bán mỗi ngày.",
+   "noiDung": "Dữ kiện:\n- Guoquan (锅圈) có 12.142 cửa hàng tới 30/9; quý 3 bớt ròng 56 tiệm, lần đầu giảm trong một quý (Huxiu 19:03 21/12)\n- Lãi hoạt động cốt lõi quý 3 giảm 43–57,3% so cùng kỳ; nửa đầu năm doanh thu tăng 21,8%, chi phí bán hàng tăng 24,6% (Huxiu 19:03 21/12)\n- Mở một tiệm ở Bắc Kinh: bên tuyển nói vốn khoảng 250.000 NDT, hoàn vốn 1–1,5 năm; một chủ tiệm nói ít nhất 500.000 NDT, hai, ba năm vẫn khó (Huxiu 19:03 21/12)\n- Nửa đầu năm khoảng 80% doanh thu đến từ bán hàng cho chủ tiệm nhượng quyền; biên lãi gộp đơn mạng của chủ tiệm khoảng 15–20% (Huxiu 19:03 21/12)\n- Báo tính tiệm vốn 500.000 NDT, thuê nhà 120.000 NDT/năm, điện 5.000 NDT/tháng, lãi gộp 25%, chủ tự bán, phải bán khoảng 4.780 NDT mỗi ngày để hoàn vốn trong hai năm (Huxiu 19:03 21/12)\n\nGóc nhìn: Ý kiến của vài chủ tiệm không đại diện cả chuỗi, còn phép tính hoàn vốn là của báo. Trước khi ký nhượng quyền, hãy tự tính số phải bán mỗi ngày.",
    "tao": 1797899064000,
    "baiId": "20261222-07h-11"
   },
@@ -33398,7 +33398,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Theo một nhân viên, Dreame còn khoảng 6.000 người từ 23.000; robot hút bụi vẫn xuất xưởng +82,8%",
    "tomTat": "Một nhân viên giấu tên nói Dreame còn khoảng 6.000 người (không tính công nhân), từ 23.000 quanh 10/5. Theo IDC, robot hút bụi của hãng xuất xưởng tăng 82,8% trong ba quý.",
-   "noiDung": "Dữ kiện:\n- Theo một nhân viên giấu tên, nhóm chat toàn công ty có 23.000 người quanh 10/5, nay khoảng 6.000, không tính công nhân (Huxiu 17:04 21/12)\n- Theo IDC, ba quý đầu năm Dreame xuất xưởng 4,2 triệu robot hút bụi, chiếm 19,4% toàn cầu, tăng 82,8% so cùng kỳ (Huxiu 17:04 21/12)\n- Công ty con giữ mảng làm sạch có lãi bị phong toả thêm 12 khoản cổ phần, tổng hơn 610 triệu NDT (Huxiu 17:04 21/12)\n- Dreame tách hơn 200 nhóm kinh doanh; phần lớn quỹ góp vốn theo tỷ lệ hãng 20%, vốn nhà nước địa phương 80% (Huxiu 17:04 21/12)\n- Ngày 21/12 hãng trả lời rằng đang trả nợ dần và gọi vốn; hãng nói con số nợ 20 tỷ NDT là sai nhưng không nêu số đúng (Huxiu 17:04 21/12)\n\nGóc nhìn: Bán chạy không đồng nghĩa đủ tiền mặt. Trước khi mở mảng mới, hãy hỏi mảng cũ nuôi được nó bao lâu nếu không ai rót thêm vốn.",
+   "noiDung": "Dữ kiện:\n- Theo một nhân viên giấu tên, nhóm chat toàn công ty có 23.000 người quanh 10/5, nay khoảng 6.000, không tính công nhân (Huxiu 17:04 21/12)\n- Theo IDC, ba quý đầu năm Dreame xuất xưởng 4,2 triệu robot hút bụi, chiếm 19,4% toàn cầu, tăng 82,8% so cùng kỳ (Huxiu 17:04 21/12)\n- Công ty con giữ mảng làm sạch có lãi bị phong toả thêm 12 khoản cổ phần, tổng hơn 610 triệu NDT (Huxiu 17:04 21/12)\n- Dreame từng tách hơn 200 nhóm kinh doanh, giữa và cuối tháng 6 gom về bốn mảng, ngừng sản xuất ô tô, điện thoại; phần lớn quỹ góp vốn theo tỷ lệ hãng 20%, vốn nhà nước địa phương 80% (Huxiu 17:04 21/12)\n- Ngày 21/12 hãng trả lời rằng đang trả nợ dần và gọi vốn; hãng nói con số nợ 20 tỷ NDT là sai nhưng không nêu số đúng (Huxiu 17:04 21/12)\n\nGóc nhìn: Bán chạy không đồng nghĩa đủ tiền mặt. Trước khi mở mảng mới, hãy hỏi mảng cũ nuôi được nó bao lâu nếu không ai rót thêm vốn.",
    "tao": 1797899064000,
    "baiId": "20261222-07h-12"
   },
@@ -33432,7 +33432,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Wigglitz (Mỹ) chạy khoảng 2.700 máy in 3D, chủ yếu dùng máy Trung Quốc: in ít bán thử rồi in tiếp",
+   "tieuDe": "Wigglitz (Mỹ) có khoảng 2.700 máy in 3D hồi tháng 10/2025, chủ yếu máy Trung Quốc: in ít bán thử trước",
    "tomTat": "Xưởng đồ chơi Wigglitz của vợ chồng Bailey ở Mỹ có khoảng 2.700 máy in 3D vào tháng 10/2025, chủ yếu dùng X1 Carbon của Bambu Lab: in ít bán thử, chạy hàng in tiếp.",
    "noiDung": "Dữ kiện:\n- Zach và Berkeley Bailey làm đồ chơi vặn xoắn Wigglitz tại Mỹ, chủ yếu dùng máy X1 Carbon của Bambu Lab (拓竹) (Huxiu 19:28 21/12)\n- Đơn đầu tiên 250 USD: 100 con dao mở hộp, 2,5 USD mỗi con, làm mất một tháng (Huxiu 19:28 21/12)\n- Tháng 10/2025 xưởng có khoảng 2.700 máy in; mỗi mâm in làm được khoảng 90–130 món cùng lúc (Huxiu 19:28 21/12)\n- Tháng 9/2025 hàng có mặt ở hơn 1.500 cửa hàng chuyên đồ chơi; mùa hè 2025 mỗi món bán 2,99 USD (Huxiu 19:28 21/12)\n- Theo tác giả Lưu Hiến (刘宪), xưởng Trung Quốc vẫn thắng ở lô lớn; in tại Mỹ hợp lô nhỏ, bù hàng gấp, giá mỗi món có thể cao hơn (Huxiu 19:28 21/12)\n\nGóc nhìn: Phần đáng học là thử hàng với khách thật rồi mới tăng quy mô, cùng cách bày hàng và nhân vật riêng. Mua nhiều máy chưa phải bước đầu.",
    "tao": 1797899064000,
@@ -33444,7 +33444,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Zidong Taichu mở mã mô hình robot 4 tỷ tham số: RoboDojo 38,77 điểm, GPT-6 Astra 28,97",
+   "tieuDe": "Zidong Taichu mở mã mô hình robot 4 tỷ tham số; theo bài quảng bá, hơn GPT-6 Astra ở một bài mô phỏng",
    "tomTat": "Theo bài giọng quảng bá, ZDTaichu5.1-4B đạt 38,77 điểm RoboDojo (mô phỏng), GPT-6 Astra 28,97; tỷ lệ thành công trung bình của mô hình là 34,17%.",
    "noiDung": "Dữ kiện:\n- Zidong Taichu (紫东太初) mở mã ZDTaichu5.1-4B, mô hình 4 tỷ tham số để robot nhìn, lập kế hoạch và điều khiển; bản trước 9 tỷ (QbitAI 01:26 22/12)\n- Trên mô phỏng RoboDojo, mô hình đạt trung bình 38,77 điểm, GPT-6 Astra 28,97; tỷ lệ thành công trung bình 34,17% (QbitAI 01:26 22/12)\n- Thêm dữ liệu từ \"sổ lỗi sai\", điểm hoàn thành tăng 3,26 điểm, tỷ lệ thành công tăng 2,51% theo cách ghi của bài (QbitAI 01:26 22/12)\n- Mô hình chạy được trên máy Nvidia và chip nội địa của Sugon, Biren, Ascend (QbitAI 01:26 22/12)\n- Đây là bài giọng quảng bá, không nói bên nào chạy phép thử; không nêu khách hàng hay giá triển khai (QbitAI 01:26 22/12)\n\nGóc nhìn: Chưa nên coi điểm cao hơn Astra là robot đã làm việc được: phần lớn lượt thử ở RoboDojo vẫn hỏng. Ý đáng mượn ngay là lưu lỗi để dạy lại.",
    "tao": 1797899064000,
