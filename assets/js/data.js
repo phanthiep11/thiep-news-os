@@ -265,8 +265,8 @@ window.TNO = {
        "id": "20261222-14h-07"
       },
       {
-       "t": "Dòng vốn: Anthropic có lúc mất gần 12% ngày vào Nasdaq-100. Nếu cổ phiếu yếu kéo dài, hãng có thể khó gọi vốn và thuê thêm máy chậm hơn.",
-       "id": "20261222-14h-12"
+       "t": "Dòng vốn: nếu dự luật chip được ký, bên cho thuê máy AI ở Đông Nam Á có thể mất khách Trung Quốc. Tiền xây trung tâm dữ liệu trong vùng có thể vào chậm hơn.",
+       "id": "20261222-14h-01"
       }
      ]
     },
@@ -933,8 +933,8 @@ window.TNO = {
     "coHoi": "Soạn một mẫu bài fanpage cho tiệm vàng: giải thích giá mua khác giá bán ra sao. Nói thêm vì sao giá trong nước lệch thế giới, không khuyên mua bán."
    },
    "chuoi": [
-    "SJC mua vào 130,5, bán ra 134,5 triệu đồng/lượng",
-    "Người mua đi bán lại có thể ngại phần chênh",
+    "Vàng miếng SJC giảm 1 triệu đồng/lượng",
+    "Người vừa mua có thể lỗ thêm vì chênh mua bán",
     "Tiệm vàng có thể bớt khách mua bán ngắn ngày",
     "Tiệm vàng có thể dựa nhiều hơn vào trang sức"
    ],
@@ -1108,7 +1108,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261222-14h-11",
-     "ly": "Dòng vốn: nếu JFE dồn tiền sang Ấn Độ và nơi này làm thêm thép, hàng Việt có thể gặp thêm đối thủ khi đang vướng thuế ở EU và Mexico."
+     "ly": "Chuỗi cung ứng: nếu thép Trung Quốc giá rẻ ép giá trong nước, doanh thu của nhà máy mà nhóm Formosa vừa gom thêm vốn có thể chịu sức ép."
     }
    ],
    "tk": [
@@ -1129,19 +1129,19 @@ window.TNO = {
     "taiSao": "JFE nói muốn dồn vốn vào mảng có tiềm năng tăng trưởng hơn. Hãng đang làm dự án liên hợp thép với JSW Steel ở Ấn Độ.",
     "kinhTe": "Tác động trực tiếp nhỏ, vì đây là đổi chủ ở công ty trung gian. Công suất, việc làm và nộp ngân sách của nhà máy không đổi do riêng thương vụ này.",
     "huongLoi": [
-     "Dự án thép của JFE ở Ấn Độ: có thể nhận thêm vốn"
+     "Nhóm chủ nhà máy thép: gom thêm quyền quyết định ở công ty mẹ"
     ],
     "batLoi": [
-     "Nhà xuất khẩu thép Việt Nam: có thể thêm đối thủ nếu Ấn Độ tăng công suất"
+     "Cổ đông nhỏ ngoài nhóm: có thể ít tiếng nói hơn"
     ],
     "dongTien": "Nếu JFE làm đúng ý định đã nêu, thì tiền của hãng có thể nghiêng sang dự án tăng trưởng hơn, như ở Ấn Độ.",
     "coHoi": "Đưa vào buổi học AI một thẻ ba câu hỏi khi đọc tin vốn ngoại: ai bán, ai mua, tiền có vào nhà máy không. Cho học viên tự thử với tin này."
    },
    "chuoi": [
-    "JFE bán hết vốn, muốn dồn sang mảng tăng trưởng",
-    "Dự án thép ở Ấn Độ có thể được thêm vốn",
-    "Ấn Độ có thể làm ra nhiều thép hơn",
-    "Nhà xuất khẩu thép Việt có thể thêm đối thủ"
+    "JFE bán hết 4,091% vốn cho Mai-Liao Power",
+    "Nhóm Formosa có thể tự quyết nhiều hơn",
+    "Cổ đông ngoài nhóm có thể ít tiếng nói hơn",
+    "Vốn thêm cho nhà máy có thể do nhóm tự lo"
    ],
    "phien": "2026-12-22-14h",
    "lq": [
@@ -1354,7 +1354,7 @@ window.TNO = {
    "id": "20261222-14h-11",
    "loai": "phan-tich",
    "noiBat": false,
-   "tieuDe": "Trung Quốc xuất 10,72 triệu tấn thép tháng 11; thép Việt chịu 16% ở EU, tới 224,1 USD/tấn ở Mexico",
+   "tieuDe": "Trung Quốc xuất 10,72 triệu tấn thép tháng 11; một số thép cán nguội Việt Nam chịu thuế 16% ở EU",
    "tieuDeNgan": "Thép Việt bị ép hai đầu: hàng Trung Quốc và thuế ngoài",
    "phuDe": "Hàng rẻ vào trong nước, thuế dựng ở ngoài: xưởng dùng thép và xưởng bán thép chịu ảnh hưởng khác nhau.",
    "tomTat": "Trung Quốc xuất 10,72 triệu tấn thép trong tháng 11 (+7,4%). Một số thép cán nguội Việt Nam chịu 16% ở EU; Mexico áp 97,2–224,1 USD/tấn.",
@@ -1404,10 +1404,6 @@ window.TNO = {
     {
      "id": "20261219-14h-05",
      "ly": "Thuế: EU nới hạn ngạch cho một số nhóm thép Việt Nam. Nếu thép cán nguội vẫn vướng thuế chống bán phá giá, nhà xuất khẩu có thể dồn sang nhóm được nới."
-    },
-    {
-     "id": "20261222-14h-08",
-     "ly": "Dòng vốn: nếu JFE dồn tiền sang dự án thép ở Ấn Độ, thép Việt có thể gặp thêm đối thủ ở thị trường xuất khẩu."
     }
    ],
    "tk": [
@@ -1428,7 +1424,7 @@ window.TNO = {
     "taiSao": "Ngành thép trong nước bị ép hai đầu: hàng Trung Quốc giá rẻ và thuế ở thị trường xuất khẩu. Riêng quặng sắt giảm vì tồn kho cảng Trung Quốc tăng và nhu cầu thép yếu. Báo chưa nêu vì sao Trung Quốc tăng xuất.",
     "kinhTe": "Doanh nghiệp bán thép ra ngoài gặp thêm rào cản. Bên dùng thép có thêm lựa chọn, còn nhà sản xuất trong nước chịu sức ép giá.",
     "huongLoi": [
-     "Xưởng cơ khí, nhà thầu dùng thép — nguồn hàng nhiều, dễ so giá"
+     "Xưởng cơ khí, nhà thầu dùng thép: hàng Trung Quốc giá rẻ vẫn chiếm khoảng một nửa lượng nhập"
     ],
     "batLoi": [
      "Doanh nghiệp xuất thép cán nguội, thép mạ — chịu thuế hoặc điều tra",
@@ -1445,8 +1441,7 @@ window.TNO = {
    ],
    "phien": "2026-12-22-14h",
    "lq": [
-    "20261219-14h-05",
-    "20261222-14h-08"
+    "20261219-14h-05"
    ]
   },
   {
@@ -1460,10 +1455,10 @@ window.TNO = {
    "tomTat": "Ngày 21/12 Anthropic từ 155,07 USD có lúc xuống 136,66 USD, cuối phiên 148,50 USD. JPMorgan ước quỹ theo rổ phải mua khoảng 19 tỷ USD, phần lớn đã mua trước.",
    "vung": "qt",
    "chuDe": [
-    "cong-nghe",
-    "chung-khoan"
+    "chung-khoan",
+    "cong-nghe"
    ],
-   "nhan": "Công nghệ AI",
+   "nhan": "Chứng khoán",
    "the": [
     "Anthropic",
     "Nasdaq-100",
@@ -1502,10 +1497,6 @@ window.TNO = {
    "gn": "Tin được vào chỉ số thường được biết trước, nên đừng coi ngày vào rổ là ngày giá chắc tăng. Người viết bài này là sản phẩm của chính Anthropic.",
    "lienHe": [
     {
-     "id": "20261222-14h-04",
-     "ly": "Dòng vốn: Anthropic thuê máy AI quy mô lớn (bài 21/12). Nếu cổ phiếu yếu kéo dài, hãng có thể khó gọi vốn hơn và bên cho thuê máy có thể nhận ít đơn hơn."
-    },
-    {
      "id": "20261222-07h-04",
      "ly": "Lãi suất: thị trường nghiêng về khả năng Fed tăng lãi tháng 1. Nếu đúng, cổ phiếu AI mới lên sàn có thể dao động mạnh hơn."
     }
@@ -1540,7 +1531,6 @@ window.TNO = {
    ],
    "phien": "2026-12-22-14h",
    "lq": [
-    "20261222-14h-04",
     "20261222-07h-04"
    ]
   },
@@ -1702,7 +1692,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261219-14h-08",
-     "ly": "Thuế: có đề xuất thu hẹp diện đơn online được miễn thuế nhập khẩu. Nếu được duyệt, số đơn phải khai thuế có thể tăng, và thủ tục gọn có thể bớt chi phí khai."
+     "ly": "Thuế: có đề xuất thu hẹp diện đơn online được miễn thuế nhập khẩu. Nếu được duyệt mà khâu khai hàng nhỏ cũng được đơn giản hoá, chi phí khai mỗi đơn có thể bớt."
     }
    ],
    "tk": [
@@ -1815,8 +1805,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 60,
-      "ly": "Thuộc mức cần đối tác mới: phụ thuộc hãng mở bản quốc tế và cho dùng thương mại."
+      "gt": 55,
+      "ly": "Anh có sẵn reel để ghép nhạc, nhưng phải chờ hãng mở bản V9.6 và nêu quyền dùng thương mại."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1830,8 +1820,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 40,
-      "ly": "Thuộc mức cần đối tác mới: V9.6 còn thử nội bộ, chưa hẹn ngày mở."
+      "gt": 35,
+      "ly": "Chủ yếu để theo dõi, chưa nên làm: V9.6 còn thử nội bộ, chưa hẹn ngày mở."
      }
     ]
    },
@@ -35130,7 +35120,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Trung Quốc xuất 10,72 triệu tấn thép tháng 11; thép Việt chịu 16% ở EU, tới 224,1 USD/tấn ở Mexico",
+   "tieuDe": "Trung Quốc xuất 10,72 triệu tấn thép tháng 11; một số thép cán nguội Việt Nam chịu thuế 16% ở EU",
    "tomTat": "Trung Quốc xuất 10,72 triệu tấn thép trong tháng 11 (+7,4%). Một số thép cán nguội Việt Nam chịu 16% ở EU; Mexico áp 97,2–224,1 USD/tấn.",
    "noiDung": "Dữ kiện:\n- Trung Quốc xuất 10,72 triệu tấn thép trong tháng 11, +7,4% so cùng kỳ (Tin nhanh CK 12:43 22/12)\n- Việt Nam nhập 7,04 triệu tấn thép Trung Quốc trong 11 tháng, −15,8%, vẫn khoảng một nửa tổng lượng nhập (Tin nhanh CK 12:43 22/12)\n- EU đánh 16% chống bán phá giá với một số thép cán nguội Việt Nam từ 17/11; Anh mở điều tra thép mạ ngày 2/12 (Tin nhanh CK 12:43 22/12)\n- Mexico áp 97,2–224,1 USD/tấn tùy hãng, Hoa Sen cao nhất (Tin nhanh CK 12:43 22/12)\n- Hợp đồng quặng sắt giao dịch nhiều nhất ở Đại Liên ngày 21/12 còn 614,5 nhân dân tệ/tấn (−1,68%), thấp nhất từ 1/11/2022 (VietnamBiz 08:30 22/12)\n\nGóc nhìn: Xưởng bán thép ra ngoài cần soát thuế theo từng thị trường và từng mặt hàng. Một mức thuế không áp cho mọi loại thép.",
    "tao": 1797924321000,
