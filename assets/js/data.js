@@ -232,7 +232,7 @@ window.TNO = {
        "id": "20261222-21h-07"
       },
       {
-       "t": "Một phút phim AI kiểu người thật còn khoảng 1.000 NDT. Nhưng khoảng 80–90% dự án phim ngắn ở nước ngoài khó thu hồi vốn trong quý 1/2026, theo bài trên Huxiu.",
+       "t": "Theo bài trên Huxiu, một phút phim AI kiểu người thật còn khoảng 1.000 NDT. Nhưng khoảng 80–90% dự án phim ngắn ở nước ngoài khó thu hồi vốn trong quý 1/2026.",
        "id": "20261222-21h-02"
       }
      ]
@@ -270,8 +270,8 @@ window.TNO = {
        "id": "20261222-21h-06"
       },
       {
-       "t": "Chi phí: S&P dự báo phí bảo hiểm an ninh mạng tăng tới 5% năm 2027. Nếu doanh nghiệp cho AI tự chạy nhiều việc hơn, khoản phí này có thể phải tính vào giá thành.",
-       "id": "20261222-21h-14"
+       "t": "Chi phí: DeepSeek đang chuyển máy chủ sang chip nội địa. Nếu dự luật chip của Mỹ được ký, chi phí chạy AI của hãng Trung Quốc có thể tuỳ nhiều hơn vào chip nội.",
+       "id": "20261222-21h-03"
       }
      ]
     },
@@ -433,10 +433,10 @@ window.TNO = {
    "id": "20261222-21h-02",
    "loai": "nghien-cuu",
    "noiBat": true,
-   "tieuDe": "Phim ngắn AI còn khoảng 1.000 NDT/phút; khoảng 80–90% dự án phim ngắn ở nước ngoài khó hoàn vốn",
-   "tieuDeNgan": "Phim AI khoảng 1.000 NDT/phút, phim ngắn ở nước ngoài vẫn khó có lãi",
+   "tieuDe": "Theo bài trên Huxiu, phim AI còn khoảng 1.000 NDT/phút; 80–90% dự án phim ngắn ở nước ngoài khó hoàn vốn",
+   "tieuDeNgan": "Theo bài trên Huxiu, phim AI rẻ đi, phim ngắn ở nước ngoài khó có lãi",
    "phuDe": "Làm hình rẻ đi với mọi người, nên câu chuyện, nhân vật và kênh người xem trở thành phần khó.",
-   "tomTat": "Một phút phim AI kiểu người thật giảm từ 4.000–5.000 NDT còn khoảng 1.000 NDT. Quý 1/2026, khoảng 80–90% dự án phim ngắn ở nước ngoài (tính chung, không riêng phim AI) khó thu hồi vốn.",
+   "tomTat": "Theo bài trên Huxiu, một phút phim AI kiểu người thật từ 4.000–5.000 NDT còn khoảng 1.000 NDT. Quý 1/2026, khoảng 80–90% dự án phim ngắn ở nước ngoài (không riêng phim AI) khó thu hồi vốn.",
    "vung": "cn",
    "chuDe": [
     "kinh-doanh",
@@ -453,7 +453,7 @@ window.TNO = {
    "tuBanTin": "ai-tq",
    "anh": null,
    "dk": [
-    "Phim AI kiểu người thật: tháng 11/2025 giá 4.000–5.000 NDT mỗi phút, từ sau tháng 12/2025 còn khoảng 1.000 NDT (Huxiu 06:57 22/12)",
+    "Phim AI kiểu người thật: tháng 11/2025 giá 4.000–5.000 NDT mỗi phút, từ sau tháng 12/2025 còn khoảng 1.000 NDT; bài không ghi nguồn số (Huxiu 06:57 22/12)",
     "Quý 1/2026, khoảng 80–90% dự án phim ngắn ở nước ngoài khó thu hồi vốn; tỷ lệ tính chung cho phim ngắn, bài không ghi nguồn số (Huxiu 06:57 22/12)",
     "Một số nền tảng chi gần 80% doanh thu để mua lượt xem (Huxiu 06:57 22/12)",
     "Thị trường phim ngắn ngoài Trung Quốc khoảng 4 tỷ USD năm 2025, dự kiến 6 tỷ USD năm 2026; riêng phim AI từ khoảng 100 triệu USD lên dự kiến 650 triệu USD (Huxiu 06:57 22/12)",
@@ -493,7 +493,7 @@ window.TNO = {
    ],
    "coHoi": "co-video-ai-nhan-vat-tu-tao",
    "baoCao": {
-    "tomTat": "Phim AI kiểu người thật nay khoảng 1.000 NDT mỗi phút, từ mức 4.000–5.000 NDT tháng 11/2025. Quý 1/2026, khoảng 80–90% dự án phim ngắn ở nước ngoài (tính chung) khó thu hồi vốn; bài không ghi nguồn cho tỷ lệ này.",
+    "tomTat": "Phim AI kiểu người thật nay khoảng 1.000 NDT mỗi phút, từ mức 4.000–5.000 NDT tháng 11/2025. Quý 1/2026, khoảng 80–90% dự án phim ngắn ở nước ngoài (tính chung) khó thu hồi vốn; bài không ghi nguồn cho cả hai con số.",
     "dangQuanTam": "Giá làm phim giảm nhưng cả ngành chưa có lãi. Giá trị dồn về truyện gốc hay và kênh có sẵn người xem.",
     "moHinh": [
      "Chọn đề tài theo dữ liệu",
@@ -743,7 +743,7 @@ window.TNO = {
    "capNhat": true,
    "tieuDe": "Cập nhật: vàng thế giới xuống dưới 3.600 USD; SJC 134,5 triệu, đắt hơn thế giới 20,8 triệu/lượng",
    "tieuDeNgan": "Cập nhật: vàng thế giới xuống dưới 3.600 USD",
-   "phuDe": "Vàng thế giới xuống thêm trong khi vàng miếng trong nước đứng giá, nên khoảng chênh rộng ra.",
+   "phuDe": "Chiều nay vàng thế giới xuống thêm, còn vàng miếng giữ mức giá buổi sáng, nên khoảng chênh rộng ra.",
    "tomTat": "Vàng thế giới còn khoảng 3.590 USD/ounce cuối ngày 22/12. Vàng miếng SJC bán ra 134,5 triệu đồng/lượng, cao hơn giá quy đổi 20,8 triệu.",
    "vung": "vn",
    "chuDe": [
@@ -762,7 +762,7 @@ window.TNO = {
    "anh": null,
    "dk": [
     "Vàng thế giới còn 3.592,2 USD/ounce lúc 13:40, giảm 0,7%, quy đổi 113,7 triệu đồng/lượng, thấp hơn vàng miếng SJC 20,8 triệu (VietnamBiz 14:10 22/12)",
-    "Cuối ngày vàng thế giới khoảng 3.590 USD; vàng miếng SJC mua 130,5, bán 134,5 triệu đồng/lượng (Tin nhanh CK 18:07 22/12)",
+    "Cuối ngày vàng thế giới khoảng 3.590 USD; vàng miếng SJC mua 130,5, bán 134,5 triệu đồng/lượng, cùng giảm 1 triệu so hôm trước (Tin nhanh CK 18:07 22/12)",
     "Quỹ SPDR bán ròng 1,4 tấn ngày 21/12, còn nắm 1.037,8 tấn; phiên trước đó quỹ mua hơn 14 tấn (VnEconomy 07:36 22/12)",
     "Thị trường đặt khoảng 84% khả năng Fed tăng thêm 0,25 điểm % trong tháng 1/2027 (CafeF 14:39 22/12)",
     "Ông Fawad Razaqzada (Forex.com) cho rằng dầu giảm, USD yếu và ngân hàng trung ương mua vàng có thể đỡ giá (VnEconomy 07:36 22/12)"
@@ -832,10 +832,10 @@ window.TNO = {
      "Ngành khai thác vàng: giá bán thấp hơn"
     ],
     "dongTien": "Nếu lợi suất Mỹ còn cao, thì vốn quốc tế có thể tiếp tục chuộng trái phiếu hơn vàng. Nếu USD yếu đi và ngân hàng trung ương mua thêm, vàng có thể được đỡ.",
-    "coHoi": "Lập lịch nội dung fanpage quanh ngày Mỹ công bố PCE: một bài trước giải thích chỉ số là gì, một bài sau tóm số đã công bố. Cả hai không đoán giá."
+    "coHoi": "Soạn mẫu câu lệnh để AI tóm số PCE Mỹ sau khi công bố 23/12: số mới, số được dự báo, nguồn và giờ đăng. Câu lệnh cấm AI đoán giá vàng."
    },
    "chuoi": [
-    "Vàng thế giới xuống dưới 3.600 USD/ounce",
+    "Vàng miếng SJC giảm 1 triệu đồng/lượng so hôm trước",
     "Tiệm vàng giữ hàng tồn có thể lỗ giá trị",
     "Tiệm có thể nới chênh mua bán để phòng rủi ro",
     "Khách mua ngắn ngày có thể chịu phí cao hơn"
@@ -876,7 +876,7 @@ window.TNO = {
     "Bảo lãnh vay ngân hàng tối đa 4.200 tỷ, cho giai đoạn 1 và 2 (Vietstock 15:07 22/12)",
     "Bảo lãnh là vô điều kiện, không hủy ngang (Vietstock 15:07 22/12)"
    ],
-   "bc": "Khoản này vượt thẩm quyền hội đồng quản trị nên phải hỏi cổ đông. Ngày 4/12, trang đã đăng tin Bloomberg nói VNG chuẩn bị IPO tại Mỹ; hai nguồn không nối hai việc.",
+   "bc": "Khoản này vượt thẩm quyền hội đồng quản trị nên phải hỏi cổ đông. Ngày 4/12, trang đã đăng tin Bloomberg nói VNG chuẩn bị IPO tại Mỹ; hai nguồn không nối hai việc. Theo Báo Đầu tư (16:04 22/12), doanh thu công nghiệp công nghệ số Việt Nam năm 2026 ước 327 tỷ USD (+52%), trong đó bán dẫn 23 tỷ USD.",
    "cs": [
     {
      "ten": "Bảo lãnh tổng, tối đa",
@@ -906,6 +906,11 @@ window.TNO = {
      "nguon": "vietstock",
      "tieuDe": "VNZ bảo lãnh hơn 5.9 ngàn tỷ cho GreenNode làm hạ tầng AI, tiếp tục kế hoạch nới room ngoại",
      "url": "https://vietstock.vn/2026/12/vnz-bao-lanh-hon-59-ngan-ty-cho-greennode-lam-ha-tang-ai-tiep-tuc-ke-hoach-noi-room-ngoai-len-49-737-1526250.htm"
+    },
+    {
+     "nguon": "dautu",
+     "tieuDe": "Doanh thu công nghiệp công nghệ số năm 2026 ước đạt 327 tỷ USD, tăng 52%",
+     "url": "https://baodautu.vn/doanh-thu-cong-nghiep-cong-nghe-so-nam-2026-uoc-dat-327-ty-usd-tang-52-d762817.html"
     }
    ],
    "coHoi": null,
@@ -914,7 +919,7 @@ window.TNO = {
     "taiSao": "Khoản bảo lãnh phục vụ hợp đồng mua bán và vay vốn cho hạ tầng AI. Vì vượt thẩm quyền hội đồng quản trị nên phải hỏi cổ đông. Báo chưa nêu thêm lý do kinh doanh.",
     "kinhTe": "Hạ tầng AI trong nước có thêm một nguồn vốn được bảo đảm. Đổi lại, rủi ro của công ty con dồn lên công ty mẹ.",
     "huongLoi": [
-     "Ngành thiết bị trung tâm dữ liệu: có thêm đơn mua",
+     "Ngành thiết bị trung tâm dữ liệu: có thể thêm đơn mua nếu khoản vay được giải ngân",
      "Doanh nghiệp dùng AI: có thể thêm chỗ thuê máy trong nước"
     ],
     "batLoi": [
@@ -1018,10 +1023,9 @@ window.TNO = {
    },
    "chuoi": [
     "JD thông báo sẽ rót vốn vào Dreame",
-    "Dreame có thể thêm tiền để chạy lại sản xuất",
-    "Đơn linh kiện mới có thể được đặt lại",
-    "Tiền mặt của Dreame có thể vơi nhanh vì đặt cọc",
-    "Dreame có thể phải thu gọn dòng hàng để đủ tiền"
+    "Nếu tiền về, Dreame có thể trả bớt nợ nhà cung cấp",
+    "Nhà cung cấp được trả có thể giao linh kiện trở lại",
+    "Dây chuyền của Dreame có thể chạy lại từng phần"
    ],
    "phien": "2026-12-22-21h",
    "lq": [
@@ -1114,9 +1118,9 @@ window.TNO = {
    },
    "chuoi": [
     "Mảng vonfram lãi khoảng 5.916 tỷ nhờ giá cao",
-    "Lãi tập đoàn có thể phụ thuộc hơn vào giá kim loại",
-    "Nếu giá đảo chiều, tiền cho đầu tư có thể giảm",
-    "Việc mở cửa hàng mới có thể chậm lại"
+    "Tập đoàn có thể có thêm tiền để trả nợ",
+    "Chi phí lãi vay có thể giảm",
+    "Phần tiền cho đầu tư, cổ tức có thể nhiều hơn"
    ],
    "phien": "2026-12-22-21h",
    "lq": [
@@ -1171,15 +1175,11 @@ window.TNO = {
      "huong": "ngang"
     }
    ],
-   "gn": "Đây là phép tính từ một lần thử, không phải bảng giá. Chờ hãng công bố hạn mức rồi mới so với gói tháng.",
+   "gn": "Đây là phép tính từ một lần thử, không phải bảng giá. Đếm lượt hỏi trước; chờ hãng công bố hạn mức rồi mới so với gói tháng.",
    "lienHe": [
     {
      "id": "20261222-21h-03",
      "ly": "Công nghệ: DeepSeek đang chuyển sang chip nội địa; nếu dự luật chip AI Mỹ được ký, chi phí chạy AI của hãng có thể tuỳ nhiều hơn vào chip nội."
-    },
-    {
-     "id": "20261222-21h-10",
-     "ly": "Tỷ giá: phí DeepSeek tính bằng NDT; nếu NDT lên so với đồng, số tiền trả quy ra đồng có thể tăng."
     }
    ],
    "tk": [
@@ -1205,8 +1205,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 35,
-      "ly": "Chủ yếu để theo dõi, chưa nên làm: muốn thử trả theo lượt phải chờ hãng mở."
+      "gt": 85,
+      "ly": "Chấm việc cho học viên đếm lượt hỏi trong một tuần: làm được ngay tuần này bằng thứ anh đang có. Phần trả tiền DeepSeek phải chờ hãng mở."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1220,15 +1220,14 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 30,
-      "ly": "Chủ yếu để theo dõi, chưa nên làm: phải chờ hãng mở thu phí và công bố hạn mức."
+      "gt": 85,
+      "ly": "Đếm lượt hỏi thì làm được ngay tuần này; so với giá thật của DeepSeek thì phải chờ hãng công bố hạn mức."
      }
     ]
    },
    "phien": "2026-12-22-21h",
    "lq": [
-    "20261222-21h-03",
-    "20261222-21h-10"
+    "20261222-21h-03"
    ]
   },
   {
@@ -1681,9 +1680,9 @@ window.TNO = {
    },
    "chuoi": [
     "S&P dự báo phí bảo hiểm an ninh mạng tăng",
-    "Nếu đúng, người mua bảo hiểm có thể trả thêm",
-    "Họ có thể rà lại quyền của công cụ AI",
-    "Một số việc AI tự làm có thể cần người duyệt"
+    "Nếu đúng, doanh nghiệp có thể rà lại quyền của AI",
+    "Một số việc AI tự làm có thể cần người duyệt",
+    "Thời gian tiết kiệm nhờ AI có thể ít đi"
    ],
    "phien": "2026-12-22-21h",
    "lq": [
@@ -36713,9 +36712,9 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Phim ngắn AI còn khoảng 1.000 NDT/phút; khoảng 80–90% dự án phim ngắn ở nước ngoài khó hoàn vốn",
-   "tomTat": "Một phút phim AI kiểu người thật giảm từ 4.000–5.000 NDT còn khoảng 1.000 NDT. Quý 1/2026, khoảng 80–90% dự án phim ngắn ở nước ngoài (tính chung, không riêng phim AI) khó thu hồi vốn.",
-   "noiDung": "Dữ kiện:\n- Phim AI kiểu người thật: tháng 11/2025 giá 4.000–5.000 NDT mỗi phút, từ sau tháng 12/2025 còn khoảng 1.000 NDT (Huxiu 06:57 22/12)\n- Quý 1/2026, khoảng 80–90% dự án phim ngắn ở nước ngoài khó thu hồi vốn; tỷ lệ tính chung cho phim ngắn, bài không ghi nguồn số (Huxiu 06:57 22/12)\n- Một số nền tảng chi gần 80% doanh thu để mua lượt xem (Huxiu 06:57 22/12)\n- Thị trường phim ngắn ngoài Trung Quốc khoảng 4 tỷ USD năm 2025, dự kiến 6 tỷ USD năm 2026; riêng phim AI từ khoảng 100 triệu USD lên dự kiến 650 triệu USD (Huxiu 06:57 22/12)\n- Trên TikTok, 94% phim AI kiểu người thật là phim bản địa, 6% là phim dịch (Huxiu 06:57 22/12)\n\nGóc nhìn: Đừng lấy giá làm phim rẻ làm lợi thế. Thử trước một loạt ngắn có nhân vật riêng trên kênh sẵn người xem, rồi mới tính chi tiền mua lượt xem.",
+   "tieuDe": "Theo bài trên Huxiu, phim AI còn khoảng 1.000 NDT/phút; 80–90% dự án phim ngắn ở nước ngoài khó hoàn vốn",
+   "tomTat": "Theo bài trên Huxiu, một phút phim AI kiểu người thật từ 4.000–5.000 NDT còn khoảng 1.000 NDT. Quý 1/2026, khoảng 80–90% dự án phim ngắn ở nước ngoài (không riêng phim AI) khó thu hồi vốn.",
+   "noiDung": "Dữ kiện:\n- Phim AI kiểu người thật: tháng 11/2025 giá 4.000–5.000 NDT mỗi phút, từ sau tháng 12/2025 còn khoảng 1.000 NDT; bài không ghi nguồn số (Huxiu 06:57 22/12)\n- Quý 1/2026, khoảng 80–90% dự án phim ngắn ở nước ngoài khó thu hồi vốn; tỷ lệ tính chung cho phim ngắn, bài không ghi nguồn số (Huxiu 06:57 22/12)\n- Một số nền tảng chi gần 80% doanh thu để mua lượt xem (Huxiu 06:57 22/12)\n- Thị trường phim ngắn ngoài Trung Quốc khoảng 4 tỷ USD năm 2025, dự kiến 6 tỷ USD năm 2026; riêng phim AI từ khoảng 100 triệu USD lên dự kiến 650 triệu USD (Huxiu 06:57 22/12)\n- Trên TikTok, 94% phim AI kiểu người thật là phim bản địa, 6% là phim dịch (Huxiu 06:57 22/12)\n\nGóc nhìn: Đừng lấy giá làm phim rẻ làm lợi thế. Thử trước một loạt ngắn có nhân vật riêng trên kênh sẵn người xem, rồi mới tính chi tiền mua lượt xem.",
    "tao": 1797949466000,
    "baiId": "20261222-21h-02"
   },
@@ -36751,7 +36750,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: vàng thế giới xuống dưới 3.600 USD; SJC 134,5 triệu, đắt hơn thế giới 20,8 triệu/lượng",
    "tomTat": "Vàng thế giới còn khoảng 3.590 USD/ounce cuối ngày 22/12. Vàng miếng SJC bán ra 134,5 triệu đồng/lượng, cao hơn giá quy đổi 20,8 triệu.",
-   "noiDung": "Dữ kiện:\n- Vàng thế giới còn 3.592,2 USD/ounce lúc 13:40, giảm 0,7%, quy đổi 113,7 triệu đồng/lượng, thấp hơn vàng miếng SJC 20,8 triệu (VietnamBiz 14:10 22/12)\n- Cuối ngày vàng thế giới khoảng 3.590 USD; vàng miếng SJC mua 130,5, bán 134,5 triệu đồng/lượng (Tin nhanh CK 18:07 22/12)\n- Quỹ SPDR bán ròng 1,4 tấn ngày 21/12, còn nắm 1.037,8 tấn; phiên trước đó quỹ mua hơn 14 tấn (VnEconomy 07:36 22/12)\n- Thị trường đặt khoảng 84% khả năng Fed tăng thêm 0,25 điểm % trong tháng 1/2027 (CafeF 14:39 22/12)\n- Ông Fawad Razaqzada (Forex.com) cho rằng dầu giảm, USD yếu và ngân hàng trung ương mua vàng có thể đỡ giá (VnEconomy 07:36 22/12)\n\nGóc nhìn: Đừng suy giá trong nước từ giá thế giới, vì khoảng chênh đang lớn. Xem cả giá mua lẫn giá bán tại quầy.",
+   "noiDung": "Dữ kiện:\n- Vàng thế giới còn 3.592,2 USD/ounce lúc 13:40, giảm 0,7%, quy đổi 113,7 triệu đồng/lượng, thấp hơn vàng miếng SJC 20,8 triệu (VietnamBiz 14:10 22/12)\n- Cuối ngày vàng thế giới khoảng 3.590 USD; vàng miếng SJC mua 130,5, bán 134,5 triệu đồng/lượng, cùng giảm 1 triệu so hôm trước (Tin nhanh CK 18:07 22/12)\n- Quỹ SPDR bán ròng 1,4 tấn ngày 21/12, còn nắm 1.037,8 tấn; phiên trước đó quỹ mua hơn 14 tấn (VnEconomy 07:36 22/12)\n- Thị trường đặt khoảng 84% khả năng Fed tăng thêm 0,25 điểm % trong tháng 1/2027 (CafeF 14:39 22/12)\n- Ông Fawad Razaqzada (Forex.com) cho rằng dầu giảm, USD yếu và ngân hàng trung ương mua vàng có thể đỡ giá (VnEconomy 07:36 22/12)\n\nGóc nhìn: Đừng suy giá trong nước từ giá thế giới, vì khoảng chênh đang lớn. Xem cả giá mua lẫn giá bán tại quầy.",
    "tao": 1797949466000,
    "baiId": "20261222-21h-05"
   },
@@ -36799,7 +36798,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: theo một phép tính, hỏi DeepSeek vượt hạn mức 20 lượt/ngày tốn khoảng 12 NDT/tháng",
    "tomTat": "Theo tác giả bài trên 36Kr, hỏi vượt hạn mức 20 lượt mỗi ngày tốn khoảng 12 NDT/tháng. Gói Doubao rẻ nhất 68 NDT, Kimi 49 NDT. DeepSeek chưa công bố ngày mở.",
-   "noiDung": "Dữ kiện:\n- Phóng viên Yicai thử: phí ước tính 0,01–0,03 NDT mỗi lượt; tính 0,02 NDT thì 20 lượt vượt hạn mức mỗi ngày tốn 12 NDT một tháng, 50 lượt tốn 30 NDT (36Kr 14:15 22/12)\n- Gói tháng tự gia hạn rẻ nhất: Doubao 68 NDT, Kimi 49 NDT (36Kr 14:15 22/12)\n- Ứng dụng DeepSeek có 150 triệu người dùng hoạt động trong tháng 10/2026, theo Xsignal (36Kr 14:15 22/12)\n- Ở bản V4.1 Flash, phần nội dung cũ máy còn nhớ được chỉ tính bằng 1/50 giá phần đọc mới (36Kr 14:15 22/12)\n- DeepSeek đang chuyển máy chủ sang chip nội địa; ngày mở thu phí, hạn mức miễn phí và quyền lợi người trả tiền chưa công bố (36Kr 14:15 22/12)\n\nGóc nhìn: Đây là phép tính từ một lần thử, không phải bảng giá. Chờ hãng công bố hạn mức rồi mới so với gói tháng.",
+   "noiDung": "Dữ kiện:\n- Phóng viên Yicai thử: phí ước tính 0,01–0,03 NDT mỗi lượt; tính 0,02 NDT thì 20 lượt vượt hạn mức mỗi ngày tốn 12 NDT một tháng, 50 lượt tốn 30 NDT (36Kr 14:15 22/12)\n- Gói tháng tự gia hạn rẻ nhất: Doubao 68 NDT, Kimi 49 NDT (36Kr 14:15 22/12)\n- Ứng dụng DeepSeek có 150 triệu người dùng hoạt động trong tháng 10/2026, theo Xsignal (36Kr 14:15 22/12)\n- Ở bản V4.1 Flash, phần nội dung cũ máy còn nhớ được chỉ tính bằng 1/50 giá phần đọc mới (36Kr 14:15 22/12)\n- DeepSeek đang chuyển máy chủ sang chip nội địa; ngày mở thu phí, hạn mức miễn phí và quyền lợi người trả tiền chưa công bố (36Kr 14:15 22/12)\n\nGóc nhìn: Đây là phép tính từ một lần thử, không phải bảng giá. Đếm lượt hỏi trước; chờ hãng công bố hạn mức rồi mới so với gói tháng.",
    "tao": 1797949466000,
    "baiId": "20261222-21h-09"
   },
@@ -37314,7 +37313,7 @@ window.TNO = {
   {
    "id": "n3",
    "icon": "briefcase",
-   "text": "Phim AI khoảng 1.000 NDT/phút, phim ngắn ở nước ngoài vẫn khó có lãi",
+   "text": "Theo bài trên Huxiu, phim AI rẻ đi, phim ngắn ở nước ngoài khó có lãi",
    "link": "bai-viet.html?id=20261222-21h-02",
    "thoiGian": "2026-12-22T06:57:00+07:00"
   },
