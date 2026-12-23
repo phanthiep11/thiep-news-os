@@ -193,7 +193,7 @@ window.TNO = {
    "tieuDe": "Bản tin 21h 23/12: VN-Index còn 1.605,59, khớp lệnh rất thấp; đề xuất thu lại VAT 10% xăng dầu từ 1/1/2027",
    "tieuDeNgan": "Bản tin 21h · 23/12",
    "phuDe": "Tổng Biên Tập tổng hợp 16 bài từ Bản tin tài chính và Bản tin AI Trung Quốc",
-   "tomTat": "VN-Index mất 14 điểm, khớp lệnh HOSE thấp nhất từ 10/4/2025. Bộ Tài chính đề xuất thu lại VAT 10% với xăng dầu. Dự luật chip Mỹ chưa ký nhắm cả việc sửa máy Trung Quốc đã mua.",
+   "tomTat": "VN-Index mất 14 điểm, khớp lệnh HOSE thấp nhất từ 10/4/2025. Bộ Tài chính đề xuất thu lại VAT 10% với xăng dầu. Dự luật chip Mỹ chưa ký nhắm cả việc sửa máy làm chip Trung Quốc đã mua.",
    "vung": "vn",
    "chuDe": [
     "vi-mo",
@@ -227,7 +227,7 @@ window.TNO = {
        "id": "20261223-21h-04"
       },
       {
-       "t": "Dự luật chip Mỹ chưa được ký nhắm cả việc sửa máy Trung Quốc đã mua. Ông Trump nói “hãy chờ xem”.",
+       "t": "Dự luật chip Mỹ chưa được ký nhắm cả việc sửa máy làm chip Trung Quốc đã mua. Ông Trump nói “hãy chờ xem”.",
        "id": "20261223-21h-05"
       },
       {
@@ -248,7 +248,7 @@ window.TNO = {
        "id": "20261223-21h-02"
       },
       {
-       "t": "Tiền đồng: các kỳ vay vắt qua năm mới đang đắt, 2 tuần 8,5%/năm trong khi qua đêm 2,6%.",
+       "t": "Tiền đồng: vay giữa các ngân hàng vắt qua năm mới đang đắt, 2 tuần 8,5%/năm trong khi qua đêm 2,6%.",
        "id": "20261223-21h-04"
       },
       {
@@ -265,7 +265,7 @@ window.TNO = {
        "id": "20261223-21h-12"
       },
       {
-       "t": "Lãi suất: J.P. Morgan dự báo Fed tăng thêm 2 lần đầu 2027. Nếu đúng, các dự án dữ liệu AI vay bằng USD có thể phải trả lãi cao hơn.",
+       "t": "Lãi suất: J.P. Morgan dự báo Fed tăng thêm 2 lần đầu 2027. Nếu đúng, dự án dữ liệu AI phát hành trái phiếu USD đợt mới có thể phải trả lãi cao hơn.",
        "id": "20261223-21h-11"
       },
       {
@@ -286,7 +286,7 @@ window.TNO = {
        "id": "20261223-21h-13"
       },
       {
-       "t": "Rủi ro: hứa thu đổi mà không tính trước phần phải trả. Theo TCBS, PNJ có thể lỗ tới 6.564 tỷ trong quý IV.",
+       "t": "Rủi ro: cam kết thu đổi có thể thành nghĩa vụ lớn. PNJ phải trích dự phòng; TCBS dự báo quý IV có thể lỗ tới 6.564 tỷ.",
        "id": "20261223-21h-06"
       },
       {
@@ -634,7 +634,7 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "capNhat": true,
-   "tieuDe": "Cập nhật: NHNN hoán đổi thêm 1 tỷ USD, kỳ hạn rút còn 14 ngày, đưa ra 24.434 tỷ đồng; vay 2 tuần 8,5%/năm",
+   "tieuDe": "Cập nhật: NHNN hoán đổi thêm 1 tỷ USD, kỳ hạn rút còn 14 ngày, đưa ra 24.434 tỷ đồng; liên ngân hàng 2 tuần 8,5%",
    "tieuDeNgan": "NHNN hoán đổi 1 tỷ USD, kỳ hạn chỉ 14 ngày",
    "phuDe": "Vay tiền đồng vắt qua năm mới đang đắt. Ai cần vốn ngắn hạn cuối năm nên hỏi ngân hàng sớm.",
    "tomTat": "Ngày 23/12, NHNN đưa ra 24.434 tỷ đồng qua hoán đổi 1 tỷ USD kỳ hạn 14 ngày. Lãi vay liên ngân hàng 2 tuần tới 8,5%/năm, qua đêm chỉ 2,6%.",
@@ -729,7 +729,7 @@ window.TNO = {
    "capNhat": true,
    "tieuDe": "Cập nhật: dự luật chip Mỹ nhắm cả việc sửa máy Trung Quốc đã mua; ông Trump nói “hãy chờ xem”",
    "tieuDeNgan": "Dự luật chip Mỹ nhắm cả việc sửa máy đã bán",
-   "phuDe": "Dự luật chưa được ký. Điểm mới là bảo trì, phụ tùng, phần mềm cho máy đã lắp ở Trung Quốc cũng có thể phải xin phép Mỹ.",
+   "phuDe": "Dự luật chưa được ký. Điểm mới là bảo trì, phụ tùng, phần mềm cho máy trong danh sách đã lắp ở Trung Quốc cũng có thể phải xin phép Mỹ.",
    "tomTat": "Dự luật đã qua hai viện, chưa được ký. Nếu thành luật, sửa chữa và nâng cấp máy trong danh sách ở Trung Quốc phải xin phép. Trung Quốc dọa đáp trả.",
    "vung": "qt",
    "chuDe": [
@@ -748,7 +748,7 @@ window.TNO = {
    "dk": [
     "Nếu thành luật, sửa chữa, phụ tùng, cập nhật phần mềm, chẩn đoán từ xa và đào tạo cho máy trong danh sách phải xin phép (Huxiu 15:31 23/12)",
     "Tổng thống Mỹ có 10 ngày, không tính Chủ nhật, để ký hoặc phủ quyết (Huxiu 15:31 23/12)",
-    "Ba chỗ nới: loại máy quang khắc DUV khô; bảo trì máy cũ xét từng hồ sơ; nhà máy sẵn có của Samsung, SK Hynix ở Trung Quốc được miễn kiểm soát thiết bị theo quốc gia, giấy phép năm vẫn xét từng trường hợp (Huxiu 15:31 23/12)",
+    "Ba chỗ nới: loại trừ máy quang khắc DUV khô; bảo trì máy cũ xét từng hồ sơ; nhà máy sẵn có của Samsung, SK Hynix ở Trung Quốc được miễn kiểm soát thiết bị theo quốc gia, giấy phép năm vẫn xét từng trường hợp (Huxiu 15:31 23/12)",
     "Ngày 22/12 ông Trump nói \"hãy chờ xem\"; Hạ viện đã bỏ phiếu 331–0 (VnExpress 18:20 23/12)",
     "ASML có khoảng 29% doanh thu từ bảo trì và nâng cấp; Bloomberg Intelligence ước lợi nhuận hoạt động của Tokyo Electron và các hãng Nhật có thể giảm 20–25% (Huxiu 15:31 23/12)"
    ],
@@ -918,8 +918,8 @@ window.TNO = {
     "coHoi": "Viết một bài fanpage cho chủ shop: năm điều phải ghi rõ trước khi hứa \"thu đổi, hoàn tiền\" trong chương trình bán hàng."
    },
    "chuoi": [
-    "PNJ giảm sàn còn 12.750 đồng",
-    "Nếu gánh thu đổi còn lớn, chủ nợ có thể thận trọng",
+    "Nghĩa vụ thu đổi của PNJ tăng khoảng 5.000 tỷ",
+    "Chủ nợ có thể thận trọng hơn với công ty",
     "Công ty có thể khó vay thêm vốn",
     "Công ty có thể thu hẹp cam kết thu đổi"
    ],
@@ -977,10 +977,6 @@ window.TNO = {
    "gn": "Đây là tin báo chí, chưa nên coi là đơn đã ký. Bài học dùng được: khách mua lớn vẫn mặc cả và vẫn giữ sẵn nhà cung cấp dự phòng.",
    "lienHe": [
     {
-     "id": "20261223-21h-11",
-     "ly": "Lãi suất: các nhà phân tích nói Nvidia có thể giảm đầu tư năm 2027. Nếu Fed tăng thêm 2 lần như J.P. Morgan dự báo, vốn USD đắt hơn có thể đẩy việc này tới sớm hơn."
-    },
-    {
      "id": "20261223-21h-10",
      "ly": "Xuất khẩu: Nvidia tạm dừng xuất một số chip sang Trung Quốc. Nếu kéo dài, tỷ trọng của khách lớn ở Mỹ như SpaceX có thể tăng."
     }
@@ -1025,7 +1021,6 @@ window.TNO = {
    ],
    "phien": "2026-12-23-21h",
    "lq": [
-    "20261223-21h-11",
     "20261223-21h-10"
    ]
   },
@@ -1080,7 +1075,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261222-14h-07",
-     "ly": "Chi phí: bản 5.6, được giữ giá theo tin ngày 22/12, là bản trả lời đúng câu đố bằng tiếng Trung trong phép thử này."
+     "ly": "Chi phí: bản 5.6 giữ giá như bản trước (tin 22/12). Nếu chuyển sang bản này, người dùng có thể bớt lỗi kiểu này mà không tốn thêm."
     }
    ],
    "tk": [
@@ -1239,7 +1234,7 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "tieuDe": "Theo nguồn tin của Reuters, ba hãng Trung Quốc cam kết mua hơn 2 triệu chip AI Intel; chưa có đơn chính thức",
-   "tieuDeNgan": "Ba hãng Trung Quốc cam kết mua chip AI Intel",
+   "tieuDeNgan": "Reuters: ba hãng Trung Quốc cam kết mua chip AI Intel",
    "phuDe": "Đơn hàng chip AI có thể đổi nhà cung cấp rất nhanh khi một bên bị siết. Nhưng cam kết chưa phải đơn hàng.",
    "tomTat": "Theo nguồn giấu tên của Reuters, ByteDance, Alibaba, Tencent cam kết mua hơn 2 triệu chip Crescent Island, trị giá có thể vượt 20 tỷ USD. Chưa có đơn chính thức.",
    "vung": "qt",
@@ -1377,7 +1372,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261223-14h-03",
-     "ly": "Lãi suất: nếu Fed tăng thêm 2 lần như J.P. Morgan dự báo, các dự án dữ liệu AI vay trái phiếu bằng USD có thể phải trả lãi cao hơn nữa."
+     "ly": "Lãi suất: nếu Fed tăng thêm 2 lần như J.P. Morgan dự báo, các dự án dữ liệu AI phát hành trái phiếu USD đợt mới có thể phải trả lãi cao hơn."
     },
     {
      "id": "20261223-21h-04",
@@ -1429,7 +1424,7 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "tieuDe": "Cập nhật: theo báo chí, Samsung, SK Hynix nâng hợp đồng chip nhớ tới 7 năm; Samsung đã ký 10 khách lớn",
-   "tieuDeNgan": "Hợp đồng chip nhớ kéo tới 7 năm",
+   "tieuDeNgan": "Theo báo chí, hợp đồng chip nhớ kéo tới 7 năm",
    "phuDe": "Khách lớn giữ chỗ chip nhớ nhiều năm, người mua nhỏ cần tính sớm chuyện mua máy và nâng cấp.",
    "tomTat": "Theo báo chí, Samsung và SK Hynix nâng hợp đồng cung cấp chip nhớ từ tối đa 5 năm lên 7 năm. Lượng khách Samsung đặt tới 2030 tương đương 70% công suất.",
    "vung": "qt",
@@ -1453,7 +1448,7 @@ window.TNO = {
     "SK Hynix đã ký với 14 khách; lượng hàng 2027–2028 đã khóa vượt 50% tổng công suất (36Kr khoảng 16:00 23/12)",
     "Mục tiêu nội bộ của Samsung cho 2027 là lãi hoạt động khoảng 580.000 tỷ won; Samsung nói không thể xác nhận (36Kr khoảng 16:00 23/12)"
    ],
-   "bc": "Bài 13/12 đã nêu phần lớn công suất Samsung 2027–2029 bị hợp đồng dài hạn khoá; phần mới là thời hạn 7 năm và số khách từng hãng. Micron đã nâng thời hạn như vậy trước đó. Chiều ngược lại: bài 10/12 ghi giá giao ngay một loại chip lưu trữ NAND giảm mạnh trong một tuần.",
+   "bc": "Bài 13/12 đã nêu phần lớn công suất Samsung 2027–2029 bị hợp đồng dài hạn khoá; phần mới là thời hạn 7 năm và số khách từng hãng. Micron đã nâng thời hạn như vậy trước đó. Chiều ngược lại: bài 18/12 (21h) ghi giá RAM giao ngay đã giảm và giá hợp đồng có thể chững trong 2027. Giá giao ngay khác giá hợp đồng dài hạn.",
    "cs": [
     {
      "ten": "Thời hạn hợp đồng tối đa",
@@ -1640,7 +1635,7 @@ window.TNO = {
     "Hãng tự công bố hơn 30 triệu người dùng mỗi ngày và 40 triệu trò chơi nhỏ (Huxiu 18:46 23/12)",
     "Lượt tải khoảng 90.000 mỗi ngày trong 3–4 tháng gần đây; 30 ngày qua gần 3 triệu lượt, giảm khoảng 15% so với kỳ trước (Huxiu 18:46 23/12)",
     "Sensor Tower, tháng 9: còn dùng sau 30 ngày là 3%, Roblox là 17% (Huxiu 18:46 23/12)",
-    "Thời gian dùng bình quân mỗi người dùng tháng là 47 phút, giảm khoảng ba phần mười so với tháng trước (Huxiu 18:46 23/12)",
+    "Sensor Tower, tháng 9: thời gian dùng bình quân mỗi người dùng tháng là 47 phút, giảm khoảng ba phần mười so với tháng trước (Huxiu 18:46 23/12)",
     "App chưa bán vật phẩm, chưa chia tiền cho người làm trò; tạo trò tốn tiền chạy AI, nhiều trò còn gọi AI ngay lúc chơi (Huxiu 18:46 23/12)"
    ],
    "bc": "Sekai vốn là app trò chuyện với nhân vật ảo, đổi sang tạo trò chơi nhỏ sau khi Google ra Gemini 3.0 hồi tháng 11/2025. Người dùng gõ một câu để AI làm trò, rồi lướt dọc chơi trò của người khác.",
@@ -1765,7 +1760,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261223-21h-04",
-     "ly": "Chi phí vốn: nếu khoản thu lớn bị giữ 24 giờ, người bán phải tự đệm tiền lâu hơn; vay ngắn hạn càng đắt thì phần đệm này càng tốn."
+     "ly": "Chi phí vốn: nếu tới tháng 3/2027 vay ngắn hạn còn đắt, người bán phải chờ 24 giờ mới nhận khoản lớn có thể tốn thêm tiền đệm hàng."
     }
    ],
    "tk": [
@@ -1787,7 +1782,7 @@ window.TNO = {
    ],
    "coHoi": null,
    "cauHoi": {
-    "xayRa": "NHNN sẽ rà soát người mở quá nhiều tài khoản. Dự kiến từ đầu tháng 3/2027, khoản tiền lớn tới tài khoản lạ bị giữ 24 giờ.",
+    "xayRa": "NHNN sẽ rà soát người có số lượng lớn tài khoản, nghi liên quan lừa đảo. Dự kiến từ đầu tháng 3/2027, khoản tiền lớn tới tài khoản lạ bị giữ 24 giờ.",
     "taiSao": "Theo báo, nhóm lừa đảo lợi dụng kẽ hở từ số hồ sơ khách hàng lớn hơn nhiều số người trưởng thành.",
     "kinhTe": "Thanh toán an toàn hơn giúp người dân tin chuyển khoản hơn. Đổi lại, một số khoản tiền lớn đến chậm và ngân hàng tốn thêm công xác minh.",
     "huongLoi": [
@@ -1796,7 +1791,7 @@ window.TNO = {
     ],
     "batLoi": [
      "Người bán nhận khoản lớn từ khách mới — tiền có thể về chậm",
-     "Người giữ nhiều tài khoản không dùng — phải ra quầy giải trình"
+     "Người có số lượng lớn tài khoản, bị nghi liên quan lừa đảo — có thể được mời ra quầy làm rõ"
     ],
     "dongTien": "Nếu quy định áp dụng, giao dịch lớn có thể chuyển sang người nhận đã quen. Ngân hàng có thể chi thêm cho công nghệ lọc giao dịch.",
     "coHoi": "Soạn mẫu tin nhắn cho shop gửi khách mới: báo trước khoản lớn có thể bị giữ 24 giờ và giao hàng sau khi tiền về."
@@ -1863,7 +1858,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261222-21h-16",
-     "ly": "Chi phí khuyến mãi: ngày 22/12 JD đòi mua đủ mức mới cho nhận quà; nay tiền trả lại cũng chỉ dùng cho lần sau. Cả hai cách đều buộc khách mua thêm mới có lợi."
+     "ly": "Chi phí khuyến mãi: ngày 22/12 JD đã đòi mua đủ mức mới cho nhận quà. Nếu ưu đãi thẳng còn bị siết, thẻ cho lần sau có thể thành cách giữ khách chính của người bán."
     }
    ],
    "tk": [
@@ -36412,7 +36407,7 @@ window.TNO = {
   },
   {
    "id": "g2",
-   "text": "Tuần này: thêm một đề hai cách hỏi (tiếng Việt, tiếng Anh) vào buổi học AI."
+   "text": "Tuần này: thêm một đề vào buổi học AI, giải hai cách: hỏi thẳng tiếng Việt, và bảo AI suy luận bằng tiếng Anh rồi trả lời tiếng Việt."
   },
   {
    "id": "g3",
@@ -36457,7 +36452,7 @@ window.TNO = {
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Bản tin 21h 23/12: VN-Index còn 1.605,59, khớp lệnh rất thấp; đề xuất thu lại VAT 10% xăng dầu từ 1/1/2027",
-   "tomTat": "VN-Index mất 14 điểm, khớp lệnh HOSE thấp nhất từ 10/4/2025. Bộ Tài chính đề xuất thu lại VAT 10% với xăng dầu. Dự luật chip Mỹ chưa ký nhắm cả việc sửa máy Trung Quốc đã mua.",
+   "tomTat": "VN-Index mất 14 điểm, khớp lệnh HOSE thấp nhất từ 10/4/2025. Bộ Tài chính đề xuất thu lại VAT 10% với xăng dầu. Dự luật chip Mỹ chưa ký nhắm cả việc sửa máy làm chip Trung Quốc đã mua.",
    "noiDung": "",
    "tao": 1798035927000,
    "baiId": "20261223-21h-00"
@@ -36504,7 +36499,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: NHNN hoán đổi thêm 1 tỷ USD, kỳ hạn rút còn 14 ngày, đưa ra 24.434 tỷ đồng; vay 2 tuần 8,5%/năm",
+   "tieuDe": "Cập nhật: NHNN hoán đổi thêm 1 tỷ USD, kỳ hạn rút còn 14 ngày, đưa ra 24.434 tỷ đồng; liên ngân hàng 2 tuần 8,5%",
    "tomTat": "Ngày 23/12, NHNN đưa ra 24.434 tỷ đồng qua hoán đổi 1 tỷ USD kỳ hạn 14 ngày. Lãi vay liên ngân hàng 2 tuần tới 8,5%/năm, qua đêm chỉ 2,6%.",
    "noiDung": "Dữ kiện:\n- NHNN mua 1 tỷ USD ở 24.434 đồng, hẹn bán lại ở 24.442 đồng, đưa ra 24.434 tỷ đồng (CafeF 15:02 23/12)\n- Theo nguồn tin của báo, 1 tỷ USD đã được bán hết (CafeF 15:02 23/12)\n- Cuối ngày 22/12, lãi qua đêm 2,6%/năm, 1 tuần 3,95%, 2 tuần 8,5%, 1 tháng 8,6% (CafeF 15:02 23/12)\n- Đây là đợt thứ tư từ đầu tháng 11, cộng lại 6 tỷ USD, hơn 146.500 tỷ đồng (CafeF 15:02 23/12)\n- Báo ước vay tiền đồng qua kênh này tốn khoảng 5,13%/năm, gồm phí 0,85% và giả định lãi USD 4,28% (CafeF 15:02 23/12)\n\nGóc nhìn: Đây là tiền bơm tạm để qua giai đoạn cuối năm, đến hạn sẽ quay về NHNN. Đừng hiểu là lãi cho vay sắp giảm.",
    "tao": 1798035927000,
@@ -36518,7 +36513,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: dự luật chip Mỹ nhắm cả việc sửa máy Trung Quốc đã mua; ông Trump nói “hãy chờ xem”",
    "tomTat": "Dự luật đã qua hai viện, chưa được ký. Nếu thành luật, sửa chữa và nâng cấp máy trong danh sách ở Trung Quốc phải xin phép. Trung Quốc dọa đáp trả.",
-   "noiDung": "Dữ kiện:\n- Nếu thành luật, sửa chữa, phụ tùng, cập nhật phần mềm, chẩn đoán từ xa và đào tạo cho máy trong danh sách phải xin phép (Huxiu 15:31 23/12)\n- Tổng thống Mỹ có 10 ngày, không tính Chủ nhật, để ký hoặc phủ quyết (Huxiu 15:31 23/12)\n- Ba chỗ nới: loại máy quang khắc DUV khô; bảo trì máy cũ xét từng hồ sơ; nhà máy sẵn có của Samsung, SK Hynix ở Trung Quốc được miễn kiểm soát thiết bị theo quốc gia, giấy phép năm vẫn xét từng trường hợp (Huxiu 15:31 23/12)\n- Ngày 22/12 ông Trump nói \"hãy chờ xem\"; Hạ viện đã bỏ phiếu 331–0 (VnExpress 18:20 23/12)\n- ASML có khoảng 29% doanh thu từ bảo trì và nâng cấp; Bloomberg Intelligence ước lợi nhuận hoạt động của Tokyo Electron và các hãng Nhật có thể giảm 20–25% (Huxiu 15:31 23/12)\n\nGóc nhìn: Đừng coi dự luật là luật: nội dung còn có thể đổi khi ra quy định chi tiết. Việc nên làm là biết công cụ của mình phụ thuộc vào ai.",
+   "noiDung": "Dữ kiện:\n- Nếu thành luật, sửa chữa, phụ tùng, cập nhật phần mềm, chẩn đoán từ xa và đào tạo cho máy trong danh sách phải xin phép (Huxiu 15:31 23/12)\n- Tổng thống Mỹ có 10 ngày, không tính Chủ nhật, để ký hoặc phủ quyết (Huxiu 15:31 23/12)\n- Ba chỗ nới: loại trừ máy quang khắc DUV khô; bảo trì máy cũ xét từng hồ sơ; nhà máy sẵn có của Samsung, SK Hynix ở Trung Quốc được miễn kiểm soát thiết bị theo quốc gia, giấy phép năm vẫn xét từng trường hợp (Huxiu 15:31 23/12)\n- Ngày 22/12 ông Trump nói \"hãy chờ xem\"; Hạ viện đã bỏ phiếu 331–0 (VnExpress 18:20 23/12)\n- ASML có khoảng 29% doanh thu từ bảo trì và nâng cấp; Bloomberg Intelligence ước lợi nhuận hoạt động của Tokyo Electron và các hãng Nhật có thể giảm 20–25% (Huxiu 15:31 23/12)\n\nGóc nhìn: Đừng coi dự luật là luật: nội dung còn có thể đổi khi ra quy định chi tiết. Việc nên làm là biết công cụ của mình phụ thuộc vào ai.",
    "tao": 1798035927000,
    "baiId": "20261223-21h-05"
   },
@@ -36626,7 +36621,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Sekai tự báo 30 triệu người dùng mỗi ngày, chưa có doanh thu; sau 30 ngày chỉ 3% người mới ở lại",
    "tomTat": "App tạo trò chơi bằng AI Sekai tự báo 30 triệu người dùng mỗi ngày, trong khi lượt tải khoảng 90.000 mỗi ngày. App chưa bán vật phẩm, chưa có doanh thu.",
-   "noiDung": "Dữ kiện:\n- Hãng tự công bố hơn 30 triệu người dùng mỗi ngày và 40 triệu trò chơi nhỏ (Huxiu 18:46 23/12)\n- Lượt tải khoảng 90.000 mỗi ngày trong 3–4 tháng gần đây; 30 ngày qua gần 3 triệu lượt, giảm khoảng 15% so với kỳ trước (Huxiu 18:46 23/12)\n- Sensor Tower, tháng 9: còn dùng sau 30 ngày là 3%, Roblox là 17% (Huxiu 18:46 23/12)\n- Thời gian dùng bình quân mỗi người dùng tháng là 47 phút, giảm khoảng ba phần mười so với tháng trước (Huxiu 18:46 23/12)\n- App chưa bán vật phẩm, chưa chia tiền cho người làm trò; tạo trò tốn tiền chạy AI, nhiều trò còn gọi AI ngay lúc chơi (Huxiu 18:46 23/12)\n\nGóc nhìn: Đừng chạy theo số người dùng hãng tự báo. Với app AI, hỏi ngay hai số: còn lại sau 30 ngày và tiền AI cho mỗi lần dùng.",
+   "noiDung": "Dữ kiện:\n- Hãng tự công bố hơn 30 triệu người dùng mỗi ngày và 40 triệu trò chơi nhỏ (Huxiu 18:46 23/12)\n- Lượt tải khoảng 90.000 mỗi ngày trong 3–4 tháng gần đây; 30 ngày qua gần 3 triệu lượt, giảm khoảng 15% so với kỳ trước (Huxiu 18:46 23/12)\n- Sensor Tower, tháng 9: còn dùng sau 30 ngày là 3%, Roblox là 17% (Huxiu 18:46 23/12)\n- Sensor Tower, tháng 9: thời gian dùng bình quân mỗi người dùng tháng là 47 phút, giảm khoảng ba phần mười so với tháng trước (Huxiu 18:46 23/12)\n- App chưa bán vật phẩm, chưa chia tiền cho người làm trò; tạo trò tốn tiền chạy AI, nhiều trò còn gọi AI ngay lúc chơi (Huxiu 18:46 23/12)\n\nGóc nhìn: Đừng chạy theo số người dùng hãng tự báo. Với app AI, hỏi ngay hai số: còn lại sau 30 ngày và tiền AI cho mỗi lần dùng.",
    "tao": 1798035927000,
    "baiId": "20261223-21h-14"
   },
