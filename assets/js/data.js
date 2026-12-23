@@ -264,7 +264,7 @@ window.TNO = {
        "id": "20261223-14h-10"
       },
       {
-       "t": "Tỷ giá: chi tiêu cho AI là một lực đỡ của tiền Đông Nam Á năm 2027. Nếu lãi vay cao làm dự án AI chậm lại, lực đỡ này có thể yếu đi.",
+       "t": "Tỷ giá: chi tiêu cho AI là một lực đỡ của tiền Đông Nam Á năm 2027. Nếu lãi vay cao làm dự án AI chậm lại, lực đỡ này có thể yếu; hàng Việt bán sang đó có thể khó tăng giá.",
        "id": "20261223-14h-12"
       },
       {
@@ -281,7 +281,7 @@ window.TNO = {
        "id": "20261223-14h-07"
       },
       {
-       "t": "Cơ hội: hộ kinh doanh doanh thu trên 1 tỷ đến 10 tỷ được giảm 30% thuế thu nhập cá nhân trong hai năm 2026 và 2027.",
+       "t": "Cơ hội: từ kỳ thuế 2027, hộ doanh thu đến 10 tỷ được chọn cách tính theo tỷ lệ doanh thu. Nội dung hướng dẫn hộ bán online so hai cách tính có thể có người cần.",
        "id": "20261223-14h-11"
       },
       {
@@ -414,7 +414,7 @@ window.TNO = {
      "Bất động sản niêm yết: đa số mã nêu tên giảm, có thể chịu thêm sức ép nếu lực bán còn"
     ],
     "dongTien": "Nếu thanh khoản tiếp tục thấp, tiền có thể nằm chờ ở kênh an toàn. Nếu lực bán cắt lỗ tăng, nhóm vốn hóa lớn có thể tiếp tục kéo chỉ số.",
-    "coHoi": "Làm một ca thực hành AI cho chủ doanh nghiệp: nạp bảng phiên sáng, cho AI đọc độ rộng và thanh khoản. Học viên tự kiểm lại số với bài gốc."
+    "coHoi": "Làm một ca thực hành AI cho lớp chủ doanh nghiệp: đưa bảng phiên sáng, hỏi AI vì sao HNX tăng dù nhiều mã giảm. Học viên áp cách đọc đó cho bảng doanh số: vài khách lớn có đang che phần còn lại không."
    },
    "chuoi": [
     "Khớp lệnh HOSE sáng 23/12 chỉ 2.205 tỷ đồng",
@@ -509,7 +509,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Phó Thống đốc Phạm Thanh Hà công bố: đến 21/12 tín dụng tăng 15,5%, huy động tăng 15,62%. Tín dụng cao hơn định hướng khoảng 15% cả năm.",
     "taiSao": "Báo chưa nêu nguyên nhân tín dụng vượt định hướng. Báo chỉ nêu 176.000 tỷ cho 18 dự án lớn được tính ngoài hạn mức.",
-    "kinhTe": "Vốn vay bơm ra nhiều có thể đỡ đầu tư và sản xuất. Ngân hàng cũng phải lo nguồn tiền để theo kịp, nên lãi vay chưa chắc giảm nhanh.",
+    "kinhTe": "Huy động nay tăng 15,62%, nhỉnh hơn tín dụng; một tháng trước còn kém. Sức ép tìm nguồn tiền có thể bớt dần, nhưng tín dụng vẫn lớn hơn huy động nên lãi vay chưa chắc giảm nhanh.",
     "huongLoi": [
      "Dự án lớn được tính ngoài hạn mức: có thêm nguồn vay",
      "Doanh nghiệp sản xuất, kinh doanh: thuộc diện được chỉ đạo giảm lãi"
@@ -522,11 +522,10 @@ window.TNO = {
     "coHoi": "Viết bài fanpage cho chủ doanh nghiệp: chuẩn bị hồ sơ vay sớm, gồm dòng tiền, hợp đồng và kế hoạch trả nợ. Gợi ý dùng AI sắp xếp hồ sơ."
    },
    "chuoi": [
-    "Tín dụng tăng 15,5%, vượt định hướng cả năm",
-    "Ngân hàng có thể phải lo thêm nguồn tiền",
-    "Cạnh tranh hút tiền gửi có thể mạnh hơn",
-    "Chi phí vốn của ngân hàng có thể khó giảm",
-    "Lãi vay cho doanh nghiệp có thể giảm chậm"
+    "Huy động tăng 15,62%, nhỉnh hơn tín dụng",
+    "Ngân hàng có thể bớt căng khi tìm nguồn tiền",
+    "Cuộc đua tăng lãi tiền gửi có thể dịu lại",
+    "Lãi vay sản xuất, kinh doanh có thể giảm từ từ"
    ],
    "capNhat": true,
    "phien": "2026-12-23-14h",
@@ -758,12 +757,12 @@ window.TNO = {
    "anh": null,
    "dk": [
     "Ngày 22/12, Tổng thống Trump nói đã nhận văn bản, sẽ xem rất kỹ và chưa quyết định ký hay không (Huxiu 11:27 23/12)",
-    "Hạn ký là 2/1/2027 nếu nhận chính thức ngày 22/12, hoặc 4/1 nếu nhận ngày 23/12, khi Quốc hội khoá này đã hết nhiệm kỳ (Huxiu 11:27 23/12)",
+    "Hạn ký là 2/1/2027 nếu nhận ngày 22/12, hoặc 4/1 nếu nhận ngày 23/12. Quá hạn không ký: tự thành luật nếu Quốc hội còn họp, hết hiệu lực nếu đã nghỉ (Huxiu 11:27 23/12)",
     "Phiên 22/12: Nvidia −4,6%, AMD −5,8%, Broadcom −2,7%, chỉ số chip Philadelphia −4,6%; bài nêu dự luật là một trong các nguyên nhân (Huxiu 11:27 23/12)",
     "Hiệp hội Công nghiệp Bán dẫn Trung Quốc xin ba việc: trả đũa khi bị hại nặng, trừng phạt có chọn lọc, xem lại thuế chip Mỹ (Huxiu 11:27 23/12)",
     "ASML vẫn định tăng 30% công suất máy quang khắc DUV nhúng chìm trong năm 2027 (Huxiu 11:27 23/12)"
    ],
-   "bc": "Quốc hội Mỹ đã thông qua dự luật với 331 phiếu thuận, 0 phiếu chống. Bài bình luận của China Daily trong cùng tin có lập trường ủng hộ trả đũa. Mức giảm của Nvidia ngày 22/12 lệch giữa các báo: 4,6% ở bài này, 4% theo VnEconomy.",
+   "bc": "Tác giả bài vẫn nghiêng về khả năng dự luật thành luật, vì cả hai đảng ủng hộ. Kể cả khi được ký, phần siết máy móc và bảo trì còn cần Hà Lan, Nhật đồng ý, sớm nhất khoảng nửa đầu 2027. Quốc hội Mỹ đã thông qua dự luật với 331 phiếu thuận, 0 phiếu chống. Bài bình luận của China Daily trong cùng tin có lập trường ủng hộ trả đũa. Mức giảm của Nvidia ngày 22/12 lệch giữa các báo: 4,6% ở bài này, 4% theo VnEconomy.",
    "cs": [
     {
      "ten": "Nvidia phiên 22/12",
@@ -857,7 +856,7 @@ window.TNO = {
     "Houthi tuyên bố đánh cảng Jazan và cơ sở của Saudi Aramco; Iran nói bốn tàu chở dầu bốc cháy ở Hormuz (Vietstock 07:30 23/12)",
     "BMO cho rằng Fed còn tăng ít nhất 0,5 điểm % trong 4 tháng đầu 2027; Scotiabank dự báo có thể 3 lần trong năm (Báo Đầu tư 07:30 23/12)"
    ],
-   "bc": "Chiều 22/12 Brent mới ở 91,61 USD. Ông Eric Theoret (Scotiabank) lại nghĩ Fed có thể giảm tới 1 điểm % vào năm 2028.",
+   "bc": "Chiều 22/12 Brent mới ở 91,61 USD. Ông Eric Theoret (Scotiabank) lại nghĩ Fed có thể giảm tới 1 điểm % vào năm 2028. Mức chốt phiên 22/12 lệch giữa hai báo: 93,9 USD (VnEconomy) và 93,35 USD (Vietstock).",
    "cs": [
     {
      "ten": "Dầu Brent chốt 22/12",
@@ -1251,8 +1250,8 @@ window.TNO = {
    "id": "20261223-14h-10",
    "loai": "phan-tich",
    "noiBat": false,
-   "tieuDe": "Cập nhật: S&P để ngỏ khả năng hạ tiếp Nvidia; bên dựa vào tiền của hãng có thể bị ảnh hưởng",
-   "tieuDeNgan": "S&P để ngỏ khả năng hạ tiếp Nvidia",
+   "tieuDe": "Cập nhật: Nvidia thừa nhận điểm yếu kiểm soát báo cáo tài chính; nếu bị S&P hạ tiếp, vay có thể đắt hơn",
+   "tieuDeNgan": "Nvidia thừa nhận điểm yếu kiểm soát báo cáo tài chính",
    "phuDe": "Theo bài trên VnExpress, nếu bị hạ tiếp, chi phí vay của Nvidia có thể tăng.",
    "tomTat": "S&P giữ triển vọng tiêu cực sau khi hạ Nvidia xuống AA-. Nếu hạ tiếp, chi phí vay của hãng có thể tăng.",
    "vung": "qt",
@@ -1277,7 +1276,7 @@ window.TNO = {
     "Việc hạ bậc khó làm gián đoạn ngay việc huy động vốn; nếu hạ tiếp, chi phí vay có thể tăng (VnExpress 11:59 23/12)",
     "Cổ phiếu Nvidia ngày 22/12 giảm gần 5% theo VnExpress; VnEconomy ghi giảm 4% (VnExpress 11:59 23/12)"
    ],
-   "bc": "Tháng trước Nvidia lập một ủy ban trong hội đồng quản trị giám sát an ninh quốc gia và xuất khẩu. S&P nói còn quá sớm để đánh giá. Theo The Information, Nvidia đã công bố bảo lãnh và cam kết khác tối đa 164,5 tỷ USD, tính tới quý kết thúc tháng 7 (Huxiu 20:12 22/12).",
+   "bc": "CEO Jensen Huang từng từ chức rồi trở lại trong chưa đầy hai tuần. Tháng trước Nvidia lập một ủy ban trong hội đồng quản trị giám sát an ninh quốc gia và xuất khẩu. S&P nói còn quá sớm để đánh giá. Theo The Information, Nvidia đã công bố bảo lãnh và cam kết khác tối đa 164,5 tỷ USD, tính tới quý kết thúc tháng 7 (Huxiu 20:12 22/12).",
    "cs": [
     {
      "ten": "Xếp hạng Nvidia (S&P)",
@@ -1390,8 +1389,8 @@ window.TNO = {
    "gn": "Đừng lập kế hoạch giá theo ngưỡng chưa được chấp thuận. Hãy ghi doanh thu đều để biết mình thuộc bậc nào.",
    "lienHe": [
     {
-     "id": "20261222-14h-14",
-     "ly": "Chi phí: nếu hộ trên ngưỡng phải khai thuế kỹ hơn, việc Bộ Tài chính cắt bớt thủ tục (bài 22/12) có thể bù bớt công sức."
+     "id": "20261223-14h-02",
+     "ly": "Chi phí vốn: nếu hộ ghi sổ doanh thu rõ hơn để tính thuế, họ có thể có thêm giấy tờ khi xin vay ngân hàng."
     }
    ],
    "tk": [
@@ -1405,7 +1404,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Bộ Tài chính trả lời cử tri Đồng Tháp: giữ ngưỡng miễn thuế hộ kinh doanh 1 tỷ đồng/năm, không nâng lên 3 tỷ.",
     "taiSao": "Theo VnEconomy, mức 15% và 17% đang khớp với thuế doanh nghiệp cùng quy mô. Bộ cho rằng nới cho hộ sẽ giảm động lực lên doanh nghiệp.",
-    "kinhTe": "Hộ trên ngưỡng tiếp tục nộp thuế theo bậc hiện hành. Một phần hộ có thể cân nhắc chuyển lên doanh nghiệp.",
+    "kinhTe": "Giữ nguyên ngưỡng thì số thuế hiện nay không đổi. Thay đổi đến từ kỳ thuế 2027: hộ doanh thu đến 10 tỷ được chọn cách tính theo tỷ lệ doanh thu.",
     "huongLoi": [
      "Hộ doanh thu dưới ngưỡng: tiếp tục được miễn",
      "Dịch vụ kế toán, phần mềm bán hàng: hộ cần ghi sổ rõ hơn"
@@ -1417,14 +1416,14 @@ window.TNO = {
     "coHoi": "Soạn checklist hoặc dịch vụ nội dung cho hộ bán online theo ba bậc doanh thu: dưới ngưỡng, trên 1–3 tỷ, trên 3 tỷ."
    },
    "chuoi": [
-    "Bộ Tài chính giữ ngưỡng miễn thuế một tỷ",
-    "Hộ trên ngưỡng có thể phải tính kỹ thuế",
-    "Nhu cầu ghi sổ, khai thuế có thể tăng",
+    "Từ kỳ thuế 2027, thêm hộ được chọn cách tính thuế",
+    "Hộ đến 10 tỷ có thể phải so hai cách tính",
+    "Nhu cầu ghi sổ doanh thu, chi phí có thể tăng",
     "Dịch vụ kế toán, phần mềm có thể thêm khách"
    ],
    "phien": "2026-12-23-14h",
    "lq": [
-    "20261222-14h-14"
+    "20261223-14h-02"
    ]
   },
   {
@@ -1501,7 +1500,7 @@ window.TNO = {
      "Người vay bằng USD: gánh nợ nặng hơn"
     ],
     "dongTien": "Nếu dầu hạ nhiệt, AI còn được chi và USD yếu đi, vốn có thể quay lại khu vực. Nếu không, vốn có thể chọn lọc theo từng nước.",
-    "coHoi": "Làm mẫu báo giá khoá học hoặc dịch vụ cho khách nước ngoài: ghi rõ đồng tiền và thời hạn giữ giá. Ghi cả ai chịu phí chuyển đổi."
+    "coHoi": "Viết bài fanpage cho chủ shop nhập hàng hoặc bán sang Đông Nam Á: báo giá ghi rõ đồng tiền và hạn giữ giá. Kèm mẫu câu lệnh AI soạn điều khoản này."
    },
    "chuoi": [
     "Tiền Đông Nam Á mất giá so USD năm 2026",
@@ -1544,7 +1543,7 @@ window.TNO = {
     "Sensor Tower ước tính PolyBuzz cao hơn, khoảng 5 triệu USD mỗi tháng trên hai kho ứng dụng (Huxiu 10:50 23/12)",
     "PolyBuzz thu thuê bao 9,99 USD hoặc 19,99 USD mỗi tháng (Huxiu 10:50 23/12)",
     "Ngày 15/10 PolyBuzz bị gỡ khỏi kho Apple; bài không nói app đã trở lại chưa (Huxiu 10:50 23/12)",
-    "Character.AI thu khoảng 5,3 triệu USD trong tháng 8 nhưng chi khoảng 13,3 triệu USD để vận hành (Huxiu 10:50 23/12)"
+    "Character.AI thu khoảng 5,3 triệu USD trong tháng 8 nhưng chi khoảng 13,3 triệu USD để vận hành, rồi nộp đơn xin bảo hộ phá sản hồi tháng 10 (Huxiu 10:50 23/12)"
    ],
    "bc": "Zuoyebang (作业帮) nổi tiếng với app chụp ảnh giải bài. PolyBuzz ra tháng 5/2023 để luyện nói ngoại ngữ, rồi người dùng tự biến bài tập nói thành nhập vai.",
    "cs": [
@@ -1640,7 +1639,7 @@ window.TNO = {
    "tuBanTin": "tai-chinh",
    "anh": null,
    "dk": [
-    "EVNNPT năm 2026 khởi công 43 dự án, đóng điện 45, truyền tải 286,7 tỷ kWh (+11,8%) (Báo Đầu tư 08:53 23/12)",
+    "Tổng công ty Truyền tải điện Quốc gia (EVNNPT) năm 2026 khởi công 43 dự án, đóng điện 45, truyền tải 286,7 tỷ kWh (+11,8%) (Báo Đầu tư 08:53 23/12)",
     "Kế hoạch 2027 khởi công 69, đóng điện 61 dự án; vốn 30.058 tỷ, đầu tư thuần 20.668 tỷ (+9,2%) (Báo Đầu tư 08:53 23/12)",
     "36 công trình cấp bách, tổng mức đầu tư sơ bộ 142.840,5 tỷ; 32 công trình chưa khởi công (Báo Đầu tư 08:53 23/12)",
     "Rà 58 nhà thầu chỉ khoảng 10 đơn vị làm được cùng lúc 5–6 gói trên 100 tỷ (Báo Đầu tư 08:53 23/12)",
@@ -1668,7 +1667,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261223-07h-12",
-     "ly": "Chi phí: nếu vốn đầu tư lưới tăng, phần truyền tải trong giá điện, vốn đã vượt biên giá mua bán, có thể chịu thêm sức ép."
+     "ly": "Chi phí: truyền tải, phân phối và bán lẻ cộng lại đã vượt biên giá mua bán điện; nếu vốn đầu tư lưới tăng, giá điện có thể chịu thêm sức ép."
     }
    ],
    "tk": [
@@ -1858,8 +1857,8 @@ window.TNO = {
    "gn": "Gắn link riêng cho từng bài trước khi tăng tiền quảng cáo. Số của thương hiệu lớn chưa chắc lặp lại ở shop nhỏ.",
    "lienHe": [
     {
-     "id": "20261223-14h-15",
-     "ly": "Dòng vốn: nếu quỹ còn đòi số bán, hãng đo được đơn đến từ bài nào có thể có thêm bằng chứng để trình."
+     "id": "20261223-07h-11",
+     "ly": "Chi phí: nhân viên Watsons kể phải tự mua cho đủ chỉ tiêu online; nếu đơn đo được theo bài đăng, hãng có thể khó tính nhầm đơn tự mua thành đơn thật."
     }
    ],
    "tk": [
@@ -1916,7 +1915,7 @@ window.TNO = {
    },
    "phien": "2026-12-23-14h",
    "lq": [
-    "20261223-14h-15"
+    "20261223-07h-11"
    ]
   },
   {
@@ -34790,7 +34789,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: Trump chưa quyết định ký dự luật chip; hiệp hội chip Trung Quốc xin trả đũa bằng ba biện pháp",
    "tomTat": "Ngày 22/12, Tổng thống Trump nói chưa quyết định ký dự luật siết xuất khẩu chip. Hiệp hội chip Trung Quốc xin chính phủ ba biện pháp trả đũa. Hạn ký là 2/1 hoặc 4/1.",
-   "noiDung": "Dữ kiện:\n- Ngày 22/12, Tổng thống Trump nói đã nhận văn bản, sẽ xem rất kỹ và chưa quyết định ký hay không (Huxiu 11:27 23/12)\n- Hạn ký là 2/1/2027 nếu nhận chính thức ngày 22/12, hoặc 4/1 nếu nhận ngày 23/12, khi Quốc hội khoá này đã hết nhiệm kỳ (Huxiu 11:27 23/12)\n- Phiên 22/12: Nvidia −4,6%, AMD −5,8%, Broadcom −2,7%, chỉ số chip Philadelphia −4,6%; bài nêu dự luật là một trong các nguyên nhân (Huxiu 11:27 23/12)\n- Hiệp hội Công nghiệp Bán dẫn Trung Quốc xin ba việc: trả đũa khi bị hại nặng, trừng phạt có chọn lọc, xem lại thuế chip Mỹ (Huxiu 11:27 23/12)\n- ASML vẫn định tăng 30% công suất máy quang khắc DUV nhúng chìm trong năm 2027 (Huxiu 11:27 23/12)\n\nGóc nhìn: Chưa nên coi dự luật là đã thành luật. Theo dõi hai mốc 2/1 và 4/1 trước khi nói với học viên điều gì sẽ đổi.",
+   "noiDung": "Dữ kiện:\n- Ngày 22/12, Tổng thống Trump nói đã nhận văn bản, sẽ xem rất kỹ và chưa quyết định ký hay không (Huxiu 11:27 23/12)\n- Hạn ký là 2/1/2027 nếu nhận ngày 22/12, hoặc 4/1 nếu nhận ngày 23/12. Quá hạn không ký: tự thành luật nếu Quốc hội còn họp, hết hiệu lực nếu đã nghỉ (Huxiu 11:27 23/12)\n- Phiên 22/12: Nvidia −4,6%, AMD −5,8%, Broadcom −2,7%, chỉ số chip Philadelphia −4,6%; bài nêu dự luật là một trong các nguyên nhân (Huxiu 11:27 23/12)\n- Hiệp hội Công nghiệp Bán dẫn Trung Quốc xin ba việc: trả đũa khi bị hại nặng, trừng phạt có chọn lọc, xem lại thuế chip Mỹ (Huxiu 11:27 23/12)\n- ASML vẫn định tăng 30% công suất máy quang khắc DUV nhúng chìm trong năm 2027 (Huxiu 11:27 23/12)\n\nGóc nhìn: Chưa nên coi dự luật là đã thành luật. Theo dõi hai mốc 2/1 và 4/1 trước khi nói với học viên điều gì sẽ đổi.",
    "tao": 1798010607000,
    "baiId": "20261223-14h-05"
   },
@@ -34848,7 +34847,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: S&P để ngỏ khả năng hạ tiếp Nvidia; bên dựa vào tiền của hãng có thể bị ảnh hưởng",
+   "tieuDe": "Cập nhật: Nvidia thừa nhận điểm yếu kiểm soát báo cáo tài chính; nếu bị S&P hạ tiếp, vay có thể đắt hơn",
    "tomTat": "S&P giữ triển vọng tiêu cực sau khi hạ Nvidia xuống AA-. Nếu hạ tiếp, chi phí vay của hãng có thể tăng.",
    "noiDung": "Dữ kiện:\n- S&P hạ Nvidia xuống AA- và giữ triển vọng tiêu cực, tức có thể hạ tiếp (VnExpress 11:59 23/12)\n- S&P nêu việc không bảo đảm lo ngại nội bộ đến đúng người có trách nhiệm. Nvidia thừa nhận điểm yếu kiểm soát báo cáo tài chính (VnExpress 11:59 23/12)\n- Cơ quan cấp bang và liên bang đang xem xét tuân thủ xuất khẩu; chưa cuộc nào kết luận có vi phạm (VnExpress 11:59 23/12)\n- Việc hạ bậc khó làm gián đoạn ngay việc huy động vốn; nếu hạ tiếp, chi phí vay có thể tăng (VnExpress 11:59 23/12)\n- Cổ phiếu Nvidia ngày 22/12 giảm gần 5% theo VnExpress; VnEconomy ghi giảm 4% (VnExpress 11:59 23/12)\n\nGóc nhìn: Chưa có kết luận vi phạm nào. Điều đáng học là cách một cảnh báo nội bộ bị tắc có thể thành rủi ro tài chính.",
    "tao": 1798010607000,
@@ -34886,7 +34885,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Theo ước tính AlphaMoat, app nhân vật ảo của Zuoyebang thu hơn 21 lần app giải bài; đã bị Apple gỡ",
    "tomTat": "AlphaMoat ước tính trong 30 ngày, app nhân vật ảo PolyBuzz thu 3,2 triệu USD, app giải bài cùng công ty thu 151.000 USD. PolyBuzz bị gỡ khỏi kho Apple ngày 15/10.",
-   "noiDung": "Dữ kiện:\n- AlphaMoat ước tính 30 ngày (10/2026): PolyBuzz thu 3,2 triệu USD trong app, app giải bài Question AI thu 151.000 USD (Huxiu 10:50 23/12)\n- Sensor Tower ước tính PolyBuzz cao hơn, khoảng 5 triệu USD mỗi tháng trên hai kho ứng dụng (Huxiu 10:50 23/12)\n- PolyBuzz thu thuê bao 9,99 USD hoặc 19,99 USD mỗi tháng (Huxiu 10:50 23/12)\n- Ngày 15/10 PolyBuzz bị gỡ khỏi kho Apple; bài không nói app đã trở lại chưa (Huxiu 10:50 23/12)\n- Character.AI thu khoảng 5,3 triệu USD trong tháng 8 nhưng chi khoảng 13,3 triệu USD để vận hành (Huxiu 10:50 23/12)\n\nGóc nhìn: Bài học không nằm ở app người yêu ảo. Hãy xem khách thật sự dùng sản phẩm vào việc gì, rồi mới thêm tính năng.",
+   "noiDung": "Dữ kiện:\n- AlphaMoat ước tính 30 ngày (10/2026): PolyBuzz thu 3,2 triệu USD trong app, app giải bài Question AI thu 151.000 USD (Huxiu 10:50 23/12)\n- Sensor Tower ước tính PolyBuzz cao hơn, khoảng 5 triệu USD mỗi tháng trên hai kho ứng dụng (Huxiu 10:50 23/12)\n- PolyBuzz thu thuê bao 9,99 USD hoặc 19,99 USD mỗi tháng (Huxiu 10:50 23/12)\n- Ngày 15/10 PolyBuzz bị gỡ khỏi kho Apple; bài không nói app đã trở lại chưa (Huxiu 10:50 23/12)\n- Character.AI thu khoảng 5,3 triệu USD trong tháng 8 nhưng chi khoảng 13,3 triệu USD để vận hành, rồi nộp đơn xin bảo hộ phá sản hồi tháng 10 (Huxiu 10:50 23/12)\n\nGóc nhìn: Bài học không nằm ở app người yêu ảo. Hãy xem khách thật sự dùng sản phẩm vào việc gì, rồi mới thêm tính năng.",
    "tao": 1798010607000,
    "baiId": "20261223-14h-13"
   },
@@ -34898,7 +34897,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Lưới điện: 32 trong 36 công trình cấp bách chưa khởi công; kế hoạch vốn 2027 là 30.058 tỷ đồng",
    "tomTat": "Kế hoạch 2027 khởi công 69 dự án lưới điện, vốn 30.058 tỷ. Trong 36 công trình cấp bách, 32 vẫn chưa khởi công.",
-   "noiDung": "Dữ kiện:\n- EVNNPT năm 2026 khởi công 43 dự án, đóng điện 45, truyền tải 286,7 tỷ kWh (+11,8%) (Báo Đầu tư 08:53 23/12)\n- Kế hoạch 2027 khởi công 69, đóng điện 61 dự án; vốn 30.058 tỷ, đầu tư thuần 20.668 tỷ (+9,2%) (Báo Đầu tư 08:53 23/12)\n- 36 công trình cấp bách, tổng mức đầu tư sơ bộ 142.840,5 tỷ; 32 công trình chưa khởi công (Báo Đầu tư 08:53 23/12)\n- Rà 58 nhà thầu chỉ khoảng 10 đơn vị làm được cùng lúc 5–6 gói trên 100 tỷ (Báo Đầu tư 08:53 23/12)\n- Ba trạm 500 kV Bắc Ninh, Thái Bình, Hải Phòng nếu xong đồng thời có thể thêm khoảng 1.000 MW cho giờ cao điểm 2027 (Báo Đầu tư 08:53 23/12)\n\nGóc nhìn: Xưởng và cửa hàng dùng nhiều điện nên có sẵn lịch ca dự phòng. Đừng đợi đến mùa cao điểm mới tính.",
+   "noiDung": "Dữ kiện:\n- Tổng công ty Truyền tải điện Quốc gia (EVNNPT) năm 2026 khởi công 43 dự án, đóng điện 45, truyền tải 286,7 tỷ kWh (+11,8%) (Báo Đầu tư 08:53 23/12)\n- Kế hoạch 2027 khởi công 69, đóng điện 61 dự án; vốn 30.058 tỷ, đầu tư thuần 20.668 tỷ (+9,2%) (Báo Đầu tư 08:53 23/12)\n- 36 công trình cấp bách, tổng mức đầu tư sơ bộ 142.840,5 tỷ; 32 công trình chưa khởi công (Báo Đầu tư 08:53 23/12)\n- Rà 58 nhà thầu chỉ khoảng 10 đơn vị làm được cùng lúc 5–6 gói trên 100 tỷ (Báo Đầu tư 08:53 23/12)\n- Ba trạm 500 kV Bắc Ninh, Thái Bình, Hải Phòng nếu xong đồng thời có thể thêm khoảng 1.000 MW cho giờ cao điểm 2027 (Báo Đầu tư 08:53 23/12)\n\nGóc nhìn: Xưởng và cửa hàng dùng nhiều điện nên có sẵn lịch ca dự phòng. Đừng đợi đến mùa cao điểm mới tính.",
    "tao": 1798010607000,
    "baiId": "20261223-14h-14"
   },
