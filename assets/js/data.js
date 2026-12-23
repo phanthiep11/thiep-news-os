@@ -253,7 +253,7 @@ window.TNO = {
        "id": "20261223-07h-04"
       },
       {
-       "t": "Dreame: mỗi nhóm trong hơn 200 nhóm kinh doanh phải tự tìm vốn, tập đoàn cho vay để đỡ. Vốn địa phương chậm lại từ tháng 1 thì thiếu hụt lan sang mảng robot hút bụi.",
+       "t": "Dreame: trước khi thu về bốn mảng hồi tháng 6, hơn 200 nhóm kinh doanh phải tự tìm vốn, tập đoàn cho vay để đỡ. Vốn địa phương chậm lại từ tháng 1 thì thiếu hụt lan sang mảng robot hút bụi.",
        "id": "20261223-07h-08"
       }
      ]
@@ -353,7 +353,7 @@ window.TNO = {
     "S&P nêu lỗi kiểm soát nội bộ, giám sát chưa đủ, các cuộc điều tra; vẫn đánh giá kinh doanh và tài chính Nvidia vững (36Kr 06:09 23/12)",
     "Dự luật chip đã được chuyển tới Tổng thống Trump chờ ký (Huxiu 09:52 22/12)"
    ],
-   "bc": "Hạ viện Mỹ đã thông qua gói luật ngày 21/12, đang chờ ông Trump phê duyệt. Phiên 21/12, cổ phiếu Nvidia vẫn tăng khoảng 0,2%.",
+   "bc": "Hạ viện Mỹ đã thông qua gói luật ngày 21/12, đang chờ ông Trump phê duyệt. Phiên 21/12, cổ phiếu Nvidia vẫn tăng khoảng 0,2%. Theo IDC, Nvidia còn 34% thị trường chip AI cho trung tâm dữ liệu ở Trung Quốc nửa đầu 2026 (Huxiu 09:52 22/12).",
    "cs": [
     {
      "ten": "Nasdaq phiên 22/12",
@@ -425,10 +425,10 @@ window.TNO = {
     "coHoi": "Cho học viên lập danh sách công cụ AI đang dùng. Bên mỗi công cụ, ghi một công cụ thay thế nếu nhà cung cấp gặp chuyện."
    },
    "chuoi": [
-    "S&P hạ xếp hạng tín nhiệm Nvidia xuống AA-",
-    "Người mua trái phiếu Nvidia có thể đòi lãi cao hơn",
-    "Nvidia có thể tốn thêm lãi khi vay mới",
-    "Phần tiền hãng dành cho đầu tư có thể bớt đi"
+    "Dự luật siết xuất khẩu chip chờ ông Trump ký",
+    "Nếu được ký, hãng Mỹ có thể bán ít chip hơn",
+    "Năng lực tính toán có thể dư ra",
+    "Bên thuê máy AI có thể mặc cả giá tốt hơn"
    ],
    "phien": "2026-12-23-07h",
    "lq": [
@@ -559,7 +559,7 @@ window.TNO = {
     "Từ tháng 2/2025 tới tháng 9/2026, ít nhất 20 hãng robot trong nước Trung Quốc rơi vào khủng hoảng (Huxiu 04:23 23/12)",
     "Guanglun (光轮智能), hãng dữ liệu huấn luyện, được định giá hơn 15 tỷ NDT; phần lớn mức định giá kiểu này do báo chí đưa, công ty và nhà đầu tư chưa xác nhận (Huxiu 04:23 23/12)"
    ],
-   "bc": "Brett Adcock của hãng Figure từng hình dung gần 20 tỷ con robot. Tác giả bài cho rằng giá năm 2026 dựa trên viễn cảnh đó và thị trường đã bắt đầu trừ bớt.",
+   "bc": "Brett Adcock của hãng Figure từng hình dung gần 20 tỷ con robot. Tác giả bài cho rằng giá năm 2026 dựa trên viễn cảnh đó và thị trường đã bắt đầu trừ bớt. Một bài khác của Huxiu đếm cả 11 tháng đầu 2026 thì vốn vẫn gấp 3,2 lần cả năm 2025; hai bài đếm khác cách, không so thẳng.",
    "cs": [
     {
      "ten": "Giá chào cổ phần cũ",
@@ -589,6 +589,11 @@ window.TNO = {
      "nguon": "huxiu",
      "tieuDe": "50亿Pre-A与200亿台远景：具身智能的估值，透支了哪个未来",
      "url": "https://m.huxiu.com/article/4915978.html"
+    },
+    {
+     "nguon": "huxiu",
+     "tieuDe": "是时候给具身智能祛魅了",
+     "url": "https://m.huxiu.com/article/4915332.html"
     }
    ],
    "coHoi": "co-phieu-cham-du-an-ai",
@@ -657,7 +662,7 @@ window.TNO = {
    "dk": [
     "Vàng giao ngay chốt 3.594,62 USD (−0,6%), có lúc 3.567,71 USD; chỉ một báo, chưa đối chiếu (VietnamBiz 06:35 23/12)",
     "Vàng giao tháng 2/2027 chốt 3.607,30 USD (−0,8%) (VietnamBiz 06:35 23/12)",
-    "FedWatch đặt 83% khả năng Fed tăng 0,25 điểm % trong tháng 1/2027; một số liệu trước đó ghi 84–85% (VietnamBiz 06:35 23/12)",
+    "FedWatch đặt 83% khả năng Fed tăng 0,25 điểm % trong tháng 1/2027 (VietnamBiz 06:35 23/12)",
     "Vàng giảm gần 17% từ đầu năm, thấp hơn đỉnh gần 5.595 USD hồi tháng 1 khoảng 35% (VietnamBiz 06:35 23/12)"
    ],
    "bc": "Lúc 06:25 sáng 23/12, vàng giao ngay lên 3.606,6 USD (+0,23%). Báo cáo PCE (thước đo lạm phát Fed theo dõi) công bố hôm nay 23/12; Fed họp 26–27/1/2027.",
@@ -713,9 +718,9 @@ window.TNO = {
    },
    "chuoi": [
     "Vàng giảm phiên thứ ba, chốt 3.594,62 USD/ounce",
-    "Tài sản thế chấp bằng vàng có thể giảm giá trị",
-    "Bên cho vay có thể đòi người vay bù thêm tài sản",
-    "Người vay có thể phải bán bớt tài sản khác"
+    "Giá trị hàng tồn của nơi giữ vàng có thể giảm",
+    "Nơi kinh doanh vàng có thể trữ ít hàng hơn",
+    "Xưởng, nhà cung cấp vàng có thể nhận ít đơn hơn"
    ],
    "phien": "2026-12-23-07h",
    "lq": [
@@ -787,16 +792,6 @@ window.TNO = {
      "nguon": "kr36",
      "tieuDe": "巴克莱调查：近四分之三投资者预计AI基础设施支出将在2028年底前见顶",
      "url": "https://36kr.com/newsflashes/4124008228163585"
-    },
-    {
-     "nguon": "kr36",
-     "tieuDe": "S&P hạ bậc tín nhiệm Nvidia (tin ngắn 36Kr)",
-     "url": "https://36kr.com/newsflashes/4123989350895872"
-    },
-    {
-     "nguon": "kr36",
-     "tieuDe": "Chứng khoán Mỹ đóng cửa ngày 22/12 (tin ngắn 36Kr)",
-     "url": "https://36kr.com/newsflashes/4123982822445318"
     },
     {
      "nguon": "kr36",
@@ -1026,7 +1021,7 @@ window.TNO = {
    "capNhat": true,
    "tieuDe": "Cập nhật: robot hút bụi Dreame xuất xưởng quý 3 giảm 41,8% so với quý 2, thị trường giảm khoảng 14,1%",
    "tieuDeNgan": "Cập nhật: robot Dreame quý 3 giảm 41,8% so với quý 2",
-   "phuDe": "Một hãng đứng đầu thị trường vẫn có thể hụt tiền khi mảng chính phải nuôi quá nhiều mảng mới.",
+   "phuDe": "Một hãng đứng thứ hai thế giới về robot hút bụi vẫn có thể hụt tiền khi mảng chính phải nuôi quá nhiều mảng mới.",
    "tomTat": "Cập nhật: Dreame xuất xưởng khoảng 973.000 robot hút bụi trong quý 3, giảm 41,8% so với quý 2. Quỹ góp với địa phương quy mô 20 tỷ NDT mới thực nhận 7 tỷ.",
    "vung": "cn",
    "chuDe": [
@@ -1220,10 +1215,10 @@ window.TNO = {
    "loai": "nghien-cuu",
    "noiBat": false,
    "capNhat": false,
-   "tieuDe": "GPT-6.2 Cyber khai thác lỗi Chrome thành công 82,7% số ca trong bài kiểm tra do OpenAI công bố",
-   "tieuDeNgan": "GPT-6.2 Cyber khai thác lỗi Chrome thành công 82,7% số ca",
-   "phuDe": "AI tìm lỗi nhanh hơn thì khoảng thời gian an toàn sau mỗi bản vá ngắn lại, kể cả với thiết bị ở cửa hàng.",
-   "tomTat": "Theo số OpenAI công bố, GPT-6.2 Cyber khai thác lỗi Chrome thành công 82,7% số ca. Trên một tường lửa, mô hình tìm ra lỗi vượt đăng nhập trong khoảng 2 giờ.",
+   "tieuDe": "GPT-6.2 Cyber lợi dụng lỗi đã biết của Chrome thành công 82,7% số ca, theo số OpenAI công bố",
+   "tieuDeNgan": "GPT-6.2 Cyber: 82,7% ở bài thử lỗi đã biết của Chrome",
+   "phuDe": "Theo bài, kẻ xấu cũng có thể đọc bản vá mới để tấn công máy chưa cập nhật, kể cả thiết bị ở cửa hàng.",
+   "tomTat": "Theo số OpenAI công bố, GPT-6.2 Cyber lợi dụng lỗi đã biết của Chrome thành công 82,7% số ca. Trên một tường lửa, mô hình tìm ra lỗi vượt đăng nhập trong khoảng 2 giờ.",
    "vung": "qt",
    "chuDe": [
     "cong-nghe"
@@ -1239,7 +1234,7 @@ window.TNO = {
    "tuBanTin": "ai-tq",
    "anh": null,
    "dk": [
-    "Ở bài ExploitBench Plus, theo số OpenAI công bố, GPT-6.2 Cyber đạt 82,7%, GPT-6.3 Astra 71,2%, Gemini Titanium 63,5% (36Kr 08:00 22/12, giờ ước)",
+    "Ở bài ExploitBench Plus (lợi dụng lỗi đã biết của Chrome), theo số OpenAI công bố, GPT-6.2 Cyber đạt 82,7%, GPT-6.3 Astra 71,2%, Gemini Titanium 63,5% (36Kr 08:00 22/12, giờ ước)",
     "Trên một tường lửa, GPT-6 Cyber chạy cả đêm gần như không tiến triển; GPT-6.2 Cyber khoảng 2 giờ tìm ra lỗi vượt bước đăng nhập (36Kr 08:00 22/12, giờ ước)",
     "Trên một thiết bị an ninh mạng khác, mô hình nối 6 lỗ hổng thành một đường tấn công từ xa (36Kr 08:00 22/12, giờ ước)",
     "Hiện chỉ một phần khách của chương trình Daybreak Red dùng được; OpenAI định mở mô hình mới nhất cho nhiều người phòng thủ hơn trong năm 2027 (36Kr 08:00 22/12, giờ ước)"
@@ -1247,7 +1242,7 @@ window.TNO = {
    "bc": "OpenAI ra GPT-6.2 Cyber ngay sau GPT-Ada. Mô hình làm việc được khi không có mã nguồn, đọc thẳng phần mềm đã đóng gói và firmware (phần mềm nằm trong thiết bị). Ngày 20/12, CEO Microsoft Satya Nadella viết rằng doanh nghiệp không nên phải trả thêm tiền cho hãng AI để được bảo vệ (CafeF 16:41 22/12).",
    "cs": [
     {
-     "ten": "Khai thác lỗi Chrome (GPT-6.2 Cyber)",
+     "ten": "Lợi dụng lỗi đã biết của Chrome (GPT-6.2 Cyber)",
      "gt": "82,7%",
      "huong": "tang"
     },
@@ -1283,7 +1278,7 @@ window.TNO = {
    ],
    "coHoi": null,
    "baoCao": {
-    "tomTat": "OpenAI ra GPT-6.2 Cyber chuyên tìm và vá lỗ hổng. Theo số hãng công bố, mô hình khai thác lỗi Chrome thành công 82,7% số ca. Hiện chỉ một phần khách dùng được.",
+    "tomTat": "OpenAI ra GPT-6.2 Cyber chuyên tìm và vá lỗ hổng. Theo số hãng công bố, mô hình lợi dụng lỗi đã biết của Chrome thành công 82,7% số ca. Hiện chỉ một phần khách dùng được.",
     "dangQuanTam": "Một thiết bị mạng gồm phần mềm của nhiều hãng nên chỉ quét mã của mình vẫn sót. Kẻ xấu cũng có thể đọc ngay bản vá để tấn công máy chưa cập nhật.",
     "moHinh": [
      "Đọc phần mềm đóng gói, firmware",
@@ -1352,7 +1347,7 @@ window.TNO = {
     "Năm 2025 ở Trung Quốc đại lục, doanh thu 13,265 tỷ HKD, giảm 1,8% so với năm trước (Huxiu 21:15 22/12)",
     "Nửa đầu 2026 hãng đóng ròng 238 cửa hàng, còn 3.227; doanh thu cùng cửa hàng tăng 4,3% (Huxiu 21:15 22/12)"
    ],
-   "bc": "Watsons (屈臣氏) là chuỗi mỹ phẩm và chăm sóc cá nhân. Chỉ tiêu đi từ quản lý thành phố xuống khu vực, cửa hàng rồi từng người.",
+   "bc": "Watsons (屈臣氏) là chuỗi mỹ phẩm và chăm sóc cá nhân. Chỉ tiêu đi từ quản lý thành phố xuống khu vực, cửa hàng rồi từng người. Sức mua chung cũng yếu: bán lẻ Trung Quốc tháng 11 chỉ tăng 0,5% so cùng kỳ (Tin nhanh CK 13:53 22/12).",
    "cs": [
     {
      "ten": "Doanh thu đại lục 2025",
@@ -1382,6 +1377,11 @@ window.TNO = {
      "nguon": "huxiu",
      "tieuDe": "屈臣氏何以让“员工自掏腰包冲业绩”？",
      "url": "https://m.huxiu.com/article/4915939.html"
+    },
+    {
+     "nguon": "tinnhanhck",
+     "tieuDe": "Lợi suất trái phiếu Trung Quốc xuống thấp kỷ lục",
+     "url": "https://www.tinnhanhchungkhoan.vn/loi-suat-trai-phieu-trung-quoc-xuong-thap-ky-luc-post403601.html"
     }
    ],
    "coHoi": null,
@@ -1389,10 +1389,9 @@ window.TNO = {
     "tomTat": "Nhiều nhân viên Watsons Trung Quốc kể phải tự mua hàng cho đủ chỉ tiêu online. Công ty nói cấm việc này và đang kiểm tra nội bộ.",
     "dangQuanTam": "Công ty mẹ cho rằng doanh thu cùng cửa hàng hồi lại nhờ sắp xếp cửa hàng và trải nghiệm khách. Khi được hỏi kênh online đem lại bao nhiêu khách mới, Watsons không trả lời cụ thể.",
     "moHinh": [
-     "Chỉ tiêu dồn xuống từng người",
-     "Đếm khách thêm WeChat doanh nghiệp",
-     "Tỷ lệ mở đơn online",
-     "Đếm ngày đăng bài cá nhân"
+     "Bán tại cửa hàng",
+     "Bán qua kênh online",
+     "Phát trực tiếp bán hàng"
     ],
     "vietNam": "Chuỗi cửa hàng mỹ phẩm, thời trang ở Việt Nam giao chỉ tiêu online cho nhân viên có thể gặp chuyện tương tự. Anh làm một mẫu báo cáo tách đơn nhân viên tự mua với đơn khách mới.",
     "ruiRo": "Chuyện tự mua hàng dựa trên lời nhân viên, chưa được công ty xác nhận. Lọc đơn tự mua cần dữ liệu đơn hàng và sự trung thực của cửa hàng.",
@@ -1629,7 +1628,7 @@ window.TNO = {
     "Hộ nghèo được 20 triệu đồng/xe, hộ cận nghèo 14 triệu (VietnamBiz 20:05 22/12)",
     "Hộ còn lại được 1,77 triệu đồng/xe; số này chưa đối chiếu với dự thảo gốc (VietnamBiz 20:05 22/12)",
     "Người chạy xe ôm, giao hàng qua ứng dụng được 5 triệu đồng nếu đổi trước năm 2030 (VietnamBiz 20:05 22/12)",
-    "Taxi hoặc xe hợp đồng dưới 8 chỗ đổi trước năm 2031 được 14 triệu đồng mỗi xe (VietnamBiz 20:05 22/12)"
+    "Doanh nghiệp vận tải đổi trước năm 2031 được 14 triệu đồng mỗi taxi hoặc xe hợp đồng dưới 8 chỗ (VietnamBiz 20:05 22/12)"
    ],
    "bc": "Côn Đảo dự kiến làm trước, có vùng phát thải thấp từ 1/1/2028. Ngày Hội đồng nhân dân biểu quyết chưa được nêu.",
    "cs": [
@@ -32923,7 +32922,7 @@ window.TNO = {
    "q": "chip"
   },
   {
-   "ten": "Vốn vào hãng robot AI",
+   "ten": "Số vụ gọi vốn robot AI",
    "muc": "Giảm",
    "q": "robot"
   },
@@ -32954,7 +32953,7 @@ window.TNO = {
   },
   {
    "id": "g3",
-   "text": "Tuần này: mở buổi thực hành AI soạn trang “Nguồn gốc sản phẩm” cho người bán mỹ phẩm, thực phẩm."
+   "text": "Tuần này: soạn ca thực hành AI lập bảng “đã ký – đã giao – đã thu tiền” cho công ty dịch vụ."
   }
  ],
  "cauHoiGoiY": [
@@ -33044,7 +33043,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: vàng thế giới chốt 3.594,62 USD/ounce, giảm phiên thứ ba; có lúc thấp nhất từ 27/11",
    "tomTat": "Vàng giao ngay chốt phiên 22/12 ở 3.594,62 USD/ounce (−0,6%), trong phiên có lúc 3.567,71 USD. Lúc 06:25 sáng 23/12 giá nhích lên 3.606,6 USD.",
-   "noiDung": "Dữ kiện:\n- Vàng giao ngay chốt 3.594,62 USD (−0,6%), có lúc 3.567,71 USD; chỉ một báo, chưa đối chiếu (VietnamBiz 06:35 23/12)\n- Vàng giao tháng 2/2027 chốt 3.607,30 USD (−0,8%) (VietnamBiz 06:35 23/12)\n- FedWatch đặt 83% khả năng Fed tăng 0,25 điểm % trong tháng 1/2027; một số liệu trước đó ghi 84–85% (VietnamBiz 06:35 23/12)\n- Vàng giảm gần 17% từ đầu năm, thấp hơn đỉnh gần 5.595 USD hồi tháng 1 khoảng 35% (VietnamBiz 06:35 23/12)\n\nGóc nhìn: Giá đang chờ số PCE nên có thể đổi nhanh trong ngày. Bài báo giá nào cũng nên ghi giờ cập nhật.",
+   "noiDung": "Dữ kiện:\n- Vàng giao ngay chốt 3.594,62 USD (−0,6%), có lúc 3.567,71 USD; chỉ một báo, chưa đối chiếu (VietnamBiz 06:35 23/12)\n- Vàng giao tháng 2/2027 chốt 3.607,30 USD (−0,8%) (VietnamBiz 06:35 23/12)\n- FedWatch đặt 83% khả năng Fed tăng 0,25 điểm % trong tháng 1/2027 (VietnamBiz 06:35 23/12)\n- Vàng giảm gần 17% từ đầu năm, thấp hơn đỉnh gần 5.595 USD hồi tháng 1 khoảng 35% (VietnamBiz 06:35 23/12)\n\nGóc nhìn: Giá đang chờ số PCE nên có thể đổi nhanh trong ngày. Bài báo giá nào cũng nên ghi giờ cập nhật.",
    "tao": 1797985445000,
    "baiId": "20261223-07h-04"
   },
@@ -33114,9 +33113,9 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "GPT-6.2 Cyber khai thác lỗi Chrome thành công 82,7% số ca trong bài kiểm tra do OpenAI công bố",
-   "tomTat": "Theo số OpenAI công bố, GPT-6.2 Cyber khai thác lỗi Chrome thành công 82,7% số ca. Trên một tường lửa, mô hình tìm ra lỗi vượt đăng nhập trong khoảng 2 giờ.",
-   "noiDung": "Dữ kiện:\n- Ở bài ExploitBench Plus, theo số OpenAI công bố, GPT-6.2 Cyber đạt 82,7%, GPT-6.3 Astra 71,2%, Gemini Titanium 63,5% (36Kr 08:00 22/12, giờ ước)\n- Trên một tường lửa, GPT-6 Cyber chạy cả đêm gần như không tiến triển; GPT-6.2 Cyber khoảng 2 giờ tìm ra lỗi vượt bước đăng nhập (36Kr 08:00 22/12, giờ ước)\n- Trên một thiết bị an ninh mạng khác, mô hình nối 6 lỗ hổng thành một đường tấn công từ xa (36Kr 08:00 22/12, giờ ước)\n- Hiện chỉ một phần khách của chương trình Daybreak Red dùng được; OpenAI định mở mô hình mới nhất cho nhiều người phòng thủ hơn trong năm 2027 (36Kr 08:00 22/12, giờ ước)\n\nGóc nhìn: Đừng chờ công cụ mới. Việc làm được ngay là bật tự động cập nhật cho router, điện thoại và máy tính ở cửa hàng.",
+   "tieuDe": "GPT-6.2 Cyber lợi dụng lỗi đã biết của Chrome thành công 82,7% số ca, theo số OpenAI công bố",
+   "tomTat": "Theo số OpenAI công bố, GPT-6.2 Cyber lợi dụng lỗi đã biết của Chrome thành công 82,7% số ca. Trên một tường lửa, mô hình tìm ra lỗi vượt đăng nhập trong khoảng 2 giờ.",
+   "noiDung": "Dữ kiện:\n- Ở bài ExploitBench Plus (lợi dụng lỗi đã biết của Chrome), theo số OpenAI công bố, GPT-6.2 Cyber đạt 82,7%, GPT-6.3 Astra 71,2%, Gemini Titanium 63,5% (36Kr 08:00 22/12, giờ ước)\n- Trên một tường lửa, GPT-6 Cyber chạy cả đêm gần như không tiến triển; GPT-6.2 Cyber khoảng 2 giờ tìm ra lỗi vượt bước đăng nhập (36Kr 08:00 22/12, giờ ước)\n- Trên một thiết bị an ninh mạng khác, mô hình nối 6 lỗ hổng thành một đường tấn công từ xa (36Kr 08:00 22/12, giờ ước)\n- Hiện chỉ một phần khách của chương trình Daybreak Red dùng được; OpenAI định mở mô hình mới nhất cho nhiều người phòng thủ hơn trong năm 2027 (36Kr 08:00 22/12, giờ ước)\n\nGóc nhìn: Đừng chờ công cụ mới. Việc làm được ngay là bật tự động cập nhật cho router, điện thoại và máy tính ở cửa hàng.",
    "tao": 1797985445000,
    "baiId": "20261223-07h-10"
   },
@@ -33164,7 +33163,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "TP.HCM: dự thảo không buộc đổi xe xăng đạt chuẩn; hộ nghèo được 20 triệu/xe máy điện, hộ thường 1,77 triệu",
    "tomTat": "Dự thảo của TP.HCM không buộc đổi xe xăng đạt chuẩn khí thải. Đổi sang xe máy điện, hộ nghèo được 20 triệu đồng/xe, hộ cận nghèo 14 triệu, hộ còn lại 1,77 triệu.",
-   "noiDung": "Dữ kiện:\n- Theo dự thảo, xe xăng đạt chuẩn khí thải không bị buộc đổi; trong vùng phát thải thấp, xe không đạt chuẩn bị kiểm soát lưu thông (VietnamBiz 20:05 22/12)\n- Hộ nghèo được 20 triệu đồng/xe, hộ cận nghèo 14 triệu (VietnamBiz 20:05 22/12)\n- Hộ còn lại được 1,77 triệu đồng/xe; số này chưa đối chiếu với dự thảo gốc (VietnamBiz 20:05 22/12)\n- Người chạy xe ôm, giao hàng qua ứng dụng được 5 triệu đồng nếu đổi trước năm 2030 (VietnamBiz 20:05 22/12)\n- Taxi hoặc xe hợp đồng dưới 8 chỗ đổi trước năm 2031 được 14 triệu đồng mỗi xe (VietnamBiz 20:05 22/12)\n\nGóc nhìn: Mọi nội dung tư vấn phải ghi rõ chữ \"dự thảo\". Đừng nói khách bắt buộc phải đổi xe.",
+   "noiDung": "Dữ kiện:\n- Theo dự thảo, xe xăng đạt chuẩn khí thải không bị buộc đổi; trong vùng phát thải thấp, xe không đạt chuẩn bị kiểm soát lưu thông (VietnamBiz 20:05 22/12)\n- Hộ nghèo được 20 triệu đồng/xe, hộ cận nghèo 14 triệu (VietnamBiz 20:05 22/12)\n- Hộ còn lại được 1,77 triệu đồng/xe; số này chưa đối chiếu với dự thảo gốc (VietnamBiz 20:05 22/12)\n- Người chạy xe ôm, giao hàng qua ứng dụng được 5 triệu đồng nếu đổi trước năm 2030 (VietnamBiz 20:05 22/12)\n- Doanh nghiệp vận tải đổi trước năm 2031 được 14 triệu đồng mỗi taxi hoặc xe hợp đồng dưới 8 chỗ (VietnamBiz 20:05 22/12)\n\nGóc nhìn: Mọi nội dung tư vấn phải ghi rõ chữ \"dự thảo\". Đừng nói khách bắt buộc phải đổi xe.",
    "tao": 1797985445000,
    "baiId": "20261223-07h-14"
   },
