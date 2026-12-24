@@ -253,16 +253,12 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Nhập khẩu: Việt Nam nhập 258,35 tỷ USD hàng điện tử đến 15/12. Nếu chip nhớ đắt lên vì hãng lớn đặt trước nhiều năm (bài 23/12), nhà máy có thể tốn thêm USD.",
+       "t": "Nhập khẩu: đến 15/12 Việt Nam nhập 258,35 tỷ USD hàng điện tử (sơ bộ). Nếu chip nhớ đắt lên vì hãng lớn đặt trước nhiều năm (bài 23/12), nhà máy có thể tốn thêm USD.",
        "id": "20261224-14h-06"
       },
       {
        "t": "Chi phí: ASML lo luật chip Mỹ làm chip càng thiếu. Nếu vậy, hãng làm video AI đang thiếu máy như Zhaodao có thể trả giá cao hơn cho năng lực tính toán.",
        "id": "20261224-14h-13"
-      },
-      {
-       "t": "Dòng vốn: trên OpenRouter, mô hình đóng thu gần ba phần tư tiền. Nếu khách sang mô hình mở giá thấp, tiền mua chip Nvidia có thể tăng chậm lại.",
-       "id": "20261224-14h-08"
       }
      ]
     },
@@ -299,8 +295,8 @@ window.TNO = {
        "id": "20261224-14h-08"
       },
       {
-       "t": "Tuần này: sửa mẫu báo giá video AI trọn gói, ghi rõ số lần sửa và giá cho lần vượt.",
-       "id": "20261224-14h-09"
+       "t": "Trong tháng: mở ca thực hành AI lập bảng lãi gộp theo từng nhóm hàng, lấy bánh và dầu ăn của KIDO làm ví dụ.",
+       "id": "20261224-14h-15"
       }
      ]
     }
@@ -514,8 +510,8 @@ window.TNO = {
    "id": "20261224-14h-03",
    "loai": "phan-tich",
    "noiBat": true,
-   "tieuDe": "Cập nhật: livestream nói sai về hàng, cá nhân có thể bị phạt 10–20 triệu đồng từ 1/2/2027",
-   "tieuDeNgan": "Cập nhật: livestream nói sai có thể bị phạt 10–20 triệu đồng",
+   "tieuDe": "Cập nhật: theo Ebrun, cá nhân livestream nói sai về hàng có thể bị phạt 10–20 triệu đồng từ 1/2/2027",
+   "tieuDeNgan": "Cập nhật: theo Ebrun, livestream nói sai có thể bị phạt",
    "phuDe": "Theo Ebrun, công dụng, xuất xứ, chất lượng, giá, khuyến mãi và bảo hành đều thuộc nhóm thông tin bị xét.",
    "tomTat": "Theo Ebrun, Nghị định 444/2026/NĐ-CP, Điều 67: cá nhân livestream đưa thông tin sai hoặc dễ gây hiểu nhầm có thể bị phạt 10–20 triệu đồng, áp dụng từ 1/2/2027.",
    "vung": "vn",
@@ -626,7 +622,7 @@ window.TNO = {
     "Cuối ngày 23/12, lãi suất qua đêm còn 2%/năm, 1 tuần 3%, so với 2,6% và 3,95% hôm trước (Báo Đầu tư 09:50 24/12)",
     "Kỳ 2 tuần lên 8,75%/năm (+0,25 điểm %), kỳ 1 tháng giữ 8,6% (Báo Đầu tư 09:50 24/12)",
     "NHNN cho vay cầm cố trúng thầu 7.343,46 tỷ lãi 4,5%, đáo hạn 1.588,05 tỷ, bơm ròng 5.755,41 tỷ (Báo Đầu tư 09:50 24/12)",
-    "Tỷ giá trung tâm 25.713 đồng/USD (−6), Vietcombank bán ra 26.230 (−50) (CafeF 11:04 24/12)"
+    "Tỷ giá trung tâm 25.713 đồng/USD (−6). Vietcombank bán ra 26.230: CafeF ghi giảm 50, VnEconomy ghi giảm 20 lúc 7:30 (CafeF 11:04, VnEconomy 07:49 24/12)"
    ],
    "bc": "NHNN trước đó đã hoán đổi 1 tỷ USD kỳ hạn 14 ngày; cuối ngày 22/12 lãi suất kỳ 2 tuần là 8,5%.",
    "cs": [
@@ -667,6 +663,11 @@ window.TNO = {
      "nguon": "cafef",
      "tieuDe": "CafeF — SJC đứng im",
      "url": "https://cafef.vn/gia-vang-the-gioi-bat-tang-sjc-van-dung-im-188261224110117989.chn"
+    },
+    {
+     "nguon": "vneconomy",
+     "tieuDe": "Giá vàng tăng sau báo cáo lạm phát Mỹ, SPDR Gold Trust bán ròng",
+     "url": "https://vneconomy.vn/gia-vang-tang-sau-bao-cao-lam-phat-my-spdr-gold-trust-ban-rong.htm"
     }
    ],
    "coHoi": null,
@@ -794,8 +795,8 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "capNhat": true,
-   "tieuDe": "Cập nhật: xuất nhập khẩu đến 15/12 đạt 1.202 tỷ USD, nhập siêu 9 tỷ USD",
-   "tieuDeNgan": "Cập nhật: xuất nhập khẩu đến 15/12 đạt 1.202 tỷ USD",
+   "tieuDe": "Cập nhật: số sơ bộ, xuất nhập khẩu đến 15/12 đạt 1.202 tỷ USD, nhập siêu 9 tỷ USD",
+   "tieuDeNgan": "Cập nhật: xuất nhập khẩu đến 15/12 là 1.202 tỷ USD (sơ bộ)",
    "phuDe": "Đà tăng dựa nhiều vào hàng điện tử, trong khi dệt may, giày dép, gỗ tăng chậm.",
    "tomTat": "Theo số sơ bộ của Cục Hải quan, đến 15/12 xuất khẩu gần 596,6 tỷ USD, nhập khẩu gần 605,6 tỷ USD. Điện tử góp khoảng 62% mức tăng xuất khẩu.",
    "vung": "vn",
@@ -858,7 +859,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Đến 15/12, xuất nhập khẩu đạt 1.202 tỷ USD, nhập siêu 9 tỷ USD, theo số sơ bộ của Cục Hải quan.",
     "taiSao": "Báo chưa nêu vì sao nửa đầu tháng 12 tăng mạnh. Số liệu cho thấy máy tính, điện tử và linh kiện chiếm 32,2% xuất khẩu và góp khoảng 62% mức tăng.",
-    "kinhTe": "Thương mại dồn vào điện tử ở cả hai chiều mua và bán. Nhập nhiều hơn xuất thì cần nhiều USD trả hàng hơn. Ngày 24/12 giá USD ở Vietcombank lại giảm, nên sức ép này chưa thấy rõ.",
+    "kinhTe": "Theo số sơ bộ, thương mại dồn vào điện tử ở cả hai chiều. Xuất khẩu điện tử cũng mang USD về, nên sức ép chỉ nằm ở phần nhập siêu. Ngày 24/12 giá USD ở Vietcombank lại giảm, sức ép này chưa thấy rõ.",
     "huongLoi": [
      "Ngành điện tử và linh kiện: kim ngạch tăng mạnh",
      "Dịch vụ cảng, kho vận: lượng hàng qua lại lớn"
@@ -871,10 +872,10 @@ window.TNO = {
     "coHoi": "Làm một video AI giới thiệu xưởng dệt may hoặc gỗ bằng tiếng Anh, làm mẫu cho chủ xưởng cần tìm thêm khách nước ngoài."
    },
    "chuoi": [
-    "Nhập khẩu hàng điện tử lên 258,35 tỷ USD, tăng 79,8%",
-    "Nhà máy có thể cần thêm USD để trả hàng",
-    "Nếu nhập siêu kéo dài, giá USD có thể tăng",
-    "Người nhập hàng khác có thể trả nhiều tiền đồng hơn"
+    "Nhập siêu đến 15/12 ở mức 9 tỷ USD (sơ bộ)",
+    "Nếu kéo dài, cầu USD trong nước có thể tăng",
+    "Giá USD có thể khó giảm thêm",
+    "Người nhập hàng có thể tốn thêm tiền đồng"
    ],
    "phien": "2026-12-24-14h",
    "lq": [
@@ -932,8 +933,8 @@ window.TNO = {
    "gn": "Một phiên bật lại chưa đổi được chuyện lãi suất. Ông Bret Kenwell (eToro) nói số lạm phát và GDP không cho thêm điều tích cực về lãi suất.",
    "lienHe": [
     {
-     "id": "20261224-14h-08",
-     "ly": "Dòng vốn: trên OpenRouter, mô hình đóng thu gần ba phần tư số tiền. Nếu khách chuyển dần sang mô hình mở giá thấp, tiền các hãng đó trả cho chip Nvidia có thể tăng chậm lại."
+     "id": "20261224-14h-02",
+     "ly": "Thuế: tin gia hạn đình chiến tới cuối phiên 23/12. Nếu dự luật chip làm đình chiến đổ vỡ, một lý do của nhịp tăng này có thể mất."
     },
     {
      "id": "20261224-07h-01",
@@ -958,7 +959,7 @@ window.TNO = {
     "taiSao": "Nvidia và Broadcom kéo nhóm chip lên; cuối phiên có thêm tin Mỹ – Trung gia hạn đình chiến. VietnamBiz nhắc kỳ vọng \"sóng Santa Claus\" (thói quen giá thường tăng trong 5 phiên cuối năm và 2 phiên đầu năm).",
     "kinhTe": "Tâm lý với cổ phiếu công nghệ Mỹ dịu hơn trong ngắn hạn. Câu chuyện lãi suất chưa đổi; theo ông Bret Kenwell, điều đó cũng không có nghĩa cổ phiếu chắc chắn giảm.",
     "huongLoi": [
-     "Nhóm công nghệ Mỹ: tâm lý có thể bớt căng trong ngắn hạn"
+     "Ngành chip Mỹ: nếu giữ được đà, gọi vốn qua cổ phiếu có thể dễ hơn"
     ],
     "batLoi": [
      "Nhóm vay nợ nhiều: vẫn chịu rủi ro nếu Fed tăng lãi suất"
@@ -970,11 +971,11 @@ window.TNO = {
     "Nvidia tăng 4%, kéo nhóm chip Mỹ đi lên",
     "Tâm lý với cổ phiếu công nghệ có thể bớt căng",
     "Tiền ngắn hạn có thể ở lại nhóm công nghệ",
-    "Giao dịch cổ phiếu công nghệ có thể sôi động hơn"
+    "Nhịp hồi có thể lan sang cổ phiếu công nghệ khác"
    ],
    "phien": "2026-12-24-14h",
    "lq": [
-    "20261224-14h-08",
+    "20261224-14h-02",
     "20261224-07h-01"
    ]
   },
@@ -1033,10 +1034,6 @@ window.TNO = {
    "gn": "Chọn mô hình theo từng việc, đo bằng kết quả chấm mù và tiền thật, không theo bảng tỷ trọng của một nền tảng. Bản tin nguồn do Claude, mô hình của Anthropic, soạn.",
    "lienHe": [
     {
-     "id": "20261224-14h-07",
-     "ly": "Dòng vốn: mô hình đóng thu gần ba phần tư số tiền trên OpenRouter. Nếu khách chuyển dần sang mô hình mở giá thấp, tiền mua chip Nvidia của các hãng đó có thể tăng chậm lại."
-    },
-    {
      "id": "20261224-14h-14",
      "ly": "Chi phí: tác tử cần trung bình 112 lượt cho một việc trên OpenRouter. Nếu hãng như Yida thu tiền theo vận đơn, giá mỗi lượt gọi có thể quyết định phần lãi mỗi đơn."
     }
@@ -1084,7 +1081,6 @@ window.TNO = {
    },
    "phien": "2026-12-24-14h",
    "lq": [
-    "20261224-14h-07",
     "20261224-14h-14"
    ]
   },
@@ -1168,7 +1164,7 @@ window.TNO = {
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 90,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: sửa mẫu báo giá video AI trọn gói."
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: sửa mẫu báo giá. Còn dựng nền tảng như Zhaodao thì cần vốn mua máy."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1304,10 +1300,10 @@ window.TNO = {
    "tomTat": "Vinhomes thông qua lô mới 3.000 tỷ kỳ hạn 36 tháng, chưa công bố lãi. Lô khác 9.000 tỷ kỳ hạn 24 tháng đã bán xong, lãi 11,5%/năm.",
    "vung": "vn",
    "chuDe": [
-    "chung-khoan",
-    "tai-chinh"
+    "tai-chinh",
+    "chung-khoan"
    ],
-   "nhan": "Chứng khoán",
+   "nhan": "Tài chính – Ngân hàng",
    "the": [
     "Trái phiếu",
     "Bất động sản",
@@ -1456,13 +1452,13 @@ window.TNO = {
      "Người bị mạo danh lập doanh nghiệp: mất thời gian chứng minh"
     ],
     "dongTien": "Nếu việc gỡ được mở rộng, thì một số chủ doanh nghiệp có thể chi lại cho công tác và giao thương nước ngoài. Nếu chỉ gỡ từng trường hợp, tác động tới chi tiêu chung nhỏ.",
-    "coHoi": "Quay một video màn hình ngắn hướng dẫn chủ doanh nghiệp xem thông báo thuế trên eTax Mobile, đăng lên fanpage."
+    "coHoi": "Soạn mẫu tin nhắn nhắc học viên là chủ doanh nghiệp mở eTax Mobile xem thông báo thuế, nhất là người có công ty cũ đã ngừng."
    },
    "chuoi": [
     "Cơ quan thuế gỡ hoãn xuất cảnh cho một số người",
-    "Chủ doanh nghiệp được gỡ có thể đi công tác lại",
-    "Họ có thể gặp trực tiếp đối tác nước ngoài",
-    "Đơn hàng đang chờ có thể được chốt sớm hơn"
+    "Người bị chặn khác có thể nộp hồ sơ xin gỡ",
+    "Họ có thể thuê dịch vụ tư vấn thuế",
+    "Dịch vụ này có thể cần thêm người làm"
    ],
    "phien": "2026-12-24-14h",
    "lq": [
@@ -1546,7 +1542,7 @@ window.TNO = {
      "Nhà máy chip ở Trung Quốc: có thể gặp khó khi máy không được bảo dưỡng"
     ],
     "dongTien": "Nếu luật có hiệu lực như cảnh báo, thì vốn đầu tư ở Trung Quốc có thể dồn thêm vào thiết bị chip nội địa. Nếu EU được miễn trừ, tác động có thể nhẹ hơn.",
-    "coHoi": "Làm một video AI dài một phút giải thích cho chủ doanh nghiệp: máy in chip là gì và vì sao nó dính tới giá công cụ AI họ đang dùng."
+    "coHoi": "Thêm một ví dụ vào phần chi phí của buổi học AI: đường đi từ máy in chip, tới tiền thuê máy chủ, tới giá công cụ video AI học viên đang dùng."
    },
    "chuoi": [
     "ASML cảnh báo luật chip Mỹ có thể làm chip thiếu",
@@ -1712,7 +1708,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261221-14h-11",
-     "ly": "Sức mua: nếu mua sắm Tết trên sàn tăng như dự báo trong bài ngày 21/12, hàng Tết như bánh có thể thêm đầu ra; bài về KIDO không nói bán trên sàn."
+     "ly": "Chuỗi cung ứng: hàng Tết phải làm trước mùa. Nếu mua sắm Tết trên sàn tăng như dự báo trong bài ngày 21/12, hãng làm bánh có thể phải gom nguyên liệu sớm hơn."
     }
    ],
    "tk": [
@@ -34729,7 +34725,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: livestream nói sai về hàng, cá nhân có thể bị phạt 10–20 triệu đồng từ 1/2/2027",
+   "tieuDe": "Cập nhật: theo Ebrun, cá nhân livestream nói sai về hàng có thể bị phạt 10–20 triệu đồng từ 1/2/2027",
    "tomTat": "Theo Ebrun, Nghị định 444/2026/NĐ-CP, Điều 67: cá nhân livestream đưa thông tin sai hoặc dễ gây hiểu nhầm có thể bị phạt 10–20 triệu đồng, áp dụng từ 1/2/2027.",
    "noiDung": "Dữ kiện:\n- Theo Ebrun, Nghị định 444/2026/NĐ-CP quy định mức phạt cho vi phạm trong thương mại điện tử, gồm bán hàng livestream và tiếp thị liên kết; các điều liên quan áp dụng từ 1/2/2027 (Ebrun 11:57 24/12)\n- Điều 67: cá nhân livestream đưa thông tin sai hoặc dễ gây hiểu nhầm có thể bị phạt 10–20 triệu đồng; bài không nêu mức cho tổ chức hay sàn (Ebrun 11:57 24/12)\n- Sáu nhóm thông tin bị xét: công dụng, xuất xứ, chất lượng, giá, chương trình khuyến mãi và chính sách bảo hành; người vi phạm còn có thể bị buộc đính chính (Ebrun 11:57 24/12)\n- Cảnh báo: đây là tin ngắn do máy của Ebrun viết, chưa đối chiếu với văn bản gốc của Nghị định 444/2026/NĐ-CP (Ebrun 11:57 24/12)\n\nGóc nhìn: Nên soát kịch bản livestream theo sáu nhóm thông tin ngay từ bây giờ. Đọc nghị định gốc trước khi tư vấn cho khách: bài nguồn do máy viết và chỉ nêu mức phạt cho cá nhân.",
    "tao": 1798097091000,
@@ -34743,7 +34739,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: vay 2 tuần giữa ngân hàng lên 8,75%/năm, qua đêm còn 2%; NHNN bơm ròng 5.755 tỷ",
    "tomTat": "Cuối ngày 23/12, lãi suất liên ngân hàng kỳ 2 tuần lên 8,75%/năm, qua đêm còn 2%. NHNN bơm ròng 5.755,41 tỷ qua thị trường mở.",
-   "noiDung": "Dữ kiện:\n- Cuối ngày 23/12, lãi suất qua đêm còn 2%/năm, 1 tuần 3%, so với 2,6% và 3,95% hôm trước (Báo Đầu tư 09:50 24/12)\n- Kỳ 2 tuần lên 8,75%/năm (+0,25 điểm %), kỳ 1 tháng giữ 8,6% (Báo Đầu tư 09:50 24/12)\n- NHNN cho vay cầm cố trúng thầu 7.343,46 tỷ lãi 4,5%, đáo hạn 1.588,05 tỷ, bơm ròng 5.755,41 tỷ (Báo Đầu tư 09:50 24/12)\n- Tỷ giá trung tâm 25.713 đồng/USD (−6), Vietcombank bán ra 26.230 (−50) (CafeF 11:04 24/12)\n\nGóc nhìn: Đừng nhìn lãi qua đêm 2% mà nghĩ tiền đã rẻ. Bài nói áp lực mới giảm tức thời.",
+   "noiDung": "Dữ kiện:\n- Cuối ngày 23/12, lãi suất qua đêm còn 2%/năm, 1 tuần 3%, so với 2,6% và 3,95% hôm trước (Báo Đầu tư 09:50 24/12)\n- Kỳ 2 tuần lên 8,75%/năm (+0,25 điểm %), kỳ 1 tháng giữ 8,6% (Báo Đầu tư 09:50 24/12)\n- NHNN cho vay cầm cố trúng thầu 7.343,46 tỷ lãi 4,5%, đáo hạn 1.588,05 tỷ, bơm ròng 5.755,41 tỷ (Báo Đầu tư 09:50 24/12)\n- Tỷ giá trung tâm 25.713 đồng/USD (−6). Vietcombank bán ra 26.230: CafeF ghi giảm 50, VnEconomy ghi giảm 20 lúc 7:30 (CafeF 11:04, VnEconomy 07:49 24/12)\n\nGóc nhìn: Đừng nhìn lãi qua đêm 2% mà nghĩ tiền đã rẻ. Bài nói áp lực mới giảm tức thời.",
    "tao": 1798097091000,
    "baiId": "20261224-14h-04"
   },
@@ -34765,7 +34761,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: xuất nhập khẩu đến 15/12 đạt 1.202 tỷ USD, nhập siêu 9 tỷ USD",
+   "tieuDe": "Cập nhật: số sơ bộ, xuất nhập khẩu đến 15/12 đạt 1.202 tỷ USD, nhập siêu 9 tỷ USD",
    "tomTat": "Theo số sơ bộ của Cục Hải quan, đến 15/12 xuất khẩu gần 596,6 tỷ USD, nhập khẩu gần 605,6 tỷ USD. Điện tử góp khoảng 62% mức tăng xuất khẩu.",
    "noiDung": "Dữ kiện:\n- Lũy kế đến 15/12, tổng kim ngạch 1.202 tỷ USD; xuất khẩu gần 596,6 tỷ USD, nhập khẩu gần 605,6 tỷ USD (Báo Đầu tư 10:05 24/12)\n- Nửa đầu tháng 12, xuất khẩu 31,86 tỷ USD (+56,9%), nhập khẩu 32,85 tỷ USD (+47,2%) so với cùng kỳ (Báo Đầu tư 10:05 24/12)\n- Xuất khẩu máy tính, điện tử và linh kiện 192,07 tỷ USD (+88,3%); nhập khẩu nhóm điện tử 258,35 tỷ USD (+79,8%) (Báo Đầu tư 10:05 24/12)\n- Dệt may tăng 2,6% (38,59 tỷ USD), giày dép 1,7% (23,47 tỷ USD), gỗ 7,1% (17,43 tỷ USD) (Báo Đầu tư 10:05 24/12)\n\nGóc nhìn: Số tổng đẹp không có nghĩa ngành nào cũng khỏe. Xưởng dệt may, giày, gỗ cần tìm thêm khách chứ không chờ đà chung.",
    "tao": 1798097091000,
