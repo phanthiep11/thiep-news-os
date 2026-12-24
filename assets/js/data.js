@@ -257,7 +257,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Dòng vốn: cơn sốt AI hạ nhiệt là một điều có thể làm USD quay đầu, theo ông Thierry Wizman (Macquarie). Nếu chi hạ tầng AI đạt đỉnh như nhiều nhà đầu tư đoán (bài 23/12), USD có thể yếu đi.",
+       "t": "Dòng vốn: theo ông Thierry Wizman (Macquarie), cơn sốt AI hạ nhiệt có thể làm USD quay đầu. Nhưng bài 23/12 về tiền Đông Nam Á lại cần chi tiêu AI tiếp tục để các đồng này hồi: hai chiều còn vênh.",
        "id": "20261224-21h-09"
       },
       {
@@ -507,7 +507,7 @@ window.TNO = {
      "Vận tải, giao hàng: tiền nhiên liệu tăng",
      "Người bán online chịu phí giao: biên lãi mỗi đơn có thể mỏng đi"
     ],
-    "dongTien": "Nếu giá dầu còn cao, hộ gia đình có thể dành thêm tiền cho đi lại và bớt chi tiêu không thiết yếu.",
+    "dongTien": "Nếu giá dầu còn cao, tiền của hộ gia đình có thể nghiêng sang đi lại, bớt ở ăn ngoài và mua sắm. Phần tăng thêm chảy về khâu bán lẻ và nhập khẩu xăng dầu.",
     "coHoi": "Soạn một mẫu câu lệnh AI: nhập giá diesel mới, quãng đường, số đơn để tính lại phí giao mỗi đơn. Đăng kèm bài hướng dẫn cho chủ shop."
    },
    "chuoi": [
@@ -595,10 +595,10 @@ window.TNO = {
     "coHoi": "Đưa vào buổi học một bài tập: vẽ sơ đồ nhà cung cấp AI đang dùng dựa vào vốn của ai, rồi ghi phương án thay thế cho từng việc."
    },
    "chuoi": [
-    "Phần lớn tiền Nvidia rót quay lại thành đơn mua chip",
-    "Nếu Nvidia bớt rót, hãng AI có thể thiếu tiền mua chip",
-    "Họ có thể giãn đơn chip và hợp đồng thuê máy",
-    "Bên cho thuê máy chủ có thể mở rộng chậm hơn"
+    "Nvidia góp mặt trong 148 đợt gọi vốn AI năm 2026",
+    "Hãng AI nhận vốn có thể đặt thêm chip Nvidia",
+    "Hãng chip cạnh tranh có thể khó giành khách hơn",
+    "Họ có thể phải giảm giá để giành đơn"
    ],
    "phien": "2026-12-24-21h",
    "lq": [
@@ -717,10 +717,10 @@ window.TNO = {
    "tomTat": "Sáng 24/12, ông Nguyễn Ngọc Thủy bị tuyên chung thân; tòa xác định chiếm đoạt hơn 8.400 tỷ tiền gốc của hơn 10.000 người.",
    "vung": "vn",
    "chuDe": [
-    "vi-mo",
-    "tai-chinh"
+    "tai-chinh",
+    "vi-mo"
    ],
-   "nhan": "Kinh tế vĩ mô",
+   "nhan": "Tài chính – Ngân hàng",
    "the": [
     "Egroup",
     "Lừa đảo vốn",
@@ -781,7 +781,7 @@ window.TNO = {
      "Doanh nghiệp gọi vốn từ cá nhân: có thể bị soi kỹ hơn",
      "Người đã góp vốn: khó lấy lại tiền vì ông Thủy khai đã cạn tiền"
     ],
-    "dongTien": "Nếu người dân dè dặt hơn với lời hứa lãi cao, tiền có thể chuyển về tiền gửi và các kênh có giám sát.",
+    "dongTien": "Nếu người dân dè dặt hơn với lời hứa lãi cao, tiền có thể về tiết kiệm ngân hàng và chứng khoán niêm yết, thay cho góp vốn riêng lẻ.",
     "coHoi": "Viết một bài fanpage liệt kê dấu hiệu của lời mời góp vốn hứa lãi cố định cao: chưa có doanh thu, vốn điều lệ tăng nhanh, trả lãi không rõ nguồn."
    },
    "chuoi": [
@@ -1029,8 +1029,8 @@ window.TNO = {
    "gn": "Kỷ lục chưa đủ an toàn khi gần như cả giỏ trứng nằm ở một thị trường. Giá còn thấp hơn hàng Thái.",
    "lienHe": [
     {
-     "id": "20261224-21h-12",
-     "ly": "Cầu tiêu dùng: nếu bán lẻ Trung Quốc tiếp tục tăng chậm như số 11 tháng ở bài kia, bên nhập khẩu có thể ép giá sầu riêng Việt."
+     "id": "20261222-21h-10",
+     "ly": "Tỷ giá: nếu nhân dân tệ lên giá so với USD như dự báo ở bài 22/12, sầu riêng báo giá bằng USD có thể rẻ hơn với người mua Trung Quốc."
     }
    ],
    "tk": [
@@ -1064,7 +1064,7 @@ window.TNO = {
    ],
    "phien": "2026-12-24-21h",
    "lq": [
-    "20261224-21h-12"
+    "20261222-21h-10"
    ]
   },
   {
@@ -1096,7 +1096,7 @@ window.TNO = {
     "Corpay dự báo USD giảm nửa cuối 2027; khảo sát Reuters cuối tháng 11 cho rằng 1 euro từ 1,07 lên 1,14 USD vào cuối 2027 (Tin nhanh CK 10:05 24/12)",
     "Theo ông Thierry Wizman (Macquarie), dầu rẻ kéo lạm phát xuống, cơn sốt AI hạ nhiệt, châu Âu gỡ được nợ công có thể làm USD quay đầu (Tin nhanh CK 10:05 24/12)"
    ],
-   "bc": "Năm nay Fed tăng lãi suất 2 lần; tiền nước ngoài đổ vào cổ phiếu, trái phiếu Mỹ. Bài nguồn không bàn tới đồng Việt Nam. Bài 23/12 ghi USD giữa các ngân hàng Việt Nam tính đến 21/12 lại thấp hơn đầu năm.",
+   "bc": "Năm nay Fed tăng lãi suất 2 lần; tiền nước ngoài đổ vào cổ phiếu, trái phiếu Mỹ. Bài nguồn không bàn tới đồng Việt Nam. Bài 23/12 ghi USD giữa các ngân hàng Việt Nam tính đến 21/12 lại thấp hơn đầu năm. Chiều ngược lại: bài 23/12 về tiền Đông Nam Á coi chi tiêu AI tiếp tục là một điều kiện để các đồng này hồi.",
    "cs": [
     {
      "ten": "Chỉ số USD 2026",
@@ -1371,10 +1371,10 @@ window.TNO = {
    "tuBanTin": "ai-tq",
    "anh": null,
    "dk": [
-    "UBS ước tính đơn đồ ăn bình quân mỗi ngày từ tháng 9 tới tháng 11: Taobao 59 → 54 triệu, Meituan giữ 74 triệu, JD.com giữ 6 triệu (36Kr khoảng 08:00 24/12)",
-    "UBS ước tính lãi trên mỗi đơn của Meituan là 0,5 NDT trong tháng 11, so với 0,3–0,4 NDT trong tháng 10 (36Kr khoảng 08:00 24/12)",
-    "Mảng dịch vụ địa phương cốt lõi của Meituan quý 3: năm ngoái lỗ 14,1 tỷ NDT, năm nay lãi 5,7 tỷ (36Kr khoảng 08:00 24/12)",
-    "Hàng tồn kho của Meituan tăng từ 1,7 tỷ NDT cuối năm 2024 lên 5,5 tỷ cuối tháng 9/2026 (36Kr khoảng 08:00 24/12)",
+    "UBS ước tính đơn đồ ăn bình quân mỗi ngày từ tháng 9 tới tháng 11: Taobao 59 → 54 triệu, Meituan giữ 74 triệu, JD.com giữ 6 triệu (nguồn: 36Kr, sáng 24/12)",
+    "UBS ước tính lãi trên mỗi đơn của Meituan là 0,5 NDT trong tháng 11, so với 0,3–0,4 NDT trong tháng 10 (nguồn: 36Kr, sáng 24/12)",
+    "Mảng dịch vụ địa phương cốt lõi của Meituan quý 3: năm ngoái lỗ 14,1 tỷ NDT, năm nay lãi 5,7 tỷ (nguồn: 36Kr, sáng 24/12)",
+    "Hàng tồn kho của Meituan tăng từ 1,7 tỷ NDT cuối năm 2024 lên 5,5 tỷ cuối tháng 9/2026 (nguồn: 36Kr, sáng 24/12)",
     "Bán lẻ hàng tiêu dùng Trung Quốc 11 tháng tăng 1,0%; đồ ăn bán qua mạng tăng 15,3% (Ebrun 14:19 24/12)"
    ],
    "bc": "Báo cáo ngày 21/12 của UBS ước tính đơn giao đồ ăn ở Trung Quốc giảm sau khi các nền tảng bớt trợ giá.",
@@ -1398,8 +1398,8 @@ window.TNO = {
    "gn": "Tính lãi trên mỗi đơn đang có trước khi trả tiền để kéo thêm đơn. Số đơn và lãi mỗi đơn ở đây là ước tính của UBS.",
    "lienHe": [
     {
-     "id": "20261224-21h-08",
-     "ly": "Cầu tiêu dùng: nếu sức mua ở Trung Quốc tiếp tục yếu, hàng Việt bán sang như sầu riêng có thể bị ép giá."
+     "id": "20261222-21h-16",
+     "ly": "Chi phí khuyến mãi: nếu các nền tảng còn bớt phiếu giảm giá như Starbucks, JD ở bài 22/12, số đơn có thể giảm nhưng lãi trên mỗi đơn có thể dày hơn."
     }
    ],
    "tk": [
@@ -1451,7 +1451,7 @@ window.TNO = {
    },
    "phien": "2026-12-24-21h",
    "lq": [
-    "20261224-21h-08"
+    "20261222-21h-16"
    ]
   },
   {
@@ -1632,8 +1632,8 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 85,
-      "ly": "Theo lời hãng, doanh thu ở Việt Nam khoảng 100 triệu NDT: nguồn có số liệu Việt Nam cho thấy nhu cầu."
+      "gt": 75,
+      "ly": "Chủ shop thời trang: có ngành/nhóm khách Việt Nam tương ứng rõ; số doanh thu mới là lời hãng, chưa ai xác nhận."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -35872,7 +35872,7 @@ window.TNO = {
  "coHoi": [
   {
    "id": "co-agent-mua-hang",
-   "ten": "Kiểm xem AI nói gì về sản phẩm của khách",
+   "ten": "Đo khách đến từ AI trước khi đầu tư",
    "trangThai": "Đang lên",
    "icon": "cart",
    "anh": null,
@@ -35880,9 +35880,9 @@ window.TNO = {
     "Khách từ AI",
     "Báo cáo web"
    ],
-   "ngan": "Đo khách đến từ AI trước khi đầu tư",
+   "ngan": "Thêm một dòng vào báo cáo web",
    "bangChung": "Theo Adobe, ở Mỹ, ngày Cyber Monday, khách từ công cụ AI có tỷ lệ mua cao hơn 72% so với khách khác; chưa rõ nhóm này chiếm bao nhiêu (Ebrun 10:47 24/12).",
-   "hanhDong": "Thêm một dòng vào báo cáo web",
+   "hanhDong": "Lọc lượt vào từ AI, so tỷ lệ mua",
    "buoc": [
     [
      "Bước 1",
@@ -36486,7 +36486,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Theo UBS ước tính, Taobao mất khoảng 5 triệu đơn đồ ăn mỗi ngày, Meituan giữ 74 triệu đơn",
    "tomTat": "Theo UBS ước tính, đơn đồ ăn mỗi ngày của Taobao giảm từ 59 xuống 54 triệu (tháng 9 tới 11), Meituan giữ 74 triệu.",
-   "noiDung": "Dữ kiện:\n- UBS ước tính đơn đồ ăn bình quân mỗi ngày từ tháng 9 tới tháng 11: Taobao 59 → 54 triệu, Meituan giữ 74 triệu, JD.com giữ 6 triệu (36Kr khoảng 08:00 24/12)\n- UBS ước tính lãi trên mỗi đơn của Meituan là 0,5 NDT trong tháng 11, so với 0,3–0,4 NDT trong tháng 10 (36Kr khoảng 08:00 24/12)\n- Mảng dịch vụ địa phương cốt lõi của Meituan quý 3: năm ngoái lỗ 14,1 tỷ NDT, năm nay lãi 5,7 tỷ (36Kr khoảng 08:00 24/12)\n- Hàng tồn kho của Meituan tăng từ 1,7 tỷ NDT cuối năm 2024 lên 5,5 tỷ cuối tháng 9/2026 (36Kr khoảng 08:00 24/12)\n- Bán lẻ hàng tiêu dùng Trung Quốc 11 tháng tăng 1,0%; đồ ăn bán qua mạng tăng 15,3% (Ebrun 14:19 24/12)\n\nGóc nhìn: Tính lãi trên mỗi đơn đang có trước khi trả tiền để kéo thêm đơn. Số đơn và lãi mỗi đơn ở đây là ước tính của UBS.",
+   "noiDung": "Dữ kiện:\n- UBS ước tính đơn đồ ăn bình quân mỗi ngày từ tháng 9 tới tháng 11: Taobao 59 → 54 triệu, Meituan giữ 74 triệu, JD.com giữ 6 triệu (nguồn: 36Kr, sáng 24/12)\n- UBS ước tính lãi trên mỗi đơn của Meituan là 0,5 NDT trong tháng 11, so với 0,3–0,4 NDT trong tháng 10 (nguồn: 36Kr, sáng 24/12)\n- Mảng dịch vụ địa phương cốt lõi của Meituan quý 3: năm ngoái lỗ 14,1 tỷ NDT, năm nay lãi 5,7 tỷ (nguồn: 36Kr, sáng 24/12)\n- Hàng tồn kho của Meituan tăng từ 1,7 tỷ NDT cuối năm 2024 lên 5,5 tỷ cuối tháng 9/2026 (nguồn: 36Kr, sáng 24/12)\n- Bán lẻ hàng tiêu dùng Trung Quốc 11 tháng tăng 1,0%; đồ ăn bán qua mạng tăng 15,3% (Ebrun 14:19 24/12)\n\nGóc nhìn: Tính lãi trên mỗi đơn đang có trước khi trả tiền để kéo thêm đơn. Số đơn và lãi mỗi đơn ở đây là ước tính của UBS.",
    "tao": 1798122279000,
    "baiId": "20261224-21h-12"
   },
@@ -36972,7 +36972,7 @@ window.TNO = {
   {
    "id": "n4",
    "icon": "target",
-   "text": "Cơ hội “Kiểm xem AI nói gì về sản phẩm của khách” vừa cập nhật",
+   "text": "Cơ hội “Đo khách đến từ AI trước khi đầu tư” vừa cập nhật",
    "link": "co-hoi.html#co-agent-mua-hang",
    "thoiGian": "2026-12-24T21:24:39+07:00"
   }
