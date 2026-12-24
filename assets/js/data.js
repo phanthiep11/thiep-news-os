@@ -265,8 +265,8 @@ window.TNO = {
        "id": "20261224-07h-03"
       },
       {
-       "t": "Hàng nhập: số máy Honor ở Trung Quốc quý 3 thấp hơn cùng kỳ. Nếu còn yếu, hãng có thể đẩy thêm máy sang Việt Nam qua Điện Máy Xanh, nơi vừa ký cho năm 2027.",
-       "id": "20261224-07h-08"
+       "t": "Bảo mật: Shinhan Việt Nam nêu lý do là tấn công mạng bằng AI. Nếu công cụ AI dò lỗi rơi vào tay kẻ xấu, ngân hàng có thể phải chi thêm và ngừng dịch vụ để vá.",
+       "id": "20261224-07h-06"
       }
      ]
     },
@@ -346,7 +346,7 @@ window.TNO = {
     "So với tháng trước, PCE chung tăng 0,1%, PCE lõi tăng 0,2% (CafeF 06:05 24/12)",
     "Lợi suất trái phiếu Mỹ 10 năm vượt 5,02%; theo công cụ FedWatch, khả năng Fed tăng 0,25 điểm % trong tháng 1 là 85% (VietnamBiz 21:28 23/12)",
     "Chi tiêu cá nhân tháng 11 tăng 0,4%, thu nhập sau thuế tăng 0,3%, tỷ lệ tiết kiệm từ 4,3% xuống 4,2% (CafeF 06:05 24/12)",
-    "Fed đang giữ lãi suất 4–4,25%, họp ngày 26–27/1/2027 và báo hiệu ít nhất 2 lần tăng trong năm 2027 (Vietstock 23:37 23/12)"
+    "Lãi suất Fed đang ở 4–4,25% (CafeF 06:05 24/12); Fed họp ngày 26–27/1/2027 và báo hiệu ít nhất 2 lần tăng trong năm 2027 (Vietstock 23:37 23/12)"
    ],
    "bc": "Trước giờ mở cửa, hợp đồng tương lai chứng khoán Mỹ giảm. Theo tin nhanh 36Kr, phiên 23/12 Nasdaq vẫn tăng 1,14% và S&P 500 tăng 0,82%; bài không nêu lý do. Tác động thuế quan được dự báo yếu dần sau đầu năm 2027. Theo Visa, doanh số bán lẻ Mỹ từ 1/11 đến 20/12 tăng 5%, trừ yếu tố giá chỉ tăng 1,7%.",
    "cs": [
@@ -586,7 +586,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261224-07h-08",
-     "ly": "Thị trường: số máy Honor xuất ở Trung Quốc quý 3/2026 thấp hơn cùng kỳ, và Điện Máy Xanh vừa ký cho năm 2027 với HONOR. Nếu sân nhà còn yếu, hãng có thể dựa thêm vào chuỗi bán lẻ ở Việt Nam."
+     "ly": "Hàng nhập: Điện Máy Xanh ký cho năm 2027 với cả Xiaomi và HONOR. Nếu Honor muốn bù số máy giảm ở Trung Quốc bằng thị trường ngoài, kệ của chuỗi này có thể thêm cạnh tranh; nguồn không nói hãng có kế hoạch đó."
     },
     {
      "id": "20261224-07h-04",
@@ -694,8 +694,8 @@ window.TNO = {
    "gn": "Đừng chỉ nhìn đơn giá. Phải đo chi phí cho một việc làm xong, tính cả số lỗi phải sửa.",
    "lienHe": [
     {
-     "id": "20261224-07h-11",
-     "ly": "Dòng vốn: người mua cổ phiếu ở Mỹ đang hỏi tiền đổ vào AI bao giờ sinh lời. Nếu nhà đầu tư của Moonshot cũng hỏi vậy, hãng có thể phải công bố chi phí và biên lãi sớm hơn."
+     "id": "20261224-07h-03",
+     "ly": "Chi phí: Kimi hạ giá bản Flash. Nếu các mô hình khác cũng giảm theo, hãng tặng AI chạy trên đám mây như Honor có thể bớt tốn cho mỗi việc."
     }
    ],
    "tk": [
@@ -740,7 +740,7 @@ window.TNO = {
    },
    "phien": "2026-12-24-07h",
    "lq": [
-    "20261224-07h-11"
+    "20261224-07h-03"
    ]
   },
   {
@@ -831,7 +831,7 @@ window.TNO = {
      "Hãng AI, đám mây Trung Quốc: thiếu chip cao cấp nếu dự luật thành luật"
     ],
     "dongTien": "Nếu hai bên cùng siết thật, vốn có thể chảy vào nguồn cung thay thế ở ngoài và chip nội địa Trung Quốc. Nếu chỉ siết cấp phép, tác động có thể nhẹ hơn.",
-    "coHoi": "Cho học viên liệt kê thiết bị, phần mềm đang phụ thuộc một nhà cung cấp và ghi cách sửa khi hết bảo trì."
+    "coHoi": "Viết bài fanpage “Ba nhãn khi đọc tin Mỹ – Trung”: đã ký, đang cân nhắc, ý kiến chuyên gia. Lấy chính tin đất hiếm làm ví dụ."
    },
    "chuoi": [
     "Reuters nói Trung Quốc cân nhắc siết xuất khẩu đất hiếm",
@@ -1028,7 +1028,7 @@ window.TNO = {
    "capNhat": false,
    "tieuDe": "Xiaomi ký hợp tác 2027 với Điện Máy Xanh; quý III nhỉnh hơn Samsung, cùng làm tròn 27% thị phần",
    "tieuDeNgan": "Xiaomi ký với Điện Máy Xanh sau khi nhỉnh hơn Samsung",
-   "phuDe": "Cuộc đua điện thoại chuyển sang trả góp và dùng thử tại cửa hàng, điều cửa hàng nhỏ cũng phải tính.",
+   "phuDe": "Thỏa thuận dồn vào trả góp và dùng thử tại cửa hàng, hai thứ giúp hãng bán máy đắt hơn.",
    "tomTat": "Quý III, Xiaomi và Samsung cùng làm tròn 27% thị phần, Xiaomi nhỉnh hơn về số máy (Omdia, đếm máy đưa ra thị trường). Thỏa thuận gồm trả góp, dùng thử, ưu đãi sinh viên.",
    "vung": "vn",
    "chuDe": [
@@ -1074,7 +1074,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261224-07h-03",
-     "ly": "Thị trường: số máy Honor ở Trung Quốc quý 3/2026 thấp hơn cùng kỳ, và Điện Máy Xanh cũng vừa ký cho năm 2027 với HONOR. Nếu sân nhà còn yếu, hãng có thể dựa thêm vào chuỗi bán lẻ ở Việt Nam."
+     "ly": "Hàng nhập: Điện Máy Xanh ký cho năm 2027 với cả Xiaomi và HONOR. Nếu Honor muốn bù số máy giảm ở Trung Quốc bằng thị trường ngoài, kệ của chuỗi này có thể thêm cạnh tranh; nguồn không nói hãng có kế hoạch đó."
     }
    ],
    "tk": [
@@ -1385,7 +1385,7 @@ window.TNO = {
     "taiSao": "Apple, Amazon lên nhờ doanh thu iPhone và đám mây. Nhóm giảm bị hỏi tiền đổ vào AI bao giờ sinh lời; Alphabet hụt doanh thu quảng cáo tìm kiếm, lãi hoạt động quý III của Tesla giảm 56%. Nvidia còn vướng chuyện quản trị và chip bán sang Trung Quốc.",
     "kinhTe": "Cổ phiếu công nghệ lớn đi lệch nhau cho thấy tiền chọn lọc hơn. Nếu các hãng bớt chi cho AI, nhà cung cấp chip và trung tâm dữ liệu có thể chậm lại.",
     "huongLoi": [
-     "Công ty có doanh thu rõ từ sản phẩm và đám mây: được định giá cao hơn"
+     "Nhóm điện thoại và dịch vụ đám mây: có doanh thu tăng rõ để người mua cổ phiếu dựa vào"
     ],
     "batLoi": [
      "Nhóm chi lớn cho AI chưa thấy lời: bị người mua cổ phiếu soi",
@@ -1489,10 +1489,10 @@ window.TNO = {
     "coHoi": "Viết kịch bản video kể chuyện vệ tinh bằng bốn mốc 63% – 52% – 41% – gần 70%. Trong kịch bản nói rõ bong bóng viễn thông cũng góp phần."
    },
    "chuoi": [
-    "Siết vệ tinh: thị phần Mỹ từ 63% xuống 41%",
-    "Hãng chip có thể lo mất khách vì giấy phép chậm",
-    "Họ có thể đặt thêm sản xuất gần khách nước ngoài",
-    "Chi phí chạy nhà máy ở nhiều nước có thể tăng"
+    "Dự luật siết xuất khẩu chip Mỹ đang chờ ký",
+    "Nếu thành luật, khách nước ngoài có thể chờ phép lâu",
+    "Họ có thể bỏ linh kiện Mỹ từ khâu thiết kế",
+    "Hãng chip Mỹ có thể mất dần đơn xuất khẩu"
    ],
    "phien": "2026-12-24-07h",
    "lq": [
@@ -1855,8 +1855,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 60,
-      "ly": "Chạy nhiều tác tử như trong tin cần vốn, đội ngũ hoặc đối tác mới; bản thử ba lượt chỉ là bước nhỏ."
+      "gt": 65,
+      "ly": "Ca chia việc cho ba lượt AI làm được trong 1 tháng, cần học thêm một phần về cách giao việc; GPT-Ada thì chưa dùng được."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1870,8 +1870,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 55,
-      "ly": "Muốn làm thành nhiều tác tử cần vốn, đội ngũ hoặc đối tác mới; khó nhất là chia việc để ghép lại khớp."
+      "gt": 70,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần; khó nhất là chia việc để ba phần ghép lại khớp."
      }
     ]
    },
@@ -33033,7 +33033,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Lạm phát lõi PCE của Mỹ lên 3,4%, cao nhất 3 năm; thị trường đặt 85% khả năng Fed tăng lãi suất tháng 1",
    "tomTat": "PCE lõi tháng 11 tăng 3,4%, dự báo 3,3%. PCE chung 3,8%, hạ từ 3,9%. So tháng trước, PCE chung chỉ +0,1%, lõi +0,2%. Lợi suất trái phiếu 10 năm vượt 5,02%.",
-   "noiDung": "Dữ kiện:\n- PCE (thước đo lạm phát Fed theo dõi) tăng 3,8% so cùng kỳ, dự báo 3,7%, tháng 10 là 3,9%; PCE lõi (bỏ thực phẩm, năng lượng) tăng 3,4%, dự báo 3,3% (VietnamBiz 21:28 23/12)\n- So với tháng trước, PCE chung tăng 0,1%, PCE lõi tăng 0,2% (CafeF 06:05 24/12)\n- Lợi suất trái phiếu Mỹ 10 năm vượt 5,02%; theo công cụ FedWatch, khả năng Fed tăng 0,25 điểm % trong tháng 1 là 85% (VietnamBiz 21:28 23/12)\n- Chi tiêu cá nhân tháng 11 tăng 0,4%, thu nhập sau thuế tăng 0,3%, tỷ lệ tiết kiệm từ 4,3% xuống 4,2% (CafeF 06:05 24/12)\n- Fed đang giữ lãi suất 4–4,25%, họp ngày 26–27/1/2027 và báo hiệu ít nhất 2 lần tăng trong năm 2027 (Vietstock 23:37 23/12)\n\nGóc nhìn: Số so cùng kỳ còn cao, số theo tháng nhẹ hơn. Doanh nghiệp vay hay nhập hàng bằng USD nên tính sẵn phương án lãi và tỷ giá cao thêm một thời gian.",
+   "noiDung": "Dữ kiện:\n- PCE (thước đo lạm phát Fed theo dõi) tăng 3,8% so cùng kỳ, dự báo 3,7%, tháng 10 là 3,9%; PCE lõi (bỏ thực phẩm, năng lượng) tăng 3,4%, dự báo 3,3% (VietnamBiz 21:28 23/12)\n- So với tháng trước, PCE chung tăng 0,1%, PCE lõi tăng 0,2% (CafeF 06:05 24/12)\n- Lợi suất trái phiếu Mỹ 10 năm vượt 5,02%; theo công cụ FedWatch, khả năng Fed tăng 0,25 điểm % trong tháng 1 là 85% (VietnamBiz 21:28 23/12)\n- Chi tiêu cá nhân tháng 11 tăng 0,4%, thu nhập sau thuế tăng 0,3%, tỷ lệ tiết kiệm từ 4,3% xuống 4,2% (CafeF 06:05 24/12)\n- Lãi suất Fed đang ở 4–4,25% (CafeF 06:05 24/12); Fed họp ngày 26–27/1/2027 và báo hiệu ít nhất 2 lần tăng trong năm 2027 (Vietstock 23:37 23/12)\n\nGóc nhìn: Số so cùng kỳ còn cao, số theo tháng nhẹ hơn. Doanh nghiệp vay hay nhập hàng bằng USD nên tính sẵn phương án lãi và tỷ giá cao thêm một thời gian.",
    "tao": 1798071878000,
    "baiId": "20261224-07h-01"
   },
