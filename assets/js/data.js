@@ -407,9 +407,9 @@ window.TNO = {
    },
    "chuoi": [
     "VN-Index giảm 13,08 điểm trong phiên sáng 25/12",
-    "Bên mua có thể lùi lệnh, chờ giá thấp hơn",
-    "Người bán có thể khó tìm được lệnh đối ứng",
-    "Thanh khoản ngắn hạn có thể mỏng đi"
+    "Bên mua có thể chờ giá thấp hơn",
+    "Người cần tiền có thể phải hạ giá bán",
+    "Bên cho vay mua cổ phiếu có thể thận trọng hơn"
    ],
    "phien": "2026-12-25-14h",
    "lq": [
@@ -681,8 +681,8 @@ window.TNO = {
    "chuoi": [
     "USD bán ra tại Vietcombank giảm 5 phiên liền",
     "Bên nhập hàng có thể tốn ít tiền đồng hơn",
-    "Họ có thể trả sớm các đơn đã đến hạn",
-    "Nợ tiền hàng với bên bán nước ngoài có thể giảm"
+    "Giá vốn hàng nhập có thể nhẹ hơn",
+    "Họ có thể giữ giá bán thay vì tăng"
    ],
    "phien": "2026-12-25-14h",
    "lq": [
@@ -696,7 +696,7 @@ window.TNO = {
    "noiBat": false,
    "capNhat": true,
    "tieuDe": "Cập nhật: NHNN hoán đổi tối đa 1 tỷ USD kỳ hạn 7 ngày; lãi qua đêm liên ngân hàng từ 2% lên 4,2%",
-   "tieuDeNgan": "Cập nhật: NHNN hoán đổi thêm 1 tỷ USD, kỳ hạn 7 ngày",
+   "tieuDeNgan": "Cập nhật: NHNN hoán đổi tối đa 1 tỷ USD, kỳ hạn 7 ngày",
    "phuDe": "Tiền đồng ngắn hạn giữa các ngân hàng đang căng đúng mùa chi cuối năm.",
    "tomTat": "Hôm 25/12 NHNN mua USD giao ngay giá 24.478 đồng, hẹn bán lại sau 7 ngày, tối đa 1 tỷ USD. Lãi qua đêm liên ngân hàng ngày 24/12 là 4,2%, kỳ 2 tuần 8,75%.",
    "vung": "vn",
@@ -765,7 +765,7 @@ window.TNO = {
      "Doanh nghiệp cần vay ngắn hạn cuối năm: lãi vay có thể khó giảm",
      "Bên bán chịu, bán trả chậm: khách có thể xin lùi hạn trả"
     ],
-    "dongTien": "Nếu lãi các kỳ ngắn còn cao, tiền có thể nằm ở tiền gửi và cho vay liên ngân hàng nhiều hơn. Nếu căng thẳng qua sau Tết, áp lực sẽ dịu.",
+    "dongTien": "Nếu lãi các kỳ ngắn còn cao, tiền có thể nằm ở tiền gửi và cho vay liên ngân hàng nhiều hơn. Nếu tiền chi cuối năm quay lại ngân hàng, lãi kỳ ngắn có thể hạ.",
     "coHoi": "Soạn mẫu câu lệnh AI viết tin nhắn nhắc công nợ lịch sự trước Tết Dương lịch: nhắc số hóa đơn, hạn trả, cách chuyển khoản, giọng giữ khách."
    },
    "chuoi": [
@@ -864,9 +864,9 @@ window.TNO = {
    },
    "chuoi": [
     "Năm lãnh đạo HAGL Agrico nộp đơn từ nhiệm",
-    "Người cho vay có thể soát lại điều kiện cấp tín dụng",
-    "Nhà cung cấp có thể đòi trả tiền sớm hơn",
-    "Vốn lưu động của công ty có thể thêm căng"
+    "Bên cho vay có thể soát lại điều kiện cấp vốn",
+    "Công ty có thể khó xin thêm vốn vay",
+    "Việc đầu tư vườn cây, chăn nuôi có thể bị giãn"
    ],
    "phien": "2026-12-25-14h",
    "lq": [
@@ -1025,6 +1025,11 @@ window.TNO = {
      "nguon": "vietstock",
      "tieuDe": "Dòng vốn ngoại đổ vào chứng khoán Nhật Bản cao nhất 13 năm",
      "url": "https://vietstock.vn/2026/12/dong-von-ngoai-do-vao-chung-khoan-nhat-ban-cao-nhat-13-nam-773-1527381.htm"
+    },
+    {
+     "nguon": "tinnhanhck",
+     "tieuDe": "Kafi: VN-Index có thể đạt 1.950 điểm, cơ hội tập trung vào nửa cuối năm 2027",
+     "url": "https://www.tinnhanhchungkhoan.vn/kafi-vn-index-co-the-dat-1950-diem-co-hoi-tap-trung-vao-nua-cuoi-nam-2027-post403784.html"
     }
    ],
    "coHoi": null,
@@ -1107,8 +1112,8 @@ window.TNO = {
    "gn": "Học cách đóng gói, đừng đọc thành chuyện ai thắng: khảo sát chưa nói gì về doanh thu hay lãi.",
    "lienHe": [
     {
-     "id": "20261225-14h-11",
-     "ly": "Chi phí: nền tảng Việt đang lo tiền bản quyền; nếu phim AI một người làm hút người xem như “Sửu Hồ”, họ có thể có thêm nguồn phim khác."
+     "id": "20261224-21h-07",
+     "ly": "Sức mua: nếu người Việt trả thêm tiền cho ứng dụng AI như bài 24/12 nêu, gói xem phim trả phí có thể phải giành cùng khoản chi hằng tháng."
     }
    ],
    "tk": [
@@ -1155,7 +1160,7 @@ window.TNO = {
    },
    "phien": "2026-12-25-14h",
    "lq": [
-    "20261225-14h-11"
+    "20261224-21h-07"
    ]
   },
   {
@@ -1294,7 +1299,7 @@ window.TNO = {
     "Douyin bảo đảm 10.000–30.000 NDT/phút cho phim AI giả người thật được xếp hạng cao, tối đa 3,6 triệu NDT một bộ (Huxiu 09:45 25/12)",
     "Theo khảo sát ngành và báo chí được dẫn chung chung, đại đa số người làm thu dưới 10 NDT/tháng (Huxiu 09:45 25/12)"
    ],
-   "bc": "Tỷ lệ hòa vốn 1,3% đã đăng ngày 24/12. Bài lần này đặt mốc hòa vốn là 50 triệu lượt xem nhưng không nêu nguồn của mốc đó.",
+   "bc": "Tỷ lệ hòa vốn 1,3% và tỷ lệ 0,47% bộ vượt 100 triệu lượt đã đăng ngày 24/12. Bài lần này đặt mốc hòa vốn là 50 triệu lượt xem nhưng không nêu nguồn của mốc đó.",
    "cs": [
     {
      "ten": "Lượt xem “Sửu Hồ”",
@@ -1307,8 +1312,8 @@ window.TNO = {
      "huong": "ngang"
     },
     {
-     "ten": "Bộ vượt 100 triệu lượt",
-     "gt": "0,47%",
+     "ten": "Tiền bảo đảm tối đa một bộ",
+     "gt": "3,6 triệu NDT",
      "huong": "ngang"
     }
    ],
@@ -1427,22 +1432,17 @@ window.TNO = {
    "tk": [
     {
      "nguon": "kr36",
-     "tieuDe": "NAND闪存现货价格两周内下跌约20%",
+     "tieuDe": "《NAND闪存现货价格两周内下跌约20%》",
      "url": "https://36kr.com/newsflashes/4127062759348743"
     },
     {
      "nguon": "kr36",
-     "tieuDe": "Goldman Sachs",
+     "tieuDe": "Tin nhanh 36Kr: Goldman Sachs dự báo giá chip nhớ",
      "url": "https://36kr.com/newsflashes/4127220394957569"
     },
     {
      "nguon": "kr36",
-     "tieuDe": "Hoa Cường Bắc",
-     "url": "https://36kr.com/newsflashes/4126995316759043"
-    },
-    {
-     "nguon": "kr36",
-     "tieuDe": "TSMC",
+     "tieuDe": "Tin nhanh 36Kr: công suất TSMC",
      "url": "https://36kr.com/newsflashes/4126890096089860"
     }
    ],
@@ -1460,7 +1460,7 @@ window.TNO = {
      "Nhà buôn linh kiện đang giữ hàng tồn: giá đổi nhanh chỉ trong vài tuần"
     ],
     "dongTien": "Nếu dự báo đúng, vốn trong ngành nhớ có thể nghiêng sang DRAM trong năm 2027. Nếu cả hai loại giảm năm 2028, doanh nghiệp mua thiết bị có thể dời một phần chi sang đó.",
-    "coHoi": "Dọn và nén các tệp video cũ để hoãn mua ổ cứng mới. Sau đó ghi lại dung lượng giải phóng được và kể trong một video ngắn."
+    "coHoi": "Làm một video AI ngắn cho chủ doanh nghiệp: vì sao ổ cứng và RAM có thể đi hai hướng giá trong năm 2027, và cách xin báo giá riêng từng món trước khi thay máy."
    },
    "chuoi": [
     "Goldman dự báo giá chip nhớ giảm năm 2028",
@@ -1626,8 +1626,8 @@ window.TNO = {
    "gn": "Muốn bán gói dùng thoải mái thì phải đo chi phí mỗi lượt trước. Và hỏi ngay ai giữ quyền dữ liệu.",
    "lienHe": [
     {
-     "id": "20261224-14h-14",
-     "ly": "Chi phí: Yida (bài 24/12) sống chủ yếu bằng phí năm và phí tài khoản; nếu mỗi lượt AI rẻ như Trunk Tools tự đo, hãng kiểu này có thể bỏ phí tài khoản."
+     "id": "20261225-14h-15",
+     "ly": "Chi phí: ở bài 15, một lý do nhân viên dùng tài khoản AI riêng là hết hạn mức; nếu thu phí năm không giới hạn như Trunk Tools, lý do này có thể bớt đi."
     }
    ],
    "tk": [
@@ -1667,14 +1667,14 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 85,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: đưa bảng giá hỏi ý vài khách cũ; chỗ khó là chưa đo chi phí mỗi lượt chạy."
+      "gt": 75,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: phải đo chi phí mỗi lượt chạy rồi mới dám báo giá trọn năm."
      }
     ]
    },
    "phien": "2026-12-25-14h",
    "lq": [
-    "20261224-14h-14"
+    "20261225-14h-15"
    ]
   },
   {
@@ -34375,11 +34375,6 @@ window.TNO = {
    "ten": "Nghi ngờ vốn cho hạ tầng AI",
    "muc": "Tăng",
    "q": "trung tâm dữ liệu"
-  },
-  {
-   "ten": "Nhân viên dùng AI ngoài luồng",
-   "muc": "Tăng",
-   "q": "tài khoản AI"
   }
  ],
  "goiY": [
