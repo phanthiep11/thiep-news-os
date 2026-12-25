@@ -255,7 +255,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Dòng vốn: nếu trung tâm dữ liệu thiếu điện như Elon Musk cảnh báo (bài 22/12), đơn mô-đun quang có thể chậm, kéo theo tiến độ rót vốn ở Bắc Ninh.",
+       "t": "Dòng vốn: nếu trung tâm dữ liệu thiếu điện như Elon Musk cảnh báo hồi tháng 8 (bài 22/12), đơn mô-đun quang có thể chậm, kéo theo tiến độ rót vốn ở Bắc Ninh.",
        "id": "20261225-07h-02"
       },
       {
@@ -466,7 +466,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261222-14h-04",
-     "ly": "Dòng vốn: nếu trung tâm dữ liệu thiếu điện như Elon Musk cảnh báo ở bài 22/12, khách có thể lắp máy chậm; đơn mô-đun quang và tiến độ rót vốn ở Bắc Ninh có thể chậm theo."
+     "ly": "Dòng vốn: nếu trung tâm dữ liệu thiếu điện như Elon Musk cảnh báo hồi tháng 8 (bài 22/12), khách có thể lắp máy chậm; đơn mô-đun quang và tiến độ rót vốn ở Bắc Ninh có thể chậm theo."
     }
    ],
    "tk": [
@@ -554,7 +554,7 @@ window.TNO = {
     },
     {
      "id": "20261224-21h-16",
-     "ly": "Chi phí: nếu khách từ công cụ AI mua nhiều hơn khách khác như số của Adobe ở bài 24/12, tiền sửa phần cơ bản của web có thể đáng chi trước tiền quảng cáo."
+     "ly": "Chi phí: ở Mỹ ngày Cyber Monday, Adobe thấy tỷ lệ mua của khách từ AI cao hơn khách khác (bài 24/12), chưa rõ nhóm này lớn cỡ nào; nếu web Việt Nam cũng vậy, sửa phần cơ bản có thể đáng chi trước."
     }
    ],
    "tk": [
@@ -701,7 +701,7 @@ window.TNO = {
    "noiBat": false,
    "tieuDe": "CPCA dự báo bán lẻ xe con Trung Quốc 2026 còn khoảng 18,5 triệu chiếc, giảm khoảng 22%",
    "tieuDeNgan": "CPCA dự báo bán lẻ xe con Trung Quốc 2026 giảm khoảng 22%",
-   "phuDe": "Biên lãi lắp ráp xe xuống thấp trong lúc cuộc chiến giá chưa dừng: một ca để chủ doanh nghiệp đang đua giá soi lại mình.",
+   "phuDe": "Theo số Huxiu đưa mà không ghi nguồn, biên lãi lắp ráp xe xuống thấp khi cuộc chiến giá chưa dừng: một ca cho chủ doanh nghiệp đang đua giá.",
    "tomTat": "Hiệp hội CPCA dự báo bán lẻ xe con trong nước 2026 khoảng 18,5 triệu chiếc, so với 23,74 triệu năm 2025. Xuất khẩu đang đỡ tổng lượng.",
    "vung": "cn",
    "chuDe": [
@@ -853,8 +853,8 @@ window.TNO = {
      "Dự án công nghệ cần vay vốn lớn — có thể gánh lãi cao hơn",
      "Doanh nghiệp nhập khẩu, vay ngoại tệ — có thể chịu chi phí vốn tăng"
     ],
-    "dongTien": "Nếu lãi suất USD tăng, tiền có thể nghiêng về tài sản USD an toàn hơn. Nếu lạm phát dịu, sức ép tăng lãi có thể giảm.",
-    "coHoi": "Lập lịch các mốc lãi suất đáng theo dõi và danh sách công cụ AI anh đang phụ thuộc. Mỗi công cụ kèm phương án thay."
+    "dongTien": "Nếu lãi suất USD tăng, tiền có thể nghiêng về tiền gửi và trái phiếu ngắn hạn bằng USD, rời bớt dự án AI phải vay nhiều. Nếu lạm phát dịu từ cuối tháng 2/2027, sức ép này có thể giảm.",
+    "coHoi": "Mở một ca thực hành AI: học viên liệt kê công cụ AI đang phụ thuộc, nhờ AI đề xuất phương án thay và ước chi phí chuyển đổi."
    },
    "chuoi": [
     "Thị trường đặt cược ngân hàng trung ương sẽ tăng lãi",
@@ -896,7 +896,7 @@ window.TNO = {
     "Nợ phải trả từ hơn 11.010,3 tỷ lên gần 39.302,9 tỷ, trong đó phải trả khác hơn 23.206 tỷ (CafeF 21:24 24/12)",
     "Vốn chủ sở hữu hơn 8.646,8 tỷ, tăng 14% (CafeF 21:24 24/12)"
    ],
-   "bc": "Đây là công ty TNHH lập năm 2023, trụ sở ở Khu đô thị Đại An. Bài không nói tiền mua lại lấy từ đâu.",
+   "bc": "Đây là công ty TNHH lập năm 2023, trụ sở ở Khu đô thị Đại An. Bài không nói tiền mua lại lấy từ đâu. Bài không nhắc tới cổ phiếu PDR hay nói hai bên có liên quan, nên đừng nhầm hai tên.",
    "cs": [
     {
      "ten": "Trái phiếu mua lại trước hạn",
@@ -934,7 +934,8 @@ window.TNO = {
     "taiSao": "Báo chưa nêu nguyên nhân. Bài cũng không nói tiền mua lại lấy từ đâu.",
     "kinhTe": "Trái chủ hai lô này nhận lại tiền. Phần nợ khác của công ty vẫn lớn nên rủi ro chưa hết.",
     "huongLoi": [
-     "Trái chủ hai lô — lấy lại vốn trước hạn"
+     "Trái chủ hai lô — lấy lại vốn trước hạn",
+     "Doanh nghiệp bất động sản đang chào trái phiếu — có thể thêm người mua nếu tiền này quay lại"
     ],
     "batLoi": [
      "Chủ nợ còn lại — khó đánh giá khi chưa rõ nguồn tiền trả"
@@ -1028,7 +1029,7 @@ window.TNO = {
      "Nhà máy miền Bắc — còn rủi ro nguồn điện nếu dự án chậm"
     ],
     "dongTien": "Nếu dự án được thu xếp vốn, tiền có thể chảy vào truyền tải và pin lưu trữ. Nếu vướng đất kéo dài, hộ và xưởng có thể tự đầu tư điện mặt trời.",
-    "coHoi": "Làm hướng dẫn cho xưởng và đội video xếp lịch ca, lịch quay theo giờ điện, có phương án khi bị giảm tải."
+    "coHoi": "Làm một video AI ngắn cho chủ xưởng miền Bắc: cách nhờ AI xếp ca theo giờ điện và soạn sẵn tin báo khách khi giao chậm vì điện."
    },
    "chuoi": [
     "Phó Thủ tướng duyệt danh mục lưới điện cấp bách",
@@ -1088,7 +1089,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261224-14h-08",
-     "ly": "Chi phí: tác tử gọi mô hình nhiều lượt cho một việc như bài 24/12 nêu, nên chạy cả nhóm thì hạn mức miễn phí có thể hết sớm và phải trả tiền gói."
+     "ly": "Chi phí: trên OpenRouter, tác tử gọi mô hình nhiều lượt cho một việc (bài 24/12); nếu Antigravity cũng vậy, chạy cả nhóm thì hạn mức miễn phí có thể hết sớm."
     }
    ],
    "tk": [
@@ -1114,7 +1115,7 @@ window.TNO = {
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 60,
-      "ly": "Chưa rõ tài khoản ở Việt Nam dùng được không, nên chưa chắc đưa được vào lớp học."
+      "ly": "Cần thêm bước mới là một tài khoản ở vùng được hỗ trợ; chưa rõ Việt Nam có dùng được không, nên chưa chắc đưa vào lớp."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1129,7 +1130,7 @@ window.TNO = {
      {
       "ten": "Dễ thử nghiệm",
       "gt": 55,
-      "ly": "Chưa rõ dùng được từ Việt Nam, và gói miễn phí có hạn mức theo tuần."
+      "ly": "Cần tài khoản ở vùng Google hỗ trợ và hạn mức miễn phí tính theo tuần, nên có thể phải đổi công cụ khác giữa chừng."
      }
     ]
    },
@@ -1271,7 +1272,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261225-07h-16",
-     "ly": "Chi phí: Amazon Úc đã đòi đồ chơi AI được duyệt trước về an toàn và riêng tư; nếu tòa cũng siết như ở Hà Lan, hãng có thể tốn thêm tiền tuân thủ."
+     "ly": "Chi phí: ở Úc, Amazon đã đòi đồ chơi AI được duyệt trước; nếu hãng thiết bị AI phải đáp ứng cả lệnh tòa lẫn điều kiện của sàn, tiền tuân thủ mỗi mẫu có thể tăng."
     }
    ],
    "tk": [
@@ -1298,9 +1299,9 @@ window.TNO = {
    },
    "chuoi": [
     "Tòa Amsterdam tạm cấm Meta bán kính camera ở Hà Lan",
-    "Hãng thiết bị AI có thể phải rà cách thu hình",
-    "Chi phí tuân thủ của thiết bị có camera có thể tăng",
-    "Giá bán hoặc lịch ra mẫu mới có thể đổi"
+    "Cửa hàng ở Hà Lan có thể phải rút mẫu bị cấm",
+    "Doanh số kính thông minh ở đây có thể giảm",
+    "Meta có thể phải sửa cách thu hình để được bán lại"
    ],
    "phien": "2026-12-25-07h",
    "lq": [
@@ -1353,8 +1354,8 @@ window.TNO = {
    "gn": "Đáng học cách chia việc, không nên học cách cắt người vội. Giữ người ký tên chịu trách nhiệm cho kết quả AI.",
    "lienHe": [
     {
-     "id": "20261225-07h-15",
-     "ly": "Chi phí nhân sự: AI y khoa mới đạt 11/24 câu ở một bộ thử; nếu AI phân tích cũng sai như vậy, phần lương tiết kiệm được có thể phải chi lại cho người soát."
+     "id": "20261223-21h-13",
+     "ly": "Chi phí nhân sự: nếu thêm nơi giao phần phân tích cho AI như quỹ này, chỗ làm cho người ít kinh nghiệm có thể hẹp thêm; khảo sát TopCV ở bài 23/12 đã thấy điều đó ở doanh nghiệp CNTT."
     }
    ],
    "tk": [
@@ -1400,7 +1401,7 @@ window.TNO = {
    },
    "phien": "2026-12-25-07h",
    "lq": [
-    "20261225-07h-15"
+    "20261223-21h-13"
    ]
   },
   {
@@ -1649,8 +1650,8 @@ window.TNO = {
    "gn": "Trả lời nhanh chưa đủ. Nội dung sức khoẻ do AI viết nên có người chuyên môn đọc lại, nhất là triệu chứng và liều dùng.",
    "lienHe": [
     {
-     "id": "20261225-07h-12",
-     "ly": "Chi phí nhân sự: quỹ ở bài kia bỏ người phân tích nhưng giữ người chốt cuối; nơi dùng AI y khoa có thể cũng phải tính tiền cho người đọc lại."
+     "id": "20261223-21h-03",
+     "ly": "Chi phí quảng cáo: nếu hãng dược được trả tiền để hiện cạnh câu trả lời của AI, một phần ngân sách tiếp thị có thể chuyển vào công cụ AI, như các hãng Trung Quốc ở bài 23/12 đang thử."
     }
    ],
    "tk": [
@@ -1696,7 +1697,7 @@ window.TNO = {
    },
    "phien": "2026-12-25-07h",
    "lq": [
-    "20261225-07h-12"
+    "20261223-21h-03"
    ]
   },
   {
@@ -1745,8 +1746,8 @@ window.TNO = {
    "gn": "Người bán đồ chơi, thiết bị có AI cho trẻ nên chuẩn bị chứng từ an toàn và riêng tư trước khi đăng bán. Phụ huynh nên tự trò chuyện thử với máy.",
    "lienHe": [
     {
-     "id": "20261225-07h-11",
-     "ly": "Chi phí: nếu tòa và sàn cùng đòi thiết bị AI chứng minh an toàn, riêng tư trước khi bán, người nhập thiết bị có thể tốn thêm tiền giấy tờ."
+     "id": "20261225-07h-04",
+     "ly": "Xuất khẩu: nếu hàng Trung Quốc tiếp tục dồn ra ngoài, các sàn bán vào châu Âu như AliExpress, Temu có thể phải soát và gỡ thêm tin bán không an toàn."
     }
    ],
    "tk": [
@@ -1781,7 +1782,7 @@ window.TNO = {
    ],
    "phien": "2026-12-25-07h",
    "lq": [
-    "20261225-07h-11"
+    "20261225-07h-04"
    ]
   },
   {
