@@ -347,7 +347,7 @@ window.TNO = {
     "Vietstock ghi tổng bán ròng 142 tỷ đồng; chênh đúng phần thỏa thuận VIC nên có thể chỉ tính khớp lệnh (suy luận) (nguồn: Vietstock, 25/12)",
     "Tự doanh công ty chứng khoán bán ròng thỏa thuận cổ phiếu HCM 412 tỷ đồng (CafeF 17:09 25/12)"
    ],
-   "bc": "Đáy trong phiên là 1.556,44 điểm trước khi hồi. Tuần 21–25/12, chỉ số mất 70,19 điểm.",
+   "bc": "Đáy trong phiên là 1.556,44 điểm trước khi hồi. Tuần 21–25/12, chỉ số mất 70,19 điểm. Khối ngoại mua ròng nhiều nhất là FPT, 92 tỷ đồng.",
    "cs": [
     {
      "ten": "VN-Index",
@@ -419,8 +419,8 @@ window.TNO = {
     "coHoi": "Làm một video AI ngắn: một con số 'bán ròng' lớn gồm những phần nào, vì sao phải tách thỏa thuận khi đọc tin."
    },
    "chuoi": [
-    "Khối ngoại bán ròng 482 tỷ đồng phiên 25/12",
-    "Nếu còn bán, bên mua có thể trả giá thấp hơn",
+    "VN-Index mất 4,27% trong tuần 21–25/12",
+    "Người vay mua cổ phiếu có thể phải bán bớt",
     "Cổ phiếu lớn có thể khó kéo dài nhịp hồi",
     "Chỉ số có thể còn giằng co vài phiên cuối năm"
    ],
@@ -456,7 +456,7 @@ window.TNO = {
     "Kỳ hạn hoán đổi USD rút từ khoảng 6 tháng (đầu tháng 11) xuống 63 ngày (16/12), 14 ngày rồi 7 ngày (VietnamBiz 19:21 25/12)",
     "Năm đợt cộng lại tối đa 7 tỷ USD, khoảng 171.000 tỷ đồng; chi phí quy theo năm từ 2,51% xuống 0,85% (VietnamBiz 19:21 25/12)",
     "Từ 4/12 đến 24/12, lãi qua đêm giảm 0,39 điểm %, lãi 1 tháng tăng 2,6 điểm %; chênh từ 1,54 lên 4,53 điểm % (VietnamBiz 19:21 25/12)",
-    "Đến 21/12 huy động tăng 15,62%, vượt tín dụng 15,5%, nhưng dư nợ vẫn lớn hơn tiền huy động khoảng 1,5 triệu tỷ đồng (VietnamBiz 19:21 25/12)"
+    "Đến 21/12 huy động tăng 15,62%, vượt tín dụng 15,5%, nhưng dư nợ vẫn lớn hơn tiền huy động khoảng 1,5 triệu tỷ đồng, bài không nói rõ phạm vi (VietnamBiz 19:21 25/12)"
    ],
    "bc": "Swap là ngân hàng đổi USD lấy tiền đồng trong một thời hạn rồi đổi lại. Lãi qua đêm hiện 4,2%, lãi 1 tháng 8,73%/năm. VietnamBiz ghi đợt 14 ngày vào 22/12; bài Tổng Biên Tập đăng ngày 23/12 ghi 23/12.",
    "cs": [
@@ -659,7 +659,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261225-21h-01",
-     "ly": "Dòng vốn: khối ngoại đang bán ròng cổ phiếu; nếu SBI được duyệt, một phần tiền ngoại có thể vào Việt Nam bằng góp vốn trực tiếp thay vì mua trên sàn."
+     "ly": "Doanh thu: nếu sàn VIXEX được cấp phép, việc làm công nghệ cho sàn có thể thêm nguồn thu cho FPT, mã được khối ngoại mua ròng nhiều nhất phiên 25/12."
     }
    ],
    "tk": [
@@ -722,7 +722,7 @@ window.TNO = {
     "Theo khảo sát chuỗi cung ứng (Tesla chưa xác nhận), lịch xếp sản xuất cho bản mẫu khoảng 2.000 robot/tuần, chưa phải sản lượng đã đạt (Huxiu 16:49 25/12)",
     "Cũng theo khảo sát chuỗi cung ứng, Tesla chưa xác nhận: chỉ tiêu 2.500/tuần cuối năm nay, 4.000–5.000/tuần nửa đầu 2027, 20.000/tuần cuối 2027; mức báo trước là 8.000–10.000/tuần (Huxiu 16:49 25/12)",
     "Bộ giảm tốc sóng hài (hộp số nhỏ trong khớp robot) tăng giá ở đơn mới ký, không nêu mức tăng; tin lấy từ phản hồi nhà cung cấp (Huxiu 16:49 25/12)",
-    "Theo khảo sát chuỗi cung ứng, mỗi robot Tesla cần 14 bộ giảm tốc; nhà cung cấp đạt chuẩn hiện làm được khoảng 3 triệu bộ, thực tế thấp hơn (Tesla chưa xác nhận) (Huxiu 16:49 25/12)",
+    "Theo bài trên Huxiu, mỗi robot Tesla cần 14 bộ giảm tốc; nhà cung cấp đạt chuẩn của Tesla hiện làm được khoảng 3 triệu bộ, thực tế thấp hơn (Huxiu 16:49 25/12)",
     "Cả thế giới xuất khoảng 22.000 robot hình người trong nửa đầu 2026, tăng gần 300% so cùng kỳ (Huxiu 16:49 25/12)"
    ],
    "bc": "Mở rộng công suất bộ giảm tốc chậm vì thiếu máy mài chính xác cao. Tỷ lệ hàng đạt khi mới tăng sản lượng thường chỉ khoảng 50%.",
@@ -733,7 +733,7 @@ window.TNO = {
      "huong": "tang"
     },
     {
-     "ten": "Bộ giảm tốc mỗi robot (khảo sát, chưa xác nhận)",
+     "ten": "Bộ giảm tốc mỗi robot Tesla (theo Huxiu)",
      "gt": "14 bộ",
      "huong": "ngang"
     },
@@ -984,10 +984,10 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "capNhat": false,
-   "tieuDe": "Dự báo S&P 500 cuối 2027 của 20 nhà chiến lược: từ 7.000 (Stifel) tới 9.000 điểm (Deutsche Bank)",
+   "tieuDe": "Dự báo S&P 500 năm 2027 của 20 nhà chiến lược: từ 7.000 (Stifel) tới 9.000 điểm (Deutsche Bank)",
    "tieuDeNgan": "Phố Wall dự báo S&P 500 2027: từ 7.000 đến 9.000",
    "phuDe": "Phố Wall còn chia phe về lãi suất và AI, nên kế hoạch 2027 cần nhiều hơn một kịch bản.",
-   "tomTat": "Bloomberg khảo sát 20 nhà chiến lược: S&P 500 cuối 2027 được đoán từ 7.000 đến 9.000 điểm. Hai điểm bất đồng lớn là lãi suất Fed và đầu tư AI.",
+   "tomTat": "Bloomberg khảo sát 20 nhà chiến lược: S&P 500 năm 2027 được đoán từ 7.000 đến 9.000 điểm. Hai điểm bất đồng lớn là lãi suất Fed và đầu tư AI.",
    "vung": "qt",
    "chuDe": [
     "chung-khoan",
@@ -1043,7 +1043,7 @@ window.TNO = {
    ],
    "coHoi": null,
    "cauHoi": {
-    "xayRa": "20 nhà chiến lược dự báo S&P 500 cuối 2027 từ 7.000 đến 9.000 điểm, khoảng cách lớn thứ hai kể từ khủng hoảng tài chính toàn cầu.",
+    "xayRa": "20 nhà chiến lược dự báo S&P 500 năm 2027 từ 7.000 đến 9.000 điểm, khoảng cách lớn thứ hai kể từ khủng hoảng tài chính toàn cầu.",
     "taiSao": "Theo bài, họ bất đồng về hướng lãi suất Fed và sức bền của đầu tư hạ tầng AI.",
     "kinhTe": "Bất đồng lớn cho thấy chi phí vốn bằng USD và chi tiêu AI trong 2027 còn khó đoán, ảnh hưởng giá dịch vụ và vốn vào công nghệ.",
     "huongLoi": [
@@ -1157,8 +1157,8 @@ window.TNO = {
    "id": "20261225-21h-10",
    "loai": "nghien-cuu",
    "noiBat": false,
-   "capNhat": false,
-   "tieuDe": "Xiaohongshu để sàn khác nhận đơn: quảng cáo ước chiếm 76% doanh thu năm 2025",
+   "capNhat": true,
+   "tieuDe": "Cập nhật: Xiaohongshu để sàn khác nhận đơn; quảng cáo ước chiếm 76% doanh thu năm 2025",
    "tieuDeNgan": "Xiaohongshu sống bằng quảng cáo dẫn khách sang sàn khác",
    "phuDe": "Quảng cáo dẫn đơn dễ tính luôn khách đằng nào cũng mua; chủ doanh nghiệp cần tách khách mới, khách cũ.",
    "tomTat": "Xiaohongshu để Taobao, JD, Meituan, WeChat nhận đơn; quảng cáo ước chiếm khoảng 76% doanh thu 2025. Điểm yếu: chưa tách được khách mới với khách quen.",
@@ -1230,8 +1230,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 95,
-      "ly": "Đúng việc marketing: làm được ngay tuần này bằng thứ anh đang có."
+      "gt": 80,
+      "ly": "Đúng việc marketing anh đang làm, còn thiếu dữ liệu đơn của khách: làm được trong 1 tháng, cần học thêm một phần."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1245,8 +1245,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 90,
-      "ly": "Cần danh sách đơn cũ: làm được ngay tuần này bằng thứ anh đang có."
+      "gt": 80,
+      "ly": "Phải xin được danh sách đơn cũ của một shop: làm được trong 1 tháng, cần học thêm một phần."
      }
     ]
    },
@@ -1266,10 +1266,10 @@ window.TNO = {
    "tomTat": "29 ngân hàng niêm yết bớt hơn 3.700 người, còn hơn 243.000 tại 30/9. Bài gốc không tách được bao nhiêu người nghỉ liên quan đến AI.",
    "vung": "vn",
    "chuDe": [
-    "cong-nghe",
-    "tai-chinh"
+    "tai-chinh",
+    "cong-nghe"
    ],
-   "nhan": "Công nghệ AI",
+   "nhan": "Tài chính – Ngân hàng",
    "the": [
     "Ngân hàng",
     "Việc làm",
@@ -1306,8 +1306,8 @@ window.TNO = {
    "gn": "Đừng kể câu chuyện AI lấy việc khi số liệu chưa tách được. Hãy giúp đội ngũ biết việc nào lặp lại và học dùng công cụ.",
    "lienHe": [
     {
-     "id": "20261223-21h-13",
-     "ly": "Việc làm: nếu doanh nghiệp công nghệ giảm tuyển người ít kinh nghiệm, nhân viên ngân hàng muốn chuyển sang nghề này có thể khó hơn."
+     "id": "20261225-21h-02",
+     "ly": "Chi phí: nếu phải trả lãi huy động cao hơn mà biên lãi năm 2027 bị ép, ngân hàng có thể tiếp tục siết chi phí nhân sự."
     }
    ],
    "tk": [
@@ -1333,13 +1333,13 @@ window.TNO = {
    },
    "chuoi": [
     "29 ngân hàng niêm yết giảm hơn 3.700 nhân viên",
-    "Nếu tiếp diễn, ngân hàng có thể chi thêm công cụ",
-    "Đơn hàng phần mềm và đào tạo lại có thể tăng",
-    "Đơn vị đào tạo có thể phải mở thêm lớp"
+    "Người nghỉ việc có thể phải tìm việc ngoài ngành",
+    "Họ có thể học thêm nghề để đổi việc",
+    "Lớp học nghề, kỹ năng số có thể thêm học viên"
    ],
    "phien": "2026-12-25-21h",
    "lq": [
-    "20261223-21h-13"
+    "20261225-21h-02"
    ]
   },
   {
@@ -1409,7 +1409,7 @@ window.TNO = {
     "taiSao": "Theo bài, cho vay đang cao hơn huy động, nên có đề xuất chứng khoán hóa để ngân hàng thu vốn sớm.",
     "kinhTe": "Tài sản đảm bảo dựa nhiều vào nhà đất, nên giá nhà đất ảnh hưởng tới vốn và khả năng cho vay của ngân hàng.",
     "huongLoi": [
-     "Ngân hàng ít phụ thuộc nhà đất: chịu giảm ít hơn trong phép thử."
+     "Dịch vụ thẩm định giá — ngân hàng có thể cần định giá lại tài sản nếu giá giảm"
     ],
     "batLoi": [
      "Ngân hàng tỷ trọng nhà đất thế chấp cao và người vay dựa vào đó: chịu tác động lớn hơn."
@@ -1559,7 +1559,7 @@ window.TNO = {
     "Giám đốc FPT Semiconductor Nguyễn Vinh Quang nói thị trường trong nước chưa đủ bù chi phí nghiên cứu, vốn cần sản lượng hàng triệu chip (VietNamNet 19:08 25/12)",
     "Nhà máy chế tạo chip của Viettel dự kiến sản xuất thử năm 2027 (VietNamNet 19:08 25/12)"
    ],
-   "bc": "Bài đặt câu hỏi giá trị nội địa là bao nhiêu nhưng không có con số. Một giảng viên Bách khoa Hà Nội nói doanh nghiệp ở Hà Nội khát kỹ sư cấp cao, cắt tuyển sinh viên mới vì AI làm được việc cơ bản.",
+   "bc": "Bài đặt câu hỏi giá trị nội địa là bao nhiêu nhưng không có con số. Một giảng viên Bách khoa Hà Nội nói doanh nghiệp ở Hà Nội khát kỹ sư cấp cao, cắt tuyển sinh viên mới vì AI làm được việc cơ bản. Bản sửa Nghị định 353/2025 đang soạn sẽ mở rộng diện miễn thuế thu nhập cá nhân 5 năm và tính 200% chi phí nghiên cứu khi tính thuế.",
    "cs": [
     {
      "ten": "Hạng xuất khẩu chip",
@@ -1775,7 +1775,7 @@ window.TNO = {
     "dangQuanTam": "Anthropic, xAI, OpenAI đã có sản phẩm cùng kiểu. Nicola Sosio cho rằng chức năng lớn năm sau là AI biết câu nào không cần hỏi người.",
     "moHinh": [
      "Kèm gói ChatGPT Plus (Dots)",
-     "Google chưa nêu cách thu tiền"
+     "Hạn mức riêng cho từng bot"
     ],
     "vietNam": "Chủ doanh nghiệp Việt Nam dùng AI chăm khách, bán hàng cần quy định này. Việc thử: viết danh sách việc AI phải dừng xin duyệt, như gửi tin cho khách, sửa giá, chi tiền.",
     "ruiRo": "Sản phẩm chưa công bố, ngày ra chưa rõ; riêng khâu duyệt ứng dụng có thể mất vài tháng theo Salio. Tấm ảnh lan trên mạng do người phát hiện tự vẽ.",
@@ -35596,7 +35596,7 @@ window.TNO = {
    ],
    "ngan": "Đơn nào là của người mua lần đầu",
    "bangChung": "Ca Luckin: khách quen có xem bài hôm trước vẫn bị tính là đơn nhờ quảng cáo, theo tác giả bài (36Kr, sáng 25/12).",
-   "hanhDong": "Tuần này: làm thử với danh sách đơn của một shop",
+   "hanhDong": "Trong tháng: làm thử với danh sách đơn của một shop",
    "buoc": [
     [
      "Bước 1",
@@ -36005,7 +36005,7 @@ window.TNO = {
   },
   {
    "id": "g2",
-   "text": "Tuần này: tách đơn khách mới và khách cũ trong báo cáo quảng cáo của một shop."
+   "text": "Trong tháng: tách đơn khách mới và khách cũ trong báo cáo quảng cáo của một shop."
   },
   {
    "id": "g3",
@@ -36075,7 +36075,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: NHNN rút kỳ hạn hoán đổi USD từ khoảng 6 tháng còn 7 ngày; chênh lãi 1 tháng – qua đêm 4,53 điểm %",
    "tomTat": "NHNN rút dần kỳ hạn hoán đổi (swap) USD xuống 7 ngày. Chi phí quy năm giảm từ 2,51% xuống 0,85%, còn chênh lãi vay 1 tháng và qua đêm nới lên 4,53 điểm %.",
-   "noiDung": "Dữ kiện:\n- Kỳ hạn hoán đổi USD rút từ khoảng 6 tháng (đầu tháng 11) xuống 63 ngày (16/12), 14 ngày rồi 7 ngày (VietnamBiz 19:21 25/12)\n- Năm đợt cộng lại tối đa 7 tỷ USD, khoảng 171.000 tỷ đồng; chi phí quy theo năm từ 2,51% xuống 0,85% (VietnamBiz 19:21 25/12)\n- Từ 4/12 đến 24/12, lãi qua đêm giảm 0,39 điểm %, lãi 1 tháng tăng 2,6 điểm %; chênh từ 1,54 lên 4,53 điểm % (VietnamBiz 19:21 25/12)\n- Đến 21/12 huy động tăng 15,62%, vượt tín dụng 15,5%, nhưng dư nợ vẫn lớn hơn tiền huy động khoảng 1,5 triệu tỷ đồng (VietnamBiz 19:21 25/12)\n\nGóc nhìn: Đừng nhìn lãi qua đêm thấp mà tưởng vốn đã rẻ. Kế hoạch tiền cho tháng 1 nên tính theo mức vốn kỳ hạn dài hơn.",
+   "noiDung": "Dữ kiện:\n- Kỳ hạn hoán đổi USD rút từ khoảng 6 tháng (đầu tháng 11) xuống 63 ngày (16/12), 14 ngày rồi 7 ngày (VietnamBiz 19:21 25/12)\n- Năm đợt cộng lại tối đa 7 tỷ USD, khoảng 171.000 tỷ đồng; chi phí quy theo năm từ 2,51% xuống 0,85% (VietnamBiz 19:21 25/12)\n- Từ 4/12 đến 24/12, lãi qua đêm giảm 0,39 điểm %, lãi 1 tháng tăng 2,6 điểm %; chênh từ 1,54 lên 4,53 điểm % (VietnamBiz 19:21 25/12)\n- Đến 21/12 huy động tăng 15,62%, vượt tín dụng 15,5%, nhưng dư nợ vẫn lớn hơn tiền huy động khoảng 1,5 triệu tỷ đồng, bài không nói rõ phạm vi (VietnamBiz 19:21 25/12)\n\nGóc nhìn: Đừng nhìn lãi qua đêm thấp mà tưởng vốn đã rẻ. Kế hoạch tiền cho tháng 1 nên tính theo mức vốn kỳ hạn dài hơn.",
    "tao": 1798208658000,
    "baiId": "20261225-21h-02"
   },
@@ -36111,7 +36111,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Theo khảo sát chuỗi cung ứng, Tesla dự kiến 20.000 robot/tuần cuối 2027; Tesla chưa xác nhận",
    "tomTat": "Theo khảo sát chuỗi cung ứng, Tesla dự kiến nâng nhịp làm robot lên 20.000 chiếc/tuần cuối 2027; Tesla chưa xác nhận. Bộ giảm tốc sóng hài đã tăng giá ở đơn mới.",
-   "noiDung": "Dữ kiện:\n- Theo khảo sát chuỗi cung ứng (Tesla chưa xác nhận), lịch xếp sản xuất cho bản mẫu khoảng 2.000 robot/tuần, chưa phải sản lượng đã đạt (Huxiu 16:49 25/12)\n- Cũng theo khảo sát chuỗi cung ứng, Tesla chưa xác nhận: chỉ tiêu 2.500/tuần cuối năm nay, 4.000–5.000/tuần nửa đầu 2027, 20.000/tuần cuối 2027; mức báo trước là 8.000–10.000/tuần (Huxiu 16:49 25/12)\n- Bộ giảm tốc sóng hài (hộp số nhỏ trong khớp robot) tăng giá ở đơn mới ký, không nêu mức tăng; tin lấy từ phản hồi nhà cung cấp (Huxiu 16:49 25/12)\n- Theo khảo sát chuỗi cung ứng, mỗi robot Tesla cần 14 bộ giảm tốc; nhà cung cấp đạt chuẩn hiện làm được khoảng 3 triệu bộ, thực tế thấp hơn (Tesla chưa xác nhận) (Huxiu 16:49 25/12)\n- Cả thế giới xuất khoảng 22.000 robot hình người trong nửa đầu 2026, tăng gần 300% so cùng kỳ (Huxiu 16:49 25/12)\n\nGóc nhìn: Đừng coi lịch dự kiến là sản lượng. Tác giả bài cũng nhắc Elon Musk hay hứa lớn và kỳ vọng năm nay phần lớn không thành.",
+   "noiDung": "Dữ kiện:\n- Theo khảo sát chuỗi cung ứng (Tesla chưa xác nhận), lịch xếp sản xuất cho bản mẫu khoảng 2.000 robot/tuần, chưa phải sản lượng đã đạt (Huxiu 16:49 25/12)\n- Cũng theo khảo sát chuỗi cung ứng, Tesla chưa xác nhận: chỉ tiêu 2.500/tuần cuối năm nay, 4.000–5.000/tuần nửa đầu 2027, 20.000/tuần cuối 2027; mức báo trước là 8.000–10.000/tuần (Huxiu 16:49 25/12)\n- Bộ giảm tốc sóng hài (hộp số nhỏ trong khớp robot) tăng giá ở đơn mới ký, không nêu mức tăng; tin lấy từ phản hồi nhà cung cấp (Huxiu 16:49 25/12)\n- Theo bài trên Huxiu, mỗi robot Tesla cần 14 bộ giảm tốc; nhà cung cấp đạt chuẩn của Tesla hiện làm được khoảng 3 triệu bộ, thực tế thấp hơn (Huxiu 16:49 25/12)\n- Cả thế giới xuất khoảng 22.000 robot hình người trong nửa đầu 2026, tăng gần 300% so cùng kỳ (Huxiu 16:49 25/12)\n\nGóc nhìn: Đừng coi lịch dự kiến là sản lượng. Tác giả bài cũng nhắc Elon Musk hay hứa lớn và kỳ vọng năm nay phần lớn không thành.",
    "tao": 1798208658000,
    "baiId": "20261225-21h-05"
   },
@@ -36145,8 +36145,8 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Dự báo S&P 500 cuối 2027 của 20 nhà chiến lược: từ 7.000 (Stifel) tới 9.000 điểm (Deutsche Bank)",
-   "tomTat": "Bloomberg khảo sát 20 nhà chiến lược: S&P 500 cuối 2027 được đoán từ 7.000 đến 9.000 điểm. Hai điểm bất đồng lớn là lãi suất Fed và đầu tư AI.",
+   "tieuDe": "Dự báo S&P 500 năm 2027 của 20 nhà chiến lược: từ 7.000 (Stifel) tới 9.000 điểm (Deutsche Bank)",
+   "tomTat": "Bloomberg khảo sát 20 nhà chiến lược: S&P 500 năm 2027 được đoán từ 7.000 đến 9.000 điểm. Hai điểm bất đồng lớn là lãi suất Fed và đầu tư AI.",
    "noiDung": "Dữ kiện:\n- Bloomberg khảo sát 20 người làm chiến lược; dự báo cao nhất hơn thấp nhất gần 30% (VnEconomy 13:20 25/12)\n- Binky Chadha (Deutsche Bank) đặt 9.000 điểm, Barry Bannister (Stifel) đặt 7.000; S&P 500 đóng cửa 24/12 ở 7.430,93 (VnEconomy 13:20 25/12)\n- Derek Holt (Scotiabank) đoán lãi suất Fed lên 5% cuối 2027; James Smith và Luke Tilley đoán xuống 3,25% (VnEconomy 13:20 25/12)\n- Noah Weisberger (BCA Research) đặt 8.100 điểm nếu đầu tư hạ tầng AI chậm mà không đứng hẳn; Peter Berezin cho rằng đầu tư AI đổ vỡ sẽ chấm dứt đà tăng (VnEconomy 13:20 25/12)\n\nGóc nhìn: Đừng dựng kế hoạch trên một con số dự báo. Hãy ghi ra điều kiện nào khiến mình đổi kế hoạch.",
    "tao": 1798208658000,
    "baiId": "20261225-21h-08"
@@ -36169,7 +36169,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Xiaohongshu để sàn khác nhận đơn: quảng cáo ước chiếm 76% doanh thu năm 2025",
+   "tieuDe": "Cập nhật: Xiaohongshu để sàn khác nhận đơn; quảng cáo ước chiếm 76% doanh thu năm 2025",
    "tomTat": "Xiaohongshu để Taobao, JD, Meituan, WeChat nhận đơn; quảng cáo ước chiếm khoảng 76% doanh thu 2025. Điểm yếu: chưa tách được khách mới với khách quen.",
    "noiDung": "Dữ kiện:\n- Quảng cáo chiếm khoảng 76% doanh thu Xiaohongshu năm 2025, theo ước tính trong ngành mà 36Kr dẫn (nguồn: 36Kr, sáng 25/12)\n- Tháng 9/2025 hãng bán thẻ ăn uống 168 NDT/năm, giảm 10% ở quán chọn lọc; từ 1/1/2026 ngừng và hoàn toàn bộ tiền (nguồn: 36Kr, sáng 25/12)\n- Ở một ca trong tài liệu 11/11 của Xiaohongshu, nhóm khách do nút dẫn ra ngoài tiếp cận chỉ trùng 27% với nhóm mua trong app (nguồn: 36Kr, sáng 25/12)\n- Tác giả bài tính ca Luckin: đơn hơn 10 NDT, tiền quảng cáo mỗi đơn chỉ vài hào, khó kéo người chưa từng uống; khách quen xem bài hôm trước vẫn bị tính là đơn nhờ quảng cáo (nguồn: 36Kr, sáng 25/12)\n\nGóc nhìn: Tỷ lệ doanh thu trên tiền quảng cáo đẹp chưa chắc là có thêm khách. Hãy hỏi trong số đơn đó bao nhiêu người mua lần đầu.",
    "tao": 1798208658000,
