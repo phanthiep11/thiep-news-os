@@ -300,7 +300,7 @@ window.TNO = {
        "id": "20261226-14h-06"
       },
       {
-       "t": "Tuần này: làm một video AI 32 giây, gần như mỗi giây một cảnh, giới thiệu một buổi học.",
+       "t": "Tuần này: làm một video AI 32 giây giới thiệu một buổi học giá thấp, rồi đếm bao nhiêu người mua tiếp gói chính.",
        "id": "20261226-14h-09"
       },
       {
@@ -646,7 +646,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261226-07h-06",
-     "ly": "Chi phí: bài sáng 26/12 nói về lượng hàng TP.HCM xuất đi; nếu đơn đã chốt giá, phần cước tăng có thể ăn vào lãi của người bán."
+     "ly": "Chi phí: bài sáng 26/12 nói về giá trị hàng TP.HCM xuất đi; nếu đơn đã chốt giá, phần cước tăng có thể ăn vào lãi của người bán."
     }
    ],
    "tk": [
@@ -960,7 +960,7 @@ window.TNO = {
    "vung": "qt",
    "chuDe": [
     "cong-nghe",
-    "chung-khoan"
+    "kinh-doanh"
    ],
    "nhan": "Công nghệ AI",
    "the": [
@@ -1018,7 +1018,7 @@ window.TNO = {
      "Công ty ứng dụng AI, robot, xe tự lái — có thể thêm nguồn vốn"
     ],
     "batLoi": [
-     "Công ty robot, xe tự lái không được rót vốn — có thể phải đua với đối thủ nhiều tiền hơn"
+     "Hãng robot, xe tự lái ngoài danh mục rót vốn — có thể gặp đối thủ nhiều tiền hơn"
     ],
     "dongTien": "Nếu hãng giải ngân đúng kế hoạch, tiền có thể chảy sang ứng dụng AI ngoài chip; nếu cầu chip nhớ chững, nhịp giải ngân có thể chậm lại.",
     "coHoi": "Ra bài tập chia lợi nhuận một năm tốt: phần cho chủ, phần thử hướng mới, phần dự phòng."
@@ -1106,13 +1106,13 @@ window.TNO = {
      "Hàng nhỏ kéo khách quay lại",
      "Khóa AI giá thấp"
     ],
-    "vietNam": "Chủ kênh, đơn vị đào tạo và người bán hàng online ở Việt Nam có thể thử khóa nhỏ làm cửa vào. Việc thử đầu: một video AI 32 giây, gần như mỗi giây một cảnh, giới thiệu một buổi học.",
+    "vietNam": "Chủ kênh, đơn vị đào tạo và người bán hàng online ở Việt Nam có thể thử khóa nhỏ làm cửa vào; nguồn không nói về Việt Nam. Việc thử đầu: một video AI 32 giây giới thiệu một buổi học giá thấp, rồi đếm bao nhiêu người mua tiếp gói chính.",
     "ruiRo": "Số giao dịch là ước tính của hãng dữ liệu. Khách chê dáng áo, cỡ áo, áo lọt lông, hộp kẹo khó vặn. Kênh chủ yếu bán qua mạng, chưa có cửa hàng cho khách thử.",
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 95,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: video AI ngắn giới thiệu buổi học"
+      "ly": "Chỉ chấm việc thử: làm được ngay tuần này bằng thứ anh đang có, một video 32 giây cho một buổi học giá thấp"
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1127,7 +1127,7 @@ window.TNO = {
      {
       "ten": "Dễ thử nghiệm",
       "gt": 90,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: một video 32 giây cho một buổi học"
+      "ly": "Chỉ chấm việc thử: làm được ngay tuần này bằng thứ anh đang có, một video 32 giây cho một buổi học giá thấp"
      }
     ]
    },
@@ -1200,7 +1200,7 @@ window.TNO = {
     "moHinh": [
      "AI làm xong việc thay khách",
      "Hợp đồng giá trị lớn",
-     "Lãi trên khách từ sớm"
+     "Bán doanh nghiệp: có thể lãi sớm"
     ],
     "vietNam": "Đơn vị triển khai AI, công ty dịch vụ nhỏ ở Việt Nam có thể thử cách chia này. Việc thử: một tuần ghi giờ, bao nhiêu giờ làm sản phẩm, bao nhiêu giờ gặp khách.",
     "ruiRo": "Số doanh thu là lời một phía của đối tác YC. Chi phí chạy mô hình cao; app cho người dùng cá nhân phải bù tiền cho người dùng miễn phí. Nhiều người trên mạng chê mã do AI viết là mã rác.",
@@ -1208,7 +1208,7 @@ window.TNO = {
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 90,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: dịch vụ triển khai AI và một bảng ghi giờ"
+      "ly": "Chỉ chấm việc thử: làm được ngay tuần này bằng thứ anh đang có, là một bảng ghi giờ"
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1223,7 +1223,7 @@ window.TNO = {
      {
       "ten": "Dễ thử nghiệm",
       "gt": 95,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: ghi giờ làm và giờ gặp khách"
+      "ly": "Chỉ chấm việc thử: làm được ngay tuần này bằng thứ anh đang có, ghi giờ làm và giờ gặp khách"
      }
     ]
    },
@@ -1351,7 +1351,7 @@ window.TNO = {
     "Giới giao dịch hợp đồng tương lai kỳ vọng Fed tăng lãi suất thêm 2 lần trong nửa đầu năm 2027 rồi mới nới (CafeF 09:09 26/12)",
     "Quỹ ETF vàng hút gần 40 tỷ USD tới ngày 1/12; chính CafeF nhắc các dự báo cho năm 2026 đã quá lạc quan (CafeF 09:09 26/12)"
    ],
-   "bc": "Ngày 25/12 đã đăng giá SJC bán ra 135,5 triệu và dự báo của JP Morgan, UBS. Phần mới là mức giữa khảo sát và khoảng cách với giá thế giới.",
+   "bc": "Giá SJC bán ra 135,5 triệu không đổi so với 25/12. Phần mới là mức giữa của khảo sát và khoảng cách với giá thế giới.",
    "cs": [
     {
      "ten": "SJC bán ra",
@@ -1398,8 +1398,7 @@ window.TNO = {
      "Dịch vụ thu mua, đổi vàng cũ — có thể thêm khách nếu giá hồi như khảo sát"
     ],
     "batLoi": [
-     "Ngành trang sức, chế tác — giá lên xuống mạnh thì khó định giá hàng",
-     "Doanh nghiệp vay vốn bằng USD — lãi suất cao kéo dài"
+     "Ngành trang sức, chế tác — giá lên xuống mạnh thì khó định giá hàng"
     ],
     "dongTien": "Nếu Fed tăng lãi suất như giới giao dịch kỳ vọng, tiền có thể nghiêng sang tài sản sinh lãi; nếu Fed nới sau đó, sức hút của vàng có thể trở lại.",
     "coHoi": "Làm một ca thực hành AI: lập bảng dự báo đầu năm so với kết quả cuối năm."
@@ -1501,7 +1500,7 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "capNhat": false,
-   "tieuDe": "Hai khách sạn Kaiyuan đòi khách tải app mới mở được cửa, trong khi tập đoàn tính bớt nhân sự nhờ AI",
+   "tieuDe": "Hai khách sạn Kaiyuan đòi khách tải app mới mở được cửa; tập đoàn tính bớt 15–25% chi phí nhân sự nhờ AI",
    "tieuDeNgan": "Hai khách sạn Kaiyuan bắt tải app mới mở được cửa",
    "phuDe": "Đưa app và AI vào mà bỏ đường cũ thì khách và nhân viên gánh phần khó.",
    "tomTat": "Hai khách sạn Kaiyuan Mingdu ở Thường Châu và Diêm Thành đòi khách tải app Betterwood mới mở được cửa. Người đứng đầu tập đoàn dự tính AI giúp bớt 15–25% chi phí nhân sự.",
@@ -1755,9 +1754,9 @@ window.TNO = {
    },
    "chuoi": [
     "Nhà máy Trung Quốc mở rộng, kim cương nhân tạo dư thừa",
-    "Nếu giá còn giảm, tiệm trang sức có thể trữ ít hơn",
-    "Tiệm có thể cạnh tranh bằng mẫu mã, dịch vụ",
-    "Thợ thiết kế, người làm thương hiệu có thể thêm việc"
+    "Giá loại nhân tạo có thể còn giảm",
+    "Hàng tồn của tiệm trang sức có thể mất giá",
+    "Tiệm có thể nhập ít hơn, đặt theo đơn"
    ],
    "phien": "2026-12-26-14h",
    "lq": [
@@ -33974,7 +33973,7 @@ window.TNO = {
   },
   {
    "id": "g2",
-   "text": "Tuần này: làm một video AI 32 giây, gần như mỗi giây một cảnh, giới thiệu một buổi học."
+   "text": "Tuần này: làm một video AI 32 giây giới thiệu một buổi học giá thấp, rồi đếm bao nhiêu người mua tiếp gói chính."
   },
   {
    "id": "g3",
@@ -34186,7 +34185,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Hai khách sạn Kaiyuan đòi khách tải app mới mở được cửa, trong khi tập đoàn tính bớt nhân sự nhờ AI",
+   "tieuDe": "Hai khách sạn Kaiyuan đòi khách tải app mới mở được cửa; tập đoàn tính bớt 15–25% chi phí nhân sự nhờ AI",
    "tomTat": "Hai khách sạn Kaiyuan Mingdu ở Thường Châu và Diêm Thành đòi khách tải app Betterwood mới mở được cửa. Người đứng đầu tập đoàn dự tính AI giúp bớt 15–25% chi phí nhân sự.",
    "noiDung": "Dữ kiện:\n- Hãng tin 江苏新闻 ghi nhận hai khách sạn Kaiyuan Mingdu ở Thường Châu và Diêm Thành đòi khách tải app Betterwood mới mở được cửa (Huxiu 08:15 26/12)\n- Khách ở Thường Châu ngày 21/11 muốn lấy thẻ cứng phải xin tập đoàn và chờ nửa tiếng (Huxiu 08:15 26/12)\n- Người đứng đầu tập đoàn Delonix, Trịnh Nam Nhạn (郑南雁), dự tính AI giúp bớt 15–25% chi phí nhân sự (Huxiu 08:15 26/12)\n- Khách nước ngoài ở một khách sạn vẫn được phát thẻ; tới lúc đăng, chưa thấy Delonix ra thông báo về hai khách sạn này (Huxiu 08:15 26/12)\n\nGóc nhìn: Đưa AI vào thì giữ đường cũ cho người không dùng được, và đo cả phần việc mới đẩy sang nhân viên.",
    "tao": 1798269850000,
