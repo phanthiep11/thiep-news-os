@@ -194,7 +194,7 @@ window.TNO = {
    "tieuDe": "Bản tin 21h 26/12: Long Thành giai đoạn 2 chưa chắc do ACV làm; theo HoREA, chung cư tồn 70.609 căn",
    "tieuDeNgan": "Bản tin 21h · 26/12",
    "phuDe": "Tổng Biên Tập tổng hợp 16 bài từ Bản tin tài chính và Bản tin AI Trung Quốc",
-   "tomTat": "Thủ tướng yêu cầu tính lại giai đoạn 2 Long Thành. Theo HoREA, chung cư tồn 70.609 căn. Đề xuất thu lại VAT xăng dầu vướng hàng tồn. Năm chủ doanh nghiệp Trung Quốc kể sổ AI: làm nhanh hơn chưa chắc lãi hơn.",
+   "tomTat": "Thủ tướng yêu cầu tính lại giai đoạn 2 Long Thành. Theo HoREA, chung cư tồn 70.609 căn. Đề xuất thu lại VAT xăng dầu vướng hàng tồn. Năm chủ doanh nghiệp kể sổ AI: làm nhanh hơn chưa chắc lãi hơn.",
    "vung": "vn",
    "chuDe": [
     "vi-mo",
@@ -262,7 +262,7 @@ window.TNO = {
        "id": "20261226-21h-09"
       },
       {
-       "t": "Dòng vốn: Nvidia bảo lãnh tối đa 105 tỷ USD cho dự án Ohio. Nếu thương vụ của hãng giảm trong 2027 như một chuyên gia dự báo, dự án có thể khó gom vốn hơn.",
+       "t": "Dòng vốn: OpenAI, bên thuê khu Ohio, mới chốt 11 trong 20 tỷ USD theo tin báo chí. Nếu Nvidia bớt rót vốn trong 2027 như một chuyên gia dự báo, OpenAI có thể khó gọi thêm.",
        "id": "20261226-21h-15"
       },
       {
@@ -304,7 +304,7 @@ window.TNO = {
        "id": "20261226-21h-13"
       },
       {
-       "t": "Tuần này: cho học viên dùng AI lập bảng hàng tồn mua trước 1/1/2027, đánh dấu hóa đơn đầu vào có thuế hay không, mang hỏi kế toán.",
+       "t": "Tuần này: cho học viên bán xăng dầu hoặc vận tải dùng AI lập bảng xăng dầu tồn mua trước 1/1/2027, đánh dấu hóa đơn đầu vào có thuế hay không, mang hỏi kế toán.",
        "id": "20261226-21h-02"
       }
      ]
@@ -422,7 +422,7 @@ window.TNO = {
    "capNhat": true,
    "tieuDe": "Cập nhật: đề xuất thu lại VAT 10% xăng dầu vướng hàng tồn mua trước 1/1/2027 không có thuế đầu vào",
    "tieuDeNgan": "Thu lại VAT xăng dầu: vướng hàng tồn mua trước 2027",
-   "phuDe": "Doanh nghiệp có hàng gối qua năm cần rà hóa đơn trước khi mốc 1/1/2027 đến.",
+   "phuDe": "Doanh nghiệp còn xăng dầu gối qua năm cần rà hóa đơn trước mốc 1/1/2027.",
    "tomTat": "Bộ Tài chính vẫn đề xuất thu lại VAT 10% với xăng dầu từ 1/1/2027. Bộ Nội vụ đề nghị hướng dẫn với hàng mua trước đó, vì không có thuế đầu vào để trừ. Chưa ban hành.",
    "vung": "vn",
    "chuDe": [
@@ -457,7 +457,7 @@ window.TNO = {
      "huong": "ngang"
     }
    ],
-   "gn": "Phương án còn là đề xuất. Việc làm được ngay là tách hàng tồn theo hóa đơn đầu vào và hỏi kế toán, chưa vội đổi bảng giá.",
+   "gn": "Phương án còn là đề xuất. Việc làm được ngay là tách xăng dầu tồn theo hóa đơn đầu vào và hỏi kế toán, chưa vội đổi bảng giá.",
    "lienHe": [
     {
      "id": "20261225-14h-02",
@@ -477,14 +477,15 @@ window.TNO = {
     "taiSao": "Theo Bộ Tài chính, thu lại VAT giúp ngân sách hụt thu ít hơn so với giữ nguyên ưu đãi.",
     "kinhTe": "Nếu được duyệt, chi phí nhiên liệu có thể tăng và lan sang vận tải, giá hàng. Ngân sách đỡ hụt thu hơn.",
     "huongLoi": [
-     "Ngân sách nhà nước — thu thêm được so với giữ nguyên ưu đãi"
+     "Ngân sách nhà nước — hụt thu ít hơn so với giữ nguyên ưu đãi",
+     "Nhóm vận tải dùng xe điện — chi phí có thể lợi hơn tương đối nếu xăng dầu tăng"
     ],
     "batLoi": [
      "Đầu mối, cửa hàng xăng dầu còn hàng mua trước 2027 — bán ra chịu thuế mà không có đầu vào để trừ",
      "Vận tải, bán hàng có giao nhận — phí nhiên liệu có thể tăng"
     ],
     "dongTien": "Nếu phương án được duyệt, một phần chi tiêu của hộ gia đình và doanh nghiệp có thể chuyển sang tiền nhiên liệu. Khi đó phần dành cho hàng chưa cần gấp có thể hẹp lại.",
-    "coHoi": "Cho học viên dùng AI lập bảng hàng tồn mua trước 1/1/2027, thêm cột \"hóa đơn đầu vào có thuế không\". Sau đó mang bảng đi hỏi kế toán."
+    "coHoi": "Cho học viên ngành xăng dầu, vận tải dùng AI lập bảng xăng dầu tồn mua trước 1/1/2027, thêm cột \"hóa đơn đầu vào có thuế không\". Sau đó mang bảng đi hỏi kế toán."
    },
    "chuoi": [
     "Thu lại VAT xăng dầu được ước làm giá bán tăng",
@@ -661,19 +662,20 @@ window.TNO = {
     "taiSao": "The Nation nêu phía Việt Nam có vốn FDI, xuất khẩu điện tử, đầu tư hạ tầng. Phía Thái Lan vướng dân số già, nợ hộ gia đình cao, đầu tư và năng suất tăng chậm.",
     "kinhTe": "Thứ hạng quy mô có thể làm thị trường Việt Nam được để ý hơn. Mức sống mỗi người vẫn thấp hơn Thái Lan theo số GDP đầu người.",
     "huongLoi": [
-     "Khu công nghiệp, hạ tầng — có thể thêm khách nếu vốn đầu tư giữ đà"
+     "Bán lẻ, hàng tiêu dùng — có thể mở rộng nếu sức mua đúng như ước tính",
+     "Cho thuê mặt bằng bán lẻ — có thể thêm khách"
     ],
     "batLoi": [
-     "Doanh nghiệp sản xuất nhỏ trong nước — chi phí mặt bằng, lao động có thể tăng"
+     "Cửa hàng nhỏ thuê mặt bằng — tiền thuê có thể tăng, thêm đối thủ"
     ],
     "dongTien": "Nếu tăng trưởng đúng như dự báo, vốn đầu tư có thể tiếp tục tìm đến sản xuất, hạ tầng và tiêu dùng. Nếu tăng chậm lại, dòng vốn đó có thể thận trọng hơn.",
     "coHoi": "Viết bài fanpage \"bán nhiều hơn chưa chắc sống khỏe hơn\". So doanh thu với phần lãi trên mỗi người, mượn chuyện GDP và GDP đầu người."
    },
    "chuoi": [
     "IMF ước Việt Nam vượt Thái Lan theo sức mua",
-    "Nếu đúng, vốn ngoại có thể để ý Việt Nam hơn",
-    "Khu công nghiệp có thể thêm khách hỏi thuê",
-    "Giá thuê mặt bằng, nhân công có thể tăng"
+    "Nếu đúng, hãng tiêu dùng có thể mở thêm cửa hàng",
+    "Mặt bằng bán lẻ có thể được hỏi thuê nhiều hơn",
+    "Tiền thuê mặt bằng của cửa hàng nhỏ có thể tăng"
    ],
    "phien": "2026-12-26-21h",
    "lq": [
@@ -750,7 +752,7 @@ window.TNO = {
     "taiSao": "HoREA nêu sức mua yếu, lãi suất cao, khó vay và thiếu nhà vừa túi tiền người thu nhập trung bình, thấp.",
     "kinhTe": "Hàng bán chậm làm vốn nằm lâu trong dự án và tăng sức ép trả nợ. HoREA vẫn cho rằng thị trường đang phục hồi trong 11 tháng.",
     "huongLoi": [
-     "Người mua nhà có sẵn tiền — nhiều hàng để chọn hơn",
+     "Cho thuê nhà ở — có thể thêm khách khi người mua còn chờ",
      "Phân khúc nhà vừa túi tiền — được HoREA kiến nghị hỗ trợ vay"
     ],
     "batLoi": [
@@ -823,7 +825,7 @@ window.TNO = {
     },
     {
      "id": "20261226-21h-15",
-     "ly": "Dòng vốn: Nvidia giữ quyền sở hữu máy cho thuê ở bài này, lại bảo lãnh tối đa 105 tỷ USD cho dự án ở bài kia; nếu bên thuê gặp khó, hãng có thể chịu rủi ro ở cả hai chỗ."
+     "ly": "Dòng vốn: Nvidia sẽ giữ quyền sở hữu máy cho thuê từ thế hệ Vera Rubin, lại hứa bảo lãnh tối đa 105 tỷ USD cho dự án ở bài kia, chỉ hiệu lực khi dự án gom đủ vốn, xây xong và cho thuê. Nếu bên thuê gặp khó, hãng có thể chịu rủi ro ở cả hai chỗ."
     }
    ],
    "tk": [
@@ -1599,8 +1601,8 @@ window.TNO = {
    "gn": "Công cụ video AI có thể đóng cửa. Giữ ảnh nhân vật, câu lệnh và giọng ở nơi của mình.",
    "lienHe": [
     {
-     "id": "20261225-21h-05",
-     "ly": "Chuỗi cung ứng: bài kia ghi bộ giảm tốc trong khớp robot tăng giá ở đơn mới. Luma mua robot có sẵn để thử mô hình nên chi phí thử có thể tăng theo."
+     "id": "20261225-14h-11",
+     "ly": "Dòng vốn: tác giả phim AI ở bài kia sống phần lớn nhờ hỗ trợ của nền tảng và tiền từ hãng mô hình. Nếu hãng video nhỏ dồn tiền sang robot, khoản hỗ trợ kiểu này có thể ít đi."
     }
    ],
    "tk": [
@@ -1615,11 +1617,10 @@ window.TNO = {
     "tomTat": "Runway mở mã mô hình robot Praxis-1, bài không nêu ngày ra mắt. Luma AI và Black Forest Labs cũng làm mô hình cho robot. Sora của OpenAI đã đóng cả ứng dụng lẫn API trong năm nay.",
     "dangQuanTam": "Theo bài, hãng video AI nhỏ không có nguồn khách miễn phí như Google, ByteDance và không gánh nổi tiền máy. Người đang dựng video trên công cụ của họ chịu rủi ro đổi dịch vụ.",
     "moHinh": [
-     "Mô hình nhìn hình từ camera",
-     "Dựng video đoán trước",
-     "Đổi video thành lệnh máy",
-     "Mở mã mô hình",
-     "Bán bản quyền công nghệ"
+     "Mở mã mô hình robot",
+     "Thử mô hình cùng nhà máy",
+     "Bán bản quyền công nghệ",
+     "Video AI kéo khách đám mây"
     ],
     "vietNam": "Người làm video AI và nội dung ở Việt Nam là nhóm tương ứng. Anh viết quy trình video AI theo từng bước, lưu ảnh nhân vật, câu lệnh, giọng ở ngoài công cụ. Một hãng đóng dịch vụ thì đổi công cụ được.",
     "ruiRo": "Đổi công cụ vẫn có thể làm nhân vật, giọng lệch đi. Tác giả không chắc rẽ sang robot là đúng. Nguồn không nêu rõ Runway thu tiền từ mô hình robot thế nào.",
@@ -1648,7 +1649,7 @@ window.TNO = {
    },
    "phien": "2026-12-26-21h",
    "lq": [
-    "20261225-21h-05"
+    "20261225-14h-11"
    ]
   },
   {
@@ -1684,7 +1685,7 @@ window.TNO = {
     "Theo báo chí ngày 25/12, đội của Son đã chuẩn bị cho khả năng Ohio trễ vài năm (Huxiu 17:04 26/12)",
     "SB Energy nói giai đoạn một vẫn kịp chạy năm 2028; mới xong 2 trong 4 thủ tục môi trường (Huxiu 17:04 26/12)"
    ],
-   "bc": "Bản trưa 25/12 đã đưa việc hoãn đưa SB Energy lên sàn và khoản bảo lãnh tối đa 105 tỷ USD của Nvidia.",
+   "bc": "Bản trưa 25/12 đã đưa việc hoãn đưa SB Energy lên sàn và khoản bảo lãnh tối đa 105 tỷ USD của Nvidia. Khoản này chỉ hiệu lực khi SB Energy gom đủ vốn, xây xong và bắt đầu cho thuê.",
    "cs": [
     {
      "ten": "Tỷ lệ vốn định vay của dự án Ohio",
@@ -1706,11 +1707,11 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261224-21h-03",
-     "ly": "Dòng vốn: một chuyên gia ở bài kia dự báo thương vụ của Nvidia giảm trong 2027. Nếu đúng, các dự án dựa vào vốn và bảo lãnh của hãng có thể khó gom tiền hơn."
+     "ly": "Dòng vốn: bài kia ghi Nvidia từng góp vào một vòng gọi vốn của OpenAI, bên thuê khu Ohio. Nếu hãng bớt rót vốn trong 2027 như một chuyên gia dự báo, OpenAI có thể khó gọi thêm tiền hơn."
     },
     {
      "id": "20261226-21h-06",
-     "ly": "Dòng vốn: Nvidia bảo lãnh tối đa 105 tỷ USD ở bài này, lại giữ quyền sở hữu máy cho thuê ở bài kia. Nếu bên thuê gặp khó, hãng có thể chịu rủi ro ở cả hai chỗ."
+     "ly": "Dòng vốn: khoản bảo lãnh tối đa 105 tỷ USD của Nvidia chỉ hiệu lực khi SB Energy gom đủ vốn, xây xong và cho thuê. Bài kia nói hãng sẽ giữ quyền sở hữu máy cho thuê; nếu bên thuê gặp khó, hãng có thể chịu rủi ro ở cả hai chỗ."
     }
    ],
    "tk": [
@@ -35663,7 +35664,7 @@ window.TNO = {
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Bản tin 21h 26/12: Long Thành giai đoạn 2 chưa chắc do ACV làm; theo HoREA, chung cư tồn 70.609 căn",
-   "tomTat": "Thủ tướng yêu cầu tính lại giai đoạn 2 Long Thành. Theo HoREA, chung cư tồn 70.609 căn. Đề xuất thu lại VAT xăng dầu vướng hàng tồn. Năm chủ doanh nghiệp Trung Quốc kể sổ AI: làm nhanh hơn chưa chắc lãi hơn.",
+   "tomTat": "Thủ tướng yêu cầu tính lại giai đoạn 2 Long Thành. Theo HoREA, chung cư tồn 70.609 căn. Đề xuất thu lại VAT xăng dầu vướng hàng tồn. Năm chủ doanh nghiệp kể sổ AI: làm nhanh hơn chưa chắc lãi hơn.",
    "noiDung": "",
    "tao": 1798295098000,
    "baiId": "20261226-21h-00"
@@ -35688,7 +35689,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: đề xuất thu lại VAT 10% xăng dầu vướng hàng tồn mua trước 1/1/2027 không có thuế đầu vào",
    "tomTat": "Bộ Tài chính vẫn đề xuất thu lại VAT 10% với xăng dầu từ 1/1/2027. Bộ Nội vụ đề nghị hướng dẫn với hàng mua trước đó, vì không có thuế đầu vào để trừ. Chưa ban hành.",
-   "noiDung": "Dữ kiện:\n- Bộ Tài chính vẫn đề xuất thu lại VAT 10% với xăng dầu từ 1/1/2027; phương án chưa được ban hành (VnExpress 17:35 26/12)\n- Bộ Nội vụ hỏi cách xử lý hàng mua trước 1/1/2027. Lô này không có thuế đầu vào, bán ra chịu 10% (VnExpress 17:35 26/12)\n- Bộ Công an đề nghị đánh giá thêm mức giảm thu quý I/2027 và cách bù (VnExpress 17:35 26/12)\n- Bộ Tài chính trả lời: thu lại VAT giúp hụt thu ít hơn; ngân sách trung ương 2027 có 30.000 tỷ đồng dự phòng (VnExpress 17:35 26/12)\n\nGóc nhìn: Phương án còn là đề xuất. Việc làm được ngay là tách hàng tồn theo hóa đơn đầu vào và hỏi kế toán, chưa vội đổi bảng giá.",
+   "noiDung": "Dữ kiện:\n- Bộ Tài chính vẫn đề xuất thu lại VAT 10% với xăng dầu từ 1/1/2027; phương án chưa được ban hành (VnExpress 17:35 26/12)\n- Bộ Nội vụ hỏi cách xử lý hàng mua trước 1/1/2027. Lô này không có thuế đầu vào, bán ra chịu 10% (VnExpress 17:35 26/12)\n- Bộ Công an đề nghị đánh giá thêm mức giảm thu quý I/2027 và cách bù (VnExpress 17:35 26/12)\n- Bộ Tài chính trả lời: thu lại VAT giúp hụt thu ít hơn; ngân sách trung ương 2027 có 30.000 tỷ đồng dự phòng (VnExpress 17:35 26/12)\n\nGóc nhìn: Phương án còn là đề xuất. Việc làm được ngay là tách xăng dầu tồn theo hóa đơn đầu vào và hỏi kế toán, chưa vội đổi bảng giá.",
    "tao": 1798295098000,
    "baiId": "20261226-21h-02"
   },
