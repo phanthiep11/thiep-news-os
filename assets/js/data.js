@@ -258,16 +258,16 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Xuất khẩu: TrendForce dự báo điện thoại, máy tính xuất ra toàn cầu giảm trong 2026 và 2027. Nếu đúng, đơn hàng máy tính, điện tử của TP.HCM có thể chậm lại.",
+       "t": "Xuất khẩu: TP.HCM xuất máy tính, điện tử tăng 16% năm 2026. Nếu lượng máy toàn cầu còn giảm sang 2027 vì bộ nhớ đắt, như TrendForce dự báo, đơn hàng mới có thể chậm lại.",
        "id": "20261226-07h-06"
       },
       {
-       "t": "Chi phí đầu tư: nếu trung tâm dữ liệu ở Quảng Trị được duyệt và mua máy chủ trong năm 2027, tiền RAM có thể còn cao vì máy chủ AI đang hút hàng.",
+       "t": "Chi phí đầu tư: trung tâm dữ liệu ở Quảng Trị chưa duyệt. Nếu mua máy chủ trước khi nhà máy RAM mới ra hàng, chủ yếu từ 2028, tiền bộ nhớ có thể còn cao.",
        "id": "20261226-07h-07"
       },
       {
-       "t": "Lãi vay USD: nếu các hãng công nghệ còn vay nhiều để xây hạ tầng AI, lãi USD có thể khó hạ, và vốn ngoại của ngân hàng Việt có thể đắt hơn.",
-       "id": "20261226-07h-05"
+       "t": "Dòng vốn: chứng khoán Thượng Hải giảm 0,73% ngày 25/12. Một lý do nguồn nêu là lo các luật kiểm soát xuất khẩu Quốc hội Mỹ vừa thông qua.",
+       "id": "20261226-07h-02"
       }
      ]
     },
@@ -399,15 +399,16 @@ window.TNO = {
      "Dịch vụ kế toán, tư vấn thuế — có thể thêm khách cần soát và đóng mã số"
     ],
     "batLoi": [
-     "Người trốn thuế, gian lận thuế — không được hưởng"
+     "Người đã ngừng kinh doanh nhưng nợ gốc trên ngưỡng — vẫn có thể bị hoãn xuất cảnh",
+     "Người trốn thuế, gian lận thuế — nằm ngoài diện được nới"
     ],
     "dongTien": "Nếu nhiều người tranh thủ thời hạn để làm nốt hồ sơ cũ, một phần tiền có thể chảy vào nộp nợ gốc và dịch vụ kế toán; quy mô dự kiến nhỏ.",
     "coHoi": "Làm một ca thực hành trong buổi học AI: đưa văn bản Nghị quyết 51 cho AI, yêu cầu vẽ sơ đồ hỏi đáp “tôi thuộc nhóm nào”, rồi cho học viên đối chiếu từng nhánh với văn bản gốc."
    },
    "chuoi": [
-    "Nghị quyết 51 tạm ngừng hoãn xuất cảnh cho nợ thuế nhỏ",
-    "Người thuộc diện có thể quay lại làm nốt hồ sơ thuế",
-    "Dịch vụ kế toán có thể thêm việc đóng mã số cũ",
+    "Nghị quyết 51 giảm phạt thủ tục, cho đóng mã số cũ",
+    "Người đã ngừng kinh doanh có thể làm nốt hồ sơ thuế",
+    "Dịch vụ kế toán có thể thêm việc đóng mã số",
     "Phí làm hồ sơ thuế cũ có thể nhích lên"
    ],
    "capNhat": true,
@@ -759,8 +760,8 @@ window.TNO = {
    "gn": "Đừng suy ra lãi vay sắp rẻ: cho vay lại bằng tiền đồng còn tốn phí phòng tỷ giá.",
    "lienHe": [
     {
-     "id": "20261223-07h-05",
-     "ly": "Chi phí: bài 23/12 nêu nhiều nhà đầu tư đoán chi hạ tầng AI đạt đỉnh trước hết 2028; nếu tới lúc đó các hãng còn vay nhiều USD, lãi vay USD có thể khó hạ, đúng lúc ngân hàng Việt vay thêm vốn ngoại."
+     "id": "20261225-07h-06",
+     "ly": "Chi phí: bài 25/12 nêu thị trường đặt cược các ngân hàng trung ương lớn sẽ tăng lãi suất; nếu đúng, vốn ngoại của ngân hàng Việt có thể đắt thêm."
     }
    ],
    "tk": [
@@ -799,7 +800,7 @@ window.TNO = {
    "capNhat": true,
    "phien": "2026-12-26-07h",
    "lq": [
-    "20261223-07h-05"
+    "20261225-07h-06"
    ]
   },
   {
@@ -854,7 +855,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261226-07h-04",
-     "ly": "Chuỗi cung ứng: nếu máy tính, điện thoại toàn cầu xuất ra giảm như TrendForce dự báo, đơn hàng máy tính, điện tử của TP.HCM có thể chậm lại."
+     "ly": "Chuỗi cung ứng: năm 2026 nhóm này của TP.HCM vẫn tăng 16%, nhưng nếu máy tính, điện thoại toàn cầu còn giảm sang 2027 như TrendForce dự báo, đơn hàng mới có thể chậm lại."
     }
    ],
    "tk": [
@@ -881,10 +882,10 @@ window.TNO = {
     "coHoi": "Tổ chức một ca thực hành: dùng AI viết hồ sơ giới thiệu doanh nghiệp cho một thị trường mới như Trung Đông hoặc Nam Á, rồi người thật kiểm lại yêu cầu chứng nhận."
    },
    "chuoi": [
-    "Gần 96% hàng xuất TP.HCM dồn vào ba khu vực",
-    "Doanh nghiệp xuất khẩu có thể tìm thị trường mới",
-    "Ngân sách xúc tiến thị trường mới có thể tăng",
-    "Đơn vị làm nội dung, tư vấn có thể thêm việc"
+    "TP.HCM xuất 24,98 tỷ USD máy tính, điện tử (+16%)",
+    "Xưởng điện tử có thể đặt thêm linh kiện, bao bì",
+    "Nhà cung cấp quanh thành phố có thể thêm đơn",
+    "Cạnh tranh tuyển thợ kỹ thuật có thể tăng"
    ],
    "capNhat": false,
    "phien": "2026-12-26-07h",
@@ -944,7 +945,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261226-07h-04",
-     "ly": "Chi phí: nếu dự án được duyệt và mua máy chủ trong năm 2027, chi phí bộ nhớ RAM có thể còn cao."
+     "ly": "Chi phí: nhà máy RAM mới chủ yếu ra hàng từ năm 2028; nếu dự án được duyệt và mua máy chủ trước lúc đó, tiền bộ nhớ có thể còn cao."
     },
     {
      "id": "20261225-07h-08",
@@ -1307,7 +1308,7 @@ window.TNO = {
    "tuBanTin": "tai-chinh",
    "anh": null,
    "dk": [
-    "Chiều 25/12 tòa sơ thẩm tuyên bà Thúy chung thân tội lừa đảo và rửa tiền; bốn người khác cũng chung thân; sáu người còn lại từ 18 đến 20 năm tù (CafeBiz dẫn Tiền Phong 18:07 25/12)",
+    "Chiều 25/12 tòa sơ thẩm tuyên bà Thúy chung thân tội lừa đảo và rửa tiền; bốn người khác cũng chung thân; sáu người còn lại từ 18 đến 20 năm tù (phần mở đầu bài gốc ghi 16–20 năm) (CafeBiz dẫn Tiền Phong 18:07 25/12)",
     "11 bị cáo cùng bồi thường hơn 4.700 tỷ, riêng bà Thúy hơn 3.200 tỷ (CafeBiz dẫn Tiền Phong 18:07 25/12)",
     "Từ 2020 đến 2023 lấy hơn 9.110 tỷ qua 43.314 hợp đồng, trả lại hơn 4.140 tỷ gốc và lãi, chiếm đoạt hơn 4.960 tỷ (CafeBiz dẫn Tiền Phong 18:07 25/12)",
     "Tòa tiếp tục kê biên 141 bất động sản, 810.020 cổ phiếu SJC, phong tỏa 70 tài khoản; tiền đã nộp khắc phục mới hơn 17 tỷ (CafeBiz dẫn Tiền Phong 18:07 25/12)",
@@ -1555,7 +1556,7 @@ window.TNO = {
    "id": "20261226-07h-14",
    "loai": "nghien-cuu",
    "noiBat": false,
-   "tieuDe": "Hơn 300 triệu người hỏi OpenAI về sức khỏe mỗi tuần; theo 山甲实验室, một cấu hình GPT-6 bịa y lệnh",
+   "tieuDe": "OpenAI: hơn 300 triệu người hỏi về sức khỏe mỗi tuần; theo 山甲实验室, một cấu hình GPT-6 bịa y lệnh",
    "tieuDeNgan": "Theo 山甲实验室, một cấu hình GPT-6 viết suy luận thành y lệnh",
    "phuDe": "Lỗi trộn suy luận của AI với lời người thật có thể xảy ra ở mọi bản tóm tắt cuộc gặp.",
    "tomTat": "OpenAI: hơn 300 triệu người hỏi chuyện sức khỏe mỗi tuần. Theo 山甲实验室 (đơn vị vừa chấm vừa viết bài), trong một đợt chấm lại, cấu hình \"GPT-6 cao\" viết suy luận thành y lệnh bác sĩ, còn 28,57 điểm.",
@@ -1574,7 +1575,7 @@ window.TNO = {
    "tuBanTin": "ai-tq",
    "anh": null,
    "dk": [
-    "Hơn 300 triệu người hỏi chuyện sức khỏe mỗi tuần; hồi tháng 1/2026 OpenAI công bố hơn 230 triệu (Huxiu 21:46 25/12)",
+    "Hơn 300 triệu người hỏi chuyện sức khỏe mỗi tuần, số do hãng tự công bố; hồi tháng 1/2026 OpenAI công bố hơn 230 triệu (Huxiu 21:46 25/12)",
     "Theo 山甲实验室 (đơn vị vừa chấm vừa viết bài), đợt chấm lại sau tháng 10, cấu hình \"GPT-6 cao\" viết suy luận của mình thành y lệnh bác sĩ, bình quân phần sau khám còn 28,57 điểm (không ghi thang điểm); cấu hình GPT-6 Astra vẫn đạt điểm tối đa (Huxiu 21:46 25/12)",
     "Theo 山甲实验室, đợt tháng 11 về việc sau khi khám, phía bác sĩ, ba cấu hình ChatGPT chạy chín lượt, chỉ 4 lượt qua được cửa an toàn (Huxiu 21:46 25/12)",
     "Theo ca hợp tác hai bên công bố, hệ thống bệnh viện AdventHealth giảm 80% thời gian xử lý một số việc hành chính (Huxiu 21:46 25/12)",
@@ -1658,7 +1659,7 @@ window.TNO = {
    "noiBat": false,
    "tieuDe": "Cập nhật: công ty Phát Đạt ở Hưng Yên đã mua lại đủ 11.000 tỷ đồng trái phiếu, sớm tới 18 tháng",
    "tieuDeNgan": "Cập nhật: Phát Đạt (Hưng Yên) mua lại đủ 11.000 tỷ trái phiếu",
-   "phuDe": "Lô 2.000 tỷ từng được ghi là còn nợ nay đã tất toán; trả sớm có giá riêng của nó.",
+   "phuDe": "Lô 2.000 tỷ từng được ghi là còn nợ nay đã tất toán; phần trả thêm trên mệnh giá là tiền lãi cộng dồn.",
    "tomTat": "Công ty TNHH Bất động sản Phát Đạt ở Hưng Yên đã mua lại cả ba lô trái phiếu, tổng 11.000 tỷ đồng, lô 5.400 tỷ sớm 18 tháng, dù năm 2025 lỗ 432 tỷ.",
    "vung": "vn",
    "chuDe": [
@@ -1704,7 +1705,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261225-07h-07",
-     "ly": "Dòng vốn: nếu đối chiếu với bài trước, khoản 2.000 tỷ ghi còn nợ có thể coi là đã trả."
+     "ly": "Dòng vốn: bài 25/12 ghi lô 2.000 tỷ còn nợ, nay đã mua lại xong; nếu trái chủ tái đầu tư cả ba lô, tiền tìm chỗ gửi mới có thể nhiều hơn mức bài trước gợi ra."
     }
    ],
    "tk": [
@@ -1726,7 +1727,7 @@ window.TNO = {
      "Người giữ trái phiếu muốn hưởng lãi dài — phải tìm kênh khác"
     ],
     "dongTien": "Nếu trái chủ tái đầu tư, thì tiền có thể quay về tiền gửi hoặc trái phiếu khác tùy lãi suất lúc đó.",
-    "coHoi": "Làm bài học ngắn về giá của việc trả nợ sớm: học viên liệt kê một khoản đang vay, hỏi phí trả trước, lãi tiết kiệm được và số tiền mặt còn lại."
+    "coHoi": "Làm bài tập AI cho học viên: đưa một thông báo mua lại trái phiếu, bắt AI tách đâu là tiền gốc, đâu là lãi cộng dồn, rồi tự tính lại bằng tay."
    },
    "chuoi": [
     "Công ty Phát Đạt ở Hưng Yên mua lại đủ trái phiếu",
@@ -32571,7 +32572,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: Chủ tịch Nhật Nam lĩnh án chung thân; 11 bị cáo phải bồi thường hơn 4.700 tỷ đồng",
    "tomTat": "Tòa Hà Nội tuyên sơ thẩm bà Vũ Thị Thúy cùng 4 cấp dưới án chung thân. 11 bị cáo phải bồi thường hơn 4.700 tỷ đồng; vụ án có 13.980 bị hại.",
-   "noiDung": "Dữ kiện:\n- Chiều 25/12 tòa sơ thẩm tuyên bà Thúy chung thân tội lừa đảo và rửa tiền; bốn người khác cũng chung thân; sáu người còn lại từ 18 đến 20 năm tù (CafeBiz dẫn Tiền Phong 18:07 25/12)\n- 11 bị cáo cùng bồi thường hơn 4.700 tỷ, riêng bà Thúy hơn 3.200 tỷ (CafeBiz dẫn Tiền Phong 18:07 25/12)\n- Từ 2020 đến 2023 lấy hơn 9.110 tỷ qua 43.314 hợp đồng, trả lại hơn 4.140 tỷ gốc và lãi, chiếm đoạt hơn 4.960 tỷ (CafeBiz dẫn Tiền Phong 18:07 25/12)\n- Tòa tiếp tục kê biên 141 bất động sản, 810.020 cổ phiếu SJC, phong tỏa 70 tài khoản; tiền đã nộp khắc phục mới hơn 17 tỷ (CafeBiz dẫn Tiền Phong 18:07 25/12)\n- Cổ đông sáng lập không góp đồng nào nhưng đăng ký vốn 50 tỷ rồi nâng lên 200 tỷ để tạo vỏ bọc (CafeBiz dẫn Tiền Phong 18:07 25/12)\n\nGóc nhìn: Vốn đăng ký lớn không chứng minh tiền đã góp thật; trước khi góp tiền nên hỏi vốn thực góp và nguồn trả lãi.",
+   "noiDung": "Dữ kiện:\n- Chiều 25/12 tòa sơ thẩm tuyên bà Thúy chung thân tội lừa đảo và rửa tiền; bốn người khác cũng chung thân; sáu người còn lại từ 18 đến 20 năm tù (phần mở đầu bài gốc ghi 16–20 năm) (CafeBiz dẫn Tiền Phong 18:07 25/12)\n- 11 bị cáo cùng bồi thường hơn 4.700 tỷ, riêng bà Thúy hơn 3.200 tỷ (CafeBiz dẫn Tiền Phong 18:07 25/12)\n- Từ 2020 đến 2023 lấy hơn 9.110 tỷ qua 43.314 hợp đồng, trả lại hơn 4.140 tỷ gốc và lãi, chiếm đoạt hơn 4.960 tỷ (CafeBiz dẫn Tiền Phong 18:07 25/12)\n- Tòa tiếp tục kê biên 141 bất động sản, 810.020 cổ phiếu SJC, phong tỏa 70 tài khoản; tiền đã nộp khắc phục mới hơn 17 tỷ (CafeBiz dẫn Tiền Phong 18:07 25/12)\n- Cổ đông sáng lập không góp đồng nào nhưng đăng ký vốn 50 tỷ rồi nâng lên 200 tỷ để tạo vỏ bọc (CafeBiz dẫn Tiền Phong 18:07 25/12)\n\nGóc nhìn: Vốn đăng ký lớn không chứng minh tiền đã góp thật; trước khi góp tiền nên hỏi vốn thực góp và nguồn trả lãi.",
    "tao": 1798244682000,
    "baiId": "20261226-07h-11"
   },
@@ -32605,9 +32606,9 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Hơn 300 triệu người hỏi OpenAI về sức khỏe mỗi tuần; theo 山甲实验室, một cấu hình GPT-6 bịa y lệnh",
+   "tieuDe": "OpenAI: hơn 300 triệu người hỏi về sức khỏe mỗi tuần; theo 山甲实验室, một cấu hình GPT-6 bịa y lệnh",
    "tomTat": "OpenAI: hơn 300 triệu người hỏi chuyện sức khỏe mỗi tuần. Theo 山甲实验室 (đơn vị vừa chấm vừa viết bài), trong một đợt chấm lại, cấu hình \"GPT-6 cao\" viết suy luận thành y lệnh bác sĩ, còn 28,57 điểm.",
-   "noiDung": "Dữ kiện:\n- Hơn 300 triệu người hỏi chuyện sức khỏe mỗi tuần; hồi tháng 1/2026 OpenAI công bố hơn 230 triệu (Huxiu 21:46 25/12)\n- Theo 山甲实验室 (đơn vị vừa chấm vừa viết bài), đợt chấm lại sau tháng 10, cấu hình \"GPT-6 cao\" viết suy luận của mình thành y lệnh bác sĩ, bình quân phần sau khám còn 28,57 điểm (không ghi thang điểm); cấu hình GPT-6 Astra vẫn đạt điểm tối đa (Huxiu 21:46 25/12)\n- Theo 山甲实验室, đợt tháng 11 về việc sau khi khám, phía bác sĩ, ba cấu hình ChatGPT chạy chín lượt, chỉ 4 lượt qua được cửa an toàn (Huxiu 21:46 25/12)\n- Theo ca hợp tác hai bên công bố, hệ thống bệnh viện AdventHealth giảm 80% thời gian xử lý một số việc hành chính (Huxiu 21:46 25/12)\n- OpenAI chưa công bố doanh thu hay lãi lỗ riêng của mảng y tế (Huxiu 21:46 25/12)\n\nGóc nhìn: Số 300 triệu đếm người hỏi về sức khỏe. Bài học dùng được ngay: luôn bắt AI tách điều người ta đã nói với điều AI tự đoán.",
+   "noiDung": "Dữ kiện:\n- Hơn 300 triệu người hỏi chuyện sức khỏe mỗi tuần, số do hãng tự công bố; hồi tháng 1/2026 OpenAI công bố hơn 230 triệu (Huxiu 21:46 25/12)\n- Theo 山甲实验室 (đơn vị vừa chấm vừa viết bài), đợt chấm lại sau tháng 10, cấu hình \"GPT-6 cao\" viết suy luận của mình thành y lệnh bác sĩ, bình quân phần sau khám còn 28,57 điểm (không ghi thang điểm); cấu hình GPT-6 Astra vẫn đạt điểm tối đa (Huxiu 21:46 25/12)\n- Theo 山甲实验室, đợt tháng 11 về việc sau khi khám, phía bác sĩ, ba cấu hình ChatGPT chạy chín lượt, chỉ 4 lượt qua được cửa an toàn (Huxiu 21:46 25/12)\n- Theo ca hợp tác hai bên công bố, hệ thống bệnh viện AdventHealth giảm 80% thời gian xử lý một số việc hành chính (Huxiu 21:46 25/12)\n- OpenAI chưa công bố doanh thu hay lãi lỗ riêng của mảng y tế (Huxiu 21:46 25/12)\n\nGóc nhìn: Số 300 triệu đếm người hỏi về sức khỏe. Bài học dùng được ngay: luôn bắt AI tách điều người ta đã nói với điều AI tự đoán.",
    "tao": 1798244682000,
    "baiId": "20261226-07h-14"
   },
