@@ -273,7 +273,7 @@ window.TNO = {
        "id": "20261227-07h-10"
       },
       {
-       "t": "Rủi ro: vay mới đắt hơn. Theo CafeF, năm lô trái phiếu năm 2026 của THACO lãi 11–12,5%, ba lô tháng 12/2025 lãi 8–9,75%.",
+       "t": "Rủi ro: vay mới đắt hơn. Theo CafeF, năm lô trái phiếu năm 2026 của THACO và công ty liên quan lãi 11–12,5%, ba lô tháng 12/2025 lãi 8–9,75%.",
        "id": "20261227-07h-03"
       },
       {
@@ -336,7 +336,7 @@ window.TNO = {
     "Cổ tức tiền mặt chịu thuế 5%, lãi tiết kiệm thì không; giá cũng bị trừ tương ứng vào ngày không hưởng quyền (VnExpress 06:00 27/12)",
     "Lãi gửi 12 tháng theo VnExpress là 8–9%, tùy khoản gửi và điều kiện (VnExpress 06:00 27/12)"
    ],
-   "bc": "Trong 134 mã đủ số liệu, 56 mã giảm lãi so với cùng kỳ. Cổ tức cao có khi do giá cổ phiếu đã giảm. Biểu lãi gửi trực tuyến khảo sát ngày 26/12 thấp hơn mức VnExpress nêu: cao nhất 7% cho kỳ 12 tháng.",
+   "bc": "Trong 134 mã đủ số liệu, 56 mã giảm lãi so với cùng kỳ. Cổ tức cao có khi do giá cổ phiếu đã giảm. Biểu lãi gửi trực tuyến khảo sát ngày 26/12 thấp hơn mức VnExpress nêu: cao nhất 7% cho kỳ 12 tháng. Nếu chỉ giữ mã có P/E dưới 9,9 lần và lãi 9 tháng tăng từ 10% thì còn 47 mã.",
    "cs": [
     {
      "ten": "Mã có tỷ suất trên 8% (HoSE, HNX)",
@@ -699,10 +699,10 @@ window.TNO = {
    "tomTat": "Khoáng sản Hà Giang (HGM) tạm dừng mỏ antimon Mậu Duệ từ 28/12 cho tới khi được gia hạn. Công ty nói vẫn giao hợp đồng xuất khẩu. Lãi 9 tháng còn 72,5 tỷ đồng, giảm 82,8%.",
    "vung": "vn",
    "chuDe": [
-    "vi-mo",
-    "chung-khoan"
+    "chung-khoan",
+    "vi-mo"
    ],
-   "nhan": "Kinh tế vĩ mô",
+   "nhan": "Chứng khoán",
    "the": [
     "Antimon",
     "Khoáng sản",
@@ -763,7 +763,7 @@ window.TNO = {
      "Ngành khai khoáng đang chờ gia hạn giấy phép"
     ],
     "dongTien": "Nếu gia hạn sớm, ảnh hưởng có thể chỉ ngắn hạn. Nếu chờ lâu, đơn mua antimon có thể chuyển sang nguồn ngoài Việt Nam.",
-    "coHoi": "Dùng AI lập lịch nhắc hạn giấy phép, hợp đồng thuê, tên miền, chữ ký số; đặt nhắc trước sáu tháng."
+    "coHoi": "Làm video AI ngắn “Giấy tờ nào của công ty sắp hết hạn?”, tặng kèm mẫu lịch nhắc do AI lập cho giấy phép, hợp đồng thuê, tên miền, chữ ký số."
    },
    "chuoi": [
     "Mỏ Mậu Duệ tạm dừng từ 28/12",
@@ -1017,7 +1017,7 @@ window.TNO = {
     },
     {
      "id": "20261227-07h-16",
-     "ly": "Nhân sự: ca ở Hàng Châu cần nửa năm thử, sửa mỗi ngày mới giao được khâu cho AI. Đó là phần việc kỹ sư triển khai được thuê để rút ngắn."
+     "ly": "Nhân sự: theo lời diễn giả Kha Châu, một hãng ở Hàng Châu mất nửa năm thử, sửa mỗi ngày mới giao được khâu cho AI. Nếu đúng, đó là phần việc kỹ sư triển khai được thuê để rút ngắn."
     }
    ],
    "tk": [
@@ -1052,8 +1052,8 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 70,
-      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ doanh nghiệp đang học AI; nguồn không có số Việt Nam."
+      "gt": 65,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ doanh nghiệp đang học AI; phải tìm được nơi chịu mở việc thật."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -1259,8 +1259,8 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 70,
-      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: người làm kênh, chủ shop làm video; nguồn không có số Việt Nam."
+      "gt": 75,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ shop, người làm kênh; lời mời để lại liên lạc dùng được cho nhiều ngành."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -1445,9 +1445,9 @@ window.TNO = {
    },
    "chuoi": [
     "Xe công nghệ Thượng Hải giảm 11–14% ba ngày đầu",
-    "Tài xế đủ giấy tờ có thể có thêm cuốc",
-    "Thêm người có thể muốn thuê taxi có giấy phép",
-    "Hãng taxi có thể thu thêm tiền thuê xe"
+    "Khách có thể chuyển sang gọi taxi có giấy phép",
+    "Tài xế taxi có thể có thêm thu nhập",
+    "Hãng taxi có thể dễ tìm người thuê xe hơn"
    ],
    "phien": "2026-12-27-07h",
    "lq": [
@@ -1536,7 +1536,7 @@ window.TNO = {
     "Hãng lượng tử nhiều vốn được cho là trả lương rất cao",
     "Nếu đúng, tiền gọi vốn có thể cạn nhanh hơn",
     "Hãng ít doanh thu có thể phải sớm gọi thêm vốn",
-    "Nếu quỹ chùn tay, hãng nhỏ có thể bị mua lại"
+    "Nhà đầu tư có thể đòi thêm cổ phần khi rót tiếp"
    ],
    "phien": "2026-12-27-07h",
    "lq": [
@@ -1633,8 +1633,8 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 70,
-      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: trung tâm đào tạo, chuỗi quán; nguồn không có số Việt Nam."
+      "gt": 65,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: trung tâm đào tạo, chuỗi quán; công ty quá ít người khó ghép cặp."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -1654,8 +1654,8 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "capNhat": false,
-   "tieuDe": "OpenAI dự kiến thu 105 tỷ USD năm 2027, tiền tính toán ít nhất 90 tỷ; Apple gần như đứng ngoài cuộc đua",
-   "tieuDeNgan": "OpenAI dự kiến thu 105 tỷ USD, tính toán ít nhất 90 tỷ",
+   "tieuDe": "OpenAI có thể trả ít nhất 90 tỷ USD tiền tính toán năm 2027; Apple gần như đứng ngoài cuộc đua",
+   "tieuDeNgan": "OpenAI: tiền tính toán 2027 có thể ít nhất 90 tỷ USD",
    "phuDe": "Hãng AI anh đang trả tiền dùng có chi phí rất lớn, có thể ảnh hưởng tới giá và giới hạn về sau.",
    "tomTat": "OpenAI dự kiến doanh thu 105 tỷ USD năm 2027, tiền tính toán ít nhất 90 tỷ. Apple chỉ chi đầu tư thêm khoảng 2 tỷ USD trong quý 3/2026.",
    "vung": "qt",
@@ -1680,7 +1680,7 @@ window.TNO = {
     "Apple trả cổ đông 1.100 tỷ USD từ năm 2012; quý 3/2026 chi đầu tư chỉ thêm khoảng 2 tỷ USD (36Kr 19:59 25/12)",
     "Cổ phiếu Apple có giá khoảng 35 lần lợi nhuận dự kiến, so với 17 lần của nhóm S&P 500 (36Kr 19:59 25/12)"
    ],
-   "bc": "Phần gọi vốn đã đăng đầu tháng 12: OpenAI đang gọi 20 tỷ USD ở mức định giá 1.250 tỷ USD, lúc báo chí đưa tin mới gom được 11 tỷ. Bài nguồn đăng lại từ WeChat 腾讯科技, có nhiều nhận định của tác giả.",
+   "bc": "Mức doanh thu dự kiến 105 tỷ USD và phần gọi vốn đã đăng ngày 4/12; hãng đang gọi 20 tỷ USD, lúc báo chí đưa tin mới gom được 11 tỷ. Doanh thu một tháng nhân 12 khoảng 50 tỷ USD, không tăng trong hai tháng tính tới tháng 11. Bài nguồn đăng lại từ WeChat 腾讯科技, có nhiều nhận định của tác giả.",
    "cs": [
     {
      "ten": "Doanh thu OpenAI 2027 (dự kiến)",
@@ -1800,7 +1800,7 @@ window.TNO = {
     },
     {
      "id": "20261227-07h-08",
-     "ly": "Nhân sự: ca Hàng Châu cần nửa năm thử, sửa mỗi ngày mới giao được khâu cho AI; đó là phần việc mà kỹ sư triển khai ở bài kia được thuê để rút ngắn."
+     "ly": "Nhân sự: theo lời Kha Châu, hãng mất nửa năm thử, sửa mỗi ngày mới giao được khâu cho AI. Nếu đúng, đó là phần việc mà kỹ sư triển khai ở bài kia được thuê để rút ngắn."
     }
    ],
    "tk": [
@@ -1835,8 +1835,8 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 70,
-      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ shop, doanh nghiệp bán hàng mạng; nguồn không có số Việt Nam."
+      "gt": 80,
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ shop bán hàng mạng; công ty nào cũng có khâu để chia ra thử."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -32241,7 +32241,7 @@ window.TNO = {
    "q": "kỹ sư"
   },
   {
-   "ten": "Lãi trái phiếu doanh nghiệp",
+   "ten": "Lãi trái phiếu mới của nhóm THACO",
    "muc": "Tăng",
    "q": "trái phiếu"
   },
@@ -32487,7 +32487,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "OpenAI dự kiến thu 105 tỷ USD năm 2027, tiền tính toán ít nhất 90 tỷ; Apple gần như đứng ngoài cuộc đua",
+   "tieuDe": "OpenAI có thể trả ít nhất 90 tỷ USD tiền tính toán năm 2027; Apple gần như đứng ngoài cuộc đua",
    "tomTat": "OpenAI dự kiến doanh thu 105 tỷ USD năm 2027, tiền tính toán ít nhất 90 tỷ. Apple chỉ chi đầu tư thêm khoảng 2 tỷ USD trong quý 3/2026.",
    "noiDung": "Dữ kiện:\n- OpenAI dự kiến doanh thu 105 tỷ USD năm 2027; tiền tính toán ít nhất 90 tỷ USD năm đó, có thể 120–160 tỷ năm 2028 (36Kr 19:59 25/12)\n- Theo giám đốc tài chính, OpenAI có khoảng 130 tỷ USD trong tay (36Kr 19:59 25/12)\n- Bốn hãng Microsoft, Amazon, Google, Meta chi đầu tư hơn 200 tỷ USD riêng quý 3/2026 (36Kr 19:59 25/12)\n- Apple trả cổ đông 1.100 tỷ USD từ năm 2012; quý 3/2026 chi đầu tư chỉ thêm khoảng 2 tỷ USD (36Kr 19:59 25/12)\n- Cổ phiếu Apple có giá khoảng 35 lần lợi nhuận dự kiến, so với 17 lần của nhóm S&P 500 (36Kr 19:59 25/12)\n\nGóc nhìn: Trước khi buộc quy trình vào một nhà cung cấp AI, hãy hỏi cách chuyển đi nếu giá hay giới hạn đổi.",
    "tao": 1798331141000,
