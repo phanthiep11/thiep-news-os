@@ -185,7 +185,7 @@ window.TNO = {
    "loai": "tong-hop",
    "noiBat": true,
    "capNhat": false,
-   "tieuDe": "Bản tin 21h 27/12: theo Caixin, tin tặc dùng AI vào hơn 50 đơn vị thanh toán; VinRobotics bán lô robot đầu",
+   "tieuDe": "Bản tin 21h 27/12: theo Caixin, tin tặc dùng AI vào hơn 50 đơn vị thanh toán Trung Quốc; giá tiêu tăng 4 tuần",
    "tieuDeNgan": "Bản tin 21h · 27/12",
    "phuDe": "Tổng Biên Tập tổng hợp 16 bài từ Bản tin tài chính và Bản tin AI Trung Quốc",
    "tomTat": "Theo Caixin, tin tặc dùng AI vào cổng nối ngân hàng ở Trung Quốc. Khu chế xuất, khu công nghiệp TP.HCM ước hút hơn 5 tỷ USD vốn ngoại. VinRobotics bán lô đầu cho VinFast, 52 tỷ đồng.",
@@ -214,11 +214,11 @@ window.TNO = {
        "id": "20261227-21h-06"
       },
       {
-       "t": "Bốn phiên cuối năm: chuyên gia VPS nghĩ nhiều khả năng đáy được xác nhận trong tuần này. Người của BIS, Agriseco, Pinetree nói chưa đủ.",
+       "t": "Chuyên gia VPS nghĩ nhiều khả năng đáy được xác nhận trong tuần 28–31/12, nếu có thanh khoản và một pha hồi. Người của BIS, Agriseco, Pinetree nói chưa đủ.",
        "id": "20261227-21h-01"
       },
       {
-       "t": "Khu chế xuất, khu công nghiệp TP.HCM ước hút hơn 5 tỷ USD vốn ngoại năm 2026, có nhiều dự án trung tâm dữ liệu AI.",
+       "t": "Khu chế xuất, khu công nghiệp TP.HCM ước hút hơn 5 tỷ USD vốn ngoại năm 2026. Danh sách dự án lớn có nhiều trung tâm dữ liệu AI.",
        "id": "20261227-21h-03"
       },
       {
@@ -252,7 +252,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Công nghệ và tiền gửi: cũng vì lo tấn công có AI, ít nhất 25 ngân hàng Bangladesh hạn chế dịch vụ số. Các vụ ở Ấn Độ chưa có bằng chứng dính tới AI.",
+       "t": "An ninh mạng và dịch vụ ngân hàng: cũng vì lo tấn công có AI, ít nhất 25 ngân hàng Bangladesh hạn chế dịch vụ số. Các vụ ở Ấn Độ chưa có bằng chứng dính tới AI.",
        "id": "20261227-21h-07"
       },
       {
@@ -260,7 +260,7 @@ window.TNO = {
        "id": "20261227-21h-03"
       },
       {
-       "t": "Dòng vốn: khối ngoại vẫn bán ròng ở Việt Nam. Nếu tiền toàn cầu còn dồn vào cổ phiếu AI, đà bán này có thể khó dứt.",
+       "t": "Dòng vốn: khối ngoại bán ròng ở Việt Nam đã nhỏ dần bốn tuần. Nếu tiền toàn cầu còn dồn vào cổ phiếu AI, họ có thể chậm quay lại mua ròng.",
        "id": "20261227-21h-01"
       }
      ]
@@ -269,7 +269,7 @@ window.TNO = {
      "q": "Nó tạo ra cơ hội và rủi ro gì?",
      "y": [
       {
-       "t": "Cơ hội: nhiều câu lệnh soát hóa đơn, đọc điều khoản dùng được với nhiều loại AI, chủ doanh nghiệp thử được trên giấy tờ của mình.",
+       "t": "Cơ hội: nhiều câu lệnh trong bộ mẹo của Google dùng được với AI khác. Riêng câu soát hóa đơn trong hộp thư cần Gemini, phải tự kiểm ở Việt Nam.",
        "id": "20261227-21h-09"
       },
       {
@@ -281,7 +281,7 @@ window.TNO = {
        "id": "20261227-21h-11"
       },
       {
-       "t": "Rủi ro: thương hiệu và nhà máy Wahaha nằm ở hai bên, nhà máy Hạ Sa dừng máy hơn 40 ngày.",
+       "t": "Rủi ro: thương hiệu và nhà máy Wahaha nằm ở hai bên. Nhà máy Hạ Sa dừng máy hơn 40 ngày, tới 28/12 mới gọi công nhân trở lại.",
        "id": "20261227-21h-14"
       }
      ]
@@ -338,7 +338,7 @@ window.TNO = {
     "Ông Lê Đức Khánh (VPS) nghĩ nhiều khả năng đáy được xác nhận tuần cuối tháng 12, nếu có thanh khoản đi kèm và một pha hồi (Tin nhanh CK 16:16 27/12)",
     "Ông Nguyễn Hồng Khanh (BIS): đáy đang hình thành, chưa đủ để nói hồi bền; ông Nguyễn Anh Khoa (Agriseco) và ông Nguyễn Đức Anh (Pinetree) cũng chưa thấy đủ tín hiệu (Tin nhanh CK 16:16 27/12; CafeF 19:14 27/12)",
     "Smart Invest thống kê 13 trên 16 năm gần nhất VN-Index tăng ở bốn phiên cuối năm; sau tuần mất từ 4% trở lên, khả năng tăng 5 phiên kế chỉ 46%, mức thường là 57% (Tin nhanh CK 16:16 27/12)",
-    "Ông Vũ Duy Khánh (Smart Invest) tính khối ngoại bán ròng tháng 10 hơn 23.000 tỷ, tháng 11 khoảng 11.000 tỷ, từ đầu tháng 12 hơn 7.000 tỷ đồng (Tin nhanh CK 16:16 27/12)",
+    "Ông Vũ Duy Khánh (Smart Invest) tính khối ngoại bán ròng tháng 10 hơn 23.000 tỷ, tháng 11 khoảng 11.000 tỷ, từ đầu tháng 12 hơn 7.000 tỷ đồng (Tin nhanh CK 16:16 27/12); tuần qua là tuần thứ 4 liên tiếp mức bán nhỏ dần (CafeF 19:14 27/12)",
     "Ông Trần Quốc Toàn (Mirae Asset) chờ bốn dấu hiệu, trong đó có lãi vay liên ngân hàng 1 tháng rời vùng gần 9% và khối ngoại mua ròng trọn tháng (CafeF 13:59 27/12)"
    ],
    "bc": "Bài 14h ngày 27/12 đã nêu nhận định của Chứng khoán Tiên Phong và các bên khác. Từ 28/12, 299 mã HNX sang HOSE làm thanh khoản lớn lên kiểu cơ học; ông Vũ Duy Khánh dặn không nên coi là tiền mới.",
@@ -368,7 +368,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261227-14h-06",
-     "ly": "Dòng vốn: ngày 26/12 ông Nguyễn Thế Minh nêu khối ngoại bán một phần vì tiền sang cổ phiếu AI. Bài 14h 27/12 ghi một nửa tiền lên sàn toàn cầu vào Anthropic và SpaceX; nếu tiền còn dồn vào đó, đà bán ròng ở Việt Nam có thể khó dứt."
+     "ly": "Dòng vốn: khối ngoại bán ròng nhỏ dần bốn tuần liền. Ngày 26/12 ông Nguyễn Thế Minh nêu họ bán một phần vì tiền sang cổ phiếu AI; nếu tiền còn dồn về đó như phần Anthropic, SpaceX ở bài 14h 27/12, khối ngoại có thể chậm quay lại mua ròng."
     },
     {
      "id": "20261227-14h-01",
@@ -424,8 +424,8 @@ window.TNO = {
    "loai": "phan-tich",
    "capNhat": true,
    "noiBat": false,
-   "tieuDe": "Cập nhật: gửi 100 triệu trong 6 tháng, VCBNeo trả khoảng 3,5 triệu tiền lãi, Agribank 1,75 triệu",
-   "tieuDeNgan": "Cập nhật: gửi 100 triệu 6 tháng, lãi khoảng 1,75–3,5 triệu đồng",
+   "tieuDe": "Cập nhật: gửi 18 tháng ở VIB, Techcombank lãi thấp hơn 12 tháng; kỳ 3 tháng cao nhất 4,75%/năm",
+   "tieuDeNgan": "Cập nhật: VIB, Techcombank trả 18 tháng thấp hơn 12 tháng",
    "phuDe": "Cùng số tiền, cùng kỳ hạn, chênh lệch lãi niêm yết đủ lớn để doanh nghiệp xem lại tiền nhàn rỗi.",
    "tomTat": "Theo biểu niêm yết gửi trực tuyến của 34 ngân hàng ngày 27/12, kỳ 6 tháng cao nhất 7% ở VCBNeo, Agribank 3,5%. Gửi lâu hơn chưa chắc lãi cao hơn.",
    "vung": "vn",
@@ -521,7 +521,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: khu chế xuất, khu công nghiệp TP.HCM ước hút hơn 5 tỷ USD vốn ngoại năm 2026, 120 dự án mới",
    "tieuDeNgan": "Cập nhật: khu công nghiệp TP.HCM ước hút hơn 5 tỷ USD vốn ngoại",
    "phuDe": "Tiền đăng ký dồn vào trung tâm dữ liệu cho AI, cảng và kho vận; một phần danh sách mới là dự kiến.",
-   "tomTat": "Khu chế xuất, khu công nghiệp TP.HCM ước hút hơn 5 tỷ USD vốn ngoại năm 2026, gồm 120 dự án mới và 164 dự án tăng vốn, có nhiều trung tâm dữ liệu AI.",
+   "tomTat": "Khu chế xuất, khu công nghiệp TP.HCM ước hút hơn 5 tỷ USD vốn ngoại năm 2026, gồm 120 dự án mới và 164 dự án tăng vốn. Danh sách dự án lớn có nhiều trung tâm dữ liệu AI.",
    "vung": "vn",
    "chuDe": [
     "vi-mo",
@@ -833,10 +833,6 @@ window.TNO = {
    "gn": "Chưa biết lỗi ở đâu, nhưng việc cần làm ngay là rà quyền tự trả tiền của phần mềm. Đừng để một chữ ký số quyết hết.",
    "lienHe": [
     {
-     "id": "20261227-21h-07",
-     "ly": "Công nghệ: Caixin coi đây là ca đầu tiên ở Trung Quốc đại lục trong đợt tin tặc dùng AI đánh hệ thống tài chính toàn cầu. Cũng vì lo tấn công có AI, ít nhất 25 ngân hàng Bangladesh đã hạn chế dịch vụ số."
-    },
-    {
      "id": "20261226-21h-09",
      "ly": "Công nghệ: CrowdStrike đếm nhiều vụ xâm nhập có AI (bài 26/12), chuyên gia nêu nhà thầu ngoài là lối vào. Cổng của một doanh nghiệp mất tiền ở Trung Quốc cũng do đại lý bên ngoài cung cấp."
     }
@@ -868,11 +864,10 @@ window.TNO = {
     "Ngân hàng, doanh nghiệp có thể siết cổng trả tiền tự động",
     "Khâu duyệt chi có thể thêm người, thêm bước",
     "Chi phí xử lý thanh toán của doanh nghiệp có thể tăng",
-    "Nhu cầu công cụ kiểm soát quyền chi có thể tăng"
+    "Doanh nghiệp có thể gộp lệnh trả để bớt lượt"
    ],
    "phien": "2026-12-27-21h",
    "lq": [
-    "20261227-21h-07",
     "20261226-21h-09"
    ]
   },
@@ -904,7 +899,7 @@ window.TNO = {
    "dk": [
     "Ít nhất 5 ngân hàng Ấn Độ báo sự cố mạng trong tháng 12; ngày 24/12 Bank of India tạm khóa ngân hàng trực tuyến và thanh toán QR, nói tấn công không thành (Vietstock 15:24 27/12)",
     "Cảnh sát nói tin tặc lấy khoảng 10 triệu USD từ Bank of Maharashtra; tới 21/12 mới phong tỏa được chưa đến một phần năm số tiền (Vietstock 15:24 27/12)",
-    "Quy định sửa đổi dự kiến hiệu lực 1/1/2027 (năm: suy luận): lỗi của ngân hàng thì khách không mất gì; hạn khiếu nại rút từ 90 còn 45 ngày (Vietstock 15:24 27/12)",
+    "Quy định sửa đổi dự kiến hiệu lực 1/1/2027 (năm: suy luận): lỗi của ngân hàng thì khách không mất gì; hạn xử lý khiếu nại rút từ 90 còn 45 ngày (Vietstock 15:24 27/12)",
     "Chưa có bằng chứng công khai nối các vụ này với nhóm tin tặc dùng AI mà Ấn Độ cảnh báo hồi tháng 11 (Vietstock 15:24 27/12)",
     "Ở Bangladesh, ít nhất 25 ngân hàng đã hạn chế một số dịch vụ số tới 21/12 vì lo tấn công có AI hỗ trợ (Vietstock 15:24 27/12)"
    ],
@@ -1603,7 +1598,7 @@ window.TNO = {
    },
    "chuoi": [
     "Thương hiệu và nhà máy Wahaha nằm ở hai bên",
-    "Đại lý có thể dè dặt nhập hàng",
+    "Đại lý có thể chia bớt tiền nhập sang nhãn khác",
     "Kệ hàng có thể nhường cho nhãn đối thủ",
     "Doanh thu của Hoành Thắng có thể thêm sức ép"
    ],
@@ -1779,7 +1774,7 @@ window.TNO = {
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 85,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: lập báo cáo bán khóa học ba cột; chuyện máy bay chỉ dùng làm tư liệu."
+      "ly": "Điểm chấm cho báo cáo bán khóa học ba cột, làm được ngay tuần này bằng thứ anh đang có; không chấm cho nghề bay tầm thấp."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -35622,7 +35617,7 @@ window.TNO = {
    "nguon": "Tổng Biên Tập AI",
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 21h 27/12: theo Caixin, tin tặc dùng AI vào hơn 50 đơn vị thanh toán; VinRobotics bán lô robot đầu",
+   "tieuDe": "Bản tin 21h 27/12: theo Caixin, tin tặc dùng AI vào hơn 50 đơn vị thanh toán Trung Quốc; giá tiêu tăng 4 tuần",
    "tomTat": "Theo Caixin, tin tặc dùng AI vào cổng nối ngân hàng ở Trung Quốc. Khu chế xuất, khu công nghiệp TP.HCM ước hút hơn 5 tỷ USD vốn ngoại. VinRobotics bán lô đầu cho VinFast, 52 tỷ đồng.",
    "noiDung": "",
    "tao": 1798381556000,
@@ -35636,7 +35631,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: chuyên gia VPS nghĩ đáy có thể rõ tuần cuối tháng 12; người của BIS, Agriseco, Pinetree: chưa đủ",
    "tomTat": "Ông Lê Đức Khánh (VPS) nghĩ nhiều khả năng đáy được xác nhận trong tuần cuối tháng 12. Người của BIS, Agriseco, Pinetree nói chưa đủ để xác nhận.",
-   "noiDung": "Dữ kiện:\n- Ông Lê Đức Khánh (VPS) nghĩ nhiều khả năng đáy được xác nhận tuần cuối tháng 12, nếu có thanh khoản đi kèm và một pha hồi (Tin nhanh CK 16:16 27/12)\n- Ông Nguyễn Hồng Khanh (BIS): đáy đang hình thành, chưa đủ để nói hồi bền; ông Nguyễn Anh Khoa (Agriseco) và ông Nguyễn Đức Anh (Pinetree) cũng chưa thấy đủ tín hiệu (Tin nhanh CK 16:16 27/12; CafeF 19:14 27/12)\n- Smart Invest thống kê 13 trên 16 năm gần nhất VN-Index tăng ở bốn phiên cuối năm; sau tuần mất từ 4% trở lên, khả năng tăng 5 phiên kế chỉ 46%, mức thường là 57% (Tin nhanh CK 16:16 27/12)\n- Ông Vũ Duy Khánh (Smart Invest) tính khối ngoại bán ròng tháng 10 hơn 23.000 tỷ, tháng 11 khoảng 11.000 tỷ, từ đầu tháng 12 hơn 7.000 tỷ đồng (Tin nhanh CK 16:16 27/12)\n- Ông Trần Quốc Toàn (Mirae Asset) chờ bốn dấu hiệu, trong đó có lãi vay liên ngân hàng 1 tháng rời vùng gần 9% và khối ngoại mua ròng trọn tháng (CafeF 13:59 27/12)\n\nGóc nhìn: Đừng chọn một nhận định rồi tin. Hãy ghi trước điều kiện nào xảy ra thì mình đổi ý.",
+   "noiDung": "Dữ kiện:\n- Ông Lê Đức Khánh (VPS) nghĩ nhiều khả năng đáy được xác nhận tuần cuối tháng 12, nếu có thanh khoản đi kèm và một pha hồi (Tin nhanh CK 16:16 27/12)\n- Ông Nguyễn Hồng Khanh (BIS): đáy đang hình thành, chưa đủ để nói hồi bền; ông Nguyễn Anh Khoa (Agriseco) và ông Nguyễn Đức Anh (Pinetree) cũng chưa thấy đủ tín hiệu (Tin nhanh CK 16:16 27/12; CafeF 19:14 27/12)\n- Smart Invest thống kê 13 trên 16 năm gần nhất VN-Index tăng ở bốn phiên cuối năm; sau tuần mất từ 4% trở lên, khả năng tăng 5 phiên kế chỉ 46%, mức thường là 57% (Tin nhanh CK 16:16 27/12)\n- Ông Vũ Duy Khánh (Smart Invest) tính khối ngoại bán ròng tháng 10 hơn 23.000 tỷ, tháng 11 khoảng 11.000 tỷ, từ đầu tháng 12 hơn 7.000 tỷ đồng (Tin nhanh CK 16:16 27/12); tuần qua là tuần thứ 4 liên tiếp mức bán nhỏ dần (CafeF 19:14 27/12)\n- Ông Trần Quốc Toàn (Mirae Asset) chờ bốn dấu hiệu, trong đó có lãi vay liên ngân hàng 1 tháng rời vùng gần 9% và khối ngoại mua ròng trọn tháng (CafeF 13:59 27/12)\n\nGóc nhìn: Đừng chọn một nhận định rồi tin. Hãy ghi trước điều kiện nào xảy ra thì mình đổi ý.",
    "tao": 1798381556000,
    "baiId": "20261227-21h-01"
   },
@@ -35646,7 +35641,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: gửi 100 triệu trong 6 tháng, VCBNeo trả khoảng 3,5 triệu tiền lãi, Agribank 1,75 triệu",
+   "tieuDe": "Cập nhật: gửi 18 tháng ở VIB, Techcombank lãi thấp hơn 12 tháng; kỳ 3 tháng cao nhất 4,75%/năm",
    "tomTat": "Theo biểu niêm yết gửi trực tuyến của 34 ngân hàng ngày 27/12, kỳ 6 tháng cao nhất 7% ở VCBNeo, Agribank 3,5%. Gửi lâu hơn chưa chắc lãi cao hơn.",
    "noiDung": "Dữ kiện:\n- Kỳ 6 tháng: cao nhất 7% (VCBNeo); Vietcombank, VietinBank, BIDV 6,6%; Agribank 3,5%, theo biểu niêm yết 34 ngân hàng (CafeF 11:40 27/12)\n- Gửi 100 triệu trong 6 tháng, VCBNeo trả khoảng 3,5 triệu, Agribank 1,75 triệu; mức thực nhận có thể khác theo số tiền và điều kiện (CafeF 11:40 27/12)\n- Kỳ 3 tháng cao nhất 4,75% (15 ngân hàng), Vietcombank, VietinBank, BIDV cùng mức này; Agribank 2,9% (CafeF 11:40 27/12)\n- VIB trả 6,5% cho 12 tháng nhưng 5,4% cho 18 tháng; Techcombank 6,25% và 5,35% (CafeF 11:40 27/12)\n- Chiều ngược lại: VPBank, HDBank, NCB, PVcomBank trả kỳ 18 tháng cao hơn 12 tháng (CafeF 11:40 27/12)\n\nGóc nhìn: Đây là biểu niêm yết, không phải cam kết cho mọi khoản gửi. So lãi theo đúng kỳ mình cần dùng tiền.",
    "tao": 1798381556000,
@@ -35659,7 +35654,7 @@ window.TNO = {
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: khu chế xuất, khu công nghiệp TP.HCM ước hút hơn 5 tỷ USD vốn ngoại năm 2026, 120 dự án mới",
-   "tomTat": "Khu chế xuất, khu công nghiệp TP.HCM ước hút hơn 5 tỷ USD vốn ngoại năm 2026, gồm 120 dự án mới và 164 dự án tăng vốn, có nhiều trung tâm dữ liệu AI.",
+   "tomTat": "Khu chế xuất, khu công nghiệp TP.HCM ước hút hơn 5 tỷ USD vốn ngoại năm 2026, gồm 120 dự án mới và 164 dự án tăng vốn. Danh sách dự án lớn có nhiều trung tâm dữ liệu AI.",
    "noiDung": "Dữ kiện:\n- Vốn ngoại vào khu chế xuất, khu công nghiệp ước hơn 5 tỷ USD: 120 dự án mới (hơn 3,7 tỷ) và 164 dự án tăng vốn (hơn 1,3 tỷ) (CafeF 09:30 27/12)\n- Cả vốn trong và ngoài nước ước hơn 16,65 tỷ USD (suy luận), gồm khu thương mại tự do; bài không tách phần vốn ngoại của khu này (CafeF 09:30 27/12)\n- Trung tâm dữ liệu AI: SGI-HCM Campus gần 2 tỷ USD, SAM DigitalHub khoảng 1,5 tỷ, Evolution DC hơn 500 triệu, CMC khoảng 250 triệu (CafeF 09:30 27/12)\n- Cảng, kho vận: cảng trung chuyển Cần Giờ khoảng 4,923 tỷ USD, đến 2030 dự kiến có 2–4 bến; Swift Logistics hơn 987,4 triệu (CafeF 09:30 27/12)\n- Chiều ngược lại: một phần danh sách là dự kiến; siêu trung tâm dữ liệu khoảng 2 tỷ USD của G42 (UAE) còn là đề xuất (CafeF 09:30 27/12)\n\nGóc nhìn: Đây là số ước tính, một phần danh sách còn là đề xuất. Theo dõi dự án nào khởi công và tuyển người thật.",
    "tao": 1798381556000,
    "baiId": "20261227-21h-03"
@@ -35708,7 +35703,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Ấn Độ: ít nhất 5 ngân hàng báo sự cố mạng trong tháng 12; cảnh sát nói một nơi mất khoảng 10 triệu USD",
    "tomTat": "Ít nhất 5 ngân hàng Ấn Độ báo sự cố mạng trong tháng 12. Cảnh sát nói Bank of Maharashtra mất khoảng 10 triệu USD; Bank of India nói tấn công không thành.",
-   "noiDung": "Dữ kiện:\n- Ít nhất 5 ngân hàng Ấn Độ báo sự cố mạng trong tháng 12; ngày 24/12 Bank of India tạm khóa ngân hàng trực tuyến và thanh toán QR, nói tấn công không thành (Vietstock 15:24 27/12)\n- Cảnh sát nói tin tặc lấy khoảng 10 triệu USD từ Bank of Maharashtra; tới 21/12 mới phong tỏa được chưa đến một phần năm số tiền (Vietstock 15:24 27/12)\n- Quy định sửa đổi dự kiến hiệu lực 1/1/2027 (năm: suy luận): lỗi của ngân hàng thì khách không mất gì; hạn khiếu nại rút từ 90 còn 45 ngày (Vietstock 15:24 27/12)\n- Chưa có bằng chứng công khai nối các vụ này với nhóm tin tặc dùng AI mà Ấn Độ cảnh báo hồi tháng 11 (Vietstock 15:24 27/12)\n- Ở Bangladesh, ít nhất 25 ngân hàng đã hạn chế một số dịch vụ số tới 21/12 vì lo tấn công có AI hỗ trợ (Vietstock 15:24 27/12)\n\nGóc nhìn: Chuẩn bị cho ngày ngân hàng khóa dịch vụ, đừng chỉ lo chuyện mất tiền.",
+   "noiDung": "Dữ kiện:\n- Ít nhất 5 ngân hàng Ấn Độ báo sự cố mạng trong tháng 12; ngày 24/12 Bank of India tạm khóa ngân hàng trực tuyến và thanh toán QR, nói tấn công không thành (Vietstock 15:24 27/12)\n- Cảnh sát nói tin tặc lấy khoảng 10 triệu USD từ Bank of Maharashtra; tới 21/12 mới phong tỏa được chưa đến một phần năm số tiền (Vietstock 15:24 27/12)\n- Quy định sửa đổi dự kiến hiệu lực 1/1/2027 (năm: suy luận): lỗi của ngân hàng thì khách không mất gì; hạn xử lý khiếu nại rút từ 90 còn 45 ngày (Vietstock 15:24 27/12)\n- Chưa có bằng chứng công khai nối các vụ này với nhóm tin tặc dùng AI mà Ấn Độ cảnh báo hồi tháng 11 (Vietstock 15:24 27/12)\n- Ở Bangladesh, ít nhất 25 ngân hàng đã hạn chế một số dịch vụ số tới 21/12 vì lo tấn công có AI hỗ trợ (Vietstock 15:24 27/12)\n\nGóc nhìn: Chuẩn bị cho ngày ngân hàng khóa dịch vụ, đừng chỉ lo chuyện mất tiền.",
    "tao": 1798381556000,
    "baiId": "20261227-21h-07"
   },
