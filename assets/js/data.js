@@ -185,7 +185,7 @@ window.TNO = {
    "loai": "tong-hop",
    "noiBat": true,
    "capNhat": false,
-   "tieuDe": "Bản tin 14h 27/12: NHNN bơm ròng 36.555 tỷ; TP.HCM đề xuất trần lãi nhà ở xã hội 12% bán, 15% cho thuê",
+   "tieuDe": "Bản tin 14h 27/12: NHNN bơm ròng 36.555 tỷ; TP.HCM đề xuất chủ đầu tư nhà ở xã hội lãi tối đa 12–15%",
    "tieuDeNgan": "Bản tin 14h · 27/12",
    "phuDe": "Tổng Biên Tập tổng hợp 16 bài từ Bản tin tài chính và Bản tin AI Trung Quốc",
    "tomTat": "Tiền được bơm thêm nhưng ngân hàng vay nhau 1 tháng vẫn 8,82%/năm. Hai ngân hàng đầu tiên nhận giấy phép ở trung tâm tài chính TP.HCM. Miniso ghi lãi đầu tư AI hơn 800 triệu NDT, tới cuối tháng 9 còn hơn 80 triệu.",
@@ -256,12 +256,16 @@ window.TNO = {
        "id": "20261227-14h-06"
       },
       {
-       "t": "Dòng vốn, chiều ngược lại: chứng khoán Hàn Quốc giảm một phần vì lo tiền AI không sinh lời. Nếu cổ phiếu AI rớt giá, theo CafeF, vàng có thể hưởng lợi.",
+       "t": "Dòng vốn, chiều ngược lại: chứng khoán Hàn Quốc giảm nửa cuối năm một phần vì lo tiền AI không sinh lời. Nếu cổ phiếu AI rớt giá, theo CafeF, vàng có thể hưởng lợi.",
        "id": "20261227-14h-09"
       },
       {
-       "t": "Chi phí: vốn 1 tháng giữa ngân hàng còn đắt. Nếu máy tính cũng tăng giá như Goldman Sachs dự kiến, doanh nghiệp Việt vay tiền thay máy có thể chịu cả hai khoản.",
-       "id": "20261227-14h-08"
+       "t": "Chi phí: Phố Đông (Thượng Hải) đề xuất trợ tiền điện toán cho doanh nghiệp khởi nghiệp. Nếu được duyệt, người làm một mình có thể trả nổi nhiều lượt cho AI làm lại hơn.",
+       "id": "20261227-14h-13"
+      },
+      {
+       "t": "Tỷ giá: cà phê ở London tính giá bằng USD. Nếu USD trong nước còn giảm, nhà xuất khẩu Việt Nam có thể thu ít đồng hơn cho mỗi tấn.",
+       "id": "20261227-14h-15"
       }
      ]
     },
@@ -273,7 +277,7 @@ window.TNO = {
        "id": "20261227-14h-07"
       },
       {
-       "t": "Cơ hội: trò chơi, trắc nghiệm nhỏ làm bằng AI kéo được người dùng. Một người làm kể gộp mọi nguồn thu chỉ vừa đủ chi, nên coi là cách kéo khách.",
+       "t": "Cơ hội: trò chơi, công cụ nhỏ làm bằng AI kéo được người dùng. Một người làm kể gộp mọi nguồn thu chỉ vừa đủ chi, nên coi là cách kéo khách.",
        "id": "20261227-14h-11"
       },
       {
@@ -405,7 +409,7 @@ window.TNO = {
    "capNhat": false,
    "noiBat": true,
    "tieuDe": "Hai ngân hàng đầu tiên nhận giấy phép ở trung tâm tài chính TP.HCM; hai ghi nhớ dự kiến thu xếp 200 triệu USD",
-   "tieuDeNgan": "Hai ngân hàng nhận phép ở TP.HCM; dự kiến thu xếp 200 triệu USD",
+   "tieuDeNgan": "Hai ngân hàng nhận phép ở TP.HCM; ghi nhớ thu xếp 200 triệu USD",
    "phuDe": "Trung tâm tài chính TP.HCM bắt đầu có ngân hàng, là nơi dự án mở tài khoản, nhận vốn ngoại và thanh toán.",
    "tomTat": "Techcombank International và MB Global nhận giấy phép sáng 27/12. Hai bản ghi nhớ với UOB và Taipei Fubon dự kiến thu xếp tổng cộng 200 triệu USD, chưa phải khoản vay đã giải ngân.",
    "vung": "vn",
@@ -472,7 +476,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Sáng 27/12, Techcombank International và MB Global nhận giấy phép tại trung tâm tài chính TP.HCM. Mỗi bên có một bản ghi nhớ dự kiến thu xếp 100 triệu USD, riêng bản với UOB là lên tới 100 triệu USD.",
     "taiSao": "Ông Trương Minh Huy Vũ, Chủ tịch Cơ quan điều hành trung tâm, nói nhà đầu tư và dự án đã có nhưng thiếu nơi mở tài khoản, nhận vốn, thanh toán.",
-    "kinhTe": "Doanh nghiệp đủ điều kiện có thêm một cửa vay ngoại tệ. Tác động trước mắt còn nhỏ vì đây mới là ghi nhớ.",
+    "kinhTe": "Doanh nghiệp đủ điều kiện có thể có thêm một cửa vay ngoại tệ. Tác động trước mắt còn nhỏ vì đây mới là ghi nhớ.",
     "huongLoi": [
      "Chủ đầu tư dự án hạ tầng trọng điểm — có thể thêm nguồn vay ngoại tệ",
      "Dịch vụ pháp lý, kiểm toán quanh trung tâm — có thể thêm khách"
@@ -499,8 +503,8 @@ window.TNO = {
    "loai": "phan-tich",
    "capNhat": false,
    "noiBat": true,
-   "tieuDe": "TP.HCM đề xuất trần lãi nhà ở xã hội 12% khi bán, 15% khi cho thuê, thay mức 10%",
-   "tieuDeNgan": "TP.HCM đề xuất trần lãi nhà ở xã hội 12% bán, 15% cho thuê",
+   "tieuDe": "TP.HCM đề xuất chủ đầu tư nhà ở xã hội lãi tối đa 12% khi bán, 15% khi cho thuê, thay mức 10%",
+   "tieuDeNgan": "TP.HCM đề xuất chủ đầu tư nhà ở xã hội lãi tối đa 12–15%",
    "phuDe": "Thành phố muốn thêm doanh nghiệp làm nhà ở xã hội; đổi lại giá nhà được ước tính tăng nhẹ.",
    "tomTat": "Dự thảo đang lấy ý kiến của TP.HCM nâng mức lãi tối đa của chủ đầu tư nhà ở xã hội từ 10% lên 12% khi bán, 15% khi cho thuê. Giá nhà ước tăng khoảng 1,8% và 4,5%.",
    "vung": "vn",
@@ -636,7 +640,7 @@ window.TNO = {
      "huong": "giam"
     }
    ],
-   "gn": "Đây là nhận định của các công ty chứng khoán, không phải khuyến nghị mua bán. Phần ý kiến trên VnEconomy được đọc qua công cụ đọc trang, không tải được bài gốc.",
+   "gn": "Đây là nhận định của các công ty chứng khoán, không phải khuyến nghị mua bán. Phần lấy từ VnEconomy và Tin nhanh CK được đọc qua công cụ đọc trang, không tải được bài gốc.",
    "lienHe": [
     {
      "id": "20261227-14h-01",
@@ -691,7 +695,7 @@ window.TNO = {
    "loai": "phan-tich",
    "capNhat": false,
    "noiBat": false,
-   "tieuDe": "Roman E&C vay 540 tỷ đồng trái phiếu lãi 12,5%/năm; nhóm liên quan Sunshine huy động ít nhất 6.680 tỷ năm 2026",
+   "tieuDe": "Roman E&C vay 540 tỷ trái phiếu lãi 12,5%/năm; Vietstock cộng nhóm liên quan Sunshine ít nhất 6.680 tỷ năm 2026",
    "tieuDeNgan": "Roman E&C vay 540 tỷ trái phiếu lãi 12,5%/năm",
    "phuDe": "Một công ty lãi 645 triệu đồng năm 2025 vay 540 tỷ, tiền trả nợ phụ thuộc rất lớn vào một dự án.",
    "tomTat": "Roman E&C vay 540 tỷ đồng trái phiếu kỳ hạn 5 năm, lãi 12,5%/năm, KienlongBank bảo lãnh tối đa 575 tỷ. Vietstock cộng được ít nhất 6.680 tỷ trái phiếu của nhóm liên quan Sunshine trong năm 2026.",
@@ -861,8 +865,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 85,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: viết bài fanpage về ca Miniso. Riêng việc góp vốn vào quỹ thì chủ yếu để theo dõi."
+      "gt": 65,
+      "ly": "Dùng làm tư liệu: làm được trong 1 tháng, cần học thêm một phần về báo cáo tài chính. Riêng việc góp vốn vào quỹ thì chỉ để theo dõi."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -876,8 +880,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 85,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: một bài, hai câu hỏi, không cần góp vốn."
+      "gt": 65,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần để tách đúng lãi đầu tư và lãi cả công ty. Góp vốn thật thì phải có tiền lớn và chờ được phép bán."
      }
     ]
    },
@@ -1101,7 +1105,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: UBS hạ giá vàng bình quân 2027 còn 4.600 USD, vẫn giữ mốc 5.000 USD cuối năm",
    "tieuDeNgan": "Cập nhật: UBS hạ dự báo vàng bình quân 2027 còn 4.600 USD",
    "phuDe": "Các tổ chức lớn chưa thống nhất về vàng 2027; Hội đồng Vàng Thế giới đưa ba kịch bản đi ba hướng.",
-   "tomTat": "UBS hạ dự báo giá vàng bình quân 2027 từ 4.800 xuống 4.600 USD/ounce, giữ mốc 5.000 USD cuối năm. Hội đồng Vàng Thế giới nêu kịch bản giảm thêm 10–15% nếu Fed giữ lãi suất cao hơn đáng kể.",
+   "tomTat": "UBS hạ dự báo giá vàng bình quân 2027 từ 4.800 xuống 4.600 USD/ounce, giữ mốc 5.000 USD cuối năm. Hội đồng Vàng Thế giới nêu kịch bản giảm thêm 10–15% nếu lạm phát dai buộc Fed giữ lãi suất cao hơn đáng kể.",
    "vung": "qt",
    "chuDe": [
     "tai-chinh"
@@ -1120,7 +1124,7 @@ window.TNO = {
    "dk": [
     "UBS dự báo giá bình quân từng quý 2027: 4.250, 4.500, 4.800, 4.850 USD/ounce; bình quân năm hạ từ 4.800 xuống 4.600 USD (CafeF 10:59 27/12)",
     "Morgan Stanley cho rằng vàng có thể vượt 5.000 USD nửa cuối 2027; HSBC dự báo bình quân khoảng 4.825 USD (CafeF 10:59 27/12)",
-    "Hội đồng Vàng Thế giới: đúng kỳ vọng thì giá đi trong khoảng 5%; lạm phát dai, Fed giữ lãi cao, USD lên thì giảm thêm 10–15%; kinh tế yếu, lãi hạ thì tăng 10–20% (CafeF 10:59 27/12)",
+    "Hội đồng Vàng Thế giới: đúng kỳ vọng thì giá đi trong khoảng 5%; lạm phát dai, Fed giữ lãi suất cao hơn đáng kể, USD lên thì giảm thêm 10–15%; kinh tế yếu, lãi hạ thì tăng 10–20% (CafeF 10:59 27/12)",
     "54% tỷ phú châu Á được UBS hỏi có kế hoạch tăng tỷ trọng vàng trong 12 tháng tới; ở châu Mỹ là 24% (CafeF 10:59 27/12)",
     "Theo bài, tiền tiếp tục vào cổ phiếu công nghệ Mỹ thì vàng thêm sức ép; cổ phiếu AI rớt giá thì vàng có thể hưởng lợi (CafeF 10:59 27/12)"
    ],
@@ -1255,8 +1259,7 @@ window.TNO = {
     "dangQuanTam": "Theo tác giả, ý tưởng ngày càng dễ có còn lượt làm lại mới đắt. Quyền được thử sai có thể là thứ xa xỉ nhất với người sáng tạo.",
     "moHinh": [
      "Thuê bao theo lượng dùng",
-     "AI viết mã dựng hình",
-     "Tính phí mỗi lần làm lại"
+     "AI viết mã dựng hình"
     ],
     "vietNam": "Người làm video AI, xưởng nội dung phục vụ chủ doanh nghiệp Việt áp dụng được ngay. Sửa mẫu báo giá: ghi số lần sửa đã gồm trong giá và phí cho mỗi lần làm lại từ đầu.",
     "ruiRo": "Mô hình đổi nhanh nên mẹo và câu lệnh mẫu cũ theo. Ví dụ 3 tỷ Token là một dự án của một người, không phải mức chuẩn để báo giá.",
@@ -1295,7 +1298,7 @@ window.TNO = {
    "capNhat": false,
    "tieuDe": "Trò chơi AI trên Xiaohongshu: 100 tác phẩm đầu khoảng 50,22 triệu lượt dùng, có người chỉ đủ bù chi phí",
    "tieuDeNgan": "Trò chơi AI trên Xiaohongshu: đông người chơi, khó ra tiền",
-   "phuDe": "Trò chơi, trắc nghiệm nhỏ làm bằng AI kéo được người chơi, nhưng chưa chắc thành nguồn thu.",
+   "phuDe": "Trò chơi, công cụ nhỏ làm bằng AI kéo được người dùng, nhưng chưa chắc thành nguồn thu.",
    "tomTat": "Sau một tháng thi trên Xiaohongshu (小红书), 100 tác phẩm đứng đầu có khoảng 50,22 triệu lượt dùng. Một người làm trò chơi kể mình chỉ vừa đủ bù chi phí.",
    "vung": "cn",
    "chuDe": [
@@ -1596,7 +1599,7 @@ window.TNO = {
    "loai": "phan-tich",
    "capNhat": false,
    "noiBat": false,
-   "tieuDe": "Đồ chơi AI Trung Quốc: bán trực tuyến nửa đầu năm tăng 184%, gần 30% hàng mua mạng bị trả trong một tuần",
+   "tieuDe": "Đồ chơi AI Trung Quốc: theo Moojing, bán mạng nửa đầu năm tăng 184%; một tổ chức nêu gần 30% bị trả lại",
    "tieuDeNgan": "Đồ chơi AI Trung Quốc: bán mạng tăng 184%, trả hàng gần 30%",
    "phuDe": "Hàng gắn AI dễ bán nhờ tò mò, nhưng giữ được người dùng mới là phần khó.",
    "tomTat": "Theo Moojing, doanh số trực tuyến đồ chơi AI nửa đầu năm tăng 184%. Một tổ chức bảo vệ người tiêu dùng ở Hàng Châu đưa tỷ lệ trả hàng mua qua mạng trong một tuần gần 30%.",
@@ -1823,7 +1826,7 @@ window.TNO = {
     },
     {
      "id": "20261227-14h-13",
-     "ly": "Dòng vốn: nhiều người Trung Quốc mở công ty một mình rồi dùng AI làm ứng dụng. Nếu ứng dụng chỉ gọi mô hình có sẵn, họ có thể khó gọi vốn từ người nghĩ như Hoffman."
+     "ly": "Dòng vốn: anh Ying Junjiu mất việc rồi một mình dùng AI viết ứng dụng Momoyu. Nếu một ứng dụng như vậy chỉ gọi mô hình có sẵn, chủ của nó có thể khó gọi vốn từ người nghĩ như Hoffman."
     }
    ],
    "tk": [
@@ -33997,7 +34000,7 @@ window.TNO = {
    "nguon": "Tổng Biên Tập AI",
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 14h 27/12: NHNN bơm ròng 36.555 tỷ; TP.HCM đề xuất trần lãi nhà ở xã hội 12% bán, 15% cho thuê",
+   "tieuDe": "Bản tin 14h 27/12: NHNN bơm ròng 36.555 tỷ; TP.HCM đề xuất chủ đầu tư nhà ở xã hội lãi tối đa 12–15%",
    "tomTat": "Tiền được bơm thêm nhưng ngân hàng vay nhau 1 tháng vẫn 8,82%/năm. Hai ngân hàng đầu tiên nhận giấy phép ở trung tâm tài chính TP.HCM. Miniso ghi lãi đầu tư AI hơn 800 triệu NDT, tới cuối tháng 9 còn hơn 80 triệu.",
    "noiDung": "",
    "tao": 1798356298000,
@@ -34033,7 +34036,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "TP.HCM đề xuất trần lãi nhà ở xã hội 12% khi bán, 15% khi cho thuê, thay mức 10%",
+   "tieuDe": "TP.HCM đề xuất chủ đầu tư nhà ở xã hội lãi tối đa 12% khi bán, 15% khi cho thuê, thay mức 10%",
    "tomTat": "Dự thảo đang lấy ý kiến của TP.HCM nâng mức lãi tối đa của chủ đầu tư nhà ở xã hội từ 10% lên 12% khi bán, 15% khi cho thuê. Giá nhà ước tăng khoảng 1,8% và 4,5%.",
    "noiDung": "Dữ kiện:\n- Sở Xây dựng TP.HCM lấy ý kiến dự thảo: lãi tối đa 12% khi bán, cho thuê mua và 15% khi cho thuê, chỉ áp cho dự án không dùng vốn đầu tư công hay tiền công đoàn (Báo Đầu tư 08:24 27/12)\n- Thành phố có 102 dự án, khoảng 121.000 căn, đã được chấp thuận nhưng chậm hoặc chưa làm (Báo Đầu tư 08:24 27/12)\n- Mới có 500 căn nhà ở xã hội cho thuê, trong khi được giao 52.000 căn giai đoạn 2026–2030 (Báo Đầu tư 08:24 27/12)\n- Cơ quan soạn thảo tính giá nhà tăng khoảng 1,8% ở mức lãi 12% và 4,5% ở mức 15% (Báo Đầu tư 08:24 27/12)\n- Cả nước xong 53.317 căn nhà ở xã hội năm 2026; năm 2027 phấn đấu trên 176.000 căn (Báo Đầu tư 09:32 27/12)\n\nGóc nhìn: Đây là dự thảo, chưa áp dụng. Người làm nội dung bất động sản nên nói rõ chữ “tối đa” và phạm vi dự án, tránh viết thành giá nhà sẽ tăng ngay.",
    "tao": 1798356298000,
@@ -34047,7 +34050,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Chứng khoán Tiên Phong: VN-Index nhiều khả năng đi trong 1.556–1.600 điểm ở 4 phiên cuối năm",
    "tomTat": "Chứng khoán Tiên Phong cho rằng VN-Index nhiều khả năng đi trong 1.556–1.600 điểm ở 4 phiên cuối năm. VN-Index đóng cửa 25/12 ở 1.573,14, cả tuần mất 70,19 điểm.",
-   "noiDung": "Dữ kiện:\n- Chứng khoán Tiên Phong: VN-Index nhiều khả năng đi trong 1.556–1.600 điểm, xu hướng giảm chưa đổi (Báo Đầu tư 11:09 27/12)\n- VCBS cho rằng xác suất cao sẽ hồi tiếp; AseanSC kỳ vọng hồi kỹ thuật, có rung lắc (Báo Đầu tư 11:09 27/12)\n- Bà Nguyễn Thị Mỹ Liên (Chứng khoán Phú Hưng) cho rằng rủi ro kỹ thuật cần ưu tiên, giá rẻ không tự tạo ra đáy (VnEconomy 12:07 27/12)\n- Ông Nguyễn Thế Anh Dũng (KBS) cho rằng thị trường có thể đang ở cuối chu kỳ giảm (VnEconomy 12:07 27/12)\n- Ông Nguyễn Huy Phương (Rồng Việt) nói mức giảm tuần qua lớn nhất trong 22 tuần, vấn đề là thiếu người mua (VnEconomy 12:07 27/12)\n\nGóc nhìn: Đây là nhận định của các công ty chứng khoán, không phải khuyến nghị mua bán. Phần ý kiến trên VnEconomy được đọc qua công cụ đọc trang, không tải được bài gốc.",
+   "noiDung": "Dữ kiện:\n- Chứng khoán Tiên Phong: VN-Index nhiều khả năng đi trong 1.556–1.600 điểm, xu hướng giảm chưa đổi (Báo Đầu tư 11:09 27/12)\n- VCBS cho rằng xác suất cao sẽ hồi tiếp; AseanSC kỳ vọng hồi kỹ thuật, có rung lắc (Báo Đầu tư 11:09 27/12)\n- Bà Nguyễn Thị Mỹ Liên (Chứng khoán Phú Hưng) cho rằng rủi ro kỹ thuật cần ưu tiên, giá rẻ không tự tạo ra đáy (VnEconomy 12:07 27/12)\n- Ông Nguyễn Thế Anh Dũng (KBS) cho rằng thị trường có thể đang ở cuối chu kỳ giảm (VnEconomy 12:07 27/12)\n- Ông Nguyễn Huy Phương (Rồng Việt) nói mức giảm tuần qua lớn nhất trong 22 tuần, vấn đề là thiếu người mua (VnEconomy 12:07 27/12)\n\nGóc nhìn: Đây là nhận định của các công ty chứng khoán, không phải khuyến nghị mua bán. Phần lấy từ VnEconomy và Tin nhanh CK được đọc qua công cụ đọc trang, không tải được bài gốc.",
    "tao": 1798356298000,
    "baiId": "20261227-14h-04"
   },
@@ -34057,7 +34060,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Roman E&C vay 540 tỷ đồng trái phiếu lãi 12,5%/năm; nhóm liên quan Sunshine huy động ít nhất 6.680 tỷ năm 2026",
+   "tieuDe": "Roman E&C vay 540 tỷ trái phiếu lãi 12,5%/năm; Vietstock cộng nhóm liên quan Sunshine ít nhất 6.680 tỷ năm 2026",
    "tomTat": "Roman E&C vay 540 tỷ đồng trái phiếu kỳ hạn 5 năm, lãi 12,5%/năm, KienlongBank bảo lãnh tối đa 575 tỷ. Vietstock cộng được ít nhất 6.680 tỷ trái phiếu của nhóm liên quan Sunshine trong năm 2026.",
    "noiDung": "Dữ kiện:\n- Lô trái phiếu phát hành ngày 17/12/2026, 540 tỷ đồng, lãi 12,5%/năm, kỳ hạn 5 năm, để góp vốn vào khu du lịch Đại Dương ở Vũng Tàu cũ (Vietstock 08:32 27/12)\n- KienlongBank cam kết trả thay nếu công ty không trả được, tối đa 575 tỷ gồm gốc, lãi, lãi quá hạn và tiền mua lại (Vietstock 08:32 27/12)\n- Năm 2025 Roman chỉ lãi 645 triệu đồng, giảm 16%; lô này bằng 1,07 lần vốn chủ sở hữu (Vietstock 08:32 27/12)\n- Con số ít nhất 6.680 tỷ do Vietstock cộng, gồm Crystal 4.000 tỷ, Thái An 1.100 tỷ, Phú Thịnh Land 540 tỷ, LGP 500 tỷ và Roman; LGP cũng được KienlongBank bảo lãnh (Vietstock 08:32 27/12)\n- Lô cũ 530 tỷ từng được dời hạn sang cuối 2025, công ty đã trả đủ gốc ngày 30/12/2025 (Vietstock 08:32 27/12)\n\nGóc nhìn: Đọc trái phiếu có bảo lãnh vẫn phải hỏi tiền trả nợ đến từ đâu. Ở lô này, nguồn chính là một dự án mà bên vay khó kiểm soát tiến độ.",
    "tao": 1798356298000,
@@ -34106,8 +34109,8 @@ window.TNO = {
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: UBS hạ giá vàng bình quân 2027 còn 4.600 USD, vẫn giữ mốc 5.000 USD cuối năm",
-   "tomTat": "UBS hạ dự báo giá vàng bình quân 2027 từ 4.800 xuống 4.600 USD/ounce, giữ mốc 5.000 USD cuối năm. Hội đồng Vàng Thế giới nêu kịch bản giảm thêm 10–15% nếu Fed giữ lãi suất cao hơn đáng kể.",
-   "noiDung": "Dữ kiện:\n- UBS dự báo giá bình quân từng quý 2027: 4.250, 4.500, 4.800, 4.850 USD/ounce; bình quân năm hạ từ 4.800 xuống 4.600 USD (CafeF 10:59 27/12)\n- Morgan Stanley cho rằng vàng có thể vượt 5.000 USD nửa cuối 2027; HSBC dự báo bình quân khoảng 4.825 USD (CafeF 10:59 27/12)\n- Hội đồng Vàng Thế giới: đúng kỳ vọng thì giá đi trong khoảng 5%; lạm phát dai, Fed giữ lãi cao, USD lên thì giảm thêm 10–15%; kinh tế yếu, lãi hạ thì tăng 10–20% (CafeF 10:59 27/12)\n- 54% tỷ phú châu Á được UBS hỏi có kế hoạch tăng tỷ trọng vàng trong 12 tháng tới; ở châu Mỹ là 24% (CafeF 10:59 27/12)\n- Theo bài, tiền tiếp tục vào cổ phiếu công nghệ Mỹ thì vàng thêm sức ép; cổ phiếu AI rớt giá thì vàng có thể hưởng lợi (CafeF 10:59 27/12)\n\nGóc nhìn: Ba kịch bản đi ba hướng cho thấy chưa ai chắc. Bài học dùng được cho doanh nghiệp là lập sẵn phương án cho cả ba tình huống.",
+   "tomTat": "UBS hạ dự báo giá vàng bình quân 2027 từ 4.800 xuống 4.600 USD/ounce, giữ mốc 5.000 USD cuối năm. Hội đồng Vàng Thế giới nêu kịch bản giảm thêm 10–15% nếu lạm phát dai buộc Fed giữ lãi suất cao hơn đáng kể.",
+   "noiDung": "Dữ kiện:\n- UBS dự báo giá bình quân từng quý 2027: 4.250, 4.500, 4.800, 4.850 USD/ounce; bình quân năm hạ từ 4.800 xuống 4.600 USD (CafeF 10:59 27/12)\n- Morgan Stanley cho rằng vàng có thể vượt 5.000 USD nửa cuối 2027; HSBC dự báo bình quân khoảng 4.825 USD (CafeF 10:59 27/12)\n- Hội đồng Vàng Thế giới: đúng kỳ vọng thì giá đi trong khoảng 5%; lạm phát dai, Fed giữ lãi suất cao hơn đáng kể, USD lên thì giảm thêm 10–15%; kinh tế yếu, lãi hạ thì tăng 10–20% (CafeF 10:59 27/12)\n- 54% tỷ phú châu Á được UBS hỏi có kế hoạch tăng tỷ trọng vàng trong 12 tháng tới; ở châu Mỹ là 24% (CafeF 10:59 27/12)\n- Theo bài, tiền tiếp tục vào cổ phiếu công nghệ Mỹ thì vàng thêm sức ép; cổ phiếu AI rớt giá thì vàng có thể hưởng lợi (CafeF 10:59 27/12)\n\nGóc nhìn: Ba kịch bản đi ba hướng cho thấy chưa ai chắc. Bài học dùng được cho doanh nghiệp là lập sẵn phương án cho cả ba tình huống.",
    "tao": 1798356298000,
    "baiId": "20261227-14h-09"
   },
@@ -34165,7 +34168,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Đồ chơi AI Trung Quốc: bán trực tuyến nửa đầu năm tăng 184%, gần 30% hàng mua mạng bị trả trong một tuần",
+   "tieuDe": "Đồ chơi AI Trung Quốc: theo Moojing, bán mạng nửa đầu năm tăng 184%; một tổ chức nêu gần 30% bị trả lại",
    "tomTat": "Theo Moojing, doanh số trực tuyến đồ chơi AI nửa đầu năm tăng 184%. Một tổ chức bảo vệ người tiêu dùng ở Hàng Châu đưa tỷ lệ trả hàng mua qua mạng trong một tuần gần 30%.",
    "noiDung": "Dữ kiện:\n- Hãng nghiên cứu Moojing ghi nhận doanh số trực tuyến đồ chơi AI nửa đầu năm tăng 184% so với nửa đầu 2025 (VnExpress 11:48 27/12)\n- Một tổ chức bảo vệ người tiêu dùng ở Hàng Châu cho biết gần 30% hàng mua qua mạng bị trả trong một tuần (VnExpress 11:48 27/12)\n- Theo nhà sáng lập Joe Sun, quả cầu lông Fuzozo của hãng Robopoet bán hơn 300.000 chiếc từ tháng 6/2025 (VnExpress 11:48 27/12)\n- Theo Bộ Công nghiệp và Công nghệ thông tin Trung Quốc, quy mô năm 2024 gần 25 tỷ tệ (3,7 tỷ USD) (VnExpress 11:48 27/12)\n- Một tổ chức bảo vệ người tiêu dùng ở Mỹ thấy vài đồ chơi có thể nói chuyện tình dục hoặc chỉ chỗ cất dao (VnExpress 11:48 27/12)\n\nGóc nhìn: Đừng chỉ nhìn mức tăng doanh số. Người định nhập bán nên hỏi tỷ lệ trả hàng và thử bộ lọc nội dung trước khi đặt lô đầu.",
    "tao": 1798356298000,
@@ -34622,7 +34625,7 @@ window.TNO = {
   {
    "id": "n3",
    "icon": "bars",
-   "text": "Hai ngân hàng nhận phép ở TP.HCM; dự kiến thu xếp 200 triệu USD",
+   "text": "Hai ngân hàng nhận phép ở TP.HCM; ghi nhớ thu xếp 200 triệu USD",
    "link": "bai-viet.html?id=20261227-14h-02",
    "thoiGian": "2026-12-27T13:23:00+07:00"
   },
