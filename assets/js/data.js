@@ -270,8 +270,8 @@ window.TNO = {
        "id": "20261228-21h-07"
       },
       {
-       "t": "Chi phí bảo mật: OpenAI và Anthropic thừa nhận mô hình chưa công bố của họ tìm ra điểm yếu ở một số hệ mật mã. Nếu tìm thêm, sàn tài sản mã hóa có thể phải chi nhiều hơn.",
-       "id": "20261228-21h-13"
+       "t": "Phí giao hàng: tác giả bài về bán lẻ mạng Trung Quốc coi bán xuyên biên giới là phần còn tăng. Nếu thêm shop đi hướng đó, việc UniUni ngừng giao có thể làm phí sang Bắc Mỹ tăng.",
+       "id": "20261228-21h-06"
       }
      ]
     },
@@ -483,8 +483,8 @@ window.TNO = {
    "gn": "Trước ngày mở chính thức, mọi lời mời nạp tiền nhân danh SCEX cần được kiểm tra lại.",
    "lienHe": [
     {
-     "id": "20261228-21h-13",
-     "ly": "Chi phí: OpenAI và Anthropic thừa nhận mô hình của họ tìm ra điểm yếu ở một số hệ mật mã; nếu tìm thêm, sàn tài sản mã hóa có thể phải chi nhiều hơn cho bảo mật."
+     "id": "20261225-21h-04",
+     "ly": "Dòng vốn: VIXEX còn phải bổ sung vốn trước hạn tháng 5/2027; nếu SBI chốt phương án mua cổ phần đang nghiên cứu, sàn này có thể có thêm cổ đông lớn để góp vốn."
     }
    ],
    "tk": [
@@ -523,7 +523,7 @@ window.TNO = {
    "capNhat": false,
    "phien": "2026-12-28-21h",
    "lq": [
-    "20261228-21h-13"
+    "20261225-21h-04"
    ]
   },
   {
@@ -1103,7 +1103,7 @@ window.TNO = {
    "anh": null,
    "dk": [
     "59% giá trị trái phiếu bất động sản phát hành 2026 có lãi thả nổi hoặc kết hợp, 2025 là 33%, theo Guotai Haitong Việt Nam (Tin nhanh CK 16:08 28/12)",
-    "Vinhomes, CII, Thái An, Roman E&C phát hành tháng 12 với lãi 11,5–12,5%/năm; một số trái phiếu đã chỉnh lãi lên 14–16% (Tin nhanh CK 16:08 28/12)",
+    "Vinhomes, CII, Thái An, Roman E&C phát hành tháng 12 với lãi 11,5–12,5%/năm; Guotai cho biết một số trái phiếu đã chỉnh lãi lên 14–16% (Tin nhanh CK 16:08 28/12)",
     "Phát hành mới của nhóm bất động sản từ 60.000 tỷ tháng 6 còn 4.900 tỷ tháng 11 (Tin nhanh CK 16:08 28/12)",
     "Gốc trái phiếu bất động sản đáo hạn 2027 là 140.800 tỷ đồng, tăng 33,5% (Tin nhanh CK 16:08 28/12)"
    ],
@@ -1414,8 +1414,8 @@ window.TNO = {
    "gn": "Tính ngày hoàn vốn trước, làm phim sau.",
    "lienHe": [
     {
-     "id": "20261228-21h-14",
-     "ly": "Chi phí: tiền mua lượt xem chiếm 50% chi phí app phim ngắn nước ngoài; nếu công cụ kiểu Be Friends làm mẫu nhanh hơn, hãng phim có thể thử nhiều mẫu hơn với cùng số tiền."
+     "id": "20261228-07h-08",
+     "ly": "Chi phí: bài sáng 28/12 ghi một hãng phim hạ mức lương tuyển đạo diễn AI; nếu nhiều hãng làm vậy, phim rẻ đi và ra nhiều hơn, chi phí mua một khách có thể tăng."
     }
    ],
    "tk": [
@@ -1463,7 +1463,7 @@ window.TNO = {
    "capNhat": true,
    "phien": "2026-12-28-21h",
    "lq": [
-    "20261228-21h-14"
+    "20261228-07h-08"
    ]
   },
   {
@@ -1517,10 +1517,6 @@ window.TNO = {
    "gn": "Đừng mặc định AI luôn trả lời bằng đúng bản đã chọn. Quy trình quan trọng cần ghi lại lúc bị từ chối hoặc đổi bản.",
    "lienHe": [
     {
-     "id": "20261228-21h-02",
-     "ly": "Chi phí: giới nghiên cứu lo kẻ xấu dùng mô hình mở để phá mật mã; nếu điều đó xảy ra, sàn như SCEX có thể phải chi thêm cho bảo mật."
-    },
-    {
      "id": "20261226-14h-06",
      "ly": "Công nghệ: bài 26/12 ghi Claude bỏ trình tự protein mà không báo; nếu lớp chặn mật mã cũng im lặng như vậy, kết quả toán có thể thiếu mà người dùng không biết."
     }
@@ -1557,7 +1553,6 @@ window.TNO = {
    "capNhat": true,
    "phien": "2026-12-28-21h",
    "lq": [
-    "20261228-21h-02",
     "20261226-14h-06"
    ]
   },
@@ -1612,8 +1607,8 @@ window.TNO = {
    "gn": "Trước khi bán dịch vụ AI, hãy có số của chính mình. Số của hãng trong tin chưa có cách đo đi kèm.",
    "lienHe": [
     {
-     "id": "20261228-21h-12",
-     "ly": "Chi phí: app phim ngắn đang dồn nửa chi phí vào mua lượt xem; nếu mẫu quảng cáo AI chạy tốt hơn, chi phí mua mỗi khách có thể giảm."
+     "id": "20261228-14h-12",
+     "ly": "Công nghệ: khảo sát Canva ghi nhiều người tiêu dùng bớt hứng thú với thương hiệu trông quá AI; nếu khách của shop cũng vậy, nội dung do AI làm có thể kém hiệu quả hơn hãng nêu."
     }
    ],
    "tk": [
@@ -1661,7 +1656,7 @@ window.TNO = {
    "capNhat": false,
    "phien": "2026-12-28-21h",
    "lq": [
-    "20261228-21h-12"
+    "20261228-14h-12"
    ]
   },
   {
@@ -35597,7 +35592,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: theo Guotai Haitong, 59% trái phiếu bất động sản 2026 lãi thả nổi hoặc kết hợp, năm 2025 là 33%",
    "tomTat": "Theo Guotai Haitong Việt Nam, 59% giá trị trái phiếu bất động sản phát hành 2026 có lãi thả nổi hoặc kết hợp, năm 2025 là 33%.",
-   "noiDung": "Dữ kiện:\n- 59% giá trị trái phiếu bất động sản phát hành 2026 có lãi thả nổi hoặc kết hợp, 2025 là 33%, theo Guotai Haitong Việt Nam (Tin nhanh CK 16:08 28/12)\n- Vinhomes, CII, Thái An, Roman E&C phát hành tháng 12 với lãi 11,5–12,5%/năm; một số trái phiếu đã chỉnh lãi lên 14–16% (Tin nhanh CK 16:08 28/12)\n- Phát hành mới của nhóm bất động sản từ 60.000 tỷ tháng 6 còn 4.900 tỷ tháng 11 (Tin nhanh CK 16:08 28/12)\n- Gốc trái phiếu bất động sản đáo hạn 2027 là 140.800 tỷ đồng, tăng 33,5% (Tin nhanh CK 16:08 28/12)\n\nGóc nhìn: Ai đang vay lãi thả nổi nên tính sẵn mức trả khi lãi tăng, trước khi ngân hàng báo kỳ lãi mới.",
+   "noiDung": "Dữ kiện:\n- 59% giá trị trái phiếu bất động sản phát hành 2026 có lãi thả nổi hoặc kết hợp, 2025 là 33%, theo Guotai Haitong Việt Nam (Tin nhanh CK 16:08 28/12)\n- Vinhomes, CII, Thái An, Roman E&C phát hành tháng 12 với lãi 11,5–12,5%/năm; Guotai cho biết một số trái phiếu đã chỉnh lãi lên 14–16% (Tin nhanh CK 16:08 28/12)\n- Phát hành mới của nhóm bất động sản từ 60.000 tỷ tháng 6 còn 4.900 tỷ tháng 11 (Tin nhanh CK 16:08 28/12)\n- Gốc trái phiếu bất động sản đáo hạn 2027 là 140.800 tỷ đồng, tăng 33,5% (Tin nhanh CK 16:08 28/12)\n\nGóc nhìn: Ai đang vay lãi thả nổi nên tính sẵn mức trả khi lãi tăng, trước khi ngân hàng báo kỳ lãi mới.",
    "tao": 1798467927000,
    "baiId": "20261228-21h-09"
   },
