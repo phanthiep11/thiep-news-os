@@ -214,7 +214,7 @@ window.TNO = {
        "id": "20261228-07h-02"
       },
       {
-       "t": "Hôm nay 299 mã HNX giao dịch trên HOSE. Trong 12 công ty chứng khoán Vietstock tổng hợp, 9 coi vùng quanh 1.600 điểm là chỗ cản nếu thị trường hồi.",
+       "t": "Hôm nay 299 mã HNX giao dịch trên HOSE. Trong 12 công ty chứng khoán Vietstock tổng hợp, 9 coi vùng quanh 1.600 điểm là chỗ cản hoặc nơi nên giảm tỷ trọng nếu thị trường hồi.",
        "id": "20261228-07h-01"
       },
       {
@@ -256,12 +256,16 @@ window.TNO = {
        "id": "20261228-07h-11"
       },
       {
-       "t": "Dòng vốn: tiền lên sàn toàn cầu dồn nhiều vào Anthropic và SpaceX. Nếu còn dồn như vậy, startup Việt Nam có thể khó gọi vốn hơn.",
-       "id": "20261228-07h-07"
+       "t": "Dòng vốn: chứng khoán Thượng Hải giảm ngày 25/12, một lý do được nêu là lo luật xuất khẩu của Mỹ. Nếu dự luật chip tự thành luật, nỗi lo này có thể còn.",
+       "id": "20261228-07h-02"
       },
       {
        "t": "Thuế: hàng xanh và hàng cho AI đang kéo xuất khẩu Trung Quốc, theo Barclays. Nếu EU chốt thuế robot cắt cỏ, một nhóm hàng nữa có thể bớt lợi thế giá.",
        "id": "20261228-07h-13"
+      },
+      {
+       "t": "Chi phí: cũng từ 1/1/2027, hàng đang chịu VAT 8% về 10%. Nếu công ty Việt Nam khó tăng giá, phần lương phải bù có thể ăn vào lãi.",
+       "id": "20261228-07h-06"
       }
      ]
     },
@@ -316,10 +320,10 @@ window.TNO = {
    "loai": "phan-tich",
    "capNhat": true,
    "noiBat": true,
-   "tieuDe": "Cập nhật: 9/12 công ty chứng khoán coi vùng 1.600 điểm là chỗ cản; hôm nay 299 mã HNX sang HOSE",
-   "tieuDeNgan": "Cập nhật: 9/12 công ty chứng khoán coi vùng 1.600 điểm là chỗ cản",
+   "tieuDe": "Cập nhật: 9/12 công ty chứng khoán coi vùng 1.600 điểm là chỗ cản hoặc nơi giảm tỷ trọng; 299 mã HNX sang HOSE",
+   "tieuDeNgan": "9/12 công ty chứng khoán: vùng 1.600 là chỗ cản hoặc nơi giảm tỷ trọng",
    "phuDe": "Phiên đầu tuần cuối năm có thêm hàng trăm mã chuyển sàn, trong khi phần lớn nhận định còn dè dặt.",
-   "tomTat": "Trong 12 công ty chứng khoán Vietstock tổng hợp, 9 coi vùng quanh 1.600 điểm là chỗ cản nếu thị trường hồi. Ngày 28/12, 299 mã HNX bắt đầu giao dịch trên HOSE.",
+   "tomTat": "Trong 12 công ty chứng khoán Vietstock tổng hợp, 9 coi vùng quanh 1.600 điểm là chỗ cản hoặc nơi nên giảm tỷ trọng nếu thị trường hồi. Ngày 28/12, 299 mã HNX bắt đầu giao dịch trên HOSE.",
    "vung": "vn",
    "chuDe": [
     "chung-khoan"
@@ -386,7 +390,7 @@ window.TNO = {
    ],
    "coHoi": null,
    "cauHoi": {
-    "xayRa": "Theo bản tổng hợp của Vietstock, 9 trong 12 công ty chứng khoán coi vùng quanh 1.600 điểm là chỗ cản nếu thị trường hồi. Ngày 28/12, 299 mã HNX bắt đầu giao dịch trên HOSE.",
+    "xayRa": "Theo bản tổng hợp của Vietstock, 9 trong 12 công ty chứng khoán coi vùng quanh 1.600 điểm là chỗ cản hoặc nơi nên giảm tỷ trọng nếu thị trường hồi. Ngày 28/12, 299 mã HNX bắt đầu giao dịch trên HOSE.",
     "taiSao": "Báo chưa nêu một nguyên nhân chung. OCBS lo thanh khoản co hẹp trước kỳ nghỉ năm mới và bên bán còn chờ giá hồi. CafeF cho biết quỹ ngoại chủ động còn nhìn lợi nhuận, định giá và tỷ giá.",
     "kinhTe": "Thị trường yếu làm việc huy động vốn qua cổ phiếu khó hơn. CafeF ghi 7 thương vụ chào bán lần đầu trong năm, hầu hết đang giao dịch dưới giá chào bán.",
     "huongLoi": [
@@ -400,7 +404,7 @@ window.TNO = {
     "coHoi": "Nhờ AI làm một sổ chấm dự báo: ghi ngày, người nói, mức điểm và điều kiện; cuối tuần tự chấm đúng sai. Dùng được cả cho dự báo doanh thu của công ty."
    },
    "chuoi": [
-    "9/12 công ty chứng khoán coi vùng 1.600 là chỗ cản",
+    "9/12 công ty dè dặt với vùng 1.600 điểm",
     "Nếu đúng, bên mua có thể chưa chịu trả giá cao",
     "Thanh khoản trên sàn có thể tiếp tục thấp",
     "Doanh nghiệp định chào bán cổ phiếu có thể lùi lịch",
@@ -503,11 +507,11 @@ window.TNO = {
     "coHoi": "Làm một video AI ngắn giải thích ba đường đi của một dự luật Mỹ: ký, phủ quyết, để quá hạn. Cuối video gắn ví dụ dự luật chip này."
    },
    "chuoi": [
-    "Ông Trump nói không ký dự luật siết chip",
-    "Nếu dự luật thành luật, đám mây có thể bớt khách",
+    "Ông Trump không ký nhưng để dự luật chip đi tiếp",
+    "Quá hạn, dự luật có thể tự thành luật",
+    "Đám mây có thể phải xin phép, bớt khách Trung Quốc",
     "Công ty Trung Quốc có thể tìm chip trong nước",
-    "Đơn đặt chip nội địa có thể tăng",
-    "Nguồn bộ nhớ nội địa có thể thêm căng"
+    "Đơn đặt chip nội địa có thể tăng"
    ],
    "phien": "2026-12-28-07h",
    "lq": [
@@ -937,10 +941,6 @@ window.TNO = {
     {
      "id": "20261227-21h-04",
      "ly": "Công nghệ: cùng báo cáo VinVentures không thấy vòng gọi vốn giai đoạn đầu nào cùng mảng robot với VinRobotics ở Việt Nam (bài 27/12). Vốn giảm chung có thể khiến khoảng trống này lâu được lấp."
-    },
-    {
-     "id": "20261227-14h-06",
-     "ly": "Dòng vốn: tiền huy động từ lên sàn toàn cầu dồn một nửa vào Anthropic, SpaceX (bài 14h 27/12). Nếu nhà đầu tư tiếp tục dồn vào vài tên lớn, vòng gọi vốn nhỏ ở Việt Nam có thể khó hơn."
     }
    ],
    "tk": [
@@ -973,8 +973,7 @@ window.TNO = {
    ],
    "phien": "2026-12-28-07h",
    "lq": [
-    "20261227-21h-04",
-    "20261227-14h-06"
+    "20261227-21h-04"
    ]
   },
   {
@@ -1008,7 +1007,7 @@ window.TNO = {
     "Lương giữa của việc toàn thời gian ở Bắc Kinh, Thượng Hải, Hàng Châu, Thâm Quyến từ 12.500 xuống 11.500 NDT (Huxiu 06:02 28/12)",
     "Đây là lương ghi trên tin tuyển của một nền tảng, không phải lương thực nhận; việc cắt dựng lương 6.000–10.000 NDT cũng đã đòi biết viết Skill (Huxiu 06:02 28/12)"
    ],
-   "bc": "Nhóm viết bài theo dõi tin tuyển trên BOSS Zhipin ở bốn thành phố từ tháng 9 tới tháng 12. Hãng lớn đăng phần lớn vị trí trên trang riêng.",
+   "bc": "Nhóm viết bài theo dõi tin tuyển trên BOSS Zhipin ở bốn thành phố từ tháng 9 tới tháng 12. Hãng lớn đăng phần lớn vị trí trên trang riêng. Lương giữa của cả nhóm đạo diễn, biên đạo gần như đứng yên, từ 17.200 lên 17.500 NDT.",
    "cs": [
     {
      "ten": "Hãng phim Bắc Kinh, mức giữa",
@@ -1257,7 +1256,7 @@ window.TNO = {
      "Người chốt giá nhiên liệu dài hạn ở mức cao — thiệt nếu giá hạ"
     ],
     "dongTien": "Nếu giá dầu hạ theo dự báo thì tiền chi cho nhiên liệu có thể dành cho chỗ khác. Nếu gián đoạn nghiêm trọng thì tiền có thể chảy lại vào nhóm năng lượng.",
-    "coHoi": "Nhờ AI lập bảng phí giao hàng cho shop theo ba mức giá dầu, ghi rõ tới mức nào thì phải báo lại giá cho khách."
+    "coHoi": "Nhờ AI lập bảng phí giao hàng cho shop theo ba mức giá dầu, ghi rõ tới mức nào thì phải báo lại giá cho khách. Dùng làm bài thực hành trong buổi học AI cho chủ shop."
    },
    "chuoi": [
     "EIA dự báo Brent 2027 còn 85 USD/thùng",
@@ -1278,7 +1277,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: theo VnExpress, vàng 2027 có thể ở 3.800 USD nếu AI đẩy kinh tế, 5.500 USD nếu bong bóng AI vỡ",
    "tieuDeNgan": "Cập nhật: VnExpress nêu hai tình huống AI cho giá vàng 2027",
    "phuDe": "Dự báo vàng 2027 nay gắn với câu hỏi AI có làm ra tăng trưởng thật hay không.",
-   "tomTat": "VnExpress (dẫn Kitco) nêu: AI giúp kinh tế tăng vượt kỳ vọng thì vàng có thể về 3.800 USD; bong bóng AI vỡ và Fed buộc hạ lãi suất thì có thể lên 5.500 USD.",
+   "tomTat": "VnExpress nêu: AI giúp kinh tế tăng vượt kỳ vọng thì vàng có thể về 3.800 USD; bong bóng AI vỡ và Fed buộc hạ lãi suất thì có thể lên 5.500 USD.",
    "vung": "qt",
    "chuDe": [
     "tai-chinh"
@@ -1345,7 +1344,7 @@ window.TNO = {
    ],
    "coHoi": null,
    "cauHoi": {
-    "xayRa": "VnExpress dẫn Kitco nêu hai tình huống AI cho vàng: AI đẩy kinh tế thì vàng có thể về 3.800 USD; bong bóng vỡ và Fed buộc hạ lãi suất thì có thể lên 5.500 USD.",
+    "xayRa": "VnExpress nêu hai tình huống AI cho vàng: AI đẩy kinh tế thì vàng có thể về 3.800 USD; bong bóng vỡ và Fed buộc hạ lãi suất thì có thể lên 5.500 USD.",
     "taiSao": "Heraeus cho rằng đầu năm lợi suất thực còn cao; về cuối năm lạm phát dịu và Fed bớt siết có thể kéo người mua trở lại. Ngân hàng trung ương vẫn mua vào.",
     "kinhTe": "Hai tình huống cho thấy đầu tư AI đã thành một biến mà thị trường tài sản theo dõi. Nếu bong bóng vỡ, tác động có thể lan sang đơn hàng công nghệ.",
     "huongLoi": [
@@ -1359,10 +1358,10 @@ window.TNO = {
     "coHoi": "Làm một video AI ngắn kể hai tình huống bằng hai cảnh, ghi rõ trên hình đây là dự báo, không phải lời khuyên đầu tư."
    },
    "chuoi": [
-    "VnExpress nêu hai tình huống AI cho vàng 2027",
-    "Nếu bong bóng AI vỡ, hãng công nghệ có thể giảm chi",
-    "Đơn đặt chip, máy chủ có thể giảm",
-    "Xuất khẩu linh kiện điện tử Việt Nam có thể giảm"
+    "Wells Fargo dự báo vàng 4.300–4.500 USD cuối 2027",
+    "Nếu đúng, tiệm vàng có thể cần thêm vốn giữ hàng",
+    "Nhu cầu vay ngắn hạn của tiệm có thể tăng",
+    "Tiệm có thể nới chênh lệch mua bán"
    ],
    "phien": "2026-12-28-07h",
    "lq": [
@@ -1396,7 +1395,7 @@ window.TNO = {
    "dk": [
     "Sau 11 tháng năm 2026, hơn 140.000 quán trà sữa đóng cửa, số quán giảm ròng 52.000; bài không nêu nơi thống kê (Huxiu 19:28 27/12)",
     "Mixue nửa đầu 2026: doanh thu 15,2 tỷ NDT, chỉ tăng 2,3%; lãi 2,319 tỷ NDT, giảm 14,7% so cùng kỳ (Huxiu 19:28 27/12)",
-    "Guming bán cơm nắm lươn 5,9 NDT cho bữa sáng; kem kiểu Ý 18–24 NDT cho buổi chiều, bia tươi cho buổi tối (Huxiu 19:28 27/12)",
+    "Mỗi món thêm nhắm một khung giờ: cơm nắm lươn 5,9 NDT của Guming cho bữa sáng; kem kiểu Ý 18–24 NDT cho buổi chiều, bài không ghi của chuỗi nào; bia tươi cho buổi tối (Huxiu 19:28 27/12)",
     "Bốn chuỗi có khoảng 30.000 quán bán cà phê, riêng Guming khoảng 13.500 quán, tức 94% (Huxiu 19:28 27/12)",
     "Không phải món nào cũng thắng: suất sáng 7,9 NDT của Mixue bị gỡ sau thời gian ngắn (Huxiu 19:28 27/12)"
    ],
@@ -1589,7 +1588,7 @@ window.TNO = {
     "Xerox"
    ],
    "nguon": "huxiu",
-   "thoiGian": "2026-12-28T05:31:00+07:00",
+   "thoiGian": "2026-12-27T22:33:00+07:00",
    "tuBanTin": "ai-tq",
    "anh": null,
    "dk": [
@@ -1597,7 +1596,7 @@ window.TNO = {
     "Kodak ngày 8/12 công bố làm lại vi phim (phim chụp thu nhỏ tài liệu), định bán toàn cầu trong 2027; Fujifilm đầu tư khoảng 10 tỷ yên nâng công suất băng từ (Huxiu 17:09 27/12)",
     "Cổ phiếu Xerox tăng 138% trong 6 phiên, có công của bên bán khống phải mua lại (47,5% cổ phiếu tự do đang bị bán khống) (Huxiu 17:09 27/12)",
     "Xerox quý 3 doanh thu giảm 4,7% so cùng kỳ, lỗ ròng 1,015 tỷ USD, chịu ảnh hưởng khoản ghi giảm lợi thế thương mại (Huxiu 17:09 27/12)",
-    "Vụ tin tặc dùng AI đánh đơn vị thanh toán Trung Quốc: đợt gần nhất tối 24/12, hơn 50 đơn vị bị xâm nhập, một nơi mất hàng triệu NDT; tin máy viết, chưa đối chiếu nguồn gốc (Ebrun Go 05:31 28/12)"
+    "Đêm 24/12, tin tặc dùng AI vào hơn 50 công ty thanh toán Trung Quốc, một công ty mất hàng triệu tệ; hãng phần mềm Kingdee khuyên tạm ngừng thanh toán nối thẳng với ngân hàng (VnExpress dẫn Reuters, Bloomberg 22:33 27/12)"
    ],
    "bc": "Năm 2022, một bệnh viện ở Osaka mất cả hệ thống lẫn bản sao tại chỗ; nhờ băng từ cất nơi khác, họ xem lại bệnh án sau 10 ngày, khôi phục toàn bộ mất 73 ngày. Tháng 12, cơ quan an ninh mạng Canada khuyên người dân in sẵn thông tin ngân hàng, bảo hiểm, hóa đơn.",
    "cs": [
@@ -1635,9 +1634,9 @@ window.TNO = {
      "url": "https://m.huxiu.com/article/4917409.html"
     },
     {
-     "nguon": "ebrun",
-     "tieuDe": "Tin tặc dùng AI đánh đơn vị thanh toán Trung Quốc (tin nhanh Ebrun Go)",
-     "url": "https://www.ebrun.com/ebrungo/zb/733478.shtml"
+     "nguon": "vnexpress",
+     "tieuDe": "Hacker dùng AI thao túng lệnh chuyển tiền tại 50 công ty thanh toán Trung Quốc",
+     "url": "https://vnexpress.net/hacker-dung-ai-thao-tung-lenh-chuyen-tien-tai-50-cong-ty-thanh-toan-trung-quoc-5160741.html"
     }
    ],
    "coHoi": "co-ban-sao-roi-mang",
@@ -31724,7 +31723,7 @@ window.TNO = {
     "Bán thêm"
    ],
    "ngan": "Tìm giờ vắng, thêm một món dùng lại nguyên liệu",
-   "bangChung": "Guming bán cơm nắm 5,9 NDT cho bữa sáng, kem 18–24 NDT cho buổi chiều; suất sáng 7,9 NDT của Mixue thì bị gỡ (Huxiu 19:28 27/12).",
+   "bangChung": "Guming bán cơm nắm lươn 5,9 NDT cho bữa sáng; suất sáng 7,9 NDT của Mixue thì bị gỡ sau thời gian ngắn (Huxiu 19:28 27/12).",
    "hanhDong": "Trong tháng: thử với một học viên có quán",
    "buoc": [
     [
@@ -32124,8 +32123,8 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: 9/12 công ty chứng khoán coi vùng 1.600 điểm là chỗ cản; hôm nay 299 mã HNX sang HOSE",
-   "tomTat": "Trong 12 công ty chứng khoán Vietstock tổng hợp, 9 coi vùng quanh 1.600 điểm là chỗ cản nếu thị trường hồi. Ngày 28/12, 299 mã HNX bắt đầu giao dịch trên HOSE.",
+   "tieuDe": "Cập nhật: 9/12 công ty chứng khoán coi vùng 1.600 điểm là chỗ cản hoặc nơi giảm tỷ trọng; 299 mã HNX sang HOSE",
+   "tomTat": "Trong 12 công ty chứng khoán Vietstock tổng hợp, 9 coi vùng quanh 1.600 điểm là chỗ cản hoặc nơi nên giảm tỷ trọng nếu thị trường hồi. Ngày 28/12, 299 mã HNX bắt đầu giao dịch trên HOSE.",
    "noiDung": "Dữ kiện:\n- Nếu thị trường hồi, 9 trong 12 công ty mà Vietstock tổng hợp coi vùng quanh 1.600 điểm là chỗ cản hoặc nơi nên giảm tỷ trọng (Vietstock 20:32 27/12)\n- ACBS nghĩ nhiều khả năng VN-Index đi trong vùng 1.530–1.600 điểm (Tin nhanh CK 22:49 27/12)\n- 299 mã chuyển sàn chiếm hơn 42% số mã nhưng chỉ khoảng 5% vốn hóa của hai sở (Vietstock 20:32 27/12)\n- Từ ngày nâng hạng 21/9, khối ngoại bán ròng thêm 47.000 tỷ đồng, khoảng 1,8 tỷ USD (CafeF 00:01 28/12)\n- 3/4 số cổ phiếu niêm yết giảm giá trong năm, gần 60% giảm sâu hơn VN-Index (CafeF 00:01 28/12)\n\nGóc nhìn: Đây là nhận định có điều kiện của các công ty chứng khoán, không phải lời hứa về giá. Nên ghi lại từng dự báo để cuối tuần đối chiếu.",
    "tao": 1798417504000,
    "baiId": "20261228-07h-01"
@@ -32245,7 +32244,7 @@ window.TNO = {
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: theo VnExpress, vàng 2027 có thể ở 3.800 USD nếu AI đẩy kinh tế, 5.500 USD nếu bong bóng AI vỡ",
-   "tomTat": "VnExpress (dẫn Kitco) nêu: AI giúp kinh tế tăng vượt kỳ vọng thì vàng có thể về 3.800 USD; bong bóng AI vỡ và Fed buộc hạ lãi suất thì có thể lên 5.500 USD.",
+   "tomTat": "VnExpress nêu: AI giúp kinh tế tăng vượt kỳ vọng thì vàng có thể về 3.800 USD; bong bóng AI vỡ và Fed buộc hạ lãi suất thì có thể lên 5.500 USD.",
    "noiDung": "Dữ kiện:\n- Theo VnExpress, AI giúp kinh tế tăng vượt kỳ vọng thì vàng có thể về 3.800 USD; bong bóng AI vỡ và Fed buộc hạ lãi suất thì có thể lên 5.500 USD (VnExpress dẫn Kitco 05:46 28/12)\n- Wells Fargo dự báo 4.300–4.500 USD cuối 2027, cao hơn hiện nay gần 20% (VnExpress dẫn Kitco 05:46 28/12)\n- State Street đặt 65% khả năng 4.500–5.000 USD trong sáu tháng cuối năm; số này khác mức web đăng 22/12, có thể khác kỳ dự báo (VnExpress dẫn Kitco 05:46 28/12)\n- Bà Ewa Manthey (ING) nghĩ khả năng vàng trở lại đỉnh lịch sử của năm 2026 là không cao (VietNamNet 06:00 28/12)\n- Sáng 28/12 vàng miếng SJC 131,5–135,5 triệu đồng/lượng, không đổi (CafeF 01:03 28/12)\n\nGóc nhìn: Đây là hai kịch bản có điều kiện, không phải giá hẹn trước. Nên đọc điều kiện trước khi đọc con số.",
    "tao": 1798417504000,
    "baiId": "20261228-07h-11"
@@ -32258,7 +32257,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Theo bài trên Huxiu, hơn 140.000 quán trà sữa Trung Quốc đóng trong 11 tháng; chuỗi lớn bán thêm món",
    "tomTat": "Sau 11 tháng, hơn 140.000 quán đóng, số quán giảm ròng 52.000; bài không nêu nơi thống kê. Các chuỗi lớn thêm món cho từng khung giờ trong quán cũ.",
-   "noiDung": "Dữ kiện:\n- Sau 11 tháng năm 2026, hơn 140.000 quán trà sữa đóng cửa, số quán giảm ròng 52.000; bài không nêu nơi thống kê (Huxiu 19:28 27/12)\n- Mixue nửa đầu 2026: doanh thu 15,2 tỷ NDT, chỉ tăng 2,3%; lãi 2,319 tỷ NDT, giảm 14,7% so cùng kỳ (Huxiu 19:28 27/12)\n- Guming bán cơm nắm lươn 5,9 NDT cho bữa sáng; kem kiểu Ý 18–24 NDT cho buổi chiều, bia tươi cho buổi tối (Huxiu 19:28 27/12)\n- Bốn chuỗi có khoảng 30.000 quán bán cà phê, riêng Guming khoảng 13.500 quán, tức 94% (Huxiu 19:28 27/12)\n- Không phải món nào cũng thắng: suất sáng 7,9 NDT của Mixue bị gỡ sau thời gian ngắn (Huxiu 19:28 27/12)\n\nGóc nhìn: Trước khi mở thêm điểm, hãy xem quán cũ còn giờ nào trống. Thêm món nên dùng lại được nguyên liệu đang có.",
+   "noiDung": "Dữ kiện:\n- Sau 11 tháng năm 2026, hơn 140.000 quán trà sữa đóng cửa, số quán giảm ròng 52.000; bài không nêu nơi thống kê (Huxiu 19:28 27/12)\n- Mixue nửa đầu 2026: doanh thu 15,2 tỷ NDT, chỉ tăng 2,3%; lãi 2,319 tỷ NDT, giảm 14,7% so cùng kỳ (Huxiu 19:28 27/12)\n- Mỗi món thêm nhắm một khung giờ: cơm nắm lươn 5,9 NDT của Guming cho bữa sáng; kem kiểu Ý 18–24 NDT cho buổi chiều, bài không ghi của chuỗi nào; bia tươi cho buổi tối (Huxiu 19:28 27/12)\n- Bốn chuỗi có khoảng 30.000 quán bán cà phê, riêng Guming khoảng 13.500 quán, tức 94% (Huxiu 19:28 27/12)\n- Không phải món nào cũng thắng: suất sáng 7,9 NDT của Mixue bị gỡ sau thời gian ngắn (Huxiu 19:28 27/12)\n\nGóc nhìn: Trước khi mở thêm điểm, hãy xem quán cũ còn giờ nào trống. Thêm món nên dùng lại được nguyên liệu đang có.",
    "tao": 1798417504000,
    "baiId": "20261228-07h-12"
   },
@@ -32282,7 +32281,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Lo tin tặc dùng AI, doanh nghiệp Mỹ quay lại giấy và bản sao rời mạng; Kodak làm lại vi phim",
    "tomTat": "Mã độc tống tiền giờ khóa cả bản sao lưu nối mạng. Doanh nghiệp Mỹ bắt đầu in giấy tờ quan trọng, giữ bản sao rời mạng; Kodak làm lại vi phim.",
-   "noiDung": "Dữ kiện:\n- CrowdStrike cho biết số vụ xâm nhập có AI hỗ trợ mà hãng ghi nhận trong tháng 11 gấp 91 lần tháng 7 (Huxiu 17:09 27/12)\n- Kodak ngày 8/12 công bố làm lại vi phim (phim chụp thu nhỏ tài liệu), định bán toàn cầu trong 2027; Fujifilm đầu tư khoảng 10 tỷ yên nâng công suất băng từ (Huxiu 17:09 27/12)\n- Cổ phiếu Xerox tăng 138% trong 6 phiên, có công của bên bán khống phải mua lại (47,5% cổ phiếu tự do đang bị bán khống) (Huxiu 17:09 27/12)\n- Xerox quý 3 doanh thu giảm 4,7% so cùng kỳ, lỗ ròng 1,015 tỷ USD, chịu ảnh hưởng khoản ghi giảm lợi thế thương mại (Huxiu 17:09 27/12)\n- Vụ tin tặc dùng AI đánh đơn vị thanh toán Trung Quốc: đợt gần nhất tối 24/12, hơn 50 đơn vị bị xâm nhập, một nơi mất hàng triệu NDT; tin máy viết, chưa đối chiếu nguồn gốc (Ebrun Go 05:31 28/12)\n\nGóc nhìn: Đáng làm ngay: có một bản sao rút khỏi mạng và thử mở lại nó. Đừng nhìn giá cổ phiếu mà nghĩ nghề giấy đã hồi.",
+   "noiDung": "Dữ kiện:\n- CrowdStrike cho biết số vụ xâm nhập có AI hỗ trợ mà hãng ghi nhận trong tháng 11 gấp 91 lần tháng 7 (Huxiu 17:09 27/12)\n- Kodak ngày 8/12 công bố làm lại vi phim (phim chụp thu nhỏ tài liệu), định bán toàn cầu trong 2027; Fujifilm đầu tư khoảng 10 tỷ yên nâng công suất băng từ (Huxiu 17:09 27/12)\n- Cổ phiếu Xerox tăng 138% trong 6 phiên, có công của bên bán khống phải mua lại (47,5% cổ phiếu tự do đang bị bán khống) (Huxiu 17:09 27/12)\n- Xerox quý 3 doanh thu giảm 4,7% so cùng kỳ, lỗ ròng 1,015 tỷ USD, chịu ảnh hưởng khoản ghi giảm lợi thế thương mại (Huxiu 17:09 27/12)\n- Đêm 24/12, tin tặc dùng AI vào hơn 50 công ty thanh toán Trung Quốc, một công ty mất hàng triệu tệ; hãng phần mềm Kingdee khuyên tạm ngừng thanh toán nối thẳng với ngân hàng (VnExpress dẫn Reuters, Bloomberg 22:33 27/12)\n\nGóc nhìn: Đáng làm ngay: có một bản sao rút khỏi mạng và thử mở lại nó. Đừng nhìn giá cổ phiếu mà nghĩ nghề giấy đã hồi.",
    "tao": 1798417504000,
    "baiId": "20261228-07h-14"
   },
@@ -32730,7 +32729,7 @@ window.TNO = {
   {
    "id": "n2",
    "icon": "chart",
-   "text": "Cập nhật: 9/12 công ty chứng khoán coi vùng 1.600 điểm là chỗ cản",
+   "text": "9/12 công ty chứng khoán: vùng 1.600 là chỗ cản hoặc nơi giảm tỷ trọng",
    "link": "bai-viet.html?id=20261228-07h-01",
    "thoiGian": "2026-12-28T00:01:00+07:00"
   },
