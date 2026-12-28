@@ -262,7 +262,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Dòng vốn: theo báo chí, DeepSeek định lên sàn với giá khoảng 250 lần doanh thu. Nếu nỗi lo Mỹ siết chip AI kéo dài, nhà đầu tư có thể khó nhận mức giá đó.",
+       "t": "Dòng vốn: theo báo chí, DeepSeek định lên sàn Thượng Hải với giá khoảng 250 lần doanh thu. Thượng Hải hôm nay chỉ giảm 0,11%; nếu nỗi lo siết chip AI lan tới, nhà đầu tư có thể khó nhận mức giá đó.",
        "id": "20261228-21h-10"
       },
       {
@@ -270,7 +270,7 @@ window.TNO = {
        "id": "20261228-21h-07"
       },
       {
-       "t": "Chi phí bảo mật: AI đã tìm ra điểm yếu ở một số hệ mật mã. Nếu tìm thêm, sàn tài sản mã hóa như SCEX có thể phải chi nhiều hơn.",
+       "t": "Chi phí bảo mật: OpenAI và Anthropic thừa nhận mô hình chưa công bố của họ tìm ra điểm yếu ở một số hệ mật mã. Nếu tìm thêm, sàn tài sản mã hóa có thể phải chi nhiều hơn.",
        "id": "20261228-21h-13"
       }
      ]
@@ -413,7 +413,7 @@ window.TNO = {
     "taiSao": "VnExpress coi tâm lý là nguyên nhân chính: người có cổ phiếu chấp nhận hạ giá để thoát, người giữ tiền đứng ngoài. SHS nhắc thêm áp lực dừng lỗ, giải chấp (bán bắt buộc để thu hồi nợ vay) tăng vào cuối năm.",
     "kinhTe": "Giá trị tài sản của người giữ cổ phiếu giảm. Người vay mua cổ phiếu chịu sức ép lớn nhất, và sức mua của thị trường có thể yếu đi trong vài phiên.",
     "huongLoi": [
-     "Nhóm doanh nghiệp ít nợ vay — đỡ chịu sức ép khi vốn khó hơn"
+     "Ngân hàng nhận tiền gửi — tiền tạm rời cổ phiếu có thể về kênh tiết kiệm"
     ],
     "batLoi": [
      "Công ty chứng khoán — cho vay mua cổ phiếu có thể phải thu hẹp",
@@ -695,20 +695,20 @@ window.TNO = {
     "taiSao": "Theo Tin nhanh CK, Hàn Quốc và Hồng Kông giảm do lo Mỹ siết bán chip AI cho Trung Quốc và lo Bắc Kinh có thể trả đũa. Nhật thiếu tin dẫn dắt vì nhiều thị trường còn nghỉ lễ.",
     "kinhTe": "Nhóm chip và công nghệ châu Á chịu ép trước. Trung Quốc thêm một điểm yếu: lợi nhuận công nghiệp tăng chậm hẳn, đầu tư trực tiếp nước ngoài 11 tháng giảm 4,6%.",
     "huongLoi": [
-     "Nhóm ít dính tới chip – chịu ít sức ép hơn từ tin này"
+     "Hãng chip nội địa Trung Quốc — có thể thêm đơn nếu chip Mỹ bị siết"
     ],
     "batLoi": [
      "Cổ phiếu chip Hàn Quốc, Hồng Kông – lo bị hạn chế bán hàng",
      "Doanh nghiệp công nghệ phụ thuộc chuỗi Mỹ – Trung – rủi ro trả đũa"
     ],
     "dongTien": "Nếu lo ngại siết chip kéo dài thì tiền có thể tạm đứng ngoài nhóm chip. Nếu hai bên hạ giọng thì dòng tiền có thể quay lại.",
-    "coHoi": "Soạn ca thực hành: dùng AI xếp dòng thời gian chuyện chip Mỹ – Trung từ 21/12, rồi chỉ ra chỗ các bài nói ngược nhau."
+    "coHoi": "Làm ca thực hành AI cho chủ doanh nghiệp: liệt kê máy tính, linh kiện điện tử sắp mua, nhờ AI soạn năm câu hỏi gửi nhà cung cấp về giá và hạn giao."
    },
    "chuoi": [
     "KOSPI, Hang Seng giảm vì lo Mỹ siết chip AI",
     "Nhà đầu tư có thể bớt giữ cổ phiếu chip",
-    "Tiền có thể tạm đứng ngoài nhóm này",
-    "Thanh khoản nhóm chip vài phiên tới có thể mỏng"
+    "Người mua lại có thể đòi giá thấp hơn",
+    "Cổ phiếu chip vài phiên tới có thể khớp ít lệnh hơn"
    ],
    "capNhat": false,
    "phien": "2026-12-28-21h",
@@ -1105,9 +1105,9 @@ window.TNO = {
     "59% giá trị trái phiếu bất động sản phát hành 2026 có lãi thả nổi hoặc kết hợp, 2025 là 33%, theo Guotai Haitong Việt Nam (Tin nhanh CK 16:08 28/12)",
     "Vinhomes, CII, Thái An, Roman E&C phát hành tháng 12 với lãi 11,5–12,5%/năm; một số trái phiếu đã chỉnh lãi lên 14–16% (Tin nhanh CK 16:08 28/12)",
     "Phát hành mới của nhóm bất động sản từ 60.000 tỷ tháng 6 còn 4.900 tỷ tháng 11 (Tin nhanh CK 16:08 28/12)",
-    "Gốc trái phiếu bất động sản đáo hạn 2027 là 140.800 tỷ; các nguồn đếm khác nhau, có bài trước ghi khoảng 114.600 tỷ (Tin nhanh CK 16:08 28/12)"
+    "Gốc trái phiếu bất động sản đáo hạn 2027 là 140.800 tỷ đồng, tăng 33,5% (Tin nhanh CK 16:08 28/12)"
    ],
-   "bc": "Số đáo hạn 2027 lệch giữa các nguồn: bài web ngày 22/12 dẫn OCBS với mức thấp hơn. Lô Roman E&C lãi 12,5% đã đăng ngày 27/12. Chiều ngược: lãi phát hành bình quân nhóm bất động sản hạ từ 12,5% tháng 10 xuống 11,8% tháng 11.",
+   "bc": "Số đáo hạn 2027 lệch giữa các nguồn: bản tin tối 26/12 ghi khoảng 114.600 tỷ, bài web ngày 22/12 dẫn OCBS với mức thấp hơn nữa. Lô Roman E&C lãi 12,5% đã đăng ngày 27/12. Chiều ngược: lãi phát hành bình quân nhóm bất động sản hạ từ 12,5% tháng 10 xuống 11,8% tháng 11.",
    "cs": [
     {
      "ten": "Tỷ trọng lãi thả nổi, kết hợp",
@@ -1328,9 +1328,9 @@ window.TNO = {
     "tomTat": "Theo JobOKO, năm 2025 khoảng 13.000 vị trí ở Việt Nam cần tiếng Trung, tăng gần 50% so năm trước. Cùng kinh nghiệm, cùng việc, lương cao hơn khoảng 20%. Khách Trung Quốc đại lục đạt khoảng 5,3 triệu lượt.",
     "dangQuanTam": "Tiếng Trung đang gắn với cả việc làm, nhập hàng lẫn du lịch. Theo quan sát của tác giả, thực đơn ở Đà Nẵng, Nha Trang lại ít có thứ tiếng này.",
     "moHinh": [
-     "Bán máy móc thẳng vào nhà máy",
-     "Chuỗi trà Mixue mở quán",
-     "Tuyển người biết tiếng Trung"
+     "Bán máy móc cho nhà máy",
+     "Bán linh kiện, nguyên liệu",
+     "Mở chuỗi quán trà Mixue"
     ],
     "vietNam": "Việc thử: dùng AI soạn thực đơn và một bài quảng cáo tiếng Trung cho một quán ở Đà Nẵng hoặc Nha Trang, nhờ người biết tiếng soát, rồi đếm lượt khách hỏi trong hai tuần. Trên biển hiệu, chữ nước ngoài không quá ba phần tư cỡ chữ Việt và đặt bên dưới.",
     "ruiRo": "Bản dịch sai tên món có thể làm khách phật lòng. Quan sát về thực đơn là cảm nhận cá nhân, chưa phải khảo sát. Hai tuần ở một quán chưa đủ để kết luận cho cả thành phố.",
@@ -1470,8 +1470,8 @@ window.TNO = {
    "id": "20261228-21h-13",
    "loai": "phan-tich",
    "noiBat": false,
-   "tieuDe": "Google chặn Gemini giúp phá mật mã; bản khóa của Claude từng từ chối 22 trên 49 đề toán của MathArena",
-   "tieuDeNgan": "Google chặn Gemini giúp phá mật mã",
+   "tieuDe": "Cập nhật: Google chặn Gemini giúp phá mật mã; Claude từng từ chối 22 trên 49 đề toán của MathArena",
+   "tieuDeNgan": "Cập nhật: Google chặn Gemini giúp phá mật mã",
    "phuDe": "Lớp chặn an toàn mới có thể từ chối nhầm việc bình thường, doanh nghiệp dùng AI cần biết trước.",
    "tomTat": "Ngày 27/12, Google đặt lớp chặn để Gemini 4 Carbon và Neon từ chối giúp phá mật mã. Trong phép thử riêng, Claude Opus 5.6 từ chối 22 trên 49 đề toán của MathArena.",
    "vung": "qt",
@@ -1496,7 +1496,7 @@ window.TNO = {
     "Thư ngỏ của giới mật mã gửi OpenAI và Anthropic nay có 347 chữ ký (QbitAI 14:32 28/12)",
     "Khi bị chặn, cuộc trò chuyện có thể tự chuyển từ Opus 5.6 về bản cũ hơn là 5.5 (QbitAI 14:32 28/12)"
    ],
-   "bc": "Ngày 5/12, OpenAI và Anthropic thừa nhận mô hình chưa công bố của họ tìm ra điểm yếu toán học ở một số hệ mật mã đang dùng. Trong khoảng một tháng, Anthropic, OpenAI rồi Google lần lượt đặt lớp chặn.",
+   "bc": "Ngày 5/12, OpenAI và Anthropic thừa nhận mô hình chưa công bố của họ tìm ra điểm yếu toán học ở một số hệ mật mã đang dùng. Trong khoảng một tháng, Anthropic, OpenAI rồi Google lần lượt đặt lớp chặn. Chuyện mô hình của hai hãng này đã đăng ngày 6/12; phần mới là lớp chặn của Google và phép thử của MathArena.",
    "cs": [
     {
      "ten": "Đề toán Claude Opus 5.6 từ chối",
@@ -1554,7 +1554,7 @@ window.TNO = {
     "Họ có thể chuyển sang mô hình mở",
     "Dịch vụ chạy mô hình mở có thể thêm khách"
    ],
-   "capNhat": false,
+   "capNhat": true,
    "phien": "2026-12-28-21h",
    "lq": [
     "20261228-21h-02",
@@ -1629,17 +1629,17 @@ window.TNO = {
     "dangQuanTam": "Một công ty livestream biến kinh nghiệm nội bộ thành sản phẩm để bán. Phó chủ tịch cấp cao Thôi Đông Thăng (崔东升) nói mục tiêu là sản phẩm chuẩn, dùng lại được ở quy mô lớn.",
     "moHinh": [
      "Bán công cụ cho thương hiệu",
-     "Bán cho công ty vận hành thuê",
-     "Làm lại mẫu quảng cáo chạy tốt",
-     "Ghép thương hiệu với người nổi tiếng"
+     "Bán cho công ty vận hành",
+     "Làm lại mẫu quảng cáo tốt",
+     "Ghép thương hiệu, người nổi tiếng"
     ],
     "vietNam": "Việc thử: dùng AI làm nội dung cho chính mình trong một tháng, ghi tỷ lệ bài do AI làm và kết quả, rồi lấy số đó mở đầu lời chào khách. Hợp với người làm dịch vụ nội dung, quảng cáo cho shop.",
     "ruiRo": "Mọi số do hãng tự công bố, chưa so được với công cụ khác. Tự làm cũng khó ở chỗ phải định nghĩa trước thế nào là bài do AI làm và đo kết quả bằng gì.",
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 90,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: AI, fanpage, video; chỗ khó là ghi số đều."
+      "gt": 75,
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: AI, fanpage, video đã có sẵn, còn phải ghi số đều mỗi tuần."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1653,7 +1653,7 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 75,
+      "gt": 70,
       "ly": "Làm được trong 1 tháng, cần học thêm một phần: cách đo để so bài AI với bài người làm."
      }
     ]
@@ -35597,7 +35597,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: theo Guotai Haitong, 59% trái phiếu bất động sản 2026 lãi thả nổi hoặc kết hợp, năm 2025 là 33%",
    "tomTat": "Theo Guotai Haitong Việt Nam, 59% giá trị trái phiếu bất động sản phát hành 2026 có lãi thả nổi hoặc kết hợp, năm 2025 là 33%.",
-   "noiDung": "Dữ kiện:\n- 59% giá trị trái phiếu bất động sản phát hành 2026 có lãi thả nổi hoặc kết hợp, 2025 là 33%, theo Guotai Haitong Việt Nam (Tin nhanh CK 16:08 28/12)\n- Vinhomes, CII, Thái An, Roman E&C phát hành tháng 12 với lãi 11,5–12,5%/năm; một số trái phiếu đã chỉnh lãi lên 14–16% (Tin nhanh CK 16:08 28/12)\n- Phát hành mới của nhóm bất động sản từ 60.000 tỷ tháng 6 còn 4.900 tỷ tháng 11 (Tin nhanh CK 16:08 28/12)\n- Gốc trái phiếu bất động sản đáo hạn 2027 là 140.800 tỷ; các nguồn đếm khác nhau, có bài trước ghi khoảng 114.600 tỷ (Tin nhanh CK 16:08 28/12)\n\nGóc nhìn: Ai đang vay lãi thả nổi nên tính sẵn mức trả khi lãi tăng, trước khi ngân hàng báo kỳ lãi mới.",
+   "noiDung": "Dữ kiện:\n- 59% giá trị trái phiếu bất động sản phát hành 2026 có lãi thả nổi hoặc kết hợp, 2025 là 33%, theo Guotai Haitong Việt Nam (Tin nhanh CK 16:08 28/12)\n- Vinhomes, CII, Thái An, Roman E&C phát hành tháng 12 với lãi 11,5–12,5%/năm; một số trái phiếu đã chỉnh lãi lên 14–16% (Tin nhanh CK 16:08 28/12)\n- Phát hành mới của nhóm bất động sản từ 60.000 tỷ tháng 6 còn 4.900 tỷ tháng 11 (Tin nhanh CK 16:08 28/12)\n- Gốc trái phiếu bất động sản đáo hạn 2027 là 140.800 tỷ đồng, tăng 33,5% (Tin nhanh CK 16:08 28/12)\n\nGóc nhìn: Ai đang vay lãi thả nổi nên tính sẵn mức trả khi lãi tăng, trước khi ngân hàng báo kỳ lãi mới.",
    "tao": 1798467927000,
    "baiId": "20261228-21h-09"
   },
@@ -35643,7 +35643,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Google chặn Gemini giúp phá mật mã; bản khóa của Claude từng từ chối 22 trên 49 đề toán của MathArena",
+   "tieuDe": "Cập nhật: Google chặn Gemini giúp phá mật mã; Claude từng từ chối 22 trên 49 đề toán của MathArena",
    "tomTat": "Ngày 27/12, Google đặt lớp chặn để Gemini 4 Carbon và Neon từ chối giúp phá mật mã. Trong phép thử riêng, Claude Opus 5.6 từ chối 22 trên 49 đề toán của MathArena.",
    "noiDung": "Dữ kiện:\n- Ngày 27/12, Google DeepMind đặt lớp chặn cho Gemini 4 Carbon và Neon để từ chối giúp phá mật mã; toán thông thường, viết và kiểm chứng minh, học mật mã theo giáo khoa vẫn dùng được (QbitAI 14:32 28/12)\n- MathArena thử Claude Opus 5.6 (không phải Gemini) với 49 đề toán: đúng 27 đề (55,1%), không sai đề nào, từ chối 22 đề (QbitAI 14:32 28/12)\n- Anthropic công bố chưa tới 0,1% phiên trò chuyện bị ảnh hưởng (QbitAI 14:32 28/12)\n- Thư ngỏ của giới mật mã gửi OpenAI và Anthropic nay có 347 chữ ký (QbitAI 14:32 28/12)\n- Khi bị chặn, cuộc trò chuyện có thể tự chuyển từ Opus 5.6 về bản cũ hơn là 5.5 (QbitAI 14:32 28/12)\n\nGóc nhìn: Đừng mặc định AI luôn trả lời bằng đúng bản đã chọn. Quy trình quan trọng cần ghi lại lúc bị từ chối hoặc đổi bản.",
    "tao": 1798467927000,
