@@ -2,17 +2,17 @@
  * DỮ LIỆU THẬT — Thiệp News OS
  * File do Tổng Biên Tập AI sinh tự động (.claude/skills/tong-bien-tap/scripts/xuat_ban.py).
  * ĐỪNG sửa tay: sửa file projects/tong-bien-tap/so-bai/<phiên>.json rồi chạy lại script.
- * Phiên mới nhất: 2026-12-28-14h · xuất bản 2026-12-28T14:25:32+07:00 · 340 bài trong 20 lần chạy.
+ * Phiên mới nhất: 2026-12-28-14h · xuất bản 2026-12-28T14:28:06+07:00 · 340 bài trong 20 lần chạy.
  */
 window.TNO = {
  "meta": {
-  "capNhat": "2026-12-28T14:25:32+07:00",
+  "capNhat": "2026-12-28T14:28:06+07:00",
   "phien": "2026-12-28-14h",
   "khung": "14h",
   "ngay": "2026-12-28",
   "soPhien": 20,
   "soBai": 340,
-  "phienBan": "2026-12-28-14h@2026-12-28T14:25:32+07:00"
+  "phienBan": "2026-12-28-14h@2026-12-28T14:28:06+07:00"
  },
  "nguon": {
   "cafebiz": {
@@ -208,7 +208,7 @@ window.TNO = {
     "OpenAI"
    ],
    "nguon": "tong-bien-tap",
-   "thoiGian": "2026-12-28T14:25:32+07:00",
+   "thoiGian": "2026-12-28T14:28:06+07:00",
    "tuBanTin": "ca-hai",
    "anh": null,
    "namCauHoi": [
@@ -287,7 +287,7 @@ window.TNO = {
        "id": "20261228-14h-12"
       },
       {
-       "t": "Rủi ro: hãng đồ uống Trung Quốc mua Dừa Gia Gia. Nhà vườn có thể thêm bên mua, cơ sở chế biến nhỏ có thể phải trả giá dừa cao hơn.",
+       "t": "Rủi ro: hãng đồ uống Trung Quốc Huanlejia mua đứt Dừa Gia Gia. Nếu hãng ưu tiên nguyên liệu cho mình, xưởng dừa nhỏ trong vùng có thể khó gom hàng hơn.",
        "id": "20261228-14h-10"
       }
      ]
@@ -718,9 +718,9 @@ window.TNO = {
    "id": "20261228-14h-05",
    "loai": "phan-tich",
    "noiBat": false,
-   "capNhat": false,
-   "tieuDe": "Ông Trump gọi Fed là \"kẻ thù lớn nhất\" của Mỹ; theo CNBC, lãi nợ công 1.050 tỷ USD là khoản chi thứ ba",
-   "tieuDeNgan": "Ông Trump gọi Fed là \"kẻ thù lớn nhất\" của Mỹ",
+   "capNhat": true,
+   "tieuDe": "Cập nhật: ông Trump gọi Fed là \"kẻ thù lớn nhất\"; theo CNBC, lãi nợ công Mỹ 1.050 tỷ USD, khoản chi thứ ba",
+   "tieuDeNgan": "Cập nhật: ông Trump gọi Fed là \"kẻ thù lớn nhất\" của Mỹ",
    "phuDe": "Lời ép Fed hạ lãi suất gay gắt hơn, trong khi chính giới chức Fed vẫn dự báo lãi còn tăng.",
    "tomTat": "Ngày 27/12, ông Trump viết rằng Mỹ phải có lãi suất thấp nhất thế giới. Fed vừa tăng lãi suất lần thứ hai trong năm; lãi suất hiện ở 4–4,25%.",
    "vung": "qt",
@@ -745,7 +745,7 @@ window.TNO = {
     "Giới chức Fed dự báo lãi suất 4,6% vào cuối 2027 (CafeBiz 10:52 28/12)",
     "Tiền trả lãi nợ công là 1.050 tỷ USD trong năm tài khóa 2026, đứng thứ ba sau An sinh xã hội và Medicare, theo CNBC (CafeBiz 10:52 28/12)"
    ],
-   "bc": "Web đã đăng ngày 19/12 việc ông Trump thất vọng với Chủ tịch Fed Warsh. Nhóm phân tích MUFG nói thị trường đặt 80% khả năng Fed tăng 0,25 điểm % ngày 27/1/2027 (Vietstock).",
+   "bc": "Ngày 19/12 web đã đăng việc ông Trump nói thất vọng với cách điều hành của ông Warsh; CafeBiz hôm nay vẫn viết ông chưa lần nào chỉ trích đích danh. MUFG nói thị trường đặt 80% khả năng Fed tăng 0,25 điểm % ngày 27/1/2027 (Vietstock).",
    "cs": [
     {
      "ten": "Lãi suất Fed",
@@ -798,7 +798,7 @@ window.TNO = {
    ],
    "coHoi": null,
    "cauHoi": {
-    "xayRa": "Ngày 27/12, ông Trump gọi Fed là \"kẻ thù lớn nhất\" và đòi Mỹ có lãi suất thấp nhất thế giới. Ông chưa chỉ trích đích danh Chủ tịch Kevin Warsh.",
+    "xayRa": "Ngày 27/12, ông Trump gọi Fed là \"kẻ thù lớn nhất\" và đòi Mỹ có lãi suất thấp nhất thế giới. Theo CafeBiz, bài viết không chỉ trích đích danh Chủ tịch Kevin Warsh.",
     "taiSao": "Fed vừa tăng lãi suất vì giá tiêu dùng PCE tăng 3,8% trong 12 tháng, gần gấp đôi mục tiêu 2%. Ông Trump viện tới tiền trả lãi nợ công để phản đối.",
     "kinhTe": "Nếu Fed nhượng bộ, nhà đầu tư có thể lo lạm phát và đòi lợi suất trái phiếu cao hơn. Khi đó tiền lãi nợ công Mỹ có thể nặng thêm.",
     "huongLoi": [
@@ -851,7 +851,7 @@ window.TNO = {
     "Theo báo Đệ Nhất Tài Kinh, tuần trước Kingdee đã báo gấp cho khách tắt máy chủ cổng nối phần mềm với ngân hàng và ngừng ra lệnh trả tiền từ phần mềm (36Kr khoảng 13:06 28/12)",
     "Theo một người trong Kingdee, vài khách lớn bị chuyển mất từ hàng triệu tới hàng chục triệu NDT; Kingdee và Yonyou chưa xác nhận (36Kr khoảng 13:06 28/12)",
     "Theo hãng bảo mật 360, hãng bán giải pháp chống tấn công, công cụ của nhóm tấn công đã nhắm hơn 700 tên miền doanh nghiệp, nhiều vụ chỉ mất khoảng 12 giờ từ dò tìm tới thử xong đường rút tiền (QbitAI 10:59 28/12)",
-    "Theo hãng bảo mật Qi An Xin, số ca xin ứng cứu trong hai tháng gần đây nhiều hơn cả nửa đầu năm, có hơn 40 bộ công cụ tấn công bằng AI đang hoạt động (36Kr khoảng 13:06 28/12)",
+    "Theo hãng bảo mật Qi An Xin, số ca xin ứng cứu trong hai tháng gần đây nhiều hơn cả nửa đầu năm, có hơn 40 bộ công cụ tấn công bằng AI đang hoạt động (nguồn: 36Kr, 28/12)",
     "Maybank Singapore có 138 khách bị chuyển tiền trái phép, tổng 227.000 SGD; bài không nói vụ này có dùng AI (Vietstock 12:55 28/12)"
    ],
    "bc": "Vụ tin tặc đánh vào cổng nối của hơn 50 đơn vị thanh toán đã đăng ngày 27/12. Phần mới là cảnh báo gấp của Kingdee, theo báo Đệ Nhất Tài Kinh.",
@@ -1287,21 +1287,21 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Hãng đồ uống Trung Quốc Huanlejia đã mua 100% Dừa Gia Gia ở Vĩnh Long với giá 2 tỷ đồng. Dừa Gia Gia lập tháng 4/2024.",
     "taiSao": "Theo bài, bên mua có được tư cách xuất khẩu sang Trung Quốc và kênh bán nguyên liệu dừa có sẵn, khỏi dựng lại từ đầu.",
-    "kinhTe": "Hãng nước ngoài có thể mua thẳng dừa tại vùng trồng. Nhà vườn có thể thêm một bên mua, còn cơ sở chế biến nhỏ có thể phải trả giá cao hơn.",
+    "kinhTe": "Đây là đổi chủ một bên mua đang có, chưa phải thêm người mua mới. Nếu hãng ưu tiên nguyên liệu cho mình, xưởng khác trong vùng có thể khó gom dừa hơn.",
     "huongLoi": [
-     "Nhà vườn trồng dừa — có thể thêm một bên mua"
+     "Nhà vườn trồng dừa — chỉ khi chủ mới mua nhiều hơn trước; bài chưa nói có mở rộng hay không"
     ],
     "batLoi": [
-     "Cơ sở chế biến dừa nhỏ — có thể phải cạnh tranh giá mua nguyên liệu"
+     "Xưởng chế biến dừa nhỏ — có thể phải cạnh tranh giá mua nguyên liệu"
     ],
     "dongTien": "Nếu thương vụ chạy tốt, vốn nước ngoài có thể tìm thêm doanh nghiệp chế biến nông sản có sẵn kênh xuất khẩu. Nếu nợ không được cơ cấu, bên sau có thể dè dặt hơn.",
     "coHoi": "Làm ca thực hành AI cho chủ doanh nghiệp: đưa bảng cân đối giả định có nợ trên 98% tài sản, nhờ AI soạn 10 câu phải hỏi trước khi mua lại."
    },
    "chuoi": [
     "Huanlejia mua 100% Dừa Gia Gia ở Vĩnh Long",
-    "Hãng có thể mua thẳng dừa tại vùng trồng",
-    "Nhà vườn có thể thêm một bên mua",
-    "Cơ sở chế biến nhỏ có thể phải trả giá cao hơn"
+    "Hãng có thể giữ nguồn dừa này cho mình trước",
+    "Xưởng dừa khác có thể khó gom nguyên liệu hơn",
+    "Họ có thể phải trả giá dừa cao hơn"
    ],
    "phien": "2026-12-28-14h",
    "lq": [
@@ -1491,8 +1491,8 @@ window.TNO = {
      },
      {
       "ten": "Khả năng tự động hóa",
-      "gt": 65,
-      "ly": "Tự động phần lớn, người chỉ duyệt: AI thay bối cảnh, người chụp ảnh thật và soát món."
+      "gt": 55,
+      "ly": "Chỉ tự động phần phụ, việc chính làm tay: AI thay bối cảnh, còn chụp món thật và soát ảnh là việc của người."
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
@@ -1584,7 +1584,7 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "Xuất khẩu phân bón Việt Nam ước đạt 1,42 tỷ USD năm 2026, tăng 69,1%, mức kỷ lục.",
     "taiSao": "Hiệp hội Phân bón nói nhu cầu ở ASEAN còn cao, trong khi urê và supe lân làm ra nhiều hơn mức trong nước dùng.",
-    "kinhTe": "Nhà máy NPK có thể chịu giá urê cao và phải tăng giá bán. Nông dân có thể bón ít hơn, đại lý có thể bán chậm hơn.",
+    "kinhTe": "Nếu urê tiếp tục xuất nhiều, nhà máy trộn NPK có thể mua nguyên liệu đắt hơn và phải tăng giá bán. MBS nêu lo ngại này cho một doanh nghiệp là Phân bón Bình Điền.",
     "huongLoi": [
      "Nhà máy urê, supe lân — thêm đầu ra, thuế xuất khẩu một số loại về 0%"
     ],
@@ -1596,10 +1596,10 @@ window.TNO = {
     "coHoi": "Viết kịch bản video AI ngắn cho đại lý vật tư nông nghiệp: vì sao giá phân trong nước đổi khi hàng xuất nhiều."
    },
    "chuoi": [
-    "MBS lưu ý nhà máy NPK có thể chịu giá urê cao",
-    "Nếu đúng, nhà máy có thể tăng giá phân NPK",
-    "Nông dân có thể bón ít hơn hoặc đổi loại",
-    "Đại lý vật tư có thể bán chậm hơn"
+    "Xuất khẩu phân bón 2026 ước tăng 69,1% về tiền",
+    "Urê còn lại cho trong nước có thể bớt dư",
+    "Nhà máy trộn NPK có thể mua urê đắt hơn",
+    "Giá phân NPK tới nông dân có thể tăng"
    ],
    "phien": "2026-12-28-14h",
    "lq": [
@@ -1763,7 +1763,7 @@ window.TNO = {
      "url": "https://www.qbitai.com/2026/12/519889.html"
     }
    ],
-   "coHoi": "co-tinh-tien-ai-theo-viec",
+   "coHoi": null,
    "baoCao": {
     "tomTat": "Salesforce đặt trần 100–1.000 USD tiền AI mỗi tháng, Meta dự định cấp hạn mức theo vị trí. Gartner dự báo bình quân 20% việc AI ngốn từ 80% tiền Token.",
     "dangQuanTam": "Tác tử AI chạy nhiều vòng cho một câu lệnh nên hóa đơn dễ phình. Tiền tiết kiệm từ mô hình rẻ cũng có thể quay lại thành công người sửa bài.",
@@ -22205,7 +22205,7 @@ window.TNO = {
      "url": "https://36kr.com/p/4124213974079110"
     }
    ],
-   "coHoi": null,
+   "coHoi": "co-mo-hinh-vua-du",
    "baoCao": {
     "tomTat": "Kimi K3.2 Flash giá 2 NDT mỗi triệu token (đơn vị đếm chữ của AI) đầu vào, 8 NDT đầu ra. Theo ví dụ giả định, khách đổi từ bản cao cấp mỗi năm bớt 62.050 NDT, từ hơn 70.000 xuống hơn 10.000 NDT.",
     "dangQuanTam": "Giá rẻ tác động ngược nhau theo cách bán. Gói thuê bao cố định có thể lãi hơn khi chuyển việc dễ sang bản rẻ. Khách trả theo lượng dùng tự đổi sang bản rẻ thì doanh thu có thể giảm.",
@@ -33374,6 +33374,39 @@ window.TNO = {
  ],
  "coHoi": [
   {
+   "id": "co-mo-hinh-vua-du",
+   "ten": "Bài thực hành tính tiền AI theo từng việc",
+   "trangThai": "Đang lên",
+   "icon": "chart",
+   "anh": null,
+   "the": [
+    "Chi phí AI",
+    "Chủ doanh nghiệp"
+   ],
+   "ngan": "Ghi tiền AI và số phút người sửa của ba việc",
+   "bangChung": "Salesforce đặt trần 100–1.000 USD tiền AI mỗi tháng cho mỗi nhân viên từ tháng 11 (QbitAI 09:58 28/12).",
+   "hanhDong": "Tuần này: ghi sổ ba việc đang giao AI",
+   "buoc": [
+    [
+     "Bước 1",
+     "Chọn ba việc đang giao AI"
+    ],
+    [
+     "Bước 2",
+     "Ghi tiền AI và số phút người sửa cho từng việc"
+    ],
+    [
+     "Bước 3",
+     "Thử mô hình rẻ hơn cho việc dễ nhất rồi so lại"
+    ]
+   ],
+   "bai": [
+    "20261228-14h-15",
+    "20261224-07h-04"
+   ],
+   "capNhat": "2026-12-28T14:28:06+07:00"
+  },
+  {
    "id": "co-soat-bai-khong-ep-loi",
    "ten": "Buổi thực hành “cho AI được nói không có lỗi”",
    "trangThai": "Có tiềm năng",
@@ -33403,7 +33436,7 @@ window.TNO = {
    "bai": [
     "20261228-14h-16"
    ],
-   "capNhat": "2026-12-28T14:25:32+07:00"
+   "capNhat": "2026-12-28T14:28:06+07:00"
   },
   {
    "id": "co-bang-chung-lam-that",
@@ -33435,39 +33468,7 @@ window.TNO = {
    "bai": [
     "20261228-14h-11"
    ],
-   "capNhat": "2026-12-28T14:25:32+07:00"
-  },
-  {
-   "id": "co-tinh-tien-ai-theo-viec",
-   "ten": "Bài thực hành tính tiền AI theo từng việc",
-   "trangThai": "Đang lên",
-   "icon": "chart",
-   "anh": null,
-   "the": [
-    "Chi phí AI",
-    "Chủ doanh nghiệp"
-   ],
-   "ngan": "Ghi tiền AI và số phút người sửa của ba việc",
-   "bangChung": "Salesforce đặt trần 100–1.000 USD tiền AI mỗi tháng cho mỗi nhân viên từ tháng 11 (QbitAI 09:58 28/12).",
-   "hanhDong": "Tuần này: ghi sổ ba việc đang giao AI",
-   "buoc": [
-    [
-     "Bước 1",
-     "Chọn ba việc đang giao AI"
-    ],
-    [
-     "Bước 2",
-     "Ghi tiền AI và số phút người sửa cho từng việc"
-    ],
-    [
-     "Bước 3",
-     "Thử mô hình rẻ hơn cho việc dễ nhất rồi so lại"
-    ]
-   ],
-   "bai": [
-    "20261228-14h-15"
-   ],
-   "capNhat": "2026-12-28T14:25:32+07:00"
+   "capNhat": "2026-12-28T14:28:06+07:00"
   },
   {
    "id": "co-dong-goi-quy-tac-ai",
@@ -33836,7 +33837,7 @@ window.TNO = {
    "tieuDe": "Bản tin 14h 28/12: VN-Index sáng +1,2 điểm nhờ VIC; Trung Quốc xem xét dự thảo Luật AI đầu tiên, 81 điều",
    "tomTat": "Chốt sáng 28/12 VN-Index 1.574,34 điểm, 275 mã HOSE giảm. BSR ước lãi kỷ lục nhưng kế hoạch 2027 giảm 82%. Trung Quốc xem xét lần đầu dự thảo Luật AI.",
    "noiDung": "",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-00"
   },
   {
@@ -33848,7 +33849,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: sáng 28/12 VN-Index +1,2 điểm lên 1.574,34, riêng VIC góp 5,17; HOSE có 275 mã giảm",
    "tomTat": "Chốt phiên sáng 28/12, VN-Index ở 1.574,34 (+1,2 điểm), riêng VIC góp 5,17 điểm. HOSE có 145 mã tăng, 275 mã giảm; khớp lệnh khoảng 3.211 tỷ đồng.",
    "noiDung": "Dữ kiện:\n- Phiên sáng, chưa đóng cửa: VN-Index chốt sáng 1.574,34, tăng 1,2 điểm (+0,08%) (Tin nhanh Chứng khoán 11:10 28/12)\n- Riêng VIC góp 5,17 điểm vào VN-Index trong phiên sáng (nguồn: Vietstock, trưa 28/12)\n- HOSE có 145 mã tăng (13 mã trần) và 275 mã giảm (VnEconomy 12:14 28/12)\n- Khớp lệnh HOSE 3.210,8 tỷ đồng, thấp nhất trong ba phiên sáng gần đây (VnEconomy 12:14 28/12)\n- Khối ngoại mua ròng 31,5 tỷ đồng theo VnEconomy; Vietstock ghi 22,81 tỷ trên cả ba sàn, hai báo lệch nhau (VnEconomy 12:14 28/12)\n\nGóc nhìn: Đừng đọc sức khỏe thị trường qua một chỉ số. Bỏ phần của VIC thì VN-Index đã giảm gần 4 điểm, theo phép tính của bản tin nguồn.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-01"
   },
   {
@@ -33860,7 +33861,7 @@ window.TNO = {
    "tieuDe": "BSR ước lãi trước thuế gần 28.500 tỷ đồng năm 2026, kế hoạch 2027 chỉ 5.012 tỷ, giảm 82%",
    "tomTat": "BSR (chủ nhà máy Dung Quất) ước lãi trước thuế gần 28.500 tỷ đồng năm 2026, tăng 375%. Kế hoạch 2027 chỉ 5.012 tỷ đồng, giảm 82%.",
    "noiDung": "Dữ kiện:\n- BSR ước doanh thu hợp nhất 215.000 tỷ đồng, lãi trước thuế gần 28.500 tỷ đồng năm 2026, tăng 375% (VietnamBiz 07:29 28/12)\n- Quý IV ước lãi trước thuế 2.590 tỷ đồng, giảm 25% so với cùng kỳ (VietnamBiz 07:29 28/12)\n- Giá và chênh lệch giữa giá sản phẩm với giá dầu thô đóng góp khoảng 93% kết quả (VietnamBiz 07:29 28/12)\n- Kế hoạch 2027: lãi trước thuế 5.012 tỷ đồng, giảm 82%, đã được Petrovietnam chấp thuận (VietnamBiz 07:29 28/12)\n- Nhà máy Dung Quất dự kiến dừng 32 ngày trong năm 2027 để bảo dưỡng (VietnamBiz 07:29 28/12)\n\nGóc nhìn: Lãi nhờ giá tốt khó lặp lại. Khi lập kế hoạch, nên tách phần may mắn từ thị trường khỏi phần năng lực của mình.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-02"
   },
   {
@@ -33872,7 +33873,7 @@ window.TNO = {
    "tieuDe": "Trung Quốc đưa dự thảo Luật AI đầu tiên ra xem xét: 6 chương, 81 điều, quy định riêng cho \"AI then chốt\"",
    "tomTat": "Ngày 28/12, Ủy ban Thường vụ Quốc hội Trung Quốc xem xét lần đầu dự thảo Luật AI gồm 6 chương, 81 điều. Báo chưa đăng toàn văn, chưa nêu ngày thông qua.",
    "noiDung": "Dữ kiện:\n- Ngày 28/12, dự thảo Luật Trí tuệ nhân tạo được trình Ủy ban Thường vụ Quốc hội Trung Quốc khóa 14, kỳ họp thứ 26, xem xét lần đầu (36Kr khoảng 09:35 28/12)\n- Dự thảo có 6 chương, 81 điều, chia năm phần: yêu cầu chung, thúc đẩy phát triển, quản lý, hợp tác quốc tế, trách nhiệm pháp lý (36Kr khoảng 09:35 28/12)\n- Theo TechWeb trên Sina dẫn đài CCTV, ngoài 5 nguồn chính: dự thảo quản AI theo cấp, theo loại và có quy định riêng cho \"AI then chốt\"; bài không giải thích nhóm này gồm gì (nguồn: TechWeb, 28/12)\n- Bên không làm đủ nghĩa vụ an toàn, để xảy ra rủi ro hay hậu quả nặng sẽ phải chịu trách nhiệm pháp lý; bài không nêu mức phạt hay ngưỡng nào (36Kr khoảng 09:35 28/12)\n\nGóc nhìn: Chưa có toàn văn thì chỉ nên nói chắc hai điều: đây là lần xem xét đầu tiên, và dự thảo định quản AI theo cấp, theo loại.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-03"
   },
   {
@@ -33884,7 +33885,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: theo báo chí, mảng doanh nghiệp của OpenAI hụt 42% mục tiêu quý; có nơi vay thế chấp chip còn 3 năm",
    "tomTat": "Theo báo chí, mảng doanh nghiệp của OpenAI hụt tới 42% so với mục tiêu quý. Kỳ hạn vay thế chấp bằng chip từ thường 5 năm còn ngắn nhất 3 năm. OpenAI chưa xác nhận.",
    "noiDung": "Dữ kiện:\n- Theo báo chí, mảng doanh nghiệp của OpenAI hụt tới 42% so với mục tiêu quý; hãng chưa xác nhận số nội bộ này (Huxiu 09:50 28/12)\n- Theo Wall Street Journal, chưa đầy hai tuần sau khi GPT-6.2 ra mắt, ba khách lớn GitHub, Jane Street, OpenRouter chi cho mô hình này thấp hơn 95% so với đời trước ở cùng giai đoạn; OpenAI chưa phản hồi (Huxiu 09:50 28/12)\n- Theo báo chí, một số ngân hàng dè dặt mở rộng hạn mức, kỳ hạn vay thế chấp bằng chip rút từ thường là 5 năm xuống ngắn nhất 3 năm (Huxiu 09:50 28/12)\n- OpenAI đang được định giá khoảng 25 lần doanh thu quy năm, Anthropic lúc lên sàn khoảng 18,5 lần, theo bài trên Huxiu (Huxiu 09:50 28/12)\n- GPT-6.3 Astra ra ngày 11/12 giữ nguyên giá nhưng cho dùng gấp 3 lần để kéo khách cũ quay lại (Huxiu 09:50 28/12)\n\nGóc nhìn: Theo báo chí, ba khách lớn đã chi ít hẳn cho một mô hình khi nó kém đời trước. Quy trình làm cho khách nên đổi được mô hình AI, đừng khóa vào một hãng.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-04"
   },
   {
@@ -33893,10 +33894,10 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Ông Trump gọi Fed là \"kẻ thù lớn nhất\" của Mỹ; theo CNBC, lãi nợ công 1.050 tỷ USD là khoản chi thứ ba",
+   "tieuDe": "Cập nhật: ông Trump gọi Fed là \"kẻ thù lớn nhất\"; theo CNBC, lãi nợ công Mỹ 1.050 tỷ USD, khoản chi thứ ba",
    "tomTat": "Ngày 27/12, ông Trump viết rằng Mỹ phải có lãi suất thấp nhất thế giới. Fed vừa tăng lãi suất lần thứ hai trong năm; lãi suất hiện ở 4–4,25%.",
    "noiDung": "Dữ kiện:\n- Ngày 27/12, ông Trump viết trên Truth Social rằng Fed là \"kẻ thù lớn nhất\" của nước Mỹ, nguy hiểm hơn cả Trung Quốc và Nga (CafeBiz 10:52 28/12)\n- Cuộc họp 9/12: cả 12 thành viên bỏ phiếu đều đồng ý tăng lãi suất; lãi suất hiện khoảng 4–4,25% (CafeBiz 10:52 28/12)\n- Giới chức Fed dự báo lãi suất 4,6% vào cuối 2027 (CafeBiz 10:52 28/12)\n- Tiền trả lãi nợ công là 1.050 tỷ USD trong năm tài khóa 2026, đứng thứ ba sau An sinh xã hội và Medicare, theo CNBC (CafeBiz 10:52 28/12)\n\nGóc nhìn: Lời lẽ gay gắt hơn nhưng Fed chưa đổi hướng. Người vay USD nên tính kế hoạch theo lãi còn cao.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-05"
   },
   {
@@ -33907,8 +33908,8 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: theo Đệ Nhất Tài Kinh, Kingdee báo khách tắt cổng nối ngân hàng sau vụ tin tặc dùng AI",
    "tomTat": "Theo Đệ Nhất Tài Kinh, Kingdee báo khách tắt máy chủ cổng nối ngân hàng. Theo một người trong Kingdee, vài khách lớn mất từ hàng triệu tới hàng chục triệu NDT, chưa xác nhận.",
-   "noiDung": "Dữ kiện:\n- Theo báo Đệ Nhất Tài Kinh, tuần trước Kingdee đã báo gấp cho khách tắt máy chủ cổng nối phần mềm với ngân hàng và ngừng ra lệnh trả tiền từ phần mềm (36Kr khoảng 13:06 28/12)\n- Theo một người trong Kingdee, vài khách lớn bị chuyển mất từ hàng triệu tới hàng chục triệu NDT; Kingdee và Yonyou chưa xác nhận (36Kr khoảng 13:06 28/12)\n- Theo hãng bảo mật 360, hãng bán giải pháp chống tấn công, công cụ của nhóm tấn công đã nhắm hơn 700 tên miền doanh nghiệp, nhiều vụ chỉ mất khoảng 12 giờ từ dò tìm tới thử xong đường rút tiền (QbitAI 10:59 28/12)\n- Theo hãng bảo mật Qi An Xin, số ca xin ứng cứu trong hai tháng gần đây nhiều hơn cả nửa đầu năm, có hơn 40 bộ công cụ tấn công bằng AI đang hoạt động (36Kr khoảng 13:06 28/12)\n- Maybank Singapore có 138 khách bị chuyển tiền trái phép, tổng 227.000 SGD; bài không nói vụ này có dùng AI (Vietstock 12:55 28/12)\n\nGóc nhìn: Theo báo chí, lệnh giả vẫn mang chữ ký số thật nên ngân hàng khó nhận ra. Số thiệt hại và phần việc AI đã làm đều chưa được xác nhận.",
-   "tao": 1798442732000,
+   "noiDung": "Dữ kiện:\n- Theo báo Đệ Nhất Tài Kinh, tuần trước Kingdee đã báo gấp cho khách tắt máy chủ cổng nối phần mềm với ngân hàng và ngừng ra lệnh trả tiền từ phần mềm (36Kr khoảng 13:06 28/12)\n- Theo một người trong Kingdee, vài khách lớn bị chuyển mất từ hàng triệu tới hàng chục triệu NDT; Kingdee và Yonyou chưa xác nhận (36Kr khoảng 13:06 28/12)\n- Theo hãng bảo mật 360, hãng bán giải pháp chống tấn công, công cụ của nhóm tấn công đã nhắm hơn 700 tên miền doanh nghiệp, nhiều vụ chỉ mất khoảng 12 giờ từ dò tìm tới thử xong đường rút tiền (QbitAI 10:59 28/12)\n- Theo hãng bảo mật Qi An Xin, số ca xin ứng cứu trong hai tháng gần đây nhiều hơn cả nửa đầu năm, có hơn 40 bộ công cụ tấn công bằng AI đang hoạt động (nguồn: 36Kr, 28/12)\n- Maybank Singapore có 138 khách bị chuyển tiền trái phép, tổng 227.000 SGD; bài không nói vụ này có dùng AI (Vietstock 12:55 28/12)\n\nGóc nhìn: Theo báo chí, lệnh giả vẫn mang chữ ký số thật nên ngân hàng khó nhận ra. Số thiệt hại và phần việc AI đã làm đều chưa được xác nhận.",
+   "tao": 1798442886000,
    "baiId": "20261228-14h-06"
   },
   {
@@ -33920,7 +33921,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: Trung Quốc xong hai cuộc điều tra rào cản thương mại của Mỹ, chưa công bố kết luận",
    "tomTat": "Ngày 27/12, Bộ Thương mại Trung Quốc hoàn tất hai cuộc điều tra mở từ 27/3 về rào cản của Mỹ. Đã có kết luận nhưng chưa công bố.",
    "noiDung": "Dữ kiện:\n- Ngày 27/12, Bộ Thương mại Trung Quốc hoàn tất hai cuộc điều tra mở từ 27/3 về việc Mỹ cản trở chuỗi cung ứng và hàng xanh (VnExpress 09:57 28/12)\n- Dự luật cấm bán dòng chip Blackwell của Nvidia cho Trung Quốc; mỗi lần cấp phép bán một số loại chip phải báo Quốc hội (Vietstock 11:04 28/12)\n- Ông Trump nói không ký; dự luật tự thành luật nếu quá 10 ngày mà tổng thống không ký và không phủ quyết (Vietstock 11:04 28/12)\n- Trung Quốc có thể siết thêm đất hiếm; đình chiến thương mại còn hạn tới 10/7/2027 (VnExpress 09:57 28/12)\n\nGóc nhìn: Kết luận chưa công bố nên chưa biết Bắc Kinh sẽ làm gì. Người nhập hàng Trung Quốc nên chuẩn bị sẵn cách báo khách nếu hàng chậm.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-07"
   },
   {
@@ -33932,7 +33933,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: vàng miếng SJC giảm 1,1 triệu đồng/lượng, còn 130,4–134,4 triệu",
    "tomTat": "Sáng 28/12, vàng miếng SJC giảm 1,1 triệu đồng/lượng cả hai chiều, còn 130,4–134,4 triệu. Vàng thế giới quanh 3.608 USD/ounce.",
    "noiDung": "Dữ kiện:\n- Vàng miếng SJC còn 130,4–134,4 triệu đồng/lượng, giảm 1,1 triệu cả hai chiều, khảo sát 9:25 (Vietstock 11:02 28/12); một bài khác ghi 131–135 (CafeF 10:08 28/12)\n- DOJI hạ vàng miếng 1,8 triệu đồng/lượng, còn 129,7–133,7 theo CafeF; Vietstock ghi DOJI 130,4–134,4 (CafeF 10:23 28/12)\n- Vàng thế giới trong phiên châu Á ở 3.607,8 USD/ounce, giảm 26,6 USD (Tin nhanh Chứng khoán 10:02 28/12)\n- Tỷ giá trung tâm 25.696 đồng/USD, giảm 5 đồng (Vietstock 11:02 28/12)\n- Vàng SJC cao hơn thế giới 20,9 triệu đồng/lượng theo Vietstock (Vietstock 11:02 28/12)\n\nGóc nhìn: Hai chiều nhìn 2027 còn khác nhau: ông Frank Walbaum (Naga.com) nghĩ vàng còn chịu ép nửa đầu năm, nhà phân tích Carsten Fritsch dự đoán phục hồi.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-08"
   },
   {
@@ -33944,7 +33945,7 @@ window.TNO = {
    "tieuDe": "Volkswagen đưa ID.ERA 9X từ Trung Quốc sang Việt Nam; xe liên doanh, xe sang xuất 97.000 chiếc tháng 11",
    "tomTat": "Ngày 25/12, Volkswagen công bố SUV sáu chỗ ID.ERA 9X ra mắt tại Việt Nam. Theo bài, đây là lần đầu hãng xuất khẩu xe năng lượng mới phát triển ở Trung Quốc. Chưa nêu giá.",
    "noiDung": "Dữ kiện:\n- Ngày 25/12, Volkswagen công bố SUV sáu chỗ ID.ERA 9X của liên doanh SAIC Volkswagen ra mắt tại Việt Nam; xe chạy điện có máy phát xăng nối dài quãng đường (Huxiu 11:12 28/12)\n- Theo bài, đây là lần đầu thương hiệu Volkswagen xuất khẩu xe năng lượng mới phát triển ở Trung Quốc (Huxiu 11:12 28/12)\n- Tháng 11, liên doanh và xe sang xuất khẩu 97.000 chiếc, gồm cả xe nguyên chiếc và bộ linh kiện rời, tăng 27% so cùng kỳ năm trước (Huxiu 11:12 28/12)\n- Cả ngành xe con Trung Quốc xuất 882.000 chiếc, tăng 46,8%; phần của nhóm liên doanh và xe sang tụt từ khoảng 12,7% còn khoảng 11% (Huxiu 11:12 28/12)\n- Tập đoàn Volkswagen đặt mục tiêu tới năm 2030 xuất ít nhất 300.000 xe mỗi năm từ Trung Quốc (Huxiu 11:12 28/12)\n\nGóc nhìn: Bài không nêu giá bán ở Việt Nam. Ai làm nội dung về mẫu xe này nên tự tra giá từ nhà phân phối trong nước.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-09"
   },
   {
@@ -33956,7 +33957,7 @@ window.TNO = {
    "tieuDe": "Hãng đồ uống Trung Quốc Huanlejia mua 100% Dừa Gia Gia (Vĩnh Long) giá 2 tỷ đồng, công ty nợ hơn 295 tỷ",
    "tomTat": "Huanlejia, niêm yết ở Thâm Quyến, đã mua 100% Dừa Gia Gia giá 2 tỷ đồng. Công ty này có nợ hơn 295 tỷ đồng, vốn chủ chỉ còn khoảng 5,5 tỷ.",
    "noiDung": "Dữ kiện:\n- Ngày 25/12, Huanlejia công bố đã mua xong 100% vốn Dừa Gia Gia với giá 2 tỷ đồng (VietnamBiz 09:31 28/12)\n- 7 tháng đầu năm, doanh thu khoảng 326 tỷ đồng, lãi sau thuế gần 3,6 tỷ (VietnamBiz 09:31 28/12)\n- Tổng tài sản gần 301 tỷ đồng, nợ hơn 295 tỷ, vốn chủ khoảng 5,5 tỷ tính tới 31/7 (VietnamBiz 09:31 28/12)\n- Giá mua bằng khoảng 36% giá trị vốn do đơn vị định giá độc lập đưa ra; bài không giải thích vì sao rẻ hơn (VietnamBiz 09:31 28/12)\n\nGóc nhìn: Giá mua thấp không có nghĩa là rẻ: công ty vẫn tự gánh nợ, và hồ sơ chưa nói cách cơ cấu lại.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-10"
   },
   {
@@ -33968,7 +33969,7 @@ window.TNO = {
    "tieuDe": "Bài ý kiến: bán khóa học ở Trung Quốc khó dần; học trực tuyến của QuantaSing từ 3,364 còn 2,235 tỷ NDT",
    "tomTat": "Theo bài ý kiến trên Huxiu, doanh thu học trực tuyến của QuantaSing từ 3,364 tỷ NDT (năm tài chính 2024) còn 2,235 tỷ (2025). Đây là số của một công ty, không đại diện cả ngành.",
    "noiDung": "Dữ kiện:\n- Doanh thu học trực tuyến cá nhân của QuantaSing năm tài chính 2024 là 3,364 tỷ NDT, năm 2025 còn 2,235 tỷ, giảm hơn 1,1 tỷ; khóa kỹ năng giảm 622 triệu, khóa tài chính giảm 426 triệu (Huxiu 08:46 28/12)\n- Riêng quý 4 năm tài chính 2025 giảm gần một nửa so cùng kỳ năm trước; hãng còn chủ động chuyển sang bán đồ chơi sưu tầm (Huxiu 08:46 28/12)\n- Một học viên ở Thường Châu trả gần 1.000 NDT cho 20 bài học DeepSeek, lúc trả lời báo mới có 8 bài, và đòi lại được hai phần ba tiền (Huxiu 08:46 28/12)\n- Ca khác: một giáo viên về hưu trả 2.900 NDT học AI trên mạng, thêm 2.000 NDT học trực tiếp, rồi bị mời tiếp gói riêng 20.000 NDT (Huxiu 08:46 28/12)\n\nGóc nhìn: Đây là ý kiến một người, dựa trên số của một công ty. Điều đáng làm ngay là đưa việc đã làm thật lên trước lời hứa.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-11"
   },
   {
@@ -33980,7 +33981,7 @@ window.TNO = {
    "tieuDe": "Theo Canva, 74% người tiêu dùng bớt hứng thú khi thương hiệu trông quá \"AI\"",
    "tomTat": "Nghiên cứu của Canva: 74% người tiêu dùng giảm hứng thú khi thương hiệu trông quá \"AI\". Một ảnh DALL-E 3 tốn khoảng 0,04 USD, thuê thiết kế khoảng 100 USD.",
    "noiDung": "Dữ kiện:\n- Nghiên cứu của Canva: 74% người tiêu dùng giảm hứng thú khi thương hiệu trông quá \"AI\" (VietNamNet 09:24 28/12)\n- Một ảnh DALL-E 3 tốn khoảng 0,04 USD, thuê thiết kế tự do khoảng 100 USD, theo Đại học Kỹ thuật Munich năm 2024 (VietNamNet 09:24 28/12)\n- Hiscox hỏi 1.000 chủ doanh nghiệp nhỏ ở Mỹ năm 2026: 65% đã dùng AI cho quảng cáo, 36% dùng để tạo hình (VietNamNet 09:24 28/12)\n- Just Eat Takeaway dừng thử nghiệm hồi tháng 10/2026 vì ảnh món ăn AI bị sai (VietNamNet 09:24 28/12)\n\nGóc nhìn: Canva cũng bán công cụ thiết kế nên không hẳn trung lập. Bà Eloise Smith (hãng Oliver) khuyên chụp sản phẩm thật, chỉ dùng AI thêm bối cảnh hoặc bố cục.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-12"
   },
   {
@@ -33992,7 +33993,7 @@ window.TNO = {
    "tieuDe": "Số ước: xuất khẩu phân bón 2026 đạt 1,42 tỷ USD, tăng 69,1%; bán sang Hàn Quốc tăng 155,8% trong 11 tháng",
    "tomTat": "Theo thống kê sơ bộ, cả năm 2026 xuất khẩu phân bón ước đạt 2,63 triệu tấn (+34,8%), trị giá 1,42 tỷ USD (+69,1%).",
    "noiDung": "Dữ kiện:\n- Cả năm 2026 ước xuất 2,63 triệu tấn (+34,8%), trị giá 1,42 tỷ USD (+69,1%), theo thống kê sơ bộ (Báo Đầu tư 11:53 28/12)\n- 11 tháng: Campuchia mua 305,47 triệu USD, Hàn Quốc 117,21 triệu (+155,8%), Philippines 97,3 triệu (+176,5%) (Báo Đầu tư 11:53 28/12)\n- Thuế xuất khẩu urê, một số loại supe lân và kali sulphat về 0% từ 1/2/2027 (Báo Đầu tư 11:53 28/12)\n- MBS lưu ý urê xuất nhiều có thể đẩy giá trong nước lên, gây sức ép cho Phân bón Bình Điền, vốn làm NPK (Vietstock 08:37 28/12)\n- SHS dự báo giá 2027 thấp hơn, urê Trung Đông bình quân khoảng 435 USD/tấn (Vietstock 08:37 28/12)\n\nGóc nhìn: Kỷ lục này là số ước. Đại lý và người trồng nên theo giá trong nước, không chỉ nhìn kim ngạch.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-13"
   },
   {
@@ -34004,7 +34005,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: lợi suất trái phiếu Trung Quốc 10 năm có lúc còn 1,49%; ngân hàng trung ương theo dõi người mua lớn",
    "tomTat": "Lợi suất trái phiếu chính phủ Trung Quốc 10 năm có lúc còn 1,49% ngày 18/12, thấp nhất từ khi có dữ liệu năm 2000.",
    "noiDung": "Dữ kiện:\n- Lợi suất 10 năm có lúc còn 1,49% ngày 18/12, thấp nhất từ khi có dữ liệu năm 2000; ông Ed Yardeni (Yardeni Research) coi đây là điềm báo kinh tế đang rơi tự do (VietnamBiz 12:05 28/12)\n- Ngân hàng trung ương Trung Quốc cam kết theo dõi các giao dịch phi lý của nhà đầu tư lớn, vẫn giữ chính sách nới lỏng (VietnamBiz 12:05 28/12)\n- Khảo sát quản lý quỹ tháng 12 của Bank of America đưa \"Trung Quốc suy thoái\" vào danh sách rủi ro, lần đầu trong gần 11 năm (VietnamBiz 12:05 28/12)\n- Chỉ số Shanghai Composite thấp hơn đầu năm 10% (VietnamBiz 12:05 28/12)\n- Dự báo tăng trưởng Trung Quốc 2027: JPMorgan 4,5%, Viện Khoa học Xã hội Trung Quốc 4,5–4,6% (VietnamBiz 12:05 28/12)\n\nGóc nhìn: Lời “rơi tự do” là ý kiến một người. Nên đặt cạnh dự báo tăng trưởng 2027 của JPMorgan là 4,5% trước khi kết luận.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-14"
   },
   {
@@ -34016,7 +34017,7 @@ window.TNO = {
    "tieuDe": "Salesforce chặn 100–1.000 USD tiền AI mỗi nhân viên một tháng; Gartner dự báo 20% việc ngốn từ 80% tiền Token",
    "tomTat": "Salesforce đặt trần 100–1.000 USD mỗi tháng cho mỗi nhân viên dùng AI. Gartner dự báo bình quân 20% việc AI ngốn từ 80% tiền Token của doanh nghiệp.",
    "noiDung": "Dữ kiện:\n- Salesforce đặt trần từ tháng 11: 100–1.000 USD mỗi tháng, sau khi có nhân viên tiêu vài nghìn USD; Meta dự định cấp hạn mức theo vị trí từ tháng 1/2027 (QbitAI 09:58 28/12)\n- Gartner dự báo bình quân 20% việc AI ngốn từ 80% tiền Token của doanh nghiệp (QbitAI 09:58 28/12)\n- Một hãng giáo dục không nêu tên cho mô hình rẻ chấm trắc nghiệm, mô hình mạnh chấm tự luận; chi phí mỗi bài giảm hơn 60% theo số tạm tính của dự án (QbitAI 09:58 28/12)\n- Theo IDC, nửa đầu 2026 thị trường cho thuê mô hình AI ở Trung Quốc đạt 10,63 tỷ NDT, lượng Token tăng khoảng 432,5% so cùng kỳ năm trước (QbitAI 09:58 28/12)\n- Theo Manus, một việc phức tạp thường chạy hơn 50 bước; một việc giao cho tác tử AI có thể tốn khoảng 2 USD tiền mô hình (QbitAI 09:58 28/12)\n\nGóc nhìn: Đây là bài giới thiệu sản phẩm của Tencent Cloud, số giảm chi phí là tạm tính của dự án giấu tên. Đừng cắt hạn mức đồng loạt: có thể hỏng cả việc giá trị cao.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-15"
   },
   {
@@ -34028,7 +34029,7 @@ window.TNO = {
    "tieuDe": "Theo MiniMax, ép AI soát bài \"phải tìm ra lỗi\" thì 7 trên 8 bài đúng bị sửa thành sai",
    "tomTat": "Theo MiniMax (hãng tự đo, một lần thử), bắt AI kiểm bài phải chỉ ra lỗi thì 7 trên 8 bài vốn đúng bị sửa thành sai. Trợ lý Bunny của hãng quản tối đa 20 việc cùng lúc.",
    "noiDung": "Dữ kiện:\n- Theo MiniMax, khi câu lệnh bắt AI kiểm bài phải chỉ ra một lỗi, 7 trên 8 bài vốn đúng bị sửa thành sai trong một lần thử; hãng tự đo (QbitAI 12:51 28/12)\n- Bunny, trợ lý trong MiniMax Code ra mắt ngày 6/12, chạy tối đa 20 việc độc lập cùng lúc qua một cuộc trò chuyện; hãng tự công bố (QbitAI 12:51 28/12)\n- Với 3–5 việc song song, công chú ý của người dùng giảm khoảng 20–68% so với tự quản từng cửa sổ, đây là kết quả mô phỏng của hãng (QbitAI 12:51 28/12)\n- Theo hãng, cho mỗi việc một AI kiểm tra riêng loại nặng thì tốn 41% năng lực tính toán của cả hệ thống (QbitAI 12:51 28/12)\n\nGóc nhìn: Đây là số hãng tự đo, một lần thử, chưa phải kết luận chung. Vẫn đáng thử lại trên bài của chính mình.",
-   "tao": 1798442732000,
+   "tao": 1798442886000,
    "baiId": "20261228-14h-16"
   },
   {
@@ -34446,7 +34447,7 @@ window.TNO = {
    "icon": "bell",
    "text": "Bản tin 14h 28/12: 16 bài mới",
    "link": "bai-viet.html?id=20261228-14h-00",
-   "thoiGian": "2026-12-28T14:25:32+07:00"
+   "thoiGian": "2026-12-28T14:28:06+07:00"
   },
   {
    "id": "n2",
@@ -34465,9 +34466,9 @@ window.TNO = {
   {
    "id": "n4",
    "icon": "target",
-   "text": "Cơ hội “Buổi thực hành “cho AI được nói không có lỗi”” vừa cập nhật",
-   "link": "co-hoi.html#co-soat-bai-khong-ep-loi",
-   "thoiGian": "2026-12-28T14:25:32+07:00"
+   "text": "Cơ hội “Bài thực hành tính tiền AI theo từng việc” vừa cập nhật",
+   "link": "co-hoi.html#co-mo-hinh-vua-du",
+   "thoiGian": "2026-12-28T14:28:06+07:00"
   }
  ]
 };
