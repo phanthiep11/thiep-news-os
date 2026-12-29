@@ -262,7 +262,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Cổ phiếu: dự luật chip ông Trump không ký mà tự thành luật làm chứng khoán Mỹ giảm. Theo Huxiu, luật này chặn chip dưới 16 nm, ngành ô tô Trung Quốc còn hàng dự trữ khoảng 6 tháng.",
+       "t": "Cổ phiếu: VnExpress nêu dự luật chip tự thành luật là một trong hai lý do chứng khoán Mỹ giảm. Theo Huxiu, luật chặn chip dưới 16 nm, ngành ô tô Trung Quốc còn hàng dự trữ khoảng 6 tháng.",
        "id": "20261229-14h-13"
       },
       {
@@ -409,9 +409,9 @@ window.TNO = {
     "coHoi": "Quay video AI 45 giây \"chỉ số xanh mà mã giảm nhiều hơn\". Dùng chuyện này dạy chủ cửa hàng đọc số trung bình trong báo cáo của chính mình: doanh thu tổng tăng nhưng bao nhiêu mặt hàng đang giảm."
    },
    "chuoi": [
-    "VIC bớt giảm gỡ lại phần lớn điểm số",
-    "Bên bán có thể bớt vội trong phiên chiều",
-    "Tiền bắt đáy có thể ở lại nhóm cổ phiếu lớn",
+    "VIC bớt giảm gỡ lại một phần lớn điểm số",
+    "Chỉ số có thể xanh dù đa số mã còn giảm",
+    "Người mua có thể dè dặt vì mức hồi chưa lan rộng",
     "Mã vừa và nhỏ có thể hồi chậm hơn"
    ],
    "phien": "2026-12-29-14h",
@@ -439,7 +439,7 @@ window.TNO = {
     "Tỷ giá"
    ],
    "nguon": "dautu",
-   "thoiGian": "2026-12-29T10:26:00+07:00",
+   "thoiGian": "2026-12-29T11:31:00+07:00",
    "tuBanTin": "tai-chinh",
    "anh": null,
    "dk": [
@@ -697,7 +697,7 @@ window.TNO = {
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 60,
-      "ly": "Cần vốn, đội ngũ hoặc đối tác mới: ít nhất là gói ChatGPT trả phí, và phải kiểm tài khoản có Codex Cloud trước."
+      "ly": "Cần đối tác mới nếu muốn ra app thật (máy Mac, Xcode); bản thử còn phải kiểm tài khoản ở Việt Nam có mở tính năng không."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -712,7 +712,7 @@ window.TNO = {
      {
       "ten": "Dễ thử nghiệm",
       "gt": 60,
-      "ly": "Cần vốn, đội ngũ hoặc đối tác mới để cài thật (máy Mac); bản thử cũng phải kiểm tài khoản trước."
+      "ly": "Chưa rõ tài khoản ở Việt Nam có mở tính năng không; có thì thử được một app nhỏ, còn cài thật cần đối tác mới có máy Mac."
      }
     ]
    },
@@ -878,7 +878,7 @@ window.TNO = {
     "taiSao": "Lý do duy nhất được đưa ra là phán quyết tòa phúc thẩm trong vụ của Hesai: Lầu Năm Góc không nêu đủ căn cứ và không cho phản hồi thỏa đáng. Không phải vì Mỹ thiếu RAM.",
     "kinhTe": "Theo bài, Apple có thể mua chip bán sẵn của CXMT. Muốn cùng phát triển chip riêng thì vẫn phải xin giấy phép của Bộ Thương mại Mỹ.",
     "huongLoi": [
-     "CXMT — bớt một rào cản với khách Mỹ",
+     "Ngành chip nhớ Trung Quốc: một hãng lớn bớt một rào cản ở Mỹ",
      "Hãng thiết bị cần chip nhớ — có thể thêm nguồn mua"
     ],
     "batLoi": [
@@ -954,7 +954,7 @@ window.TNO = {
     },
     {
      "id": "20261229-14h-12",
-     "ly": "Chi phí: Fed tăng lãi suất tiếp, vì thế khoản vay USD lãi thả nổi của ngân hàng Việt có thể đắt thêm."
+     "ly": "Lãi suất: nếu Fed tăng thêm như dự báo này, khoản vay USD thả nổi của ngân hàng Việt có thể đắt thêm."
     }
    ],
    "tk": [
@@ -1071,11 +1071,11 @@ window.TNO = {
    "coHoi": "co-gia-theo-ket-qua",
    "baoCao": {
     "tomTat": "Thượng Hải ban hành kế hoạch \"kinh tế thông minh\". Mục tiêu tới 2028: tỷ lệ dùng tác tử AI ở lĩnh vực trọng điểm đạt 85%, 20.000 robot dùng AI ở nơi làm việc thật, ngành AI trên 850 tỷ NDT.",
-    "dangQuanTam": "Kế hoạch nhắc việc dựng \"nhà máy Token\" (nơi cấp lượng tính toán cho mô hình) phục vụ tác tử AI, và nuôi mô hình \"kết quả là dịch vụ\" (RaaS): khách trả tiền theo kết quả.",
+    "dangQuanTam": "Kế hoạch nhắc việc dựng \"nhà máy Token\" phục vụ tác tử AI, và nuôi mô hình \"kết quả là dịch vụ\" (RaaS): khách trả tiền theo kết quả.",
     "moHinh": [
      "Nhà máy Token",
      "Trả theo kết quả (RaaS)",
-     "Phiếu hỗ trợ tiền máy tính"
+     "Phiếu hỗ trợ thuê máy tính toán"
     ],
     "vietNam": "Bên bán dịch vụ AI cho doanh nghiệp Việt có thể thử cách tính theo kết quả. Anh viết một dòng báo giá với một chỉ số đo được, rồi hỏi khách định giữ khoản tiết kiệm hay đem giảm giá.",
     "ruiRo": "Đây mới là mục tiêu, chưa có số ngân sách. Bán theo kết quả dễ tranh cãi nếu chỉ số và cách đo không ghi rõ từ đầu.",
@@ -1384,7 +1384,7 @@ window.TNO = {
      "Hãng xe thiếu chip dự trữ: sản xuất có thể bị gián đoạn"
     ],
     "dongTien": "Nếu các hãng làm đúng mục tiêu, thì vốn có thể chảy thêm vào nhà máy lắp ráp và phụ tùng ở ngoài Trung Quốc. Nếu kế hoạch chậm, thì lợi thế thuế vẫn nằm trên giấy.",
-    "coHoi": "Làm cho khách bán phụ tùng hoặc đại lý xe một trang so sánh: hãng Trung Quốc nào đã lắp, hãng nào mới hứa lắp ở Đông Nam Á, kèm ngày kiểm lại."
+    "coHoi": "Làm một video AI ngắn cho khách là đại lý xe hoặc bán phụ tùng: hãng Trung Quốc nào đã lắp xe ở Đông Nam Á, hãng nào mới hứa, kèm ngày kiểm lại."
    },
    "chuoi": [
     "Hoàn thuế xuất khẩu ô tô giảm từ 13% xuống 9%",
@@ -1405,8 +1405,8 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "capNhat": true,
-   "tieuDe": "Cập nhật: TCBS tính ngân hàng Việt vay nước ngoài 6,75 tỷ USD năm 2026; giá vốn cả phí đổi tiền khoảng 8–9%",
-   "tieuDeNgan": "TCBS: ngân hàng Việt vay ngoại 6,75 tỷ USD, giá vốn 8–9%",
+   "tieuDe": "Cập nhật: theo TCBS, ngân hàng Việt công bố vay ngoại 6,75 tỷ USD năm 2026; giá vốn cả phí khoảng 8–9%",
+   "tieuDeNgan": "TCBS: ngân hàng Việt công bố vay ngoại 6,75 tỷ USD",
    "phuDe": "Vốn ngoại có kỳ hạn dài, được tính là vốn ổn định, nhưng cả phí đổi tiền thì giá vốn lên 8–9%.",
    "tomTat": "Theo TCBS, ngân hàng Việt công bố vay nước ngoài 6,75 tỷ USD năm 2026, tăng 44%. Số này gồm cả cam kết chưa giải ngân và chưa trừ nợ gốc đến hạn.",
    "vung": "vn",
@@ -1452,7 +1452,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261229-14h-07",
-     "ly": "Chi phí: Fed tăng lãi suất tiếp, vì thế khoản vay thả nổi của ngân hàng đắt thêm."
+     "ly": "Lãi suất: nếu Fed tăng thêm như Goldman Sachs dự báo, khoản vay USD thả nổi của ngân hàng Việt có thể đắt thêm."
     },
     {
      "id": "20261229-14h-02",
@@ -1636,8 +1636,8 @@ window.TNO = {
    "gn": "Nhiều vốn chưa đồng nghĩa đã bán được hàng. Đáng học là CEO nói thẳng với nhân viên chỗ chưa đạt.",
    "lienHe": [
     {
-     "id": "20261227-21h-04",
-     "ly": "Dòng vốn: hơn 20 tổ chức rót tiền làm phần AI cho robot Trung Quốc; vì thế sức ép giá mà VinVentures nêu với robot Việt có thể còn tăng."
+     "id": "20261229-14h-08",
+     "ly": "Công nghệ: Thượng Hải nhắm 20.000 robot dùng AI ở nơi làm việc thật; nếu kế hoạch được làm đúng, hãng làm mô hình cho robot như Robbyant có thể có thêm chỗ chạy thật."
     }
    ],
    "tk": [
@@ -1688,7 +1688,7 @@ window.TNO = {
    },
    "phien": "2026-12-29-14h",
    "lq": [
-    "20261227-21h-04"
+    "20261229-14h-08"
    ]
   },
   {
@@ -1784,8 +1784,8 @@ window.TNO = {
    "loai": "nghien-cuu",
    "noiBat": false,
    "capNhat": true,
-   "tieuDe": "Cập nhật: bộ lệnh Douyin mở cho AI giảm từ 47 còn 9, mất cả đăng video và trả lời bình luận",
-   "tieuDeNgan": "Douyin cắt bộ lệnh cho AI từ 47 còn 9",
+   "tieuDe": "Cập nhật: theo một người viết blog, lệnh Douyin mở cho AI từ 47 còn 9, mất đăng video, trả lời bình luận",
+   "tieuDeNgan": "Theo blogger: Douyin cắt bộ lệnh cho AI từ 47 còn 9",
    "phuDe": "Người dùng AI để đăng video và trả lời bình luận qua bộ lệnh này không làm được nữa; Douyin chưa nêu lý do.",
    "tomTat": "Người viết blog 青小蛙 so 13 bản cài cho Mac, công bố 6/12: Douyin CLI (bộ lệnh để AI gọi tính năng Douyin) từ 47 lệnh ở bản đầu còn 9 ở bản 1.0.12. Douyin không nêu lý do trong bài.",
    "vung": "cn",
@@ -33906,7 +33906,7 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: TCBS tính ngân hàng Việt vay nước ngoài 6,75 tỷ USD năm 2026; giá vốn cả phí đổi tiền khoảng 8–9%",
+   "tieuDe": "Cập nhật: theo TCBS, ngân hàng Việt công bố vay ngoại 6,75 tỷ USD năm 2026; giá vốn cả phí khoảng 8–9%",
    "tomTat": "Theo TCBS, ngân hàng Việt công bố vay nước ngoài 6,75 tỷ USD năm 2026, tăng 44%. Số này gồm cả cam kết chưa giải ngân và chưa trừ nợ gốc đến hạn.",
    "noiDung": "Dữ kiện:\n- Theo TCBS, ngân hàng Việt công bố vay 6,75 tỷ USD năm 2026, tăng 44%; VPBank nhiều nhất, khoảng 2,2 tỷ USD (Báo Đầu tư 10:29 29/12)\n- Số này gồm vay và trái phiếu quốc tế, cả cam kết chưa giải ngân, chưa trừ nợ gốc đến hạn (Báo Đầu tư 10:29 29/12)\n- Lãi USD khoảng 5,5–6%, cộng phí hoán đổi sang tiền đồng và phí thu xếp thành 8–9% (Báo Đầu tư 10:29 29/12)\n- Tiền gửi giao dịch mới trong nước 6,06%, chứng chỉ tiền gửi 7,4–9% (Báo Đầu tư 10:29 29/12)\n- TCBS dự báo năm 2027 ở 26 ngân hàng, tiền gửi tăng 15%, cho vay tăng 16,6% (Báo Đầu tư 10:29 29/12)\n\nGóc nhìn: Đừng coi 6,75 tỷ USD là tiền đã về hết. Vốn ròng thực vào có thể thấp hơn.",
    "tao": 1798529087000,
@@ -33954,7 +33954,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: bộ lệnh Douyin mở cho AI giảm từ 47 còn 9, mất cả đăng video và trả lời bình luận",
+   "tieuDe": "Cập nhật: theo một người viết blog, lệnh Douyin mở cho AI từ 47 còn 9, mất đăng video, trả lời bình luận",
    "tomTat": "Người viết blog 青小蛙 so 13 bản cài cho Mac, công bố 6/12: Douyin CLI (bộ lệnh để AI gọi tính năng Douyin) từ 47 lệnh ở bản đầu còn 9 ở bản 1.0.12. Douyin không nêu lý do trong bài.",
    "noiDung": "Dữ kiện:\n- Theo người viết blog 青小蛙 so 13 bản cài cho Mac, công bố 6/12: bản đầu Douyin CLI có 47 lệnh, bản 1.0.12 còn 9 (Huxiu 11:53 29/12)\n- Lệnh bị gỡ gồm đăng video, đọc và trả lời bình luận, cả 5 lệnh tìm kiếm, lệnh tra người theo dõi, lịch sử xem, lượt thích; bài không ghi lý do của Douyin (Huxiu 11:53 29/12)\n- Phóng viên Reece Rogers nhờ Claude làm 7 ô tiện ích trong một buổi chiều, có ô chỉ hiện video mới của 4 kênh YouTube tự chọn (Huxiu 11:53 29/12)\n- Khảo sát của Hồ Minh Hâm với người trẻ dùng Douyin: 36/49 người chấm khả năng tự điều chỉnh đề xuất dưới 5 trên thang 10 (Huxiu 11:53 29/12)\n\nGóc nhìn: Đừng để việc đăng bài và trả lời khách phụ thuộc vào một cổng tự động. Luôn có người biết làm tay.",
    "tao": 1798529087000,
@@ -34389,7 +34389,7 @@ window.TNO = {
    "icon": "bars",
    "text": "Lãi vay liên ngân hàng 1 tuần lên 9,5%, qua đêm còn 1,6%",
    "link": "bai-viet.html?id=20261229-14h-02",
-   "thoiGian": "2026-12-29T10:26:00+07:00"
+   "thoiGian": "2026-12-29T11:31:00+07:00"
   },
   {
    "id": "n4",
