@@ -357,9 +357,9 @@ window.TNO = {
     "Giá trị khớp lệnh trên HOSE đạt 10.231 tỷ đồng, giảm 2% so với hôm trước (nguồn: VnEconomy, 29/12)",
     "Khối lượng khớp hơn 604 triệu cổ phiếu, cao hơn bình quân 20 phiên (Vietstock 18:30 29/12)",
     "Khối ngoại mua ròng khoảng 554 tỷ đồng toàn thị trường (Tin nhanh CK 16:42 29/12)",
-    "TPS, VPBankS và SHS đều nói xu hướng giảm chưa đổi (Vietstock 19:37 29/12)"
+    "TPS và SHS nói xu hướng giảm chưa đổi (Vietstock 19:37 29/12)"
    ],
-   "bc": "Trong phiên chỉ số từng mất hơn 11 điểm. Số mã giảm sàn trên HOSE còn 28, hôm qua là 70. Chứng khoán Vietcombank và Tiên Phong coi khối lượng tăng là dấu hiệu tiền quay lại; VnEconomy cho rằng giá bật dễ vì lượng bán nhỏ.",
+   "bc": "Trong phiên chỉ số từng mất hơn 11 điểm. Số mã giảm sàn trên HOSE còn 28, hôm qua là 70. Chứng khoán Vietcombank và Tiên Phong coi khối lượng tăng là dấu hiệu tiền quay lại; VnEconomy cho rằng giá bật dễ vì lượng bán nhỏ. VPBankS coi đây là hồi kỹ thuật hơn là tín hiệu đáy (Tin nhanh CK 18:47 29/12).",
    "cs": [
     {
      "ten": "VN-Index",
@@ -414,6 +414,11 @@ window.TNO = {
      "nguon": "vneconomy",
      "tieuDe": "Cổ phiếu ngân hàng phục hồi ấn tượng, khối ngoại mua ròng gần 560 tỷ",
      "url": "https://vneconomy.vn/co-phieu-ngan-hang-phuc-hoi-an-tuong-khoi-ngoai-mua-rong-gan-560-ty.htm"
+    },
+    {
+     "nguon": "tinnhanhck",
+     "tieuDe": "Nhận định thị trường phiên giao dịch ngày 30/12",
+     "url": "https://www.tinnhanhchungkhoan.vn/nhan-dinh-thi-truong-phien-giao-dich-ngay-3012-nam-giu-co-phieu-co-nen-tang-tot-post404025.html"
     }
    ],
    "coHoi": null,
@@ -428,7 +433,7 @@ window.TNO = {
     "batLoi": [
      "Nhóm cổ phiếu còn giảm như y tế: người vay mua vẫn có thể bị gọi nộp thêm tiền"
     ],
-    "dongTien": "Nếu giá trị khớp tăng lại trong các phiên tới, tiền có thể lan thêm ngoài ngân hàng. Nếu lượng mua vẫn mỏng, nhịp hồi có thể chỉ ngắn.",
+    "dongTien": "Trong phiên, tiền đã sang cả chứng khoán, thép và một phần bất động sản. Nếu giá trị khớp tăng lại, nhịp lan này có thể giữ được; nếu lượng mua vẫn mỏng, nhịp hồi có thể ngắn.",
     "coHoi": "Xuất đơn hàng một tháng theo giờ, nhờ AI chỉ ra khung giờ dồn đơn, rồi dời giờ đăng bài và livestream về đó."
    },
    "chuoi": [
@@ -472,7 +477,7 @@ window.TNO = {
     "Thủ tướng yêu cầu năm 2027 phấn đấu thu trên 3,33 triệu tỷ đồng (Báo Đầu tư 19:45 29/12)",
     "Đây là lần đầu thu ngân sách vượt mốc 3 triệu tỷ đồng (VnExpress 20:27 29/12)"
    ],
-   "bc": "Đầu tháng 12, web này dẫn một báo khác ghi mức thu cả nước cao hơn số Bộ Tài chính vừa ước. Số thu đạt được dù đã miễn, giảm, gia hạn khoảng 429.200 tỷ đồng.",
+   "bc": "Ngày 7/12 web dẫn VnExpress ghi mức thu cả nước cao hơn hẳn số Bộ Tài chính vừa ước; chưa rõ vì sao hai số lệch. Số thu đạt được dù đã miễn, giảm, gia hạn khoảng 429.200 tỷ đồng.",
    "cs": [
     {
      "ten": "Thu ngân sách 2026 (ước)",
@@ -591,8 +596,8 @@ window.TNO = {
    "gn": "Nhìn vốn giải ngân trước vốn đăng ký. Muốn làm nhà cung cấp cho khối ngoại thì phải có hồ sơ đọc được bằng tiếng Anh.",
    "lienHe": [
     {
-     "id": "20261229-21h-06",
-     "ly": "Dòng vốn: Goldman Sachs ước đầu tư AI toàn cầu 2027 lên 1.800 tỷ USD; nếu đúng, hãng điện tử có thể rót tiếp vào dự án công nghệ cao, gồm Việt Nam."
+     "id": "20261227-21h-10",
+     "ly": "Dòng vốn: Hải Phòng vừa cấp mới dự án đế mạch bán dẫn của LG Innotek (bài 27/12); vốn công nghệ cao dồn vào số ít dự án lớn, vì thế số giải ngân cả nước có thể phụ thuộc tiến độ của vài nhà máy này."
     }
    ],
    "tk": [
@@ -636,7 +641,7 @@ window.TNO = {
    ],
    "phien": "2026-12-29-21h",
    "lq": [
-    "20261229-21h-06"
+    "20261227-21h-10"
    ]
   },
   {
@@ -1016,8 +1021,8 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "capNhat": false,
-   "tieuDe": "Việt Nam bán 1,09 triệu xe máy điện trong 10 tháng, gần một phần ba xe mới; Honda còn giữ 56% thị phần",
-   "tieuDeNgan": "1,09 triệu xe máy điện bán trong 10 tháng; Honda giữ 56%",
+   "tieuDe": "Theo Motorcycles Data, Việt Nam bán 1,09 triệu xe máy điện trong 10 tháng; Honda còn giữ 56% thị phần xe máy",
+   "tieuDeNgan": "Theo Motorcycles Data: 1,09 triệu xe máy điện trong 10 tháng",
    "phuDe": "Ưu đãi thuế, phí và xăng dầu gián đoạn đẩy xe điện bán nhanh; chỗ sạc, giá và thói quen còn cản.",
    "tomTat": "Theo Motorcycles Data, 10 tháng Việt Nam bán 1,09 triệu xe máy điện, đứng thứ ba thế giới. Honda vẫn giữ 56% thị phần xe máy.",
    "vung": "vn",
@@ -1058,7 +1063,7 @@ window.TNO = {
      "huong": "tang"
     }
    ],
-   "gn": "Người còn chần chừ vướng chỗ sạc, giá, thói quen và an toàn pin. Cửa hàng trả lời rõ từng điều sẽ dễ bán hơn.",
+   "gn": "Người còn chần chừ vướng chỗ sạc, giá, thói quen và an toàn pin. Cửa hàng trả lời rõ từng điều có thể dễ bán hơn.",
    "lienHe": [
     {
      "id": "20261229-21h-07",
@@ -1398,13 +1403,13 @@ window.TNO = {
    "nguon": "huxiu",
    "thoiGian": "2026-12-29T14:22:00+07:00",
    "dk": [
-    "Bảy ngưỡng với robot đi bằng chân, chạm một là phải xin phép, gồm: nặng từ 80 kg kể cả pin khi mang tải định mức (hoặc 65 kg không pin), tốc độ từ 20 km/giờ, đi được từ 15 km (Huxiu 14:22 29/12)",
+    "Bảy ngưỡng với robot đi bằng chân, chạm một là phải xin phép, trong đó có: nặng từ 80 kg kể cả pin khi mang tải định mức, có liên lạc vô tuyến hoặc vệ tinh, tốc độ từ 20 km/giờ, đi được từ 15 km (Huxiu 14:22 29/12)",
     "Bốn loại phần mềm và mười loại công nghệ, có cả bàn tay robot, bị quản mà không xét cân nặng của máy (Huxiu 14:22 29/12)",
     "Bộ Thương mại nói hồ sơ đúng quy định sẽ được duyệt; robot hình người không mặc nhiên bị quản (Huxiu 14:22 29/12)",
-    "Năm 2025, Unitree thu 43,65% doanh thu bán hàng từ ngoài đại lục, UBTech là 23,75% (Huxiu 14:22 29/12)",
+    "Khớp robot rời chỉ bị quản khi lực xoắn trên 200 Nm, đồng thời trên 100 Nm mỗi kg, và làm riêng cho loại robot nói trên (Huxiu 14:22 29/12)",
     "Phía Mỹ: từ 28/7, robot sản xuất ngoài nước Mỹ nặng khoảng 2 kg trở lên, có mạng và AI, về nguyên tắc không được cấp phép cho mẫu mới (Huxiu 14:22 29/12)"
    ],
-   "bc": "Ngày 4/12 web đã đăng quy định này. Phần mới là ngưỡng kỹ thuật cụ thể và so sánh với luật Mỹ. Bài Huxiu đăng lại từ WeChat.",
+   "bc": "Ngày 4/12 web đã đăng quy định này, kèm luật Mỹ và thời hạn xét duyệt thường gặp. Phần mới là ngưỡng kỹ thuật cụ thể. Bài Huxiu đăng lại từ WeChat.",
    "cs": [
     {
      "ten": "Ngưỡng cân nặng, kể cả pin khi mang tải",
@@ -1417,37 +1422,37 @@ window.TNO = {
      "huong": "ngang"
     },
     {
-     "ten": "Doanh thu ngoài đại lục của Unitree 2025",
-     "gt": "43,65%",
+     "ten": "Ngưỡng quãng đường",
+     "gt": "từ 15 km",
      "huong": "ngang"
     }
    ],
-   "gn": "Hỏi giấy phép trước khi đặt cọc. Robot nhẹ để giải trí không bị ảnh hưởng theo một viện trưởng, còn mẫu chở nặng, chạy nhanh thì phải kiểm.",
+   "gn": "Hỏi giấy phép trước khi đặt cọc, kể cả mẫu nhẹ: có liên lạc vô tuyến hoặc vệ tinh cũng là một ngưỡng.",
    "cauHoi": {
     "xayRa": "Công báo số 63 của Bộ Thương mại và Tổng cục Hải quan Trung Quốc có hiệu lực từ 29/12. Robot có chân chạm một trong bảy ngưỡng phải xin phép xuất khẩu; một số phần mềm, công nghệ bàn tay robot cũng bị quản.",
     "taiSao": "Theo Bộ Thương mại Trung Quốc, loại robot này dùng được cho trinh sát và gỡ bom, tức vừa dân sự vừa quân sự.",
     "kinhTe": "Hãng xuất khẩu robot có chân thêm một bước giấy tờ. Phía Mỹ cũng siết theo cách riêng, nên lịch giao hàng và chi phí tuân thủ của hãng Trung Quốc có thể tăng.",
     "huongLoi": [
-     "Hãng robot ngoài Trung Quốc: có thể nhận khách cần giao nhanh",
+     "Bên tư vấn giấy phép, khai hải quan: có thể thêm hồ sơ",
      "Dòng robot nhẹ để giải trí: theo viện trưởng Điền Phong, không bị ảnh hưởng"
     ],
     "batLoi": [
      "Hãng robot có chân chở nặng, chạy nhanh: phải xin phép khi bán ra nước ngoài",
      "Bên nhập robot: có thể phải chờ giấy phép"
     ],
-    "dongTien": "Nếu giấy phép được duyệt đều, đơn hàng có thể chỉ lùi lịch. Nếu duyệt chậm, khách có thể chuyển sang mẫu dưới ngưỡng hoặc nhà cung cấp ở nước khác.",
+    "dongTien": "Nếu giấy phép được duyệt đều, đơn hàng có thể chỉ lùi lịch. Nếu duyệt chậm, hãng có thể dồn tiền sang mẫu nằm dưới ngưỡng.",
     "coHoi": "Soạn phiếu hỏi bên bán trước khi đặt cọc máy nhập từ Trung Quốc: mẫu này có phải xin phép không, ai chịu nếu giấy phép về muộn."
    },
    "chuoi": [
     "Robot có chân vượt ngưỡng phải xin phép xuất khẩu",
-    "Hãng xuất khẩu có thể lùi lịch giao một số đơn",
-    "Khách nước ngoài có thể tìm thêm nguồn cung khác",
-    "Hãng robot ở nước khác có thể nhận thêm đơn"
+    "Hãng có thể sửa thiết kế để nằm dưới ngưỡng",
+    "Mẫu xuất khẩu có thể nhẹ hoặc chậm hơn",
+    "Khách cần chở nặng có thể phải chờ lâu hơn"
    ],
    "lienHe": [
     {
-     "id": "20261227-21h-04",
-     "ly": "Chuỗi cung ứng: theo VinVentures, robot Trung Quốc giá rẻ là sức ép với VinRobotics (bài 27/12); nếu xin phép làm robot có chân thuộc diện quản giao chậm hơn, sức ép ở dòng đó có thể nhẹ bớt. Robot hình người không mặc nhiên bị quản."
+     "id": "20261229-07h-08",
+     "ly": "Chuỗi cung ứng: Alibaba.com cấm người bán ở Trung Quốc đại lục bán một số robot có chân từ 29/12 (bài 07h), vì thế khách mua lẻ qua sàn này mất bớt lựa chọn và có thể phải hỏi thẳng hãng về giấy phép."
     }
    ],
    "tk": [
@@ -1462,7 +1467,7 @@ window.TNO = {
    "tuBanTin": "ai-tq",
    "phien": "2026-12-29-21h",
    "lq": [
-    "20261227-21h-04"
+    "20261229-07h-08"
    ]
   },
   {
@@ -1689,7 +1694,7 @@ window.TNO = {
     "Lúc ra mắt đạt 1.165 điểm Elo, đứng đầu bảng chấm mù ảnh thành video có tiếng của Artificial Analysis; nay đã bị mô hình khác vượt (QbitAI 13:47 29/12)",
     "Hơn mười đối tác hỗ trợ ngay ngày đầu, có hai hãng chip MetaX và Moore Threads (QbitAI 13:47 29/12)"
    ],
-   "bc": "MAGI-2 ra mắt ngày 25/11, nay được mở cả trọng số (phần đã huấn luyện của mô hình) và mã chạy.",
+   "bc": "MAGI-2 ra mắt ngày 25/11, nay được mở cả trọng số (phần đã huấn luyện của mô hình) và mã chạy. Bài 21/12 của web có giá MAGI-2 tính theo giây video; hôm nay là bản mở mã, hai việc khác nhau.",
    "cs": [
     {
      "ten": "Tham số mô hình",
@@ -1707,7 +1712,7 @@ window.TNO = {
      "huong": "ngang"
     }
    ],
-   "gn": "Chưa phải lúc mua máy để tự chạy. Chuẩn bị bộ cảnh thử trước, khi có dịch vụ cho thuê thì so bằng cùng bộ đó.",
+   "gn": "Chưa phải lúc mua máy để tự chạy. Chuẩn bị bộ cảnh thử trước, rồi so các dịch vụ tính tiền theo giây bằng cùng bộ đó.",
    "baoCao": {
     "tomTat": "Sand.ai mở mã MAGI-2, mô hình tạo video có tiếng cỡ 482 tỷ tham số, cho tải cả bộ trọng số 965 GB. Cấu hình tham khảo cần 8 card đồ họa để làm video 540P.",
     "dangQuanTam": "Phòng nghiên cứu và công ty nhỏ có sẵn nền để thử, không phải huấn luyện từ đầu. Điểm yếu là tốc độ vì chưa có bản rút gọn số bước xử lý.",
@@ -1716,13 +1721,13 @@ window.TNO = {
      "Đối tác tối ưu theo chip",
      "Cộng đồng nén, tăng tốc"
     ],
-    "vietNam": "Người làm video AI chuẩn bị trong tháng bộ ba cảnh thử cố định (cảnh có người nói, cảnh sản phẩm, cảnh có chữ), chạy trên công cụ đang dùng; khi có dịch vụ cho thuê MAGI-2 thì chạy cùng bộ để so giá và chất lượng.",
+    "vietNam": "Người làm video AI chuẩn bị bộ ba cảnh thử cố định (cảnh có người nói, cảnh sản phẩm, cảnh có chữ), chạy ngay trên công cụ đang dùng. Trong tháng, tìm xem dịch vụ có MAGI-2 mua được từ Việt Nam không, rồi so giá và chất lượng bằng cùng bộ đó.",
     "ruiRo": "Máy cần rất nặng, chạy chậm. Bản tin không nêu cách Sand.ai thu tiền; bản Preview nén từ 228,1 GB xuống 71,8 GB chưa rõ chất lượng giảm bao nhiêu.",
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 75,
-      "ly": "Bộ cảnh thử và so sánh video: làm được trong 1 tháng, cần học thêm một phần"
+      "gt": 85,
+      "ly": "Quay ba cảnh thử: làm được ngay tuần này bằng thứ anh đang có"
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1736,8 +1741,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 70,
-      "ly": "Bộ đề làm ngay được, phần so phải chờ dịch vụ; làm được trong 1 tháng"
+      "gt": 75,
+      "ly": "So với MAGI-2 thì làm được trong 1 tháng, vì phải tìm nơi bán dịch vụ trước"
      }
     ]
    },
@@ -1769,7 +1774,7 @@ window.TNO = {
    "capNhat": false,
    "tieuDe": "Máy đọc sách gắn lưng điện thoại Yuexingtong bán hơn 1 triệu chiếc, giá từ 199 đến 369 NDT",
    "tieuDeNgan": "Máy đọc sách gắn lưng điện thoại bán hơn 1 triệu chiếc",
-   "phuDe": "Một món nhỏ, giá thấp, gắn vào thứ khách đã cầm trên tay bán được hơn 1 triệu máy.",
+   "phuDe": "Theo bài, máy không giành chỗ với điện thoại, còn phụ kiện hít nam châm thì đã phổ biến.",
    "tomTat": "Yuexingtong (阅星曈) của Hồ Vũ Phí (胡宇沸) làm máy đọc sách mực điện tử hít vào lưng điện thoại, giá 199–369 NDT. Tháng 12, tổng bán toàn cầu vượt 1 triệu máy.",
    "vung": "cn",
    "chuDe": [
@@ -1810,7 +1815,7 @@ window.TNO = {
    "gn": "Bài học là giá vào cửa thấp và gắn vào thói quen có sẵn. Đừng chép phần cứng: chính người sáng lập nói phần cứng làm gì cũng bị chép.",
    "baoCao": {
     "tomTat": "Yuexingtong bán hơn 1 triệu máy đọc sách nhỏ hít vào lưng điện thoại, giá 199–369 NDT. Hiện hãng sống bằng tiền bán máy.",
-    "dangQuanTam": "Món gắn vào điện thoại khách đã có bán được, trong khi ba lô máy lạnh giá 1.000 NDT của cùng người lập thì ế.",
+    "dangQuanTam": "Món nhỏ hít vào điện thoại bán được, trong khi ba lô máy lạnh của cùng người lập thì ế: giá 1.000 NDT, bộ làm lạnh nặng, phải cắm sạc rời.",
     "moHinh": [
      "Bán máy đọc sách",
      "Hãng trả tiền chạy AI",
@@ -1822,8 +1827,8 @@ window.TNO = {
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 80,
-      "ly": "Tách khóa thành món nhỏ: làm được trong 1 tháng, cần học thêm phần định giá"
+      "gt": 85,
+      "ly": "Tách một khóa đang bán thành món nhỏ: làm được ngay tuần này bằng thứ anh đang có"
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1838,7 +1843,7 @@ window.TNO = {
      {
       "ten": "Dễ thử nghiệm",
       "gt": 75,
-      "ly": "Cần thử giá và đo khách mua: làm được trong 1 tháng"
+      "ly": "Bán thử rồi đếm người mua tiếp món lớn: làm được trong 1 tháng"
      }
     ]
    },
@@ -35014,7 +35019,7 @@ window.TNO = {
   },
   {
    "id": "co-phieu-quyen-chi",
-   "ten": "Phiếu ba câu về quyền chi của phần mềm",
+   "ten": "Tin nhắn ba việc khóa quyền chi trước kỳ nghỉ",
    "trangThai": "Đang lên",
    "icon": "target",
    "anh": null,
@@ -35056,7 +35061,7 @@ window.TNO = {
     "Giá bán"
    ],
    "ngan": "Món nhỏ, dùng ngay trên thứ khách đang cầm",
-   "bangChung": "Yuexingtong bán hơn 1 triệu máy đọc sách gắn lưng điện thoại, giá 199–369 NDT; ba lô máy lạnh 1.000 NDT trước đó chỉ có 34 người ủng hộ (Huxiu 15:04 29/12).",
+   "bangChung": "Yuexingtong bán hơn 1 triệu máy đọc sách gắn lưng điện thoại, giá 199–369 NDT; ba lô máy lạnh trước đó giá 1.000 NDT, nặng, phải cắm sạc rời, chỉ có 34 người ủng hộ (Huxiu 15:04 29/12).",
    "hanhDong": "Trong tháng: bán thử một món nhỏ tách từ khóa đang có",
    "buoc": [
     [
@@ -35454,7 +35459,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: VN-Index tăng 14,72 điểm lên 1.571,66, khoảng 11 điểm nhờ đợt đóng cửa; giá trị khớp giảm 2%",
    "tomTat": "VN-Index lên 1.571,66 (+0,95%), khối ngoại mua ròng khoảng 554 tỷ đồng. Giá trị khớp lệnh giảm 2%, dù khối lượng cao hơn bình quân 20 phiên.",
-   "noiDung": "Dữ kiện:\n- VN-Index đóng cửa 1.571,66 điểm, tăng 14,72 điểm (+0,95%); đợt khớp lệnh đóng cửa cộng thêm khoảng 11 điểm (Vietstock 17:37 29/12)\n- Giá trị khớp lệnh trên HOSE đạt 10.231 tỷ đồng, giảm 2% so với hôm trước (nguồn: VnEconomy, 29/12)\n- Khối lượng khớp hơn 604 triệu cổ phiếu, cao hơn bình quân 20 phiên (Vietstock 18:30 29/12)\n- Khối ngoại mua ròng khoảng 554 tỷ đồng toàn thị trường (Tin nhanh CK 16:42 29/12)\n- TPS, VPBankS và SHS đều nói xu hướng giảm chưa đổi (Vietstock 19:37 29/12)\n\nGóc nhìn: Một phiên tăng dồn vào cuối giờ chưa đủ để nói xu hướng đã đổi. Giá trị khớp của các phiên sau sẽ cho câu trả lời rõ hơn.",
+   "noiDung": "Dữ kiện:\n- VN-Index đóng cửa 1.571,66 điểm, tăng 14,72 điểm (+0,95%); đợt khớp lệnh đóng cửa cộng thêm khoảng 11 điểm (Vietstock 17:37 29/12)\n- Giá trị khớp lệnh trên HOSE đạt 10.231 tỷ đồng, giảm 2% so với hôm trước (nguồn: VnEconomy, 29/12)\n- Khối lượng khớp hơn 604 triệu cổ phiếu, cao hơn bình quân 20 phiên (Vietstock 18:30 29/12)\n- Khối ngoại mua ròng khoảng 554 tỷ đồng toàn thị trường (Tin nhanh CK 16:42 29/12)\n- TPS và SHS nói xu hướng giảm chưa đổi (Vietstock 19:37 29/12)\n\nGóc nhìn: Một phiên tăng dồn vào cuối giờ chưa đủ để nói xu hướng đã đổi. Giá trị khớp của các phiên sau sẽ cho câu trả lời rõ hơn.",
    "tao": 1798554322000,
    "baiId": "20261229-21h-01"
   },
@@ -35536,9 +35541,9 @@ window.TNO = {
    "nguon": "Bản tin tài chính",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Việt Nam bán 1,09 triệu xe máy điện trong 10 tháng, gần một phần ba xe mới; Honda còn giữ 56% thị phần",
+   "tieuDe": "Theo Motorcycles Data, Việt Nam bán 1,09 triệu xe máy điện trong 10 tháng; Honda còn giữ 56% thị phần xe máy",
    "tomTat": "Theo Motorcycles Data, 10 tháng Việt Nam bán 1,09 triệu xe máy điện, đứng thứ ba thế giới. Honda vẫn giữ 56% thị phần xe máy.",
-   "noiDung": "Dữ kiện:\n- 10 tháng bán 1,09 triệu xe máy điện, Việt Nam đứng thứ ba thế giới sau Trung Quốc và Ấn Độ, theo Motorcycles Data (Vietstock 20:02 29/12)\n- Doanh số xe máy VinFast tăng 123,5%; Honda tăng 8%, bán khoảng 1,9 triệu xe, giữ 56% thị phần (Vietstock 20:02 29/12)\n- Ông Nguyễn Bá Cảnh Sơn, CEO Dat Bike, nói nay đã làm được xe điện rẻ hơn xe xăng mà chạy tương đương (Vietstock 20:02 29/12)\n- Từ 1/1/2027 Hà Nội cấm xe máy xăng chở khách, giao hàng qua ứng dụng ở khu vực chỉ định thuộc hai phường Hoàn Kiếm và Cửa Nam (Vietstock 20:02 29/12)\n\nGóc nhìn: Người còn chần chừ vướng chỗ sạc, giá, thói quen và an toàn pin. Cửa hàng trả lời rõ từng điều sẽ dễ bán hơn.",
+   "noiDung": "Dữ kiện:\n- 10 tháng bán 1,09 triệu xe máy điện, Việt Nam đứng thứ ba thế giới sau Trung Quốc và Ấn Độ, theo Motorcycles Data (Vietstock 20:02 29/12)\n- Doanh số xe máy VinFast tăng 123,5%; Honda tăng 8%, bán khoảng 1,9 triệu xe, giữ 56% thị phần (Vietstock 20:02 29/12)\n- Ông Nguyễn Bá Cảnh Sơn, CEO Dat Bike, nói nay đã làm được xe điện rẻ hơn xe xăng mà chạy tương đương (Vietstock 20:02 29/12)\n- Từ 1/1/2027 Hà Nội cấm xe máy xăng chở khách, giao hàng qua ứng dụng ở khu vực chỉ định thuộc hai phường Hoàn Kiếm và Cửa Nam (Vietstock 20:02 29/12)\n\nGóc nhìn: Người còn chần chừ vướng chỗ sạc, giá, thói quen và an toàn pin. Cửa hàng trả lời rõ từng điều có thể dễ bán hơn.",
    "tao": 1798554322000,
    "baiId": "20261229-21h-08"
   },
@@ -35586,7 +35591,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: robot có chân Trung Quốc chạm một trong bảy ngưỡng phải xin phép xuất khẩu, như nặng từ 80 kg",
    "tomTat": "Từ 29/12, robot có chân chạm một trong bảy ngưỡng, như nặng từ 80 kg kể cả pin khi mang tải hoặc tốc độ từ 20 km/giờ, phải xin phép xuất khẩu. Đây là cấp phép, không phải lệnh cấm.",
-   "noiDung": "Dữ kiện:\n- Bảy ngưỡng với robot đi bằng chân, chạm một là phải xin phép, gồm: nặng từ 80 kg kể cả pin khi mang tải định mức (hoặc 65 kg không pin), tốc độ từ 20 km/giờ, đi được từ 15 km (Huxiu 14:22 29/12)\n- Bốn loại phần mềm và mười loại công nghệ, có cả bàn tay robot, bị quản mà không xét cân nặng của máy (Huxiu 14:22 29/12)\n- Bộ Thương mại nói hồ sơ đúng quy định sẽ được duyệt; robot hình người không mặc nhiên bị quản (Huxiu 14:22 29/12)\n- Năm 2025, Unitree thu 43,65% doanh thu bán hàng từ ngoài đại lục, UBTech là 23,75% (Huxiu 14:22 29/12)\n- Phía Mỹ: từ 28/7, robot sản xuất ngoài nước Mỹ nặng khoảng 2 kg trở lên, có mạng và AI, về nguyên tắc không được cấp phép cho mẫu mới (Huxiu 14:22 29/12)\n\nGóc nhìn: Hỏi giấy phép trước khi đặt cọc. Robot nhẹ để giải trí không bị ảnh hưởng theo một viện trưởng, còn mẫu chở nặng, chạy nhanh thì phải kiểm.",
+   "noiDung": "Dữ kiện:\n- Bảy ngưỡng với robot đi bằng chân, chạm một là phải xin phép, trong đó có: nặng từ 80 kg kể cả pin khi mang tải định mức, có liên lạc vô tuyến hoặc vệ tinh, tốc độ từ 20 km/giờ, đi được từ 15 km (Huxiu 14:22 29/12)\n- Bốn loại phần mềm và mười loại công nghệ, có cả bàn tay robot, bị quản mà không xét cân nặng của máy (Huxiu 14:22 29/12)\n- Bộ Thương mại nói hồ sơ đúng quy định sẽ được duyệt; robot hình người không mặc nhiên bị quản (Huxiu 14:22 29/12)\n- Khớp robot rời chỉ bị quản khi lực xoắn trên 200 Nm, đồng thời trên 100 Nm mỗi kg, và làm riêng cho loại robot nói trên (Huxiu 14:22 29/12)\n- Phía Mỹ: từ 28/7, robot sản xuất ngoài nước Mỹ nặng khoảng 2 kg trở lên, có mạng và AI, về nguyên tắc không được cấp phép cho mẫu mới (Huxiu 14:22 29/12)\n\nGóc nhìn: Hỏi giấy phép trước khi đặt cọc, kể cả mẫu nhẹ: có liên lạc vô tuyến hoặc vệ tinh cũng là một ngưỡng.",
    "tao": 1798554322000,
    "baiId": "20261229-21h-12"
   },
@@ -35622,7 +35627,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Sand.ai mở mã mô hình video MAGI-2 cỡ 482 tỷ tham số; cấu hình tham khảo cần 8 card đồ họa",
    "tomTat": "Sand.ai đưa trọng số và mã chạy MAGI-2 (482 tỷ tham số, bộ trọng số 965 GB) lên GitHub và HuggingFace. Cấu hình tham khảo cần 8 card đồ họa để làm video 540P.",
-   "noiDung": "Dữ kiện:\n- MAGI-2 có 482 tỷ tham số, bộ trọng số nặng 965 GB, mỗi lần chạy chỉ bật khoảng 27 tỷ (QbitAI 13:47 29/12)\n- Cấu hình tham khảo dùng 8 card đồ họa cho video 540P, 25 khung hình/giây; mỗi card có lúc dùng tới 210 GB bộ nhớ (QbitAI 13:47 29/12)\n- Lúc ra mắt đạt 1.165 điểm Elo, đứng đầu bảng chấm mù ảnh thành video có tiếng của Artificial Analysis; nay đã bị mô hình khác vượt (QbitAI 13:47 29/12)\n- Hơn mười đối tác hỗ trợ ngay ngày đầu, có hai hãng chip MetaX và Moore Threads (QbitAI 13:47 29/12)\n\nGóc nhìn: Chưa phải lúc mua máy để tự chạy. Chuẩn bị bộ cảnh thử trước, khi có dịch vụ cho thuê thì so bằng cùng bộ đó.",
+   "noiDung": "Dữ kiện:\n- MAGI-2 có 482 tỷ tham số, bộ trọng số nặng 965 GB, mỗi lần chạy chỉ bật khoảng 27 tỷ (QbitAI 13:47 29/12)\n- Cấu hình tham khảo dùng 8 card đồ họa cho video 540P, 25 khung hình/giây; mỗi card có lúc dùng tới 210 GB bộ nhớ (QbitAI 13:47 29/12)\n- Lúc ra mắt đạt 1.165 điểm Elo, đứng đầu bảng chấm mù ảnh thành video có tiếng của Artificial Analysis; nay đã bị mô hình khác vượt (QbitAI 13:47 29/12)\n- Hơn mười đối tác hỗ trợ ngay ngày đầu, có hai hãng chip MetaX và Moore Threads (QbitAI 13:47 29/12)\n\nGóc nhìn: Chưa phải lúc mua máy để tự chạy. Chuẩn bị bộ cảnh thử trước, rồi so các dịch vụ tính tiền theo giây bằng cùng bộ đó.",
    "tao": 1798554322000,
    "baiId": "20261229-21h-15"
   },
