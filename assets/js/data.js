@@ -191,7 +191,7 @@ window.TNO = {
    "loai": "tong-hop",
    "noiBat": true,
    "capNhat": false,
-   "tieuDe": "Bản tin 07h 29/12: VN-Index 2026 giảm 12%, sâu thứ hai trong 12 thị trường châu Á; yen thấp nhất 5 tháng",
+   "tieuDe": "Bản tin 07h 29/12: VN-Index giảm 12% tới 25/12, sâu thứ hai trong 12 thị trường châu Á; yen thấp nhất 5 tháng",
    "tieuDeNgan": "Bản tin 07h · 29/12",
    "phuDe": "Tổng Biên Tập tổng hợp 16 bài từ Bản tin tài chính và Bản tin AI Trung Quốc",
    "tomTat": "Tính tới 25/12, VN-Index giảm 12% trong năm 2026, sâu thứ hai trong 12 thị trường châu Á. Vàng thế giới còn 3.589 USD/ounce, yen thấp nhất 5 tháng. Việt Nam chi 6,85 tỷ USD nhập kim loại đồng trong 11 tháng.",
@@ -220,8 +220,12 @@ window.TNO = {
        "id": "20261229-07h-01"
       },
       {
-       "t": "Sau tin Mỹ đánh Cuba, vàng thế giới lùi về 3.589 USD/ounce, yen xuống 162,67–162,69 đổi 1 USD, thấp nhất 5 tháng.",
+       "t": "Sau tin Mỹ đánh Cuba, yen xuống 162,67–162,69 đổi 1 USD, thấp nhất 5 tháng.",
        "id": "20261229-07h-03"
+      },
+      {
+       "t": "Vàng thế giới còn 3.589 USD/ounce, thấp hơn phiên trước 50 USD. Vàng miếng SJC vẫn bán 134,4 triệu đồng/lượng.",
+       "id": "20261229-07h-02"
       },
       {
        "t": "Việt Nam chi 6,85 tỷ USD nhập kim loại đồng trong 11 tháng, tăng 103%. Giá bình quân tăng gần 40%.",
@@ -230,10 +234,6 @@ window.TNO = {
       {
        "t": "Theo một kỹ sư ở Texas, máy biến áp đặt năm 2026 có thể tới 12/2028 mới giao. Trung tâm dữ liệu AI ở đó thiếu cả điện lẫn thợ.",
        "id": "20261229-07h-04"
-      },
-      {
-       "t": "Theo Ebrun, TikTok Shop trả tiền hàng 30 ngày sau khi giao, với nhà bán xuyên biên giới ở EU và Anh.",
-       "id": "20261229-07h-08"
       }
      ]
     },
@@ -376,10 +376,6 @@ window.TNO = {
    "gn": "Đừng đọc doanh số giảm chỉ bằng cảm giác thị trường xấu. Hãy tách phần do thị trường và phần do chính mình.",
    "lienHe": [
     {
-     "id": "20261229-07h-11",
-     "ly": "Dòng vốn: theo bài này, chứng khoán Hàn Quốc lên nhờ sóng AI và chip, dù KOSPI vừa giảm ngày 28/12; nếu cuộc đua bộ nhớ mới còn hút vốn, tiền ngoại có thể nghiêng về đó hơn Việt Nam."
-    },
-    {
      "id": "20261228-21h-01",
      "ly": "Dòng vốn: phiên 28/12 nối tiếp một năm yếu; nếu tiền còn đứng ngoài, doanh nghiệp có thể khó bán cổ phiếu mới."
     }
@@ -414,7 +410,6 @@ window.TNO = {
    ],
    "phien": "2026-12-29-07h",
    "lq": [
-    "20261229-07h-11",
     "20261228-21h-01"
    ]
   },
@@ -505,7 +500,7 @@ window.TNO = {
     "taiSao": "Theo Kitco, tin Mỹ đánh Cuba đẩy người mua sang USD chứ không sang vàng. Kỳ vọng Fed tăng lãi suất là sức ép dài hơn.",
     "kinhTe": "Người mua vàng trong nước đang trả cao hơn giá quy đổi khoảng 21,2 triệu đồng/lượng. Phần chênh này có thể làm sức mua ở tiệm vàng chậm lại.",
     "huongLoi": [
-     "Nhóm tài sản tính bằng USD — tiền đang tìm tới để trú ẩn"
+     "Bên có khoản thu bằng USD — đồng tiền này đang mạnh lên"
     ],
     "batLoi": [
      "Tiệm vàng — khách có thể ngại mua khi phần chênh cao",
@@ -550,12 +545,12 @@ window.TNO = {
    "tuBanTin": "tai-chinh",
    "anh": null,
    "dk": [
-    "17 giờ 28/12 ở Tokyo, giá là 162,67–162,69 yen/USD, mất 0,92 yen so với cuối tuần trước; CafeF ghi 162,39, không rõ giờ (Vietstock 21:11 28/12)",
+    "17 giờ 28/12 ở Tokyo, giá là 162,67–162,69 yen/USD, mất 0,92 yen so với cuối tuần trước (Vietstock 21:11 28/12)",
     "Thấp nhất 5 tháng, kể từ 30/7 khi Nhật và Mỹ cùng can thiệp; lực bán mạnh lên sau khi thủng mức 162,29 của ngày 17/12 (Vietstock 21:11 28/12)",
     "So với euro, yen yếu đi 0,43 yen, còn 173,72–173,76 (Vietstock 21:11 28/12)",
     "Cuối năm ít người giao dịch nên giá dễ dao động rộng (Vietstock 21:11 28/12)"
    ],
-   "bc": "Mốc so sánh là ngày 30/7, lần gần nhất Nhật và Mỹ cùng can thiệp thị trường.",
+   "bc": "Mốc so sánh là ngày 30/7, lần gần nhất Nhật và Mỹ cùng can thiệp thị trường. CafeF ghi mức 162,39, không rõ giờ.",
    "cs": [
     {
      "ten": "Yen/USD",
@@ -793,7 +788,7 @@ window.TNO = {
      "Chủ thầu điện, xưởng cơ khí — vật tư đắt lên giữa hợp đồng"
     ],
     "dongTien": "Nếu giá đồng còn cao thì doanh nghiệp dùng đồng có thể dồn thêm vốn vào hàng tồn. Nếu lo ngại đầu tư AI quay lại thì giá có thể hạ.",
-    "coHoi": "Mở một buổi học AI cho chủ thầu điện, xưởng cơ khí: soạn báo giá có hạn hiệu lực và câu điều chỉnh giá khi nguyên liệu tăng."
+    "coHoi": "Soạn một mẫu báo giá cho chủ thầu điện, xưởng cơ khí: có hạn hiệu lực và câu điều chỉnh giá khi nguyên liệu tăng; AI viết nháp, chủ xưởng duyệt."
    },
    "chuoi": [
     "Giá đồng nhập khẩu bình quân tăng gần 40%",
@@ -996,8 +991,8 @@ window.TNO = {
    "noiBat": false,
    "capNhat": false,
    "tieuDe": "Theo Ebrun, TikTok Shop trả tiền hàng sau giao 30 ngày ở EU, Anh; Nhật định sửa thuế hàng nhập nhỏ",
-   "tieuDeNgan": "TikTok Shop trả tiền sau giao 30 ngày ở EU, Anh",
-   "phuDe": "Tiền về chậm hơn thì người bán cần thêm vốn xoay vòng.",
+   "tieuDeNgan": "Theo Ebrun: TikTok Shop trả tiền sau 30 ngày, bán vào EU, Anh",
+   "phuDe": "Thay đổi áp với nhà bán xuyên biên giới ở EU và Anh; tiền về chậm thì cần thêm vốn xoay vòng.",
    "tomTat": "Theo Ebrun, nhà bán xuyên biên giới ở EU, Anh được trả tiền 30 ngày sau khi giao. Nhật định đưa thuế quần áo dệt thoi nhập giá nhỏ từ 10% xuống 3%.",
    "vung": "qt",
    "chuDe": [
@@ -1290,7 +1285,7 @@ window.TNO = {
     "Theo báo chí, SK hynix đang lắp thiết bị ở nhà máy đóng gói mới P&T6 tại Cheongju, Hàn Quốc, để kiểm tra sHBM (36Kr khoảng 06:35 29/12)",
     "Theo báo chí, Samsung và Micron cũng theo hướng này, gọi là zHBM và vHBM; tin không nêu giá, khách hàng hay vốn đầu tư (36Kr khoảng 06:35 29/12)"
    ],
-   "bc": "Theo báo chí, đây là kế hoạch, chưa được xác nhận. Tin nhanh khác của 36Kr: các hãng nghiên cứu mà 爱范儿 dẫn dự báo chip nhớ còn đắt tới cuối 2028.",
+   "bc": "Theo báo chí, đây là kế hoạch, chưa được xác nhận. Tin nhanh khác của 36Kr: các hãng nghiên cứu mà 爱范儿 dẫn dự báo chip nhớ còn đắt tới cuối 2028. Chiều ngược lại: bài ngày 27/12 dẫn Goldman Sachs dự báo giá chip nhớ vào kỳ giảm trong năm 2028.",
    "cs": [
     {
      "ten": "Bản mẫu sHBM (theo báo chí)",
@@ -1310,10 +1305,6 @@ window.TNO = {
    ],
    "gn": "Đừng hoãn mua máy để chờ công nghệ này. Bản mẫu còn cách hàng bán ra vài năm.",
    "lienHe": [
-    {
-     "id": "20261229-07h-01",
-     "ly": "Dòng vốn: chứng khoán Hàn Quốc tăng 24% năm 2026 nhờ sóng AI và chip; nếu Samsung, SK hynix còn đua bộ nhớ mới, tiền có thể vẫn dồn về Hàn Quốc."
-    },
     {
      "id": "20261227-14h-08",
      "ly": "Chi phí: bài đó dẫn dự báo máy tính, điện thoại đắt thêm tới cuối 2027; sHBM dự kiến khoảng 2030 mới bán nên khó làm giá hạ sớm."
@@ -1337,7 +1328,7 @@ window.TNO = {
     "taiSao": "Theo báo chí, hai đối thủ Samsung và Micron cũng theo hướng này. Nhiều đường truyền hơn thì bộ nhớ đưa dữ liệu cho chip nhanh hơn (suy luận).",
     "kinhTe": "Theo báo chí mới có kế hoạch bản mẫu, nên tác động gần còn nhỏ. Việc này chưa giúp giá RAM hạ sớm vì bán ra dự kiến khoảng 2030.",
     "huongLoi": [
-     "Hãng làm máy đóng gói chip: có thể thêm đơn nếu cuộc đua theo đúng hẹn",
+     "Hãng làm máy đóng gói chip: có thể thêm đơn nếu bản mẫu kịp hẹn",
      "Hãng làm chip AI: về sau có thể có bộ nhớ nhanh hơn"
     ],
     "batLoi": [
@@ -1345,17 +1336,16 @@ window.TNO = {
      "Hãng chip nhớ chậm chân: có thể mất khách lớn"
     ],
     "dongTien": "Nếu bản mẫu theo báo chí kịp năm 2027, vốn có thể dồn thêm vào đóng gói chip và máy móc đi kèm. Nếu trễ, tiền có thể ở lại với HBM đời đang bán.",
-    "coHoi": "Làm ca thực hành: nhờ AI gắn nhãn tin công nghệ theo bốn nấc (tin đồn, bản mẫu, sản xuất, đang bán) trước khi quyết mua máy, mua công cụ."
+    "coHoi": "Làm một video AI ngắn giải thích bốn nấc của tin công nghệ: tin đồn, bản mẫu, sản xuất, đang bán; lấy sHBM làm ví dụ."
    },
    "chuoi": [
     "Theo báo chí, SK hynix dự định có bản mẫu sHBM 2027",
-    "Nếu kịp hẹn, Samsung và Micron có thể chi thêm nghiên cứu",
+    "Nếu kịp hẹn, SK hynix có thể cần thêm máy đóng gói",
     "Hãng làm máy đóng gói chip có thể thêm đơn",
     "Họ có thể mở rộng công suất"
    ],
    "phien": "2026-12-29-07h",
    "lq": [
-    "20261229-07h-01",
     "20261227-14h-08"
    ]
   },
@@ -1364,8 +1354,8 @@ window.TNO = {
    "loai": "nghien-cuu",
    "noiBat": false,
    "capNhat": false,
-   "tieuDe": "Mixue có 4.467 cửa hàng ngoài đại lục cuối 2025; tiệm nước ngoài đầu tiên mở ở Hà Nội năm 2018",
-   "tieuDeNgan": "Mixue: 4.467 tiệm ngoài đại lục và bài toán chuỗi lạnh",
+   "tieuDe": "Theo bài trên Huxiu, tập đoàn Mixue có 4.467 cửa hàng ngoài đại lục cuối 2025; tiệm đầu tiên ở Hà Nội năm 2018",
+   "tieuDeNgan": "Theo Huxiu: Mixue có 4.467 tiệm ngoài đại lục, khó ở chuỗi lạnh",
    "phuDe": "Đi xa mà giữ giá rẻ thì khó nhất là chuỗi cung ứng và vận hành đều tay.",
    "tomTat": "Theo bài trên Huxiu, Mixue có 4.467 cửa hàng ngoài đại lục cuối 2025. Hãng vừa nhập từ Trung Quốc vừa mua tại chỗ, thêm kho và xe lạnh.",
    "vung": "cn",
@@ -1410,7 +1400,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261228-07h-12",
-     "ly": "Dòng vốn: trong nước Mixue nửa đầu 2026 doanh thu chỉ tăng 2,3%, lãi giảm; tiệm ở nước ngoài có thể thành nguồn thu được chú ý hơn."
+     "ly": "Dòng vốn: bài đó ghi doanh thu Mixue nửa đầu 2026 chỉ tăng 2,3% và lãi giảm; nếu lãi còn giảm, hãng có thể thận trọng hơn khi bỏ vốn dựng kho lạnh ở nước ngoài."
     }
    ],
    "tk": [
@@ -1450,8 +1440,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 75,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: tìm chuỗi quán chịu thử và đo lỗi."
+      "gt": 60,
+      "ly": "Cần đối tác mới: phải tìm một chuỗi quán chịu cho quay và ghi số lần làm sai."
      }
     ]
    },
@@ -1538,11 +1528,11 @@ window.TNO = {
      "Nhóm cổ phiếu ngân hàng nhỏ — giá có thể lùi nhanh khi sức mua chững"
     ],
     "dongTien": "Nếu sức mua chững thì tiền có thể rời nhóm ngân hàng nhỏ tăng nóng. Nếu có thông tin kinh doanh mới đủ mạnh thì tiền có thể ở lại.",
-    "coHoi": "Ra bài tập AI đọc văn bản giải trình, thông báo: đánh dấu câu nói rõ và câu nói chung chung; rồi soi lại chính thông báo gửi khách của mình."
+    "coHoi": "Viết một bài fanpage: đưa thông báo gửi khách cho AI đánh dấu câu nói rõ, câu nói chung chung; kèm một mẫu trước và sau khi sửa."
    },
    "chuoi": [
     "KLB tăng hơn 169%, khối ngoại bán 23/24 phiên",
-    "Phần lớn hàng giá cao có thể do người trong nước giữ",
+    "Người mua sau có thể phải trả giá ngày càng cao",
     "Khi sức mua chững, giá có thể lùi nhanh",
     "Cổ phiếu ngân hàng nhỏ khác có thể biến động theo"
    ],
@@ -1647,7 +1637,7 @@ window.TNO = {
    "capNhat": false,
    "tieuDe": "Claude viết ra mô hình 19.936 tham số trong 39 phút, đúng cả 1.000 mê cung; tự giải chỉ đúng 26%",
    "tieuDeNgan": "Nhờ AI viết công cụ: đúng cả 1.000 mê cung",
-   "phuDe": "Với việc có luật rõ, bảo AI viết công cụ có thể hơn là hỏi AI từng ca.",
+   "phuDe": "Mô hình lớn đoán từng chữ nên bài hàng trăm bước dễ sai; viết luật thành mô hình thì máy chỉ lặp lại luật.",
    "tomTat": "Claude tự giải đúng 26% trên 50 đề mê cung khó, GPT-6.2 đúng 94%. Mô hình nhỏ do Claude viết đúng 100% trên 1.000 đề.",
    "vung": "qt",
    "chuDe": [
@@ -1746,7 +1736,7 @@ window.TNO = {
    "capNhat": false,
    "tieuDe": "BYD Song Plus bán ở Brazil năm 2023 đã mất 39,1% giá; Great Wall hứa mua lại không dưới 80% giá tham chiếu",
    "tieuDeNgan": "Xe Trung Quốc ở Brazil: giảm giá làm xe cũ mất giá",
-   "phuDe": "Giảm giá sâu có thể làm người mua trước thấy mình mua hớ.",
+   "phuDe": "Theo tác giả, xe mới giảm giá liên tục thì xe cũ mất giá theo, khách có thể đổi hãng khi mua chiếc sau.",
    "tomTat": "BYD Song Plus bán ở Brazil năm 2023 đã mất 39,1% giá. Great Wall hứa mua lại không dưới 80% giá tham chiếu, kèm điều kiện.",
    "vung": "cn",
    "chuDe": [
@@ -32079,7 +32069,7 @@ window.TNO = {
    "nguon": "Tổng Biên Tập AI",
    "theLoai": "Tổng hợp",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Bản tin 07h 29/12: VN-Index 2026 giảm 12%, sâu thứ hai trong 12 thị trường châu Á; yen thấp nhất 5 tháng",
+   "tieuDe": "Bản tin 07h 29/12: VN-Index giảm 12% tới 25/12, sâu thứ hai trong 12 thị trường châu Á; yen thấp nhất 5 tháng",
    "tomTat": "Tính tới 25/12, VN-Index giảm 12% trong năm 2026, sâu thứ hai trong 12 thị trường châu Á. Vàng thế giới còn 3.589 USD/ounce, yen thấp nhất 5 tháng. Việt Nam chi 6,85 tỷ USD nhập kim loại đồng trong 11 tháng.",
    "noiDung": "",
    "tao": 1798503865000,
@@ -32117,7 +32107,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Đồng yen xuống 162,67–162,69 đổi 1 USD, thấp nhất 5 tháng, kể từ lần Nhật và Mỹ cùng can thiệp",
    "tomTat": "17 giờ 28/12 ở Tokyo, 162,67–162,69 yen đổi 1 USD, mất 0,92 yen so với cuối tuần trước. Đây là mức thấp nhất từ 30/7.",
-   "noiDung": "Dữ kiện:\n- 17 giờ 28/12 ở Tokyo, giá là 162,67–162,69 yen/USD, mất 0,92 yen so với cuối tuần trước; CafeF ghi 162,39, không rõ giờ (Vietstock 21:11 28/12)\n- Thấp nhất 5 tháng, kể từ 30/7 khi Nhật và Mỹ cùng can thiệp; lực bán mạnh lên sau khi thủng mức 162,29 của ngày 17/12 (Vietstock 21:11 28/12)\n- So với euro, yen yếu đi 0,43 yen, còn 173,72–173,76 (Vietstock 21:11 28/12)\n- Cuối năm ít người giao dịch nên giá dễ dao động rộng (Vietstock 21:11 28/12)\n\nGóc nhìn: Ai mua bán với Nhật nên xem lại đồng tiền ghi trong báo giá. Đừng đoán đáy của yen khi giao dịch cuối năm mỏng.",
+   "noiDung": "Dữ kiện:\n- 17 giờ 28/12 ở Tokyo, giá là 162,67–162,69 yen/USD, mất 0,92 yen so với cuối tuần trước (Vietstock 21:11 28/12)\n- Thấp nhất 5 tháng, kể từ 30/7 khi Nhật và Mỹ cùng can thiệp; lực bán mạnh lên sau khi thủng mức 162,29 của ngày 17/12 (Vietstock 21:11 28/12)\n- So với euro, yen yếu đi 0,43 yen, còn 173,72–173,76 (Vietstock 21:11 28/12)\n- Cuối năm ít người giao dịch nên giá dễ dao động rộng (Vietstock 21:11 28/12)\n\nGóc nhìn: Ai mua bán với Nhật nên xem lại đồng tiền ghi trong báo giá. Đừng đoán đáy của yen khi giao dịch cuối năm mỏng.",
    "tao": 1798503865000,
    "baiId": "20261229-07h-03"
   },
@@ -32223,7 +32213,7 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Mixue có 4.467 cửa hàng ngoài đại lục cuối 2025; tiệm nước ngoài đầu tiên mở ở Hà Nội năm 2018",
+   "tieuDe": "Theo bài trên Huxiu, tập đoàn Mixue có 4.467 cửa hàng ngoài đại lục cuối 2025; tiệm đầu tiên ở Hà Nội năm 2018",
    "tomTat": "Theo bài trên Huxiu, Mixue có 4.467 cửa hàng ngoài đại lục cuối 2025. Hãng vừa nhập từ Trung Quốc vừa mua tại chỗ, thêm kho và xe lạnh.",
    "noiDung": "Dữ kiện:\n- Cuối 2025 có 4.467 cửa hàng ngoài Trung Quốc đại lục, tính cả tập đoàn; tới tháng 9/2026 có mặt ở 18 nước (số do hãng đưa) (Huxiu 15:09 28/12)\n- Thái Lan gần 700 cửa hàng; một tiệm Bangkok bán kem 15 baht, nước chanh 20 baht (số do hãng đưa, bài giọng khen) (Huxiu 15:09 28/12)\n- Malaysia có 349 cửa hàng được chứng nhận Halal (chuẩn cho người Hồi giáo); hãng dự định đào tạo hơn 1.000 chủ tiệm và nhân viên (số do hãng đưa) (Huxiu 15:09 28/12)\n- Ở Malaysia, một số trái cây được cấp đông ở −35°C, chở ở −18°C (theo hãng) (Huxiu 15:09 28/12)\n\nGóc nhìn: Học cách giữ đều chất lượng, đừng chỉ học giá rẻ. Số trong bài chưa cho biết tiệm có lãi hay không.",
    "tao": 1798503865000,
