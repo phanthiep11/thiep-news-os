@@ -2,17 +2,17 @@
  * DỮ LIỆU THẬT — Thiệp News OS
  * File do Tổng Biên Tập AI sinh tự động (.claude/skills/tong-bien-tap/scripts/xuat_ban.py).
  * ĐỪNG sửa tay: sửa file projects/tong-bien-tap/so-bai/<phiên>.json rồi chạy lại script.
- * Phiên mới nhất: 2026-12-30-07h · xuất bản 2026-12-30T07:25:39+07:00 · 323 bài trong 19 lần chạy.
+ * Phiên mới nhất: 2026-12-30-07h · xuất bản 2026-12-30T07:29:03+07:00 · 323 bài trong 19 lần chạy.
  */
 window.TNO = {
  "meta": {
-  "capNhat": "2026-12-30T07:25:39+07:00",
+  "capNhat": "2026-12-30T07:29:03+07:00",
   "phien": "2026-12-30-07h",
   "khung": "07h",
   "ngay": "2026-12-30",
   "soPhien": 19,
   "soBai": 323,
-  "phienBan": "2026-12-30-07h@2026-12-30T07:25:39+07:00"
+  "phienBan": "2026-12-30-07h@2026-12-30T07:29:03+07:00"
  },
  "nguon": {
   "21jingji": {
@@ -215,7 +215,7 @@ window.TNO = {
     "VAT"
    ],
    "nguon": "tong-bien-tap",
-   "thoiGian": "2026-12-30T07:25:39+07:00",
+   "thoiGian": "2026-12-30T07:29:03+07:00",
    "tuBanTin": "ca-hai",
    "anh": null,
    "namCauHoi": [
@@ -290,7 +290,7 @@ window.TNO = {
        "id": "20261230-07h-07"
       },
       {
-       "t": "Rủi ro: người trong ngành phỏng đoán hơn 100 doanh nghiệp ở Trung Quốc đại lục bị tin tặc dùng AI rút tiền.",
+       "t": "Rủi ro: người trong ngành phỏng đoán hơn 100 doanh nghiệp ở Trung Quốc đại lục bị ảnh hưởng vì tin tặc dùng AI rút tiền.",
        "id": "20261230-07h-05"
       }
      ]
@@ -494,16 +494,16 @@ window.TNO = {
      "Dịch vụ tìm và đào tạo người kế nhiệm — thêm một ví dụ lớn để chủ doanh nghiệp quan tâm"
     ],
     "batLoi": [
-     "Nhà thầu, nhà cung cấp chờ quyết định lớn — đơn hàng có thể chậm hơn khi chưa có người đứng đầu mới"
+     "Doanh nghiệp dựa lâu năm vào một người điều hành — đối tác có thể hỏi ai sẽ thay"
     ],
-    "dongTien": "Nếu người điều hành mới được công bố sớm và giữ hướng đi cũ, thì dòng tiền trong ngành sữa có thể ít xáo trộn. Nếu chờ lâu, tiền đầu tư cho dự án lớn có thể giải ngân chậm.",
+    "dongTien": "Nếu tên người điều hành mới được công bố sớm, nhà đầu tư có thể bớt chờ đợi. Nếu kéo dài, tiền có thể dè dặt hơn với doanh nghiệp tiêu dùng đang đổi lãnh đạo.",
     "coHoi": "Để AI phỏng vấn chủ doanh nghiệp từng câu, ghi lại những việc chỉ một mình họ biết, rồi xếp thành hồ sơ bàn giao. Làm thử thành một buổi học hoặc một dịch vụ nhỏ."
    },
    "chuoi": [
     "Vinamilk chưa công bố Tổng Giám đốc mới",
-    "Quyết định cần người đứng đầu có thể chậm lại",
-    "Dự án lớn của hãng có thể lùi lịch",
-    "Nhà thầu, nhà cung cấp có thể nhận đơn chậm hơn"
+    "Cổ đông có thể hỏi kỹ kế hoạch kế nhiệm",
+    "Hội đồng quản trị có thể phải nêu tên sớm hơn",
+    "Người mới có thể có thêm thời gian nhận bàn giao"
    ],
    "phien": "2026-12-30-07h",
    "lq": [
@@ -662,20 +662,20 @@ window.TNO = {
     "kinhTe": "Người bán thuộc diện này nhận về ít đi đúng phần sàn giữ, nên mỗi đơn mất một chút dòng tiền. Tác động nhỏ, vì mức thuế không đổi. Tin không nói tới người bán trong nước.",
     "huongLoi": [
      "Cơ quan thuế: sàn khai và nộp thay nên việc thu gọn hơn",
-     "Người bán trong nước cùng mặt hàng: nếu hàng xuyên biên giới tăng giá, chênh lệch giá có thể hẹp lại"
+     "Dịch vụ kế toán, đối soát đơn hàng: người bán có thể cần thêm"
     ],
     "batLoi": [
      "Doanh nghiệp bán xuyên biên giới vào Việt Nam: tiền thực nhận trên mỗi đơn giảm",
      "Nhóm hàng lãi mỏng: ít chỗ để bù phần bị giữ lại"
     ],
-    "dongTien": "Nếu người bán tăng giá để bù thì một phần chi phí chuyển sang người mua. Nếu họ giữ giá thì lãi mỗi đơn mỏng đi.",
+    "dongTien": "Tiền thuế có thể về cơ quan thuế ngay ở khâu trả tiền hàng. Nếu người bán vẫn để riêng khoản này từ trước, dòng tiền của họ gần như không đổi.",
     "coHoi": "Viết bài fanpage “ai bị trừ 1%, ai không”: tin chỉ nói tới doanh nghiệp bán xuyên biên giới. Trong bài, nhắc người bán xem thông báo trong tài khoản người bán."
    },
    "chuoi": [
     "TikTok Shop trừ 1% ngay khi trả tiền hàng",
-    "Người bán có thể phải tính lại lãi từng món",
-    "Món lãi quá mỏng có thể bị tăng giá hoặc bỏ",
-    "Khách có thể bớt thấy vài món rất rẻ"
+    "Người bán có thể phải đối soát lại từng đơn",
+    "Kế toán của họ có thể tốn thêm giờ ghi sổ",
+    "Họ có thể cần thêm dịch vụ đối soát"
    ],
    "phien": "2026-12-30-07h",
    "lq": [
@@ -687,8 +687,8 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "capNhat": true,
-   "tieuDe": "Cập nhật: người trong ngành đoán hơn 100 doanh nghiệp Trung Quốc bị tin tặc dùng AI rút tiền",
-   "tieuDeNgan": "Cập nhật: đoán hơn 100 doanh nghiệp bị tin tặc AI rút tiền",
+   "tieuDe": "Cập nhật: người trong ngành đoán hơn 100 doanh nghiệp Trung Quốc bị ảnh hưởng vì tin tặc dùng AI",
+   "tieuDeNgan": "Cập nhật: đoán hơn 100 doanh nghiệp bị ảnh hưởng vì tin tặc AI",
    "phuDe": "Qi An Xin khuyên doanh nghiệp duyệt chi hai lần và đặt quy tắc chặn ở phía ngân hàng.",
    "tomTat": "Người trong ngành phỏng đoán hơn 100 doanh nghiệp ở Trung Quốc đại lục bị ảnh hưởng, mất cỡ chục triệu NDT. Một phó tổng giám đốc hãng bảo mật nghi có người trong ngành ra tay.",
    "vung": "cn",
@@ -745,7 +745,7 @@ window.TNO = {
    ],
    "coHoi": null,
    "cauHoi": {
-    "xayRa": "Người trong ngành phỏng đoán hơn 100 doanh nghiệp ở Trung Quốc đại lục bị rút tiền, thiệt hại cỡ chục triệu NDT. Kẻ tấn công chủ yếu nhắm phần mềm quản trị như Kingdee và Yonyou.",
+    "xayRa": "Người trong ngành phỏng đoán hơn 100 doanh nghiệp ở Trung Quốc đại lục bị ảnh hưởng, tổng thiệt hại cỡ chục triệu NDT. Kẻ tấn công chủ yếu nhắm phần mềm quản trị như Kingdee và Yonyou.",
     "taiSao": "Hách Long (郝龙), phó tổng giám đốc hãng bảo mật WebRAY, phán đoán rất có thể người trong ngành dùng AI ra tay, vì lệnh chi giả đi đúng quy trình nên không làm thiết bị bảo mật báo động. Đây là nhận định riêng của một hãng bán giải pháp, chưa phải kết luận điều tra.",
     "kinhTe": "Thiệt hại theo phỏng đoán được cho là còn kiểm soát được. Ngày 29/12, cổ phiếu vài hãng bảo mật tăng kịch trần. Nhưng Chu Hồng Y không lạc quan đến vậy, vì doanh nghiệp Trung Quốc thường chi rất ít cho bảo mật so với tiền làm hệ thống.",
     "huongLoi": [
@@ -818,7 +818,7 @@ window.TNO = {
      "huong": "tang"
     }
    ],
-   "gn": "Đừng chỉ nhớ con số đỉnh. Phần dùng được là cách ghi xác suất kèm điều kiện, để sau này kiểm được đoán đúng hay sai. Mức 1.571,66 hiện nay đang nằm trong khoảng của kịch bản xấu.",
+   "gn": "Đừng chỉ nhớ con số đỉnh. Phần dùng được là cách ghi xác suất kèm điều kiện, để sau này kiểm được đoán đúng hay sai. Mức 1.571,66 nằm trong khoảng của kịch bản xấu, nhưng VPBankS không nói thị trường đã rơi vào kịch bản đó.",
    "lienHe": [
     {
      "id": "20261229-14h-07",
@@ -850,7 +850,7 @@ window.TNO = {
      "Doanh nghiệp dự định phát hành cổ phiếu — có thể khó hơn nếu kịch bản xấu xảy ra"
     ],
     "dongTien": "Nếu lãi suất trong nước hạ rõ, Fed hạ lãi suất và khối ngoại mua ròng trở lại, thì tiền có thể vào cổ phiếu nhiều hơn. Nếu lãi suất cao kéo dài, thì tiền có thể ở lại kênh gửi tiết kiệm.",
-    "coHoi": "Viết ba kịch bản số học viên mới năm 2027, mỗi kịch bản ghi xác suất và điều kiện. Cuối mỗi quý chấm lại xem đoán đúng không."
+    "coHoi": "Làm một mẫu ảnh ba cột: kịch bản, xác suất, điều kiện. Dùng mẫu này mỗi khi đăng lại dự báo của ai đó, để người đọc không chỉ nhớ con số đẹp nhất."
    },
    "chuoi": [
     "VPBankS giả định lãi suất còn cao nửa đầu 2027",
@@ -910,7 +910,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261230-07h-04",
-     "ly": "Thuế: theo Ebrun, TikTok Shop trừ thẳng 1% thuế vào tiền hàng của doanh nghiệp bán xuyên biên giới từ 1/1/2027. Nếu họ tăng giá để bù, người mua hàng nhập có thể trả thêm, chồng lên phần VAT tăng."
+     "ly": "Thuế: nếu món hàng thuộc nhóm từ 8% về 10%, người bán xuyên biên giới nộp VAT khâu nhập khẩu nhiều hơn. Theo Ebrun, sàn còn trừ thẳng 1% khi trả tiền hàng, vì thế tiền về tay họ có thể ít đi."
     }
    ],
    "tk": [
@@ -953,7 +953,7 @@ window.TNO = {
    "capNhat": false,
    "tieuDe": "Theo Sensor Tower, PineDrama có 144 triệu lượt tải; ở Mỹ 82% lượt tải nhờ quảng bá trả tiền",
    "tieuDeNgan": "PineDrama: ước 144 triệu lượt tải, ở Mỹ 82% nhờ quảng bá trả tiền",
-   "phuDe": "Một nhà sản xuất Hollywood đóng nền tảng riêng để làm phim cho các nền tảng lớn đã có sẵn người xem.",
+   "phuDe": "Một nhà sản xuất Hollywood báo sẽ đóng nền tảng riêng để làm phim cho các nền tảng lớn đã có sẵn người xem.",
    "tomTat": "Sensor Tower ước PineDrama của ByteDance có 144 triệu lượt tải toàn cầu tới cuối tháng 12/2026. Riêng ở Mỹ, theo báo cáo ngày 23/11, 82% lượt tải đến từ quảng bá trả tiền.",
    "vung": "qt",
    "chuDe": [
@@ -1205,14 +1205,14 @@ window.TNO = {
     "taiSao": "USD mạnh lên và lợi suất trái phiếu Chính phủ Mỹ kỳ hạn 10 năm tăng.",
     "kinhTe": "Giá vàng miếng trong nước chưa đổi, nên tác động trực tiếp tới kinh tế Việt Nam chưa thấy. Ông Jim Wyckoff, American Gold Exchange, cho rằng hai yếu tố trên có thể còn hạn chế đà tăng của vàng.",
     "huongLoi": [
-     "Tài sản trả lãi bằng USD như trái phiếu Mỹ — lợi suất đang tăng"
+     "Người mua mới trái phiếu Mỹ — nhận lợi suất cao hơn; người đang giữ thì giá trái phiếu có thể giảm"
     ],
     "batLoi": [
      "Vàng, bạc — USD mạnh và lợi suất tăng có thể tiếp tục kìm đà tăng",
      "Kinh doanh vàng trang sức — giá biến động làm việc trữ hàng khó tính hơn"
     ],
     "dongTien": "Nếu USD và lợi suất Mỹ còn tăng, thì tiền có thể nghiêng sang tài sản trả lãi. Nếu chính sách tiền tệ chuyển sang nới lỏng, thì theo MKS PAMP vàng có thể hồi ở nửa cuối năm 2027.",
-    "coHoi": "Sau khi biên bản họp Fed ra, làm một ca thực hành: cho AI rút ba ý chính, mỗi ý kèm câu gốc tiếng Anh để người học tự kiểm. Không kèm lời khuyên mua bán."
+    "coHoi": "Nhờ AI soát các bài cũ có nhắc giá: con số nào thiếu giờ lấy giá, thiếu nguồn, hoặc không nói là giá trong đêm hay giá chốt. Sửa thành một mẫu ghi giá dùng chung."
    },
    "chuoi": [
     "Lợi suất trái phiếu Mỹ kỳ hạn 10 năm tăng",
@@ -1364,7 +1364,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261230-07h-09",
-     "ly": "Xuất khẩu: xuất khẩu Việt Nam chín tháng tăng nhanh hơn Trung Quốc và Nhật. Nếu nhà máy mới chạy đúng quý IV/2027, robot cho nhà máy chip có thể góp thêm vào số này."
+     "ly": "Xuất khẩu: xuất khẩu Việt Nam chín tháng 2026 tăng nhanh hơn Trung Quốc và Nhật. Nếu nhà máy mới chạy đúng quý IV/2027, từ đó về sau robot cho nhà máy chip có thể góp thêm vào xuất khẩu."
     }
    ],
    "tk": [
@@ -1408,7 +1408,7 @@ window.TNO = {
    "tieuDe": "Mỹ còn khoảng 3.580 công ty đại chúng, chưa bằng nửa đỉnh cuối thập niên 1990",
    "tieuDeNgan": "Mỹ còn khoảng 3.580 công ty đại chúng",
    "phuDe": "Ít công ty trên sàn hơn nhưng mỗi công ty to hơn, cơ hội vào sớm nghiêng về người giàu.",
-   "tomTat": "Tính đến 30/10/2026, Mỹ còn khoảng 3.580 công ty đại chúng, so với hơn 7.300 ở đỉnh cuối thập niên 1990. Tổng vốn hóa lại khoảng 74.000 tỷ USD.",
+   "tomTat": "Tính đến 30/10/2026, Mỹ còn khoảng 3.580 công ty đại chúng, so với hơn 7.300 ở đỉnh cuối thập niên 1990. Tổng vốn hóa các công ty CRSP theo dõi lại lên khoảng 74.000 tỷ USD.",
    "vung": "qt",
    "chuDe": [
     "chung-khoan"
@@ -1451,7 +1451,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261229-07h-06",
-     "ly": "Dòng vốn: hãng AI vừa bán cổ phiếu vừa vay trái phiếu (bài sáng 29/12). Nếu cổ phiếu mới lên sàn hạ nhiệt, họ có thể phải dựa thêm vào nợ."
+     "ly": "Dòng vốn: SpaceX và Anthropic vừa gọi vốn lớn bằng cổ phiếu; bài sáng 29/12 ghi nợ vay gắn với AI cũng lên cao. Nếu cổ phiếu mới hạ nhiệt, hãng AI có thể phải dựa thêm vào nợ."
     }
    ],
    "tk": [
@@ -1594,7 +1594,7 @@ window.TNO = {
    "loai": "nghien-cuu",
    "noiBat": false,
    "capNhat": false,
-   "tieuDe": "Light Phone III không có trình duyệt, giá 899 USD: điện thoại phím bấm bán lại ở Âu Mỹ",
+   "tieuDe": "Light Phone III không có trình duyệt, giá 899 USD: điện thoại phím bấm bán chạy lại ở Âu Mỹ",
    "tieuDeNgan": "Điện thoại ít tính năng giá 899 USD vẫn có người mua",
    "phuDe": "Trong một khảo sát ở Âu Mỹ, hơn 56% người được hỏi nhận mình nghiện điện thoại.",
    "tomTat": "Light Phone III không có trình duyệt, giá 899 USD, hơn 100.000 máy đang dùng. Máy phím bấm ở Âu Mỹ tăng 25% so cùng kỳ năm trước.",
@@ -1653,7 +1653,7 @@ window.TNO = {
    ],
    "coHoi": null,
    "baoCao": {
-    "tomTat": "Điện thoại phím bấm bán lại ở Âu Mỹ. Light Phone III không có trình duyệt, giá 899 USD, hơn 100.000 máy đang dùng.",
+    "tomTat": "Điện thoại phím bấm bán chạy lại ở Âu Mỹ. Light Phone III không có trình duyệt, giá 899 USD, hơn 100.000 máy đang dùng.",
     "dangQuanTam": "Ở đây khách trả nhiều tiền hơn để nhận ít tính năng hơn. Trong một khảo sát ở Âu Mỹ, hơn 56% người được hỏi nhận mình nghiện điện thoại.",
     "moHinh": [
      "Máy ít tính năng, giá cao",
@@ -1661,28 +1661,28 @@ window.TNO = {
      "Gọi vốn cộng đồng",
      "Máy phím bấm giá rẻ"
     ],
-    "vietNam": "Trong tháng có thể thử một việc trước khi lắp trợ lý AI trả lời khách: hỏi vài khách quen chỗ nào họ muốn gặp người thật, rồi giữ người thật ở đúng chỗ đó. Cửa hàng và đơn vị dịch vụ có khách nhắn tin ở Việt Nam làm được.",
+    "vietNam": "Trong tháng có thể thử một gói học AI cố ý ít thứ: một công cụ, một việc, có người thật hỗ trợ. Trước đó hỏi vài khách quen xem điều gì làm họ mệt khi dùng AI. Chủ cửa hàng, đơn vị dịch vụ nhỏ ở Việt Nam là nhóm hợp để hỏi.",
     "ruiRo": "Tác giả dặn đừng thổi phồng: người dùng vẫn cần gọi xe, tìm đường, chụp ảnh. Các số đến từ những khảo sát khác nhau, con số 148% không ghi rõ mốc thời gian.",
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 80,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: cách phỏng vấn khách quen để tìm đúng chỗ họ muốn gặp người."
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: cách hỏi khách để tìm đúng một điều làm họ mệt."
      },
      {
       "ten": "Khả năng tự động hóa",
       "gt": 50,
-      "ly": "Chỉ tự động phần phụ, việc chính làm tay: AI gom câu trả lời, còn hỏi khách và giữ người thật trực là việc của người."
+      "ly": "Chỉ tự động phần phụ, việc chính làm tay: AI gom câu trả lời và soạn bài, còn hỏi khách và hỗ trợ là việc của người."
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
       "gt": 65,
-      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: cửa hàng và đơn vị dịch vụ định thay người trả lời tin nhắn bằng trợ lý AI."
+      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: chủ cửa hàng, đơn vị dịch vụ nhỏ chỉ cần AI làm một việc."
      },
      {
       "ten": "Dễ thử nghiệm",
       "gt": 80,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần: khó ở chỗ khách quen ngại nói thật là họ không thích nói chuyện với máy."
+      "ly": "Làm được trong 1 tháng, cần học thêm một phần: khó ở chỗ dám bỏ bớt nội dung mà vẫn giữ giá."
      }
     ]
    },
@@ -1738,7 +1738,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261229-14h-04",
-     "ly": "Công nghệ: bài ngày 29/12 ghi ChatGPT đã cho mô tả app bằng lời rồi chạy thử. Vì thế người chưa viết mã có thể làm bản đầu nhanh hơn thời tác giả bắt đầu."
+     "ly": "Công nghệ: bài 29/12 ghi ChatGPT cho mô tả app bằng lời rồi chạy thử. Nếu người chưa viết mã dùng được cách đó, họ có thể bớt phần phải học trước khi làm bản đầu."
     }
    ],
    "tk": [
@@ -1754,8 +1754,7 @@ window.TNO = {
     "dangQuanTam": "Tác giả thừa nhận gần như mọi thứ từng học đã lỗi thời, nhưng mỗi thứ trước khi lỗi thời lại dẫn tới việc kế tiếp. Tác giả dẫn Boris Cherny, người tạo ra Claude Code: muốn biết việc nào nên chờ mô hình sau, hãy thử bằng mô hình hôm nay.",
     "moHinh": [
      "Công cụ tạo ảnh bằng AI",
-     "Một người tự làm bằng Cursor",
-     "Giao AI làm việc qua đêm"
+     "Nguồn chưa nêu cách thu tiền"
     ],
     "vietNam": "Tuần này có thể viết một bài trả lời người còn chần chừ học AI, bằng chuyện của chính anh. Cuối bài mời mỗi người chọn một thứ mình muốn có và để AI làm bản đầu. Chủ doanh nghiệp nhỏ ở Việt Nam là người đọc hợp.",
     "ruiRo": "Mọi con số do tác giả tự kể, không có bên thứ ba kiểm. Lưu Tiểu Bài nhận phần lớn thành công là may mắn và chưa dám nói nó sẽ bền.",
@@ -31442,7 +31441,7 @@ window.TNO = {
    "bai": [
     "20261230-07h-08"
    ],
-   "capNhat": "2026-12-30T07:25:39+07:00"
+   "capNhat": "2026-12-30T07:29:03+07:00"
   },
   {
    "id": "co-tach-goi-tung-viec",
@@ -31474,7 +31473,7 @@ window.TNO = {
    "bai": [
     "20261230-07h-14"
    ],
-   "capNhat": "2026-12-30T07:25:39+07:00"
+   "capNhat": "2026-12-30T07:29:03+07:00"
   },
   {
    "id": "co-dao-tao-ai-sme",
@@ -31506,7 +31505,7 @@ window.TNO = {
    "bai": [
     "20261230-07h-16"
    ],
-   "capNhat": "2026-12-30T07:25:39+07:00"
+   "capNhat": "2026-12-30T07:29:03+07:00"
   },
   {
    "id": "co-ai-vao-quy-trinh",
@@ -31875,7 +31874,7 @@ window.TNO = {
    "tieuDe": "Bản tin 07h 30/12: bà Mai Kiều Liên xin thôi Tổng Giám đốc Vinamilk; Google bị lấy mã hai mô hình Gemini 4",
    "tomTat": "Bà Mai Kiều Liên xin rời Vinamilk từ 21/1/2027. Google báo mã hai mô hình Gemini 4 bị lấy. Muốn GDP 2027 tăng 10% cần gần 6,2 triệu tỷ đồng vốn. Theo Ebrun, TikTok Shop trừ thẳng 1% thuế của bên bán xuyên biên giới.",
    "noiDung": "",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-00"
   },
   {
@@ -31887,7 +31886,7 @@ window.TNO = {
    "tieuDe": "Google báo bị lấy bản sao mã của hai mô hình Gemini 4 trong hai ngày 24–25/12",
    "tomTat": "Google cho biết kẻ tấn công lấy bản sao mã của Gemini 4 Hydrogen và Carbon trong hai ngày 24–25/12. Theo xác minh ban đầu của hãng, dữ liệu khách hàng không bị đụng tới.",
    "noiDung": "Dữ kiện:\n- Môi trường thử nghiệm đám mây độc lập của Google bị xâm nhập trong hai ngày 24–25/12; mã của hai phiên bản Gemini 4 Hydrogen và Carbon đang được dùng rộng rãi bị lấy (VietNamNet 23:11 29/12)\n- Theo xác minh ban đầu của Google, dữ liệu khách hàng, dữ liệu huấn luyện, các mô hình khác và mẫu chưa công bố không bị ảnh hưởng (VietNamNet 23:11 29/12)\n- Alphabet, công ty mẹ của Google, báo vụ này lên Ủy ban Chứng khoán Mỹ và xếp vào loại sự kiện trọng yếu (36Kr khoảng 06:10 30/12)\n- Người biết chuyện, không nêu tên, nói Google đã trình báo và đang phối hợp với FBI (36Kr khoảng 06:05 30/12)\n\nGóc nhìn: Đừng chỉ lo phần mềm bảo mật. Việc nên làm trước là biết ai đang giữ tài khoản nào, rồi khóa tài khoản không còn người dùng.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-01"
   },
   {
@@ -31899,7 +31898,7 @@ window.TNO = {
    "tieuDe": "Bà Mai Kiều Liên xin thôi Tổng Giám đốc Vinamilk từ 21/1/2027 sau hơn 34 năm; chưa có tên người thay",
    "tomTat": "Bà Mai Kiều Liên xin thôi Tổng Giám đốc và rời hội đồng quản trị Vinamilk từ 21/1/2027, sau hơn 34 năm. Hãng chưa công bố Tổng Giám đốc mới.",
    "noiDung": "Dữ kiện:\n- Ngày 28/12 bà Mai Kiều Liên nộp đơn thôi cả chức thành viên hội đồng quản trị và Tổng Giám đốc; việc rời hội đồng quản trị phải qua đại hội cổ đông bất thường, dự kiến ngày 21/1/2027 (Vietstock 23:03 29/12)\n- VnExpress ghi hội đồng quản trị đã thông qua việc bà thôi chức Tổng Giám đốc; bà làm Tổng Giám đốc từ tháng 12/1992, hơn 34 năm (VnExpress 22:26 29/12)\n- Bà Nguyễn Mai Chi, sinh năm 1985, con gái bà Liên, được giới thiệu làm ứng viên thành viên hội đồng quản trị, không phải người thay ghế Tổng Giám đốc (CafeF 00:10 30/12)\n- Mảng nội địa do bà Chi phụ trách thu 41.313 tỷ đồng trong chín tháng đầu năm, hơn 77% doanh thu thuần (CafeF 00:10 30/12)\n\nGóc nhìn: Đừng đợi tới ngày bàn giao mới tìm người thay. Việc chỉ một người biết nên được ghi ra từ lúc người đó còn làm.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-02"
   },
   {
@@ -31911,7 +31910,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: muốn GDP 2027 tăng 10% cần gần 6,2 triệu tỷ đồng vốn đầu tư, tăng 28,4%",
    "tomTat": "Để GDP năm 2027 tăng 10%, cả nước cần gần 6,2 triệu tỷ đồng vốn đầu tư, tăng 28,4%; năm 2026 ước tăng khoảng 16%. Thủ tướng yêu cầu không làm sân bay, cảng biển theo phong trào.",
    "noiDung": "Dữ kiện:\n- Để GDP tăng 10%, năm 2027 phải huy động gần 6,2 triệu tỷ đồng vốn đầu tư toàn xã hội, tăng 28,4% (VnExpress 20:42 29/12)\n- Năm 2026 vốn đầu tư ước trên 4,8 triệu tỷ đồng, tăng khoảng 16% (VnExpress 20:42 29/12)\n- Vốn năm 2026 đến từ doanh nghiệp gần 2,8 triệu tỷ, Nhà nước trên 1,2 triệu tỷ, vốn nước ngoài khoảng 800.000 tỷ đồng (VnExpress 20:42 29/12)\n- Thủ tướng yêu cầu tránh để địa phương đua nhau làm sân bay, cảng biển, trung tâm dữ liệu, khu thương mại tự do (VnExpress 20:42 29/12)\n\nGóc nhìn: Mục tiêu vốn lớn không có nghĩa dự án nào cũng nên làm. Chủ doanh nghiệp cũng nên hỏi mình câu đó trước mỗi khoản đầu tư.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-03"
   },
   {
@@ -31923,7 +31922,7 @@ window.TNO = {
    "tieuDe": "Theo Ebrun, TikTok Shop Việt Nam trừ thẳng 1% thuế của doanh nghiệp bán xuyên biên giới từ 1/1/2027",
    "tomTat": "Theo Ebrun, từ 7 giờ sáng 1/1/2027 giờ Việt Nam, TikTok Shop giữ lại 1% thuế thu nhập doanh nghiệp khi trả tiền hàng cho doanh nghiệp bán xuyên biên giới. Mức thuế không đổi.",
    "noiDung": "Dữ kiện:\n- Theo trang trợ giúp người bán cập nhật ngày 29/12, sàn giữ lại 1% thuế thu nhập doanh nghiệp khi trả tiền hàng, rồi khai và nộp thay; đây là tin máy viết, mức 1% chưa đối chiếu được với văn bản gốc (Ebrun 05:38 30/12)\n- Áp dụng cho đơn đặt từ 8:00 ngày 1/1/2027 giờ Bắc Kinh, tức 7:00 giờ Việt Nam (Ebrun 05:38 30/12)\n- Số tính thuế là giá hàng trước giảm giá, trừ thuế nhập khẩu, thuế giá trị gia tăng khâu nhập khẩu và phần giảm giá do người bán chịu (Ebrun 05:38 30/12)\n- Tin dẫn Điều 43 Nghị định 252/2026/NĐ-CP, có hiệu lực từ 1/7/2026; mức thuế và cách tính giữ nguyên (Ebrun 05:38 30/12)\n\nGóc nhìn: Theo tin, thuế không tăng thêm, chỉ rõ hơn sàn trừ ở khâu nào. Ai bán theo diện này nên đọc thông báo trong tài khoản người bán trước khi sửa giá.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-04"
   },
   {
@@ -31932,10 +31931,10 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: người trong ngành đoán hơn 100 doanh nghiệp Trung Quốc bị tin tặc dùng AI rút tiền",
+   "tieuDe": "Cập nhật: người trong ngành đoán hơn 100 doanh nghiệp Trung Quốc bị ảnh hưởng vì tin tặc dùng AI",
    "tomTat": "Người trong ngành phỏng đoán hơn 100 doanh nghiệp ở Trung Quốc đại lục bị ảnh hưởng, mất cỡ chục triệu NDT. Một phó tổng giám đốc hãng bảo mật nghi có người trong ngành ra tay.",
    "noiDung": "Dữ kiện:\n- Nhiều người trong ngành phỏng đoán hơn 100 doanh nghiệp ở Trung Quốc đại lục bị ảnh hưởng, mất cỡ chục triệu NDT, và cho là còn kiểm soát được (Huxiu 20:26 29/12)\n- Theo Chu Hồng Y (周鸿祎), nhà sáng lập hãng bảo mật 360, đánh một đơn vị có khi chỉ tốn vài trăm tới vài nghìn NDT tiền chạy AI (Huxiu 20:26 29/12)\n- Một người trong ngành bảo mật nói trước đây một đợt đánh 20–30 công ty, nay là 2.000–3.000 (Huxiu 20:26 29/12)\n- Theo trang Zero Day Clock, thời gian từ lúc lỗ hổng lộ ra tới lúc bị khai thác bình quân khoảng 21,5 ngày năm 2025, còn dưới 2 giờ tới 5/7/2026 (Huxiu 20:26 29/12)\n\nGóc nhìn: Đừng chờ con số chính thức mới sửa quy trình chi tiền. Duyệt chi hai lần và quy tắc chặn ở ngân hàng là việc làm được trước khi mua thêm phần mềm.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-05"
   },
   {
@@ -31946,8 +31945,8 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "VPBankS dự báo VN-Index 2027: 60% khả năng đỉnh 1.750–1.850 điểm, 25% khả năng chỉ 1.500–1.600",
    "tomTat": "VPBankS dự báo 60% khả năng đỉnh VN-Index 2027 ở 1.750–1.850 điểm, 25% khả năng chỉ 1.500–1.600 điểm, 15% đạt 1.900–2.000 điểm.",
-   "noiDung": "Dữ kiện:\n- Kịch bản cơ sở, xác suất 60%: đỉnh 1.750–1.850 điểm, tăng 5–11% so với ngày 11/12; giả định lãi suất trong nước còn cao nửa đầu năm, Fed giữ nguyên lãi suất (CafeF 00:08 30/12)\n- Kịch bản đẹp, 15%: 1.900–2.000 điểm; kịch bản xấu, 25%: 1.500–1.600 điểm nếu lãi suất cao kéo dài, Fed tăng thêm 0,5 điểm %, áp lực thuế quan tăng (CafeF 00:08 30/12)\n- Ngày 11/12, giá so với lợi nhuận của VN-Index là 11,04 lần, bỏ nhóm Vingroup còn 9,43 lần; lợi nhuận 9 tháng toàn thị trường tăng 46,8% (CafeF 00:08 30/12)\n- VPBankS ước khoảng 2,18 tỷ USD vốn ngoại chờ vào theo lộ trình nâng hạng, gần 78% dồn vào tháng 6 và tháng 9/2027 (CafeF 00:08 30/12)\n- Dragon Capital nói không đặt kỳ vọng sinh lời vào dòng tiền nâng hạng này (Báo Đầu tư 13:59 29/12)\n\nGóc nhìn: Đừng chỉ nhớ con số đỉnh. Phần dùng được là cách ghi xác suất kèm điều kiện, để sau này kiểm được đoán đúng hay sai. Mức 1.571,66 hiện nay đang nằm trong khoảng của kịch bản xấu.",
-   "tao": 1798590339000,
+   "noiDung": "Dữ kiện:\n- Kịch bản cơ sở, xác suất 60%: đỉnh 1.750–1.850 điểm, tăng 5–11% so với ngày 11/12; giả định lãi suất trong nước còn cao nửa đầu năm, Fed giữ nguyên lãi suất (CafeF 00:08 30/12)\n- Kịch bản đẹp, 15%: 1.900–2.000 điểm; kịch bản xấu, 25%: 1.500–1.600 điểm nếu lãi suất cao kéo dài, Fed tăng thêm 0,5 điểm %, áp lực thuế quan tăng (CafeF 00:08 30/12)\n- Ngày 11/12, giá so với lợi nhuận của VN-Index là 11,04 lần, bỏ nhóm Vingroup còn 9,43 lần; lợi nhuận 9 tháng toàn thị trường tăng 46,8% (CafeF 00:08 30/12)\n- VPBankS ước khoảng 2,18 tỷ USD vốn ngoại chờ vào theo lộ trình nâng hạng, gần 78% dồn vào tháng 6 và tháng 9/2027 (CafeF 00:08 30/12)\n- Dragon Capital nói không đặt kỳ vọng sinh lời vào dòng tiền nâng hạng này (Báo Đầu tư 13:59 29/12)\n\nGóc nhìn: Đừng chỉ nhớ con số đỉnh. Phần dùng được là cách ghi xác suất kèm điều kiện, để sau này kiểm được đoán đúng hay sai. Mức 1.571,66 nằm trong khoảng của kịch bản xấu, nhưng VPBankS không nói thị trường đã rơi vào kịch bản đó.",
+   "tao": 1798590543000,
    "baiId": "20261230-07h-06"
   },
   {
@@ -31959,7 +31958,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: trước ngày VAT về 10%, chuyên gia lo sức mua yếu và lấy cớ thuế tăng giá cả món không đổi thuế",
    "tomTat": "VAT nhóm đang 8% về 10% từ 1/1/2027. TS Lê Bá Chí Nhân lo sức mua yếu và chuyện lấy cớ thuế tăng giá cả hàng không đổi thuế; TS Huỳnh Thanh Điền nói đây là áp lực kép.",
    "noiDung": "Dữ kiện:\n- TS Huỳnh Thanh Điền, Đại học Nguyễn Tất Thành, nói doanh nghiệp đang vay lãi cao, cộng thêm 2 điểm % thuế là áp lực kép (VietNamNet 05:35 30/12)\n- TS Lê Bá Chí Nhân cho rằng nguy cơ lớn nhất năm 2027 là sức mua yếu vì giá hàng, chi phí đầu vào, lãi vay và thu nhập cùng dồn lại (VietNamNet 05:35 30/12)\n- TS Nguyễn Trí Hiếu lưu ý tiêu dùng chiếm khoảng 70% GDP, nên cần đánh giá kỹ việc tăng lại thuế (VietNamNet 05:35 30/12)\n- Ông Trương Chí Thiện, Vĩnh Thành Đạt, cho biết trứng tươi vẫn chịu 5%, còn 10% chủ yếu áp vào trứng nguyên liệu (VietNamNet 05:35 30/12)\n- Ông Nhân đề xuất giám sát giá lương thực, thực phẩm, vận tải trước và sau 1/1/2027 (VietNamNet 05:35 30/12)\n\nGóc nhìn: Đừng tăng giá đồng loạt rồi đổ cho thuế. Rà từng món, giữ giá món không đổi thuế và nói rõ cho khách.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-07"
   },
   {
@@ -31971,7 +31970,7 @@ window.TNO = {
    "tieuDe": "Theo Sensor Tower, PineDrama có 144 triệu lượt tải; ở Mỹ 82% lượt tải nhờ quảng bá trả tiền",
    "tomTat": "Sensor Tower ước PineDrama của ByteDance có 144 triệu lượt tải toàn cầu tới cuối tháng 12/2026. Riêng ở Mỹ, theo báo cáo ngày 23/11, 82% lượt tải đến từ quảng bá trả tiền.",
    "noiDung": "Dữ kiện:\n- PineDrama tới cuối tháng 12/2026 có 144 triệu lượt tải toàn cầu và khoảng 50 triệu người dùng mỗi tháng, là ước tính của Sensor Tower (Huxiu 06:11 30/12)\n- Ở thị trường Mỹ, báo cáo ngày 23/11 ước 82% lượt tải PineDrama đến từ quảng bá trả tiền, cao nhất trong tám ứng dụng; tính chung cả tám là 68% (Huxiu 06:11 30/12)\n- Phim “Screen Time” có 57 tập, quay trong 7 ngày, được gần 580 triệu lượt xem cộng dồn trên TikTok và PineDrama tính tới 14/10 (Huxiu 06:11 30/12)\n- ReelShort và DramaBox mỗi bên thu gần 140 triệu USD tiền mua trong ứng dụng trên toàn cầu ở quý 1/2026, chưa tính quảng cáo (Huxiu 06:11 30/12)\n\nGóc nhìn: Lượt tải lớn chưa nói được hãng có lãi. Người làm nội dung nhỏ nên mượn nền tảng đã có người xem trước khi nghĩ tới ứng dụng riêng.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-08"
   },
   {
@@ -31983,7 +31982,7 @@ window.TNO = {
    "tieuDe": "Theo bài trên Huxiu, xuất khẩu chín tháng 2026: Hàn Quốc +56,8%, Việt Nam +24,5%, Nhật Bản chỉ +7,4%",
    "tomTat": "Ba quý đầu 2026, xuất khẩu tính bằng USD của Hàn Quốc tăng 56,8%, Đài Loan 46,2%, Việt Nam 24,5%, Trung Quốc đại lục 21,3%, Nhật Bản chỉ 7,4% so cùng kỳ năm trước.",
    "noiDung": "Dữ kiện:\n- Ba quý đầu 2026, xuất khẩu tính bằng USD: Hàn Quốc tăng 56,8%, Đài Loan 46,2%, Hồng Kông 45,2% so cùng kỳ năm trước (Huxiu 17:09 29/12)\n- Cùng kỳ, Việt Nam tăng 24,5%, Trung Quốc đại lục 21,3%, Nhật Bản 7,4% (Huxiu 17:09 29/12)\n- IMF trong báo cáo tháng 10/2026 dự báo GDP Nhật năm 2027 là 4.467,6 tỷ USD, sau Ấn Độ (4.521,1 tỷ) và Anh (4.488,9 tỷ) (Huxiu 17:09 29/12)\n- Hãng bảng mạch Shennan Circuits (深南电路) đạt doanh thu 25,77 tỷ NDT trong ba quý đầu 2026, tăng 53,84% (Huxiu 17:09 29/12)\n\nGóc nhìn: Con số của Việt Nam cho thấy đà bán ra nước ngoài, nhưng bài không nói phần nào đến từ AI. Đừng quảng cáo rằng xưởng Việt đang hưởng sóng AI khi chưa tách được số.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-09"
   },
   {
@@ -31995,7 +31994,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: vàng thế giới về 3.550–3.557 USD/ounce trong đêm; SJC vẫn bán 134,4 triệu đồng/lượng",
    "tomTat": "Vàng thế giới quanh 3.550–3.557 USD/ounce trong đêm, thấp hơn mức đóng cửa trước khoảng 60 USD. Vàng miếng SJC vẫn bán 134,4 triệu đồng/lượng.",
    "noiDung": "Dữ kiện:\n- Giá vàng thế giới giao ngay trong đêm quanh 3.550–3.557 USD/ounce, thấp hơn mức đóng cửa tham chiếu trước đó khoảng 60 USD; đây chưa phải giá chốt (CafeF 02:16 30/12)\n- Vàng miếng SJC mua vào 130,4 triệu, bán ra 134,4 triệu đồng/lượng, không đổi (CafeF 02:16 30/12)\n- Nguyên nhân được nêu là USD mạnh lên và lợi suất trái phiếu Chính phủ Mỹ kỳ hạn 10 năm tăng; bài không nêu mức cụ thể (CafeF 02:16 30/12)\n- MKS PAMP cho vùng dao động 3.300–5.000 USD trong năm 2027, nửa đầu năm còn áp lực (CafeF 02:16 30/12)\n\nGóc nhìn: Đăng nội dung về vàng thì ghi rõ giờ lấy giá và nói đây là giá trong đêm. Đừng đoán hướng giá thay người đọc.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-10"
   },
   {
@@ -32007,7 +32006,7 @@ window.TNO = {
    "tieuDe": "Theo nguồn thạo tin, Trung Quốc mua hơn 700.000 tấn đậu tương Mỹ dù ông Trump lo luật chip làm mất khách",
    "tomTat": "Theo nguồn thạo tin giấu tên, doanh nghiệp nhà nước Trung Quốc mua hơn 700.000 tấn đậu tương Mỹ, giao từ tháng 1 đến tháng 4/2027. Chưa có xác nhận chính thức.",
    "noiDung": "Dữ kiện:\n- Các nguồn thạo tin cho biết doanh nghiệp nhà nước Trung Quốc mua tới 11 chuyến tàu, hơn 700.000 tấn đậu tương Mỹ, giao từ tháng 1 đến tháng 4/2027; chưa có xác nhận chính thức (VietnamBiz 22:00 29/12)\n- Trung Quốc cần đạt mục tiêu 25 triệu tấn trong niên vụ 2026/27; trước lần mua này, giới giao dịch ước còn thiếu khoảng 2,5–3 triệu tấn (VietnamBiz 22:00 29/12)\n- Ông Trump để dự luật siết xuất khẩu chip tự thành luật mà không ký, và cảnh báo luật này làm hại nông dân Mỹ (VietnamBiz 22:00 29/12)\n- Đậu tương Chicago giảm 1,78% phiên 28/12 vì lo mất khách Trung Quốc, rồi nhích lên lại ngày 29/12 (VietnamBiz 22:00 29/12)\n\nGóc nhìn: Một đơn hàng lớn chưa xóa được rủi ro phụ thuộc. Người bán nào cũng nên biết khách hay kênh lớn nhất đang chiếm bao nhiêu phần.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-11"
   },
   {
@@ -32019,7 +32018,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: Rorze dự kiến chạy nhà máy robot chip Hải Phòng sớm, quý IV/2027; đơn thiết bị gấp 3,2 lần",
    "tomTat": "Rorze dự kiến chạy giai đoạn đầu nhà máy mới ở Hải Phòng vào quý IV/2027, thay vì quý I/2028. Đơn thiết bị bán dẫn quý tháng 6–8/2026 gấp 3,2 lần cùng kỳ.",
    "noiDung": "Dữ kiện:\n- Giai đoạn đầu dự kiến chạy quý IV/2027, trước đây là quý I/2028; đất gần 24 ha, sàn dự kiến khoảng 180.000 m² (CafeF 00:01 30/12)\n- Quý tháng 6–8/2026 đơn hàng thiết bị bán dẫn đạt kỷ lục, khoảng 12.560 tỷ đồng do CafeF quy đổi từ yen, gấp 3,2 lần cùng kỳ (CafeF 00:01 30/12)\n- Tại Hải Phòng có 3.070 nhân viên vào tháng 9/2026; hãng đã cử người từ đây sang nhà máy Kyushu ở Nhật hướng dẫn quy trình lắp ráp (CafeF 00:01 30/12)\n- Tháng 9/2025 công ty từng nói thiếu nhân sự kỹ thuật cao, người mới thường phải đào tạo lại 2–3 năm (CafeF 00:01 30/12)\n\nGóc nhìn: Người giỏi việc dạy lại được người khác là tài sản. Hãy chọn và nuôi người đó trước khi mở rộng.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-12"
   },
   {
@@ -32029,9 +32028,9 @@ window.TNO = {
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Mỹ còn khoảng 3.580 công ty đại chúng, chưa bằng nửa đỉnh cuối thập niên 1990",
-   "tomTat": "Tính đến 30/10/2026, Mỹ còn khoảng 3.580 công ty đại chúng, so với hơn 7.300 ở đỉnh cuối thập niên 1990. Tổng vốn hóa lại khoảng 74.000 tỷ USD.",
+   "tomTat": "Tính đến 30/10/2026, Mỹ còn khoảng 3.580 công ty đại chúng, so với hơn 7.300 ở đỉnh cuối thập niên 1990. Tổng vốn hóa các công ty CRSP theo dõi lại lên khoảng 74.000 tỷ USD.",
    "noiDung": "Dữ kiện:\n- Số công ty đại chúng ở Mỹ khoảng 3.580 tính đến 30/10/2026, so với hơn 7.300 ở đỉnh cuối thập niên 1990, theo dữ liệu CRSP của Morningstar (Tin nhanh CK 17:05 29/12)\n- SpaceX gọi 75 tỷ USD hồi tháng 6, Anthropic 81 tỷ USD hồi tháng 11, định giá khoảng 1.500 tỷ USD (Tin nhanh CK 17:05 29/12)\n- Cổ phiếu Anthropic tăng hơn 60%, SpaceX 11% so với giá chào bán, còn bình quân công ty lên sàn ở Mỹ năm 2026 chỉ khoảng 4% (Tin nhanh CK 17:05 29/12)\n- Tổng vốn hóa các công ty CRSP theo dõi khoảng 74.000 tỷ USD, so với khoảng 9.000 tỷ cuối thập niên 1990 (Tin nhanh CK 17:05 29/12)\n\nGóc nhìn: Chưa lên sàn không có nghĩa là không cần sổ sách rõ. Báo cáo gọn hằng tháng giúp chủ doanh nghiệp thấy rủi ro sớm.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-13"
   },
   {
@@ -32043,7 +32042,7 @@ window.TNO = {
    "tieuDe": "Công ty quản lý tòa nhà Trung Quốc chủ động bỏ khu dân cư: 64,7% trong 212 vụ theo dõi được",
    "tomTat": "Trong 212 vụ rút lui theo dõi được từ đầu 2025 tới hết quý 1/2026, khoảng 64,7% do công ty quản lý chủ động. Nhân công chiếm 60–70% chi phí và tăng đều.",
    "noiDung": "Dữ kiện:\n- Trong 212 vụ rút lui theo dõi được từ đầu 2025 tới hết quý 1/2026, khoảng 64,7% do công ty chủ động cắt hợp đồng hoặc không ký tiếp (Huxiu 23:21 29/12)\n- Theo kinh nghiệm trong ngành, khu 2.000 hộ cần thu được trên 70% phí mới hòa vốn; các khu gặp rắc rối ở Thiên Tân chỉ thu khoảng 30% (Huxiu 23:21 29/12)\n- Nhân công chiếm 60–70% chi phí, trong khi nhiều khu ở Thiên Tân vẫn thu khoảng 1,8 NDT mỗi m² một tháng (Huxiu 23:21 29/12)\n- 12 công ty niêm yết hàng đầu đã rút khỏi hơn 440 triệu m² trong gần ba năm qua (Huxiu 23:21 29/12)\n\nGóc nhìn: Giảm giá mà giữ nguyên khối việc thì sớm muộn cũng phải bỏ khách. Tách việc ra có giá để khách tự chọn bớt.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-14"
   },
   {
@@ -32052,10 +32051,10 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Báo cáo nghiên cứu",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Light Phone III không có trình duyệt, giá 899 USD: điện thoại phím bấm bán lại ở Âu Mỹ",
+   "tieuDe": "Light Phone III không có trình duyệt, giá 899 USD: điện thoại phím bấm bán chạy lại ở Âu Mỹ",
    "tomTat": "Light Phone III không có trình duyệt, giá 899 USD, hơn 100.000 máy đang dùng. Máy phím bấm ở Âu Mỹ tăng 25% so cùng kỳ năm trước.",
    "noiDung": "Dữ kiện:\n- Light Phone III không có trình duyệt, giá 899 USD, hơn 100.000 máy đang dùng (36Kr 06:59 29/12)\n- Ở Âu Mỹ, máy phím bấm tăng 25% so cùng kỳ năm trước; một khảo sát khác nói người 18–24 tuổi mua loại này tăng 148% “mấy năm gần đây”, không ghi rõ mốc (36Kr 06:59 29/12)\n- Theo Omdia, lượng điện thoại thông minh xuất ra toàn cầu quý 3/2026 giảm hơn 20% so cùng kỳ năm trước, thấp nhất từ năm 2013 (36Kr 06:59 29/12)\n- Giá chip nhớ toàn cầu năm nay tăng khoảng 350% so cùng kỳ năm trước, do máy chủ AI giành nguồn hàng (36Kr 06:59 29/12)\n\nGóc nhìn: Bớt tính năng chỉ bán được khi nó gỡ đúng một nỗi khó chịu. Bỏ bớt cho rẻ và bỏ bớt cho nhẹ đầu là hai món hàng khác nhau.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-15"
   },
   {
@@ -32067,7 +32066,7 @@ window.TNO = {
    "tieuDe": "Người làm Raphael AI kể: viết mã kém, làm công cụ ảnh một mình trong một tuần, nay có vài triệu người dùng",
    "tomTat": "Lưu Tiểu Bài (刘小排) tự kể: bắt đầu làm Raphael AI ngày 10/1/2025, một mình trong một tuần bằng Cursor; nay có vài triệu người dùng mỗi tháng. Chưa có bên thứ ba kiểm.",
    "noiDung": "Dữ kiện:\n- Tác giả tự kể viết mã kém, bắt đầu làm Raphael AI ngày 10/1/2025, một mình trong một tuần bằng công cụ Cursor (Huxiu 06:35 29/12)\n- Tác giả kể Raphael nay có vài triệu người dùng mỗi tháng; không có bên thứ ba kiểm (Huxiu 06:35 29/12)\n- Tác giả kể một người cùng làm ăn, học ngành xã hội và chưa từng viết mã, sau nửa năm học đã tự làm sản phẩm lãi vài nghìn USD mỗi tháng (Huxiu 06:35 29/12)\n- Tác giả kể mỗi tối nghĩ sẵn việc rồi giao cho AI làm qua đêm (Huxiu 06:35 29/12)\n\nGóc nhìn: Đây là câu chuyện của người thành công, chính người kể cũng nhận phần lớn là may mắn. Dùng nó để khuyên bắt tay làm thử, không dùng để hứa kết quả.",
-   "tao": 1798590339000,
+   "tao": 1798590543000,
    "baiId": "20261230-07h-16"
   },
   {
@@ -32485,7 +32484,7 @@ window.TNO = {
    "icon": "bell",
    "text": "Bản tin 07h 30/12: 16 bài mới",
    "link": "bai-viet.html?id=20261230-07h-00",
-   "thoiGian": "2026-12-30T07:25:39+07:00"
+   "thoiGian": "2026-12-30T07:29:03+07:00"
   },
   {
    "id": "n2",
@@ -32506,7 +32505,7 @@ window.TNO = {
    "icon": "target",
    "text": "Cơ hội “Loạt phim ngắn AI đăng thẳng trên kênh đang có” vừa cập nhật",
    "link": "co-hoi.html#co-video-ai-nhan-vat-tu-tao",
-   "thoiGian": "2026-12-30T07:25:39+07:00"
+   "thoiGian": "2026-12-30T07:29:03+07:00"
   }
  ]
 };
