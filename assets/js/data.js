@@ -271,8 +271,8 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Thuế và AI quảng cáo: từ 1/1/2027 bia, nước ngọt đổi thuế, shop phải sửa giá. Nếu ưu đãi theo giá cũ còn trên web, AI của Meta có thể đưa nó vào quảng cáo.",
-       "id": "20261230-14h-08"
+       "t": "Lãi suất và tỷ giá: nếu lợi suất trái phiếu Mỹ còn trên 5%, sức ép lên tiền đồng có thể lâu dịu. Bên nhập hàng trả bằng USD chịu trước.",
+       "id": "20261230-14h-06"
       },
       {
        "t": "Dòng vốn và chip: theo bà Melissa Brown, luật Mỹ siết xuất khẩu chip còn giữ cổ phiếu công nghệ trong tầm ngắm. Nếu chip Mỹ khó mua hơn, Huawei có thể bán thêm Ascend 950.",
@@ -522,8 +522,7 @@ window.TNO = {
      "Người cần mua vàng trang sức, quà cưới: giá mua thấp hơn hôm trước"
     ],
     "batLoi": [
-     "Người mua vàng miếng ở giá cao: đang lỗ nếu bán lúc này",
-     "Tiệm vàng còn nhiều hàng nhập giá cao: giá trị hàng tồn giảm"
+     "Tiệm vàng còn nhiều hàng nhập giá cao — giá trị hàng tồn giảm"
     ],
     "dongTien": "Nếu USD và lợi suất Mỹ còn cao, tiền có thể nghiêng về tài sản trả lãi. Nếu ngân hàng trung ương mua mạnh hoặc bất ổn tăng, vàng có thể được đỡ.",
     "coHoi": "Chào tiệm vàng một video AI trả lời ba câu khách hay hỏi trong ngày giá giảm: giá thu lại, phí gia công, đổi trả. Video ghi rõ giờ lấy giá và không khuyên mua hay bán."
@@ -531,8 +530,8 @@ window.TNO = {
    "chuoi": [
     "SJC giảm 2 triệu đồng/lượng sáng 30/12",
     "Người mua giá cao có thể hoãn bán",
-    "Tiệm vàng có thể thu mua lại ít hơn",
-    "Thợ chế tác có thể thiếu vàng cũ để làm"
+    "Tiệm vàng có thể thu mua lại ít vàng miếng",
+    "Tiệm có thể còn ít vàng miếng để bán lại"
    ],
    "phien": "2026-12-30-14h",
    "lq": [
@@ -871,7 +870,7 @@ window.TNO = {
     {
      "ten": "USD tự do bán ra",
      "gt": "26.220 đồng/USD",
-     "huong": "ngang"
+     "huong": "giam"
     },
     {
      "ten": "Tỷ giá trung tâm",
@@ -1096,7 +1095,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261230-14h-12",
-     "ly": "Thuế: từ 1/1 nhiều món đổi thuế, shop phải sửa giá trên web; nếu giá ưu đãi cũ còn sót, AI của Meta có thể đưa nó vào quảng cáo."
+     "ly": "Thuế: nếu shop đổi giá theo mức thuế từ 1/1/2027 mà ưu đãi cũ còn sót trên web, AI của Meta có thể đưa ưu đãi đó vào quảng cáo."
     }
    ],
    "tk": [
@@ -1222,10 +1221,10 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "capNhat": true,
-   "tieuDe": "Cập nhật: Huawei nói máy chạy HarmonyOS vượt 100 triệu; thư năm mới yêu cầu đóng mảng cần đóng, dồn sức cho AI",
+   "tieuDe": "Cập nhật: thư năm mới của Huawei yêu cầu đóng mảng cần đóng, dồn sức cho AI; nêu 600.000 trạm 5G-A đã giúp dựng",
    "tieuDeNgan": "Huawei yêu cầu đóng mảng cần đóng, dồn sức cho AI",
    "phuDe": "Một hãng lớn đặt rõ ba lựa chọn cho từng mảng: đầu tư đủ, thu hẹp hoặc đóng.",
-   "tomTat": "Thư năm mới của Huawei nêu máy chạy HarmonyOS vượt 100 triệu, đã giúp dựng 600.000 trạm 5G-A. Hãng yêu cầu dồn nguồn lực, mảng cần đóng thì đóng.",
+   "tomTat": "Thư năm mới 2027 của Huawei yêu cầu dồn nguồn lực, mảng cần đóng thì đóng. Năm 2026 hãng giúp nhà mạng dựng 600.000 trạm 5G-A, phục vụ 180 triệu người dùng.",
    "vung": "cn",
    "chuDe": [
     "cong-nghe",
@@ -1247,13 +1246,8 @@ window.TNO = {
     "Từ Trực Quân yêu cầu: chỗ cần đầu tư thì đầu tư đủ, cần thu hẹp thì thu hẹp, cần đóng thì đóng (36Kr khoảng 09:45 30/12)",
     "Dòng chip Ascend 950 bắt đầu phục vụ công ty internet và công ty làm mô hình ở quy mô lớn; chưa nêu lượng chip (36Kr khoảng 09:45 30/12)"
    ],
-   "bc": "Ngày 30/12, Chủ tịch luân phiên Từ Trực Quân (徐直军) đăng thư chúc năm mới 2027. Dự báo doanh thu 2026 trên 1.000 tỷ NDT đã đăng ngày 12/12; đây vẫn là số dự kiến, chưa kiểm toán.",
+   "bc": "Ngày 30/12, Chủ tịch luân phiên Từ Trực Quân (徐直军) đăng thư chúc năm mới 2027. Dự báo doanh thu 2026 trên 1.000 tỷ NDT đã đăng ngày 12/12; đây vẫn là số dự kiến, chưa kiểm toán. Số máy chạy HarmonyOS vượt 100 triệu cũng đã đăng ngày 6/12.",
    "cs": [
-    {
-     "ten": "Máy chạy HarmonyOS",
-     "gt": "hơn 100 triệu",
-     "huong": "tang"
-    },
     {
      "ten": "Trạm 5G-A đã giúp dựng",
      "gt": "600.000",
@@ -1296,7 +1290,7 @@ window.TNO = {
    ],
    "coHoi": null,
    "cauHoi": {
-    "xayRa": "Huawei đăng thư năm mới nêu máy chạy HarmonyOS vượt 100 triệu. Thư yêu cầu tập trung: chỗ cần đóng thì đóng, chỗ cần đầu tư thì đầu tư đủ.",
+    "xayRa": "Thư năm mới của Huawei yêu cầu tập trung: chỗ cần đóng thì đóng, chỗ cần đầu tư thì đầu tư đủ. Thư cũng nêu 600.000 trạm 5G-A đã giúp nhà mạng dựng.",
     "taiSao": "Theo thư, các bên đang tranh nhau nguồn cung chính cho AI. Rủi ro địa chính trị khiến công nghệ chip tiên tiến, thiết bị và vật liệu căng thẳng kéo dài.",
     "kinhTe": "Vốn và người trong một hãng lớn có thể dồn mạnh hơn sang hạ tầng AI. Nhà cung cấp gắn với mảng bị thu hẹp có thể mất việc. Nguồn chưa nêu mảng nào sẽ đóng.",
     "huongLoi": [
@@ -1463,7 +1457,7 @@ window.TNO = {
     "Meta định áp dụng từ 20/11/2026 điều khoản buộc người quảng cáo chịu toàn bộ trách nhiệm về kết quả AI; ngày 5/11 báo tạm dừng (Ebrun 09:23 30/12)",
     "Người phát ngôn Meta nói điều khoản hiện hành vẫn áp dụng; bài không ghi Meta trả lời gì về phát hiện này (Ebrun 09:23 30/12)"
    ],
-   "bc": "Đây là phép thử của một người, Ebrun thuật lại báo nước ngoài không nêu tên. Meta chưa thấy trả lời về phát hiện này.",
+   "bc": "Đây là phép thử của một người, Ebrun thuật lại báo nước ngoài không nêu tên. Bài không ghi Meta trả lời thế nào về phát hiện này.",
    "cs": [
     {
      "ten": "Ngày Meta định áp điều khoản mới",
@@ -1480,7 +1474,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261230-14h-08",
-     "ly": "Thuế: từ 1/1/2027 nhiều món đổi thuế nên shop sửa giá trên web; nếu ưu đãi tính theo giá cũ còn sót, AI của Meta có thể đưa nó vào quảng cáo."
+     "ly": "Thuế: nếu shop đổi giá theo mức thuế từ 1/1/2027 mà ưu đãi cũ còn sót trên web, AI của Meta có thể đưa ưu đãi đó vào quảng cáo."
     }
    ],
    "tk": [
@@ -1602,9 +1596,9 @@ window.TNO = {
    },
    "chuoi": [
     "Trung Quốc buộc sàn kiểm giấy tờ, địa chỉ người bán",
-    "Người bán giấy hết hạn có thể bị sàn xử lý",
-    "Họ có thể thuê dịch vụ làm lại hồ sơ",
-    "Chi phí giữ gian hàng nhỏ có thể tăng"
+    "Sàn có thể thu thêm phí để bù việc kiểm",
+    "Chi phí giữ gian hàng nhỏ có thể tăng",
+    "Người bán nhỏ có thể bớt gian hàng"
    ],
    "phien": "2026-12-30-14h",
    "lq": [
@@ -1776,7 +1770,7 @@ window.TNO = {
      "Xuất khẩu số lượng lớn",
      "Thương hiệu thiết kế riêng"
     ],
-    "vietNam": "Shop quà tặng, đồ chơi có thể thử trong tháng một món theo trào lưu với một shop quen. Quay một video, nhận đặt trước, chỉ nhập theo số đặt. Xin giấy kiểm an toàn từ xưởng trước khi nhận tiền.",
+    "vietNam": "Shop quà tặng, đồ chơi là nhóm hợp. Khi có một shop quen chịu thử, chọn một món theo trào lưu, quay một video, nhận đặt trước, chỉ nhập theo số đặt. Xin giấy kiểm an toàn từ xưởng trước khi nhận tiền.",
     "ruiRo": "Có rủi ro hàng tồn, chất độc hại, sàn gỡ hàng và mẫu nguội nhanh.",
     "diem": [
      {
@@ -1879,9 +1873,9 @@ window.TNO = {
      "Đồ chơi có nhân vật quen",
      "Dồn cửa hàng một thành phố",
      "Bán qua chuỗi có sẵn khách",
-     "Bán máy, giữ khách bằng kho mẫu"
+     "Giữ khách bằng kho mẫu"
     ],
-    "vietNam": "Người bán khóa học, thương hiệu nhỏ có thể học PANE: vào nơi đã có đúng nhóm khách rồi mới mở riêng. Trong tháng, đưa một buổi học AI ngắn vào một hội nhóm hoặc công ty có sẵn khách. Đếm người mua tiếp rồi mới mở lớp riêng.",
+    "vietNam": "Người bán khóa học, thương hiệu nhỏ có thể học PANE: vào nơi đã có đúng nhóm khách rồi mới mở riêng. Khi có một hội nhóm hoặc công ty nhận lời, dạy ở đó một buổi AI ngắn. Đếm người mua tiếp rồi mới mở lớp riêng.",
     "ruiRo": "Nhiều số do hãng tự công bố. Bài tự nêu mặt yếu: cửa hàng đầu của Yuanji không nói lên lãi cả chuỗi, xe ZXMOTO bị chê rung mạnh.",
     "diem": [
      {
@@ -33710,8 +33704,8 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: Huawei nói máy chạy HarmonyOS vượt 100 triệu; thư năm mới yêu cầu đóng mảng cần đóng, dồn sức cho AI",
-   "tomTat": "Thư năm mới của Huawei nêu máy chạy HarmonyOS vượt 100 triệu, đã giúp dựng 600.000 trạm 5G-A. Hãng yêu cầu dồn nguồn lực, mảng cần đóng thì đóng.",
+   "tieuDe": "Cập nhật: thư năm mới của Huawei yêu cầu đóng mảng cần đóng, dồn sức cho AI; nêu 600.000 trạm 5G-A đã giúp dựng",
+   "tomTat": "Thư năm mới 2027 của Huawei yêu cầu dồn nguồn lực, mảng cần đóng thì đóng. Năm 2026 hãng giúp nhà mạng dựng 600.000 trạm 5G-A, phục vụ 180 triệu người dùng.",
    "noiDung": "Dữ kiện:\n- Điện thoại, máy tính bảng và máy tính chạy HarmonyOS vượt 100 triệu máy (36Kr khoảng 09:45 30/12)\n- Huawei giúp nhà mạng dựng 600.000 trạm 5G-A, phục vụ 180 triệu người dùng (36Kr khoảng 09:45 30/12)\n- Từ Trực Quân yêu cầu: chỗ cần đầu tư thì đầu tư đủ, cần thu hẹp thì thu hẹp, cần đóng thì đóng (36Kr khoảng 09:45 30/12)\n- Dòng chip Ascend 950 bắt đầu phục vụ công ty internet và công ty làm mô hình ở quy mô lớn; chưa nêu lượng chip (36Kr khoảng 09:45 30/12)\n\nGóc nhìn: Điều học được là cách chọn việc: mỗi mảng phải có quyết định rõ. Đừng đọc số máy và số trạm như số lãi, vì tin không nêu lợi nhuận.",
    "tao": 1798615517000,
    "baiId": "20261230-14h-10"
