@@ -490,11 +490,11 @@ window.TNO = {
      "huong": "ngang"
     }
    ],
-   "gn": "Phần mới là mức 0,5 điểm % đã được nêu ra trong cuộc họp. Nơi có khoản vay hay chi phí bằng USD có thể tính thêm kịch bản lãi còn tăng.",
+   "gn": "Sáng 31/12 web đã đăng ý vài người nhắc mức tăng lớn hơn 0,25. Phần mới là mức 0,5 điểm % được thấy có lợi ngay trong kỳ tháng 12, và ba lý do khiến lạm phát dai dẳng.",
    "lienHe": [
     {
      "id": "20261231-14h-15",
-     "ly": "Chi phí: biên bản nêu trung tâm dữ liệu góp phần giữ lạm phát, còn công suất dồn cho chip AI làm bộ nhớ điện thoại khan; nếu hãng máy chuyển phần tăng vào giá bán, hàng điện tử có thể khó rẻ đi."
+     "ly": "Chi phí: biên bản nêu vật tư xây trung tâm dữ liệu góp phần giữ lạm phát; bộ nhớ điện thoại khan vì công suất dồn cho chip AI là một đường khác. Nếu hãng máy tăng giá bán, hàng điện tử có thể khó rẻ đi."
     }
    ],
    "tk": [
@@ -850,7 +850,7 @@ window.TNO = {
     "10 tháng, khởi công nhà mới giảm 25%, doanh số nhà mới giảm khoảng 14% (VnEconomy 07:50 31/12)",
     "Ông Homin Lee (Lombard Odier) thấy có thể có một nhịp hồi trong nửa đầu 2027; bài nêu thêm định giá thấp (VnEconomy 07:50 31/12)"
    ],
-   "bc": "Ngày 9/12 và 29/12, trang này đã đăng mức giảm của CSI 300 (khoảng 15%) và mức tăng của Kospi (hơn 24%). PMI (chỉ số nhà quản trị mua hàng) sản xuất Trung Quốc tháng 12 là 49,5, dưới mốc 50 (36Kr khoảng 08:30 31/12).",
+   "bc": "Ngày 9/12 và 29/12, trang này đã đăng mức giảm của CSI 300 (khoảng 15%) và mức tăng của Kospi (hơn 24%). PMI (chỉ số nhà quản trị mua hàng) sản xuất Trung Quốc tháng 12 là 49,5, dưới mốc 50 (36Kr khoảng 08:30 31/12). Chiều ngược lại: năm 2026 có 138 công ty lên sàn Hồng Kông, gọi 413,085 tỷ HKD, cao nhất kể từ năm 2010 (36Kr khoảng 07:15 31/12).",
    "cs": [
     {
      "ten": "MSCI China từ đầu năm",
@@ -889,13 +889,18 @@ window.TNO = {
      "nguon": "kr36",
      "tieuDe": "PMI ngành sản xuất Trung Quốc tháng 12",
      "url": "https://36kr.com/newsflashes/4135463423911427"
+    },
+    {
+     "nguon": "kr36",
+     "tieuDe": "Hồng Kông năm 2026: 138 công ty lên sàn",
+     "url": "https://36kr.com/newsflashes/4135318726485506"
     }
    ],
    "coHoi": null,
    "cauHoi": {
     "xayRa": "MSCI China giảm 22,2% từ đầu năm, sắp có năm tệ nhất từ 2022. Cùng lúc Taiex của Đài Loan tăng gần 34%.",
     "taiSao": "Theo bài, AI đem lãi lớn cho chip nhớ Hàn Quốc và bán dẫn Đài Loan nhưng ở Trung Quốc chưa thành lợi nhuận diện rộng. Thêm cầu trong nước yếu, lệnh hạn chế của Mỹ và cạnh tranh làm mỏng biên lãi.",
-    "kinhTe": "Cổ phiếu yếu làm doanh nghiệp Trung Quốc khó gọi vốn hơn. Phía lạc quan: định giá thấp và khả năng Bắc Kinh kích thích thêm.",
+    "kinhTe": "Cổ phiếu yếu có thể làm một số doanh nghiệp Trung Quốc khó gọi vốn hơn, dù năm nay Hồng Kông vẫn gọi được nhiều tiền từ cổ phiếu mới. Phía lạc quan: định giá thấp và khả năng Bắc Kinh kích thích thêm.",
     "huongLoi": [
      "Chip nhớ Hàn Quốc và bán dẫn Đài Loan — AI đã đem lãi lớn"
     ],
@@ -1064,7 +1069,7 @@ window.TNO = {
      "huong": "tang"
     }
    ],
-   "gn": "Một tháng giảm chưa xóa đà tăng cả năm: ba chỉ số vẫn trên đà tăng năm thứ tư liên tiếp.",
+   "gn": "Đọc cả hai chiều: tháng này là tháng giảm thứ tư liên tiếp của S&P 500, còn tính cả năm ba chỉ số vẫn trên đà tăng.",
    "lienHe": [
     {
      "id": "20261231-14h-14",
@@ -1235,7 +1240,7 @@ window.TNO = {
     "Phim đầu tay của Ba Ba dài 84 phút, tổng chi 57.000 NDT, riêng tiền máy tính 42.700 NDT (Huxiu 10:07 31/12)",
     "Ba Ba kể lại lời người phụ trách: phim ăn khách nhất được chia hơn 8 triệu NDT, lãi thực chỉ hơn 1 triệu, còn lại chủ yếu đổ vào mua lượt xem (Huxiu 10:07 31/12)",
     "DataEye: tháng 11 Douyin có 67.200 phim AI và phim hoạt hình mới; hơn 80% có dưới 1 triệu lượt phát trong tháng (Huxiu 10:07 31/12)",
-    "Theo Soochow Securities (tháng 10), giá nhận làm thuê từ 5.000 NDT mỗi phút xuống còn vài trăm trong nửa năm (Huxiu 10:07 31/12)"
+    "Công ty chia tiền máy tính theo điểm khách phải trả tiền: tập trước điểm đó khoảng 100 NDT mỗi phút, tập sau khoảng 40 (Huxiu 10:07 31/12)"
    ],
    "bc": "Bài tổng kết năm của 第四波, được Huxiu đăng lại, kể chuyện vài đạo diễn phim ngắn AI. Ba Ba làm ở một công ty phim ngắn hàng đầu từ cuối tháng 4/2026.",
    "cs": [
@@ -1396,8 +1401,8 @@ window.TNO = {
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
-      "gt": 65,
-      "ly": "Có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số: xưởng đóng gói có việc gấp, xếp thùng lặp đi lặp lại"
+      "gt": 55,
+      "ly": "Mới có dấu hiệu gián tiếp: nguồn không nhắc Việt Nam, nhóm có thể hợp là xưởng đóng gói"
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -1737,11 +1742,11 @@ window.TNO = {
      "huong": "tang"
     }
    ],
-   "gn": "Đây là tin từ báo Hàn, hai hãng chưa xác nhận. Tin không nói giá iPhone sẽ tăng, đừng suy ra điều đó.",
+   "gn": "Đây là tin từ báo Hàn, hai hãng chưa xác nhận. Tin không nói giá iPhone sẽ tăng; hãng máy có chuyển phần tăng sang người mua hay không còn để ngỏ.",
    "lienHe": [
     {
      "id": "20261231-14h-02",
-     "ly": "Giá: chip AI và máy chủ hút công suất làm bộ nhớ điện thoại khan; nếu phần tăng vào giá máy, sức ép lạm phát mà biên bản Fed nêu có thể lớn hơn."
+     "ly": "Chi phí: công suất dồn cho chip AI và máy chủ làm bộ nhớ điện thoại khan, một đường khác với vật tư xây trung tâm dữ liệu mà biên bản Fed nêu; nếu hãng máy tăng giá bán, hàng điện tử có thể góp thêm vào lạm phát."
     },
     {
      "id": "20261229-21h-13",
@@ -33566,7 +33571,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: theo biên bản Fed, một số thành viên thấy tăng 0,5 điểm % ngay tháng 12 cũng có lợi",
    "tomTat": "Biên bản công bố ngày 30/12: một số thành viên Fed thấy tăng 0,5 điểm % trong tháng 12 cũng có lợi, cuối cùng vẫn chọn 0,25. CafeBiz ghi là hai thành viên.",
-   "noiDung": "Dữ kiện:\n- Một số thành viên thấy tăng 0,5 điểm % ngay kỳ tháng 12 cũng có lợi (VietnamBiz viết “một số”, CafeBiz viết “hai thành viên”) (VietnamBiz 07:38 31/12; CafeBiz 12:45 31/12)\n- Họ có thể ủng hộ mức 0,5 ở các kỳ sau nếu thiếu bằng chứng thuyết phục là lạm phát đang về 2% (VietnamBiz 07:38 31/12)\n- Ba nguồn làm lạm phát dai dẳng: vật tư xây trung tâm dữ liệu, giá năng lượng cao, thuế quan chuyển sang người mua (VietnamBiz 07:38 31/12)\n- Một số ít lo siết đủ mạnh để đưa lạm phát về 2% sẽ làm yếu thị trường lao động (VietnamBiz 07:38 31/12)\n\nGóc nhìn: Phần mới là mức 0,5 điểm % đã được nêu ra trong cuộc họp. Nơi có khoản vay hay chi phí bằng USD có thể tính thêm kịch bản lãi còn tăng.",
+   "noiDung": "Dữ kiện:\n- Một số thành viên thấy tăng 0,5 điểm % ngay kỳ tháng 12 cũng có lợi (VietnamBiz viết “một số”, CafeBiz viết “hai thành viên”) (VietnamBiz 07:38 31/12; CafeBiz 12:45 31/12)\n- Họ có thể ủng hộ mức 0,5 ở các kỳ sau nếu thiếu bằng chứng thuyết phục là lạm phát đang về 2% (VietnamBiz 07:38 31/12)\n- Ba nguồn làm lạm phát dai dẳng: vật tư xây trung tâm dữ liệu, giá năng lượng cao, thuế quan chuyển sang người mua (VietnamBiz 07:38 31/12)\n- Một số ít lo siết đủ mạnh để đưa lạm phát về 2% sẽ làm yếu thị trường lao động (VietnamBiz 07:38 31/12)\n\nGóc nhìn: Sáng 31/12 web đã đăng ý vài người nhắc mức tăng lớn hơn 0,25. Phần mới là mức 0,5 điểm % được thấy có lợi ngay trong kỳ tháng 12, và ba lý do khiến lạm phát dai dẳng.",
    "tao": 1798701933000,
    "baiId": "20261231-14h-02"
   },
@@ -33638,7 +33643,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Dow Jones mất 493 điểm, về dưới 50.000; S&P 500 đang giảm tháng thứ tư liền, dài nhất từ 2011",
    "tomTat": "Phiên 30/12, Dow Jones giảm 493 điểm còn 49.963; S&P 500 giảm 0,84%, đang giảm tháng thứ tư liên tiếp. Cổ phiếu an ninh mạng tăng khoảng 3%.",
-   "noiDung": "Dữ kiện:\n- Dow Jones giảm 493 điểm (−0,98%) còn 49.963; S&P 500 7.331 (−0,84%); Nasdaq 24.730 (−0,83%) (VietnamBiz 06:40 31/12)\n- Nvidia, Meta giảm khoảng 2%; Alphabet, Apple 1%; Micron, Qualcomm hơn 1% (VietnamBiz 06:40 31/12)\n- CrowdStrike, Palo Alto Networks, Fortinet cùng tăng khoảng 3%; bài không nêu lý do (VietnamBiz 06:40 31/12)\n- S&P 500 đang giảm tháng thứ tư liên tiếp, chuỗi dài nhất từ tháng 9/2011; cả năm ba chỉ số vẫn trên đà tăng năm thứ tư (VietnamBiz 06:40 31/12)\n\nGóc nhìn: Một tháng giảm chưa xóa đà tăng cả năm: ba chỉ số vẫn trên đà tăng năm thứ tư liên tiếp.",
+   "noiDung": "Dữ kiện:\n- Dow Jones giảm 493 điểm (−0,98%) còn 49.963; S&P 500 7.331 (−0,84%); Nasdaq 24.730 (−0,83%) (VietnamBiz 06:40 31/12)\n- Nvidia, Meta giảm khoảng 2%; Alphabet, Apple 1%; Micron, Qualcomm hơn 1% (VietnamBiz 06:40 31/12)\n- CrowdStrike, Palo Alto Networks, Fortinet cùng tăng khoảng 3%; bài không nêu lý do (VietnamBiz 06:40 31/12)\n- S&P 500 đang giảm tháng thứ tư liên tiếp, chuỗi dài nhất từ tháng 9/2011; cả năm ba chỉ số vẫn trên đà tăng năm thứ tư (VietnamBiz 06:40 31/12)\n\nGóc nhìn: Đọc cả hai chiều: tháng này là tháng giảm thứ tư liên tiếp của S&P 500, còn tính cả năm ba chỉ số vẫn trên đà tăng.",
    "tao": 1798701933000,
    "baiId": "20261231-14h-08"
   },
@@ -33662,7 +33667,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Theo một đạo diễn, tiền máy tính cho mỗi phút phim ngắn AI từ hơn 500 còn khoảng 60 NDT sau hơn nửa năm",
    "tomTat": "Đạo diễn Ba Ba (tên đã đổi) kể tiền máy tính mỗi phút phim của đội mình từ hơn 500 còn khoảng 60 NDT. Đây không phải tổng chi phí làm phim. Phim ăn khách nhất công ty được chia hơn 8 triệu NDT, lãi thực hơn 1 triệu.",
-   "noiDung": "Dữ kiện:\n- Theo Ba Ba (tên đã đổi), tiền máy tính cho mỗi phút phim của đội mình từ hơn 500 còn khoảng 60 NDT sau hơn nửa năm; đây chưa phải tổng chi phí làm phim (Huxiu 10:07 31/12)\n- Phim đầu tay của Ba Ba dài 84 phút, tổng chi 57.000 NDT, riêng tiền máy tính 42.700 NDT (Huxiu 10:07 31/12)\n- Ba Ba kể lại lời người phụ trách: phim ăn khách nhất được chia hơn 8 triệu NDT, lãi thực chỉ hơn 1 triệu, còn lại chủ yếu đổ vào mua lượt xem (Huxiu 10:07 31/12)\n- DataEye: tháng 11 Douyin có 67.200 phim AI và phim hoạt hình mới; hơn 80% có dưới 1 triệu lượt phát trong tháng (Huxiu 10:07 31/12)\n- Theo Soochow Securities (tháng 10), giá nhận làm thuê từ 5.000 NDT mỗi phút xuống còn vài trăm trong nửa năm (Huxiu 10:07 31/12)\n\nGóc nhìn: Con số 60 NDT là lời kể về một đội, và chỉ tính tiền máy tính. Làm rẻ hơn chưa trả lời được câu khó hơn: ai xem và ai trả tiền mua lượt xem.",
+   "noiDung": "Dữ kiện:\n- Theo Ba Ba (tên đã đổi), tiền máy tính cho mỗi phút phim của đội mình từ hơn 500 còn khoảng 60 NDT sau hơn nửa năm; đây chưa phải tổng chi phí làm phim (Huxiu 10:07 31/12)\n- Phim đầu tay của Ba Ba dài 84 phút, tổng chi 57.000 NDT, riêng tiền máy tính 42.700 NDT (Huxiu 10:07 31/12)\n- Ba Ba kể lại lời người phụ trách: phim ăn khách nhất được chia hơn 8 triệu NDT, lãi thực chỉ hơn 1 triệu, còn lại chủ yếu đổ vào mua lượt xem (Huxiu 10:07 31/12)\n- DataEye: tháng 11 Douyin có 67.200 phim AI và phim hoạt hình mới; hơn 80% có dưới 1 triệu lượt phát trong tháng (Huxiu 10:07 31/12)\n- Công ty chia tiền máy tính theo điểm khách phải trả tiền: tập trước điểm đó khoảng 100 NDT mỗi phút, tập sau khoảng 40 (Huxiu 10:07 31/12)\n\nGóc nhìn: Con số 60 NDT là lời kể về một đội, và chỉ tính tiền máy tính. Làm rẻ hơn chưa trả lời được câu khó hơn: ai xem và ai trả tiền mua lượt xem.",
    "tao": 1798701933000,
    "baiId": "20261231-14h-10"
   },
@@ -33722,7 +33727,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Báo Hàn: Samsung đòi Apple trả thêm khoảng 30% cho bộ nhớ điện thoại, Apple đã nhận",
    "tomTat": "Báo Seoul Economic Daily dẫn hãng nghiên cứu Sigmaintell nói Samsung đòi tăng khoảng 30% giá DRAM (bộ nhớ) điện thoại bán cho Apple và Apple đã đồng ý. Tin không dẫn lời xác nhận của Samsung hay Apple.",
-   "noiDung": "Dữ kiện:\n- Báo Hàn dẫn Sigmaintell: giá DRAM điện thoại Samsung bán cho Apple tăng khoảng 30%; tin không dẫn lời xác nhận của hai hãng (36Kr khoảng 09:30 31/12)\n- Sigmaintell dự báo giá hợp đồng quý 1/2027 so quý trước: loại 4GB LPDDR4X tăng 21%, loại 12GB LPDDR5X tăng 13% (36Kr khoảng 09:30 31/12)\n- Các hãng lớn dành thêm công suất cho HBM (bộ nhớ băng thông cao cho chip AI) và DDR5 cho máy chủ vì lãi cao hơn (36Kr khoảng 09:30 31/12)\n- Theo cùng bản tin, SK Hynix cũng đề nghị tăng giá bộ nhớ điện thoại, đã có khách sẵn sàng chấp nhận; tin không nêu tên khách (36Kr khoảng 09:30 31/12)\n\nGóc nhìn: Đây là tin từ báo Hàn, hai hãng chưa xác nhận. Tin không nói giá iPhone sẽ tăng, đừng suy ra điều đó.",
+   "noiDung": "Dữ kiện:\n- Báo Hàn dẫn Sigmaintell: giá DRAM điện thoại Samsung bán cho Apple tăng khoảng 30%; tin không dẫn lời xác nhận của hai hãng (36Kr khoảng 09:30 31/12)\n- Sigmaintell dự báo giá hợp đồng quý 1/2027 so quý trước: loại 4GB LPDDR4X tăng 21%, loại 12GB LPDDR5X tăng 13% (36Kr khoảng 09:30 31/12)\n- Các hãng lớn dành thêm công suất cho HBM (bộ nhớ băng thông cao cho chip AI) và DDR5 cho máy chủ vì lãi cao hơn (36Kr khoảng 09:30 31/12)\n- Theo cùng bản tin, SK Hynix cũng đề nghị tăng giá bộ nhớ điện thoại, đã có khách sẵn sàng chấp nhận; tin không nêu tên khách (36Kr khoảng 09:30 31/12)\n\nGóc nhìn: Đây là tin từ báo Hàn, hai hãng chưa xác nhận. Tin không nói giá iPhone sẽ tăng; hãng máy có chuyển phần tăng sang người mua hay không còn để ngỏ.",
    "tao": 1798701933000,
    "baiId": "20261231-14h-15"
   },
