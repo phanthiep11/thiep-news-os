@@ -2,17 +2,17 @@
  * DỮ LIỆU THẬT — Thiệp News OS
  * File do Tổng Biên Tập AI sinh tự động (.claude/skills/tong-bien-tap/scripts/xuat_ban.py).
  * ĐỪNG sửa tay: sửa file projects/tong-bien-tap/so-bai/<phiên>.json rồi chạy lại script.
- * Phiên mới nhất: 2026-12-31-21h · xuất bản 2026-12-31T21:26:44+07:00 · 357 bài trong 21 lần chạy.
+ * Phiên mới nhất: 2026-12-31-21h · xuất bản 2026-12-31T21:29:28+07:00 · 357 bài trong 21 lần chạy.
  */
 window.TNO = {
  "meta": {
-  "capNhat": "2026-12-31T21:26:44+07:00",
+  "capNhat": "2026-12-31T21:29:28+07:00",
   "phien": "2026-12-31-21h",
   "khung": "21h",
   "ngay": "2026-12-31",
   "soPhien": 21,
   "soBai": 357,
-  "phienBan": "2026-12-31-21h@2026-12-31T21:26:44+07:00"
+  "phienBan": "2026-12-31-21h@2026-12-31T21:29:28+07:00"
  },
  "nguon": {
   "21jingji": {
@@ -239,7 +239,7 @@ window.TNO = {
     "Qwen-Image"
    ],
    "nguon": "tong-bien-tap",
-   "thoiGian": "2026-12-31T21:26:44+07:00",
+   "thoiGian": "2026-12-31T21:29:28+07:00",
    "tuBanTin": "ca-hai",
    "anh": null,
    "namCauHoi": [
@@ -293,8 +293,8 @@ window.TNO = {
        "id": "20261231-21h-03"
       },
       {
-       "t": "Dòng vốn và tỷ giá: vốn ngoại giải ngân từng giúp USD hạ ở Việt Nam. Nếu xưởng may mới chọn Indonesia, nguồn vốn này có thể tăng chậm hơn.",
-       "id": "20261231-21h-09"
+       "t": "Giá đồng và Việt Nam: giá thế giới lên có thể đẩy chi phí của hãng dây, cáp điện trong nước, rồi tới báo giá của nhà thầu điện.",
+       "id": "20261231-21h-03"
       },
       {
        "t": "Dòng vốn và chip: Mỹ siết công nghệ là một lý do cổ phiếu Trung Quốc tụt lại năm 2026. Nếu dự luật chip có hiệu lực, sức ép này có thể tăng.",
@@ -497,7 +497,7 @@ window.TNO = {
     "Nghị quyết 54/2026/NQ-CP hiệu lực từ 1/1/2027; thuế nhập khẩu ưu đãi, thuế bảo vệ môi trường và thuế tiêu thụ đặc biệt với xăng giữ mức 0 đến hết 31/3/2027 (Báo Đầu tư 18:08 31/12)",
     "Đơn vị mua xăng dầu để sản xuất, kinh doanh được khấu trừ thuế đầu vào (VnExpress 14:21 31/12)"
    ],
-   "bc": "Ngày 26/12 việc này còn là đề xuất của Bộ Tài chính; nay đã thành nghị quyết. Bài không nêu cách xử lý hàng tồn mua trước 1/1.",
+   "bc": "Ngày 26/12 việc này còn là đề xuất của Bộ Tài chính; nay đã thành nghị quyết. Bản tin nguồn không có thông tin về cách xử lý hàng tồn mua trước 1/1.",
    "cs": [
     {
      "ten": "E10 RON 95 từ 1/1",
@@ -848,7 +848,7 @@ window.TNO = {
     "taiSao": "Bài không nêu lý do giảm.",
     "kinhTe": "Tác động chủ yếu nằm ở nhóm cổ đông của ngân hàng này. Với cả nền kinh tế, một phiên của một mã có thể không đáng kể.",
     "huongLoi": [
-     "Công ty chứng khoán — lượng khớp lớn hơn có thể đem thêm phí giao dịch"
+     "Nhóm ngân hàng lớn — có thể được chọn thay cho mã vừa tăng nóng"
     ],
     "batLoi": [
      "Ngân hàng nhỏ niêm yết — giá biến động mạnh có thể làm việc huy động vốn khó hơn",
@@ -1371,9 +1371,9 @@ window.TNO = {
    "id": "20261231-21h-11",
    "loai": "phan-tich",
    "noiBat": false,
-   "capNhat": false,
-   "tieuDe": "EU thu 3 euro mỗi nhóm hàng trong kiện nhỏ: theo tác giả bài, món 12 euro chịu thêm 25%, món 60 euro thêm 5%",
-   "tieuDeNgan": "Theo tác giả, phí 3 euro làm món 12 euro chịu thêm 25%",
+   "capNhat": true,
+   "tieuDe": "Cập nhật: EU thu 3 euro theo từng nhóm hàng trong kiện; tác giả bài tính món 12 euro chịu thêm 25%",
+   "tieuDeNgan": "Cập nhật: theo tác giả, phí 3 euro làm món 12 euro chịu thêm 25%",
    "phuDe": "Phí cố định đè nặng nhất lên món rẻ, nên người bán hàng đi EU phải tính lại từng món.",
    "tomTat": "EU thu 3 euro cho mỗi nhóm mã thuế trong kiện nhỏ. Tác giả bài tính: kiện một nhóm mã, hàng 12 euro chịu thêm 25%, hàng 60 euro thêm 5%, chưa gồm thuế giá trị gia tăng, vận chuyển, thông quan.",
    "vung": "cn",
@@ -1448,9 +1448,9 @@ window.TNO = {
    },
    "chuoi": [
     "EU thu 3 euro mỗi nhóm hàng trong kiện nhỏ",
-    "Người bán món rẻ có thể tăng giá hoặc bỏ món",
-    "Họ có thể ghép món cùng nhóm mã thuế thành bộ",
-    "Giá trị mỗi kiện gửi đi có thể cao hơn"
+    "Người bán món rẻ có thể tăng giá bán",
+    "Khách EU có thể bớt mua món lẻ giá thấp",
+    "Hãng chuyển phát kiện nhỏ có thể ít đơn hơn"
    ],
    "phien": "2026-12-31-21h",
    "lq": [
@@ -1487,7 +1487,7 @@ window.TNO = {
     "Trên Arena (người dùng chấm mà không biết tên mô hình), mô hình đạt 1.481 điểm ở mục sửa một ảnh, thứ hai thế giới (36Kr 10:09 31/12)",
     "Ví dụ do hãng công bố: bức thư nhà sửa qua 158 lượt chữ vẫn rõ; tranh Mona Lisa thay 500 bộ đồ mà nụ cười, hai bàn tay giữ nguyên (36Kr 10:09 31/12)",
     "Nhận tối đa 10 ảnh tham khảo một lần và xuất thẳng ảnh nền trong suốt (36Kr 10:09 31/12)",
-    "Danh sách ngôn ngữ bài liệt kê không có tiếng Việt; bài không nêu dùng được từ Việt Nam hay không (36Kr 10:09 31/12)"
+    "Danh sách ngôn ngữ bài liệt kê không có tiếng Việt (36Kr 10:09 31/12)"
    ],
    "bc": "Công cụ cũ hay đổi cả bức khi chỉ cần sửa một góc. Người viết của 智东西 tự thử đổi căn hộ từ ngày sang đêm, đồ đạc vẫn đứng yên, nhưng có một từ tiếng Tây Ban Nha dùng chưa đúng cách nói thông thường.",
    "cs": [
@@ -1530,7 +1530,7 @@ window.TNO = {
      "Tính tiền ảnh ra theo cỡ"
     ],
     "vietNam": "Shop bán hàng mạng, tiệm in, người chạy quảng cáo. Tuần này dùng công cụ tạo ảnh đang có, sửa một ảnh quảng cáo có chữ tiếng Việt mười lượt liên tiếp, ghi lượt nào chữ hoặc mặt người bắt đầu hỏng. Qwen-Image-3.5 thì chờ biết dùng được từ Việt Nam.",
-    "ruiRo": "Ví dụ đẹp là của hãng. Bài không nói gì về chất lượng chữ tiếng Việt và không nêu dùng được từ Việt Nam hay không.",
+    "ruiRo": "Ví dụ đẹp là của hãng. Bài không nói gì về chất lượng chữ tiếng Việt; bản tin nguồn không có thông tin về việc dùng từ Việt Nam.",
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
@@ -1550,7 +1550,7 @@ window.TNO = {
      {
       "ten": "Dễ thử nghiệm",
       "gt": 90,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: một ảnh, mười lượt sửa, không cần chờ Qwen"
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: một ảnh, mười lượt sửa, điểm này chấm việc thử ở mục 04, chưa chấm Qwen"
      }
     ]
    },
@@ -1841,7 +1841,7 @@ window.TNO = {
    "coHoi": null,
    "cauHoi": {
     "xayRa": "Theo bài trên 36Kr, các lập trình viên nói bản cập nhật Claude chỉ gỡ đúng phần Umber Finch, vẫn còn Sift và Glistening Summit. Bản 20.10192.1 trên Mac gửi 78 thông số trong 6 giây đầu.",
-    "taiSao": "Anthropic nói phần đã bị nêu là phép thử chống gian lận. Dấu vân tay thiết bị thường dùng để chống lập tài khoản hàng loạt. Bài không có phản hồi của hãng về hai bộ phận mới. Việc nối Glistening Summit với cuộc điều tra ở Hàn Quốc là suy đoán của bài.",
+    "taiSao": "Anthropic nói phần đã bị nêu là phép thử chống gian lận. Dấu vân tay thiết bị thường dùng để chống lập tài khoản hàng loạt. Bài không có phản hồi của hãng về hai bộ phận mới. Theo bài, Glistening Summit bỏ qua các địa chỉ mạng ở Hàn Quốc từ 9/12; việc nối chuyện này với cuộc điều tra ở Hàn Quốc là suy đoán của bài.",
     "kinhTe": "Niềm tin vào ứng dụng AI cài trên máy có thể bị ảnh hưởng, và doanh nghiệp có thể soát kỹ hơn trước khi cài. Hãng có thể đối mặt thủ tục pháp lý ở Mỹ, Hàn Quốc hoặc châu Âu.",
     "huongLoi": [
      "Dịch vụ soát bảo mật phần mềm — có thể được doanh nghiệp hỏi nhiều hơn"
@@ -1869,9 +1869,9 @@ window.TNO = {
    "loai": "phan-tich",
    "noiBat": false,
    "capNhat": true,
-   "tieuDe": "Cập nhật: nếu Nhật bị áp luật chip Mỹ, ba hãng Nhật có thể mất tối đa 20–25% lãi (theo Bloomberg Intelligence)",
+   "tieuDe": "Cập nhật: dự luật chip Mỹ có thể làm ba hãng Nhật mất tối đa 20–25% lãi, theo Bloomberg Intelligence",
    "tieuDeNgan": "Cập nhật: theo Bloomberg Intelligence, hãng Nhật có thể mất 20–25% lãi",
-   "phuDe": "Luật chip Mỹ có thể chạm cả tiền dịch vụ sau bán của hãng thiết bị, không chỉ việc bán máy mới.",
+   "phuDe": "Dự luật chip Mỹ có thể chạm cả tiền dịch vụ sau bán của hãng thiết bị, không chỉ việc bán máy mới.",
    "tomTat": "Bloomberg Intelligence ước tính: nếu Nhật bị áp mức kiểm soát ngang Mỹ và châu Âu, ba hãng thiết bị chip Nhật có thể mất tối đa 20–25% lãi hoạt động mỗi năm.",
    "vung": "qt",
    "chuDe": [
@@ -1945,10 +1945,10 @@ window.TNO = {
     "coHoi": "Học cách ASML thu tiền sau bán: thêm gói chăm sóc hằng tháng cho khách đã dựng quy trình AI, gồm cập nhật câu lệnh, sửa lỗi, một buổi hỏi đáp."
    },
    "chuoi": [
-    "Dự luật chip buộc xin phép bảo trì một phần máy",
-    "Nếu thành luật, ASML có thể mất phần tiền dịch vụ",
-    "Hãng có thể đẩy bán dịch vụ ở nước khác",
-    "Xưởng chip nơi khác có thể trả phí cao hơn"
+    "Dự luật chip buộc Mỹ thương lượng với Hà Lan, Nhật",
+    "Nếu Nhật siết theo, hãng Nhật có thể mất đơn Trung Quốc",
+    "Họ có thể giảm chi cho nhà xưởng, nghiên cứu",
+    "Nhà cung cấp linh kiện cho họ có thể ít đơn"
    ],
    "phien": "2026-12-31-21h",
    "lq": [
@@ -34858,7 +34858,7 @@ window.TNO = {
    "bai": [
     "20261231-21h-14"
    ],
-   "capNhat": "2026-12-31T21:26:44+07:00"
+   "capNhat": "2026-12-31T21:29:28+07:00"
   },
   {
    "id": "co-sua-anh-tung-vat-flow",
@@ -34890,7 +34890,7 @@ window.TNO = {
    "bai": [
     "20261231-21h-12"
    ],
-   "capNhat": "2026-12-31T21:26:44+07:00"
+   "capNhat": "2026-12-31T21:29:28+07:00"
   },
   {
    "id": "co-chia-luot-tao-video",
@@ -35291,7 +35291,7 @@ window.TNO = {
    "tieuDe": "Bản tin 21h 31/12: VN-Index mất 11,46% năm 2026; từ 0h ngày 1/1 xăng E10 lên 20.795 đồng/lít",
    "tomTat": "VN-Index khép năm ở 1.579,95 điểm, năm giảm sâu nhất từ 2022. Xăng dầu chịu lại thuế VAT 10% từ 1/1/2027. Hãng may Shenzhou khởi công nhà máy 250 triệu USD ở Indonesia nhưng vẫn mở rộng ở Tây Ninh.",
    "noiDung": "",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-00"
   },
   {
@@ -35303,7 +35303,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: VN-Index khép năm 2026 ở 1.579,95 điểm, mất 11,46%; năm giảm sâu nhất từ 2022",
    "tomTat": "Phiên cuối VN-Index tăng 5,49 điểm nhưng cả năm mất 204,54 điểm. 320 trên 393 mã HOSE giảm. Khối ngoại bán ròng cả năm hơn 139.000 tỷ đồng.",
    "noiDung": "Dữ kiện:\n- Phiên 31/12 VN-Index tăng 5,49 điểm lên 1.579,95; cả năm mất 204,54 điểm (−11,46%), giảm sâu nhất từ 2022 (VnExpress 15:55 31/12)\n- Trong 393 mã có trên HOSE từ cuối 2025, 320 mã giảm, 47 mã mất hơn nửa giá (VnExpress 15:55 31/12)\n- Bỏ bốn mã VIC, VHM, VRE, VPL thì VN-Index ước giảm khoảng 23% (VnExpress 15:55 31/12)\n- Khối ngoại mua ròng phiên thứ 4 liên tiếp, khoảng 316 tỷ đồng (Vietstock 16:59 31/12), bài dòng tiền ghi gần 282 tỷ (Vietstock 18:13 31/12); cả năm bán ròng hơn 139.000 tỷ trên HOSE (VnExpress 15:55 31/12)\n- Giao dịch bình quân mỗi phiên trên HOSE từ hơn 34.700 tỷ đồng tháng 1 còn gần 13.500 tỷ tháng 12 (VnExpress 15:55 31/12)\n\nGóc nhìn: Đọc chỉ số thôi là chưa đủ: một nhóm vốn hóa lớn đã đỡ VN-Index, còn phần đông cổ phiếu giảm sâu hơn nhiều.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-01"
   },
   {
@@ -35315,7 +35315,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: từ 0h ngày 1/1/2027 xăng E10 lên 20.795 đồng/lít, diesel 23.664 đồng vì thu lại thuế VAT 10%",
    "tomTat": "Từ 0h 1/1/2027, E10 RON 95 lên 20.795 đồng/lít (+1.891), diesel 23.664 đồng (+2.152) do thu lại thuế giá trị gia tăng 10%. Ba loại thuế khác giữ mức 0 đến hết 31/3/2027.",
    "noiDung": "Dữ kiện:\n- Từ 15h 31/12 E10 18.904 đồng/lít (+273), diesel 21.512 đồng (−845) (Vietstock 14:58 31/12)\n- Từ 0h 1/1/2027 E10 RON 95 lên 20.795 đồng (+1.891), E5 RON 92 lên 19.958 đồng (+1.814), diesel 23.664 đồng/lít (+2.152) (Báo Đầu tư 18:13 31/12)\n- So với ngày 24/12, E10 đắt thêm khoảng 2.160 đồng, diesel thêm 1.310 đồng/lít (VnExpress 15:01 31/12)\n- Nghị quyết 54/2026/NQ-CP hiệu lực từ 1/1/2027; thuế nhập khẩu ưu đãi, thuế bảo vệ môi trường và thuế tiêu thụ đặc biệt với xăng giữ mức 0 đến hết 31/3/2027 (Báo Đầu tư 18:08 31/12)\n- Đơn vị mua xăng dầu để sản xuất, kinh doanh được khấu trừ thuế đầu vào (VnExpress 14:21 31/12)\n\nGóc nhìn: Chủ xe kinh doanh cần lấy hóa đơn khi đổ nhiên liệu, vì phần thuế đầu vào có thể được khấu trừ. Người tiêu dùng cuối chịu trọn mức tăng.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-02"
   },
   {
@@ -35327,7 +35327,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: giá đồng London có lúc tăng 9% sau tin Mỹ đánh thuế đồng tinh luyện 15% từ 1/1/2027, 30% từ 2028",
    "tomTat": "Mỹ áp thuế đồng tinh luyện 15% từ 1/1/2027, 30% từ 1/1/2028. Giá đồng London tăng gần 7%, có lúc 9%. Kho ở Mỹ còn khoảng 1,7 triệu tấn.",
    "noiDung": "Dữ kiện:\n- Nhà Trắng công bố thuế 15% từ 1/1/2027 và 30% từ 1/1/2028 với đồng tinh luyện, hợp kim đồng (VnEconomy 17:11 31/12)\n- Đồng kỳ hạn 3 tháng ở London tăng gần 7%, lên khoảng 12.800 USD/tấn, có lúc 9% (VnEconomy 17:11 31/12); Tin nhanh CK ghi tới 9,02% (Tin nhanh CK 14:11 31/12)\n- Ông Prashant Bhayani (BNP Paribas Wealth Management): một phần đà tăng có thể do người bán khống mua lại (VnEconomy 17:11 31/12)\n- Kho ở Mỹ có khoảng 1,7 triệu tấn, đủ dùng một năm theo CRU; ông Craig Lang (CRU) đoán Chile và nước khác sẽ xin miễn (VnEconomy 17:11 31/12)\n- Mỹ mua ngoài khoảng một nửa nhu cầu, khoảng 1 triệu tấn đồng tinh luyện mỗi năm; Chile chiếm 46% (VnEconomy 17:11 31/12)\n\nGóc nhìn: Đừng coi mức tăng một ngày là mặt bằng mới: một phần có thể do mua lại để cắt lỗ, và Mỹ còn kho đủ dùng một năm.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-03"
   },
   {
@@ -35339,7 +35339,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: ông Trump cân nhắc nối lại không kích lớn vào Iran, chưa quyết định; dầu WTI lên 80,74 USD/thùng",
    "tomTat": "Quan chức Mỹ họp ngày 30/12 bàn phương án với Iran; ông Trump chưa quyết định. Chiều 31/12 dầu WTI tăng 5,74%, lên 80,74 USD/thùng; bài giá dầu không nêu lý do.",
    "noiDung": "Dữ kiện:\n- Ngày 30/12 quan chức cấp cao Mỹ họp ở Mar-a-Lago; ông Trump cân nhắc, chưa quyết định, thời điểm và quy mô chưa lộ (VietnamBiz 14:13 31/12, dẫn The New York Times)\n- Trong tháng 12 Iran tấn công tàu thương mại tới 5 tàu mỗi ngày, 30 tàu mỗi tuần (VietnamBiz 14:13 31/12)\n- Máy bay Mỹ vẫn không kích trận địa tên lửa dọc eo Hormuz gần như hai ngày một lần; Bộ trưởng Tài chính Scott Bessent lo Iran trả đũa (VietnamBiz 14:13 31/12)\n- Chiều 31/12 WTI 80,74 USD/thùng (+5,74%); Tin nhanh CK không nêu nguyên nhân (Tin nhanh CK 18:00 31/12)\n- Brent 89,05 USD/thùng (+5,61%); mốc so sánh của bài khác giá chốt 30/12 mà VietnamBiz ghi, nên mức % này cần đọc thận trọng (Tin nhanh CK 18:00 31/12)\n\nGóc nhìn: Đây mới là phương án đang bàn. Đừng lấy giá dầu chiều nay làm bằng chứng cho tin này vì nguồn không nối hai việc.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-04"
   },
   {
@@ -35351,7 +35351,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: KienlongBank (KLB) giảm sàn còn 27.300 đồng, chấm dứt 27 phiên không giảm",
    "tomTat": "Ngày 31/12 KLB giảm 6,98% xuống 27.300 đồng, khớp gần 3 triệu cổ phiếu. Vốn hóa mất hơn 1.500 tỷ, còn khoảng 20.450 tỷ đồng.",
    "noiDung": "Dữ kiện:\n- Phiên 31/12 KLB mở cửa 29.400 đồng, có lúc lên 29.650, rồi rơi xuống sàn 27.300 đồng (−6,98%) (CafeF 15:54 31/12)\n- Khớp gần 3 triệu cổ phiếu, hơn 85 tỷ đồng, gấp đôi phiên trước, cao hơn bình quân 20 phiên khoảng 68% (CafeF 15:54 31/12)\n- Chuỗi 27 phiên gồm 25 phiên tăng, 2 phiên đứng giá (CafeF 15:54 31/12); CafeF dẫn Tiền Phong đếm 26 phiên (CafeF 18:24 31/12)\n- Vốn hóa mất hơn 1.500 tỷ đồng, còn khoảng 20.450 tỷ (CafeF 15:54 31/12)\n- Người mua ngày 20/11 vẫn lãi gần 168%, chưa tính thuế, phí (CafeF 15:54 31/12)\n\nGóc nhìn: Phiên giảm sàn đầu tiên sau chuỗi dài chưa nói lên xu hướng; điều cần theo dõi là lượng bán ở các phiên sau.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-05"
   },
   {
@@ -35363,7 +35363,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: năm 2026 USD ngân hàng có lúc xuống 25.674 đồng, USD tự do có lúc vượt 28.000 đồng",
    "tomTat": "USD ngân hàng chạm đáy 25.674 đồng ngày 12/11; USD tự do vượt 28.000 đồng cuối tháng 3. Ngày 21/12 hai giá gần bằng nhau: 26.300 và 26.280 đồng.",
    "noiDung": "Dữ kiện:\n- USD ngân hàng đầu năm 26.295 đồng, đỉnh nửa đầu năm 26.350–26.355 đồng cuối tháng 4, đáy 25.674 đồng ngày 12/11 (Vietstock 10:00 31/12)\n- Nhịp hạ từ tháng 8 đến giữa tháng 11 nhờ vốn đầu tư nước ngoài giải ngân và ba tháng xuất siêu liền; sau đó tăng lại vì kỳ vọng Fed tăng lãi suất và nhu cầu thanh toán cuối năm (Vietstock 10:00 31/12)\n- USD tự do cuối tháng 3 vượt 28.000 đồng do tâm lý găm giữ; ngày 21/12 bán ra 26.280 đồng, ngân hàng 26.300 đồng (Vietstock 10:00 31/12)\n- Chiều 31/12 ngân hàng 25.820–26.200 đồng, bài không ghi tên ngân hàng (Tin nhanh CK 18:00 31/12); tự do buổi sáng 26.200–26.250 đồng (Tin nhanh CK 10:14 31/12)\n- Vàng miếng SJC từ 132 triệu đồng lúc mở cửa hồi lên 133,1 triệu đồng/lượng bán ra (VietnamBiz 14:20 31/12)\n\nGóc nhìn: Lời khen cách điều hành trong bài chưa có ý phản biện đi kèm. Người nhập hàng nên tính giá cho cả trường hợp USD tăng lại.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-06"
   },
   {
@@ -35375,7 +35375,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: gần 2.300 ví đã chuyển khoảng 4 tỷ USD Bitcoin vì lo công cụ AI phá được mã hóa",
    "tomTat": "Gần 2.300 ví đã chuyển khoảng 4 tỷ USD Bitcoin vì lo công cụ AI phá mã hóa. Giá hơn 51.100 USD trưa 31/12, mất 45% từ đầu năm; CoinShares nói mã nguồn chưa bị xâm phạm.",
    "noiDung": "Dữ kiện:\n- 13:30 ngày 31/12 Bitcoin hơn 51.100 USD, tăng gần 5% trong 24 giờ, nhưng mất 45% từ đầu năm (VnEconomy 15:22 31/12); Tin nhanh CK ghi 50.800 USD cuối ngày (Tin nhanh CK 18:00 31/12)\n- Khoảng 4 tỷ USD đã rời gần 2.300 ví từ khi có nỗi lo (VnEconomy 15:22 31/12, dẫn Financial Times)\n- Riêng tháng 12 gần 1 tỷ USD Bitcoin nằm yên từ 2009–2010 được chuyển đi, theo Kairos Research (VnEconomy 15:22 31/12)\n- Khoảng 30% lượng Bitcoin nằm trong ví đã lộ khóa công khai, theo Glassnode (VnEconomy 15:22 31/12)\n- Ông James Butterfill (CoinShares): mã nguồn chưa bị xâm phạm, nỗi lo có vẻ vô căn cứ nhưng còn lơ lửng tới khi có đề xuất nâng cấp (VnEconomy 15:22 31/12)\n\nGóc nhìn: Đây là nỗi lo, chưa phải sự cố. Kẻ lừa đảo có thể lợi dụng nó để giục người khác dời tiền vội.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-07"
   },
   {
@@ -35387,7 +35387,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: ông Trump đã ký luật cấm ô tô Trung Quốc tại Mỹ đến ít nhất 2042; từ 2030 ngưỡng vốn còn 20%",
    "tomTat": "Quan chức Nhà Trắng xác nhận ông Trump đã ký. Hãng có từ 25% vốn Trung Quốc bị cấm tới hết 2029, từ 2030 ngưỡng còn 20%. Xe tải nặng, xe buýt bị cấm tới 2032.",
    "noiDung": "Dữ kiện:\n- Một quan chức Nhà Trắng xác nhận ngày 30/12 ông Trump đã ký luật (VnExpress 16:20 31/12, dẫn Reuters)\n- Cấm tới ít nhất 2042, Bộ Thương mại được gia hạn vô thời hạn; hãng từ 25% vốn Trung Quốc bị cấm tới hết 2029, từ 2030 ngưỡng còn 20% (VnExpress 16:20 31/12)\n- Lệnh cấm xe tải hạng nặng và xe buýt Trung Quốc kéo tới năm 2032 (Vietstock 13:25 31/12)\n- Từ đầu 2025 phần lớn hãng Trung Quốc vốn đã không bán được xe chở khách ở Mỹ; xe điện còn chịu thuế hơn 100% (VnExpress 16:20 31/12)\n- Nhóm vận động của GM, Toyota, Volkswagen, Hyundai ủng hộ (VnExpress 16:20 31/12); người phát ngôn Mao Ninh nói Trung Quốc kiên quyết phản đối (36Kr khoảng 15:30 31/12, dẫn CCTV)\n\nGóc nhìn: Tác động bán hàng trước mắt nhỏ vì cửa vào Mỹ vốn đã gần đóng. Điểm mới đáng theo dõi là ngưỡng vốn.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-08"
   },
   {
@@ -35399,7 +35399,7 @@ window.TNO = {
    "tieuDe": "Shenzhou khởi công xưởng may 250 triệu USD ở Indonesia; theo SCMP, EU sắp bỏ thuế 90,4% dòng thuế nước này",
    "tomTat": "Hãng may Shenzhou khởi công nhà máy 250 triệu USD ở Indonesia. Theo South China Morning Post, từ 1/1/2027 EU bỏ thuế ngay cho 90,4% số dòng thuế nước này. Shenzhou vẫn mở rộng ở Việt Nam.",
    "noiDung": "Dữ kiện:\n- Tỉnh trưởng Trung Java sang Việt Nam mời đầu tư, nhận cam kết 9.700 tỷ rupiah, gần một nửa là của Shenzhou; hãng khởi công ở khu công nghiệp Kendal ngày 14/12 (Huxiu 23:11 30/12)\n- Theo kế hoạch, nhà máy vốn 250 triệu USD, khoảng 10.000 việc làm, 300.000 sản phẩm mỗi ngày khi đủ công suất, chạy từng phần từ quý 4/2027 (Huxiu 23:11 30/12)\n- Theo South China Morning Post, từ 1/1/2027 EU bỏ thuế ngay cho 90,4% số dòng thuế của Indonesia và nâng lên 98,4% trong 15 năm; bài không dẫn văn bản của EU (Huxiu 23:11 30/12)\n- Lương công nhân nhà máy ở Indonesia khoảng 200 USD một tháng theo số 2023, thấp hơn Việt Nam (Huxiu 23:11 30/12)\n- Shenzhou không rút khỏi Việt Nam: nhà máy vải thứ hai ở Tây Ninh đã đạt 100 tấn mỗi ngày và hãng tiếp tục mở rộng; riêng quần áo, Việt Nam vẫn hơn rõ (Huxiu 23:11 30/12)\n\nGóc nhìn: Đây là thêm một nơi sản xuất, chưa phải cuộc rút khỏi Việt Nam. Chủ xưởng nên theo dõi nhà máy vải lớn kế tiếp của Shenzhou đặt ở đâu.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-09"
   },
   {
@@ -35411,7 +35411,7 @@ window.TNO = {
    "tieuDe": "Mỹ chốt thuế chống bán phá giá pin mặt trời: nhóm VSUN 6,25%; JA Solar Vietnam, Vina Cell, Vina Solar 20,71%",
    "tomTat": "Mỹ công bố kết quả rà soát thuế chống bán phá giá pin mặt trời Trung Quốc: nhóm VSUN 6,25%, nhóm có JA Solar Vietnam, Vina Cell, Vina Solar 20,71%. Đây không phải tổng thuế.",
    "noiDung": "Dữ kiện:\n- Nhóm VSUN và TOYO gồm 5 công ty, có Vietnam Sunergy và Vietnam Sunergy (Bắc Ninh), chịu 6,25% (nguồn: Công báo Mỹ, 28/12)\n- Nhóm 10 công ty, có JA Solar Vietnam, Vina Cell, Vina Solar, BYD Hồng Kông, LONGi Malaysia, chịu 20,71% (nguồn: Công báo Mỹ, 28/12)\n- Đợt rà soát xét hàng vào Mỹ từ 1/12/2023 đến 30/11/2024; bên nhập đặt cọc theo mức của nhà xuất khẩu từ ngày đăng công báo 28/12/2026 (Ebrun 13:50 31/12)\n- Đây là lệnh áp với pin mặt trời Trung Quốc; hàng làm tại Việt Nam còn một lệnh thuế riêng từ tháng 6/2025, nên 6,25% hay 20,71% không phải tổng thuế (nguồn: bản tin AI Trung Quốc, 31/12)\n- So mức sơ bộ hôm 24/6, nhóm VSUN tăng 4,19 điểm, nhóm 20,71% tăng 0,7 điểm; cột so sánh này chỉ có ở tin máy viết của Ebrun (Ebrun 13:50 31/12)\n\nGóc nhìn: Đừng đọc 6,25% hay 20,71% là toàn bộ tiền thuế. Công ty xuất hàng nên tra tên mình trong công báo và xét thêm lệnh riêng với hàng làm tại Việt Nam.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-10"
   },
   {
@@ -35420,10 +35420,10 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "EU thu 3 euro mỗi nhóm hàng trong kiện nhỏ: theo tác giả bài, món 12 euro chịu thêm 25%, món 60 euro thêm 5%",
+   "tieuDe": "Cập nhật: EU thu 3 euro theo từng nhóm hàng trong kiện; tác giả bài tính món 12 euro chịu thêm 25%",
    "tomTat": "EU thu 3 euro cho mỗi nhóm mã thuế trong kiện nhỏ. Tác giả bài tính: kiện một nhóm mã, hàng 12 euro chịu thêm 25%, hàng 60 euro thêm 5%, chưa gồm thuế giá trị gia tăng, vận chuyển, thông quan.",
    "noiDung": "Dữ kiện:\n- EU bỏ miễn thuế quan cho kiện dưới 150 euro từ 1/7/2026; thu 3 euro cho mỗi nhóm mã thuế trong kiện, dự kiến tới 1/7/2028 (Huxiu 19:17 31/12)\n- Kiện có ba nhóm hàng thì tính ba lần, không phải 3 euro cho cả kiện (Huxiu 19:17 31/12)\n- Tác giả tính cho kiện chỉ có một nhóm mã thuế: hàng 12 euro chịu thêm 25%, hàng 60 euro thêm 5%, chưa gồm thuế giá trị gia tăng, vận chuyển, phí thông quan (Huxiu 19:17 31/12)\n- Xuất khẩu qua thương mại điện tử xuyên biên giới của Trung Quốc đạt 1.162,5 tỷ NDT nửa đầu 2026, tăng 6,3% so cùng kỳ (Huxiu 19:17 31/12)\n- Bài lưu ý tổng xuất khẩu vẫn tăng có thể đang che việc nhóm bán hàng rẻ rời đi (Huxiu 19:17 31/12)\n\nGóc nhìn: Món càng rẻ càng khó gánh khoản thu cố định. Bài dặn không khai thấp giá hay cố ý tách đơn.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-11"
   },
   {
@@ -35434,8 +35434,8 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Qwen-Image-3.5 của Alibaba tính 0,08 NDT một ảnh 1K; hãng nói sửa 158 lượt một bức thư nhà mà chữ vẫn rõ",
    "tomTat": "Alibaba ra Qwen-Image-3.5 ngày 30/12, giá ảnh ra cỡ 1K 0,08 NDT. Hãng đưa ví dụ sửa 158 lượt mà chữ vẫn rõ. Bảng chấm ẩn danh Arena xếp mô hình thứ hai thế giới ở mục sửa một ảnh.",
-   "noiDung": "Dữ kiện:\n- Giá ảnh đưa vào 0,05 NDT một ảnh; ảnh ra cỡ 1K 0,08 NDT, cỡ 2K 0,16 NDT (36Kr 10:09 31/12)\n- Trên Arena (người dùng chấm mà không biết tên mô hình), mô hình đạt 1.481 điểm ở mục sửa một ảnh, thứ hai thế giới (36Kr 10:09 31/12)\n- Ví dụ do hãng công bố: bức thư nhà sửa qua 158 lượt chữ vẫn rõ; tranh Mona Lisa thay 500 bộ đồ mà nụ cười, hai bàn tay giữ nguyên (36Kr 10:09 31/12)\n- Nhận tối đa 10 ảnh tham khảo một lần và xuất thẳng ảnh nền trong suốt (36Kr 10:09 31/12)\n- Danh sách ngôn ngữ bài liệt kê không có tiếng Việt; bài không nêu dùng được từ Việt Nam hay không (36Kr 10:09 31/12)\n\nGóc nhìn: Chấm công cụ sửa ảnh bằng chính ảnh có chữ tiếng Việt của mình. Con số hơn trăm lượt là của hãng, chưa phải kết quả của anh.",
-   "tao": 1798727204000,
+   "noiDung": "Dữ kiện:\n- Giá ảnh đưa vào 0,05 NDT một ảnh; ảnh ra cỡ 1K 0,08 NDT, cỡ 2K 0,16 NDT (36Kr 10:09 31/12)\n- Trên Arena (người dùng chấm mà không biết tên mô hình), mô hình đạt 1.481 điểm ở mục sửa một ảnh, thứ hai thế giới (36Kr 10:09 31/12)\n- Ví dụ do hãng công bố: bức thư nhà sửa qua 158 lượt chữ vẫn rõ; tranh Mona Lisa thay 500 bộ đồ mà nụ cười, hai bàn tay giữ nguyên (36Kr 10:09 31/12)\n- Nhận tối đa 10 ảnh tham khảo một lần và xuất thẳng ảnh nền trong suốt (36Kr 10:09 31/12)\n- Danh sách ngôn ngữ bài liệt kê không có tiếng Việt (36Kr 10:09 31/12)\n\nGóc nhìn: Chấm công cụ sửa ảnh bằng chính ảnh có chữ tiếng Việt của mình. Con số hơn trăm lượt là của hãng, chưa phải kết quả của anh.",
+   "tao": 1798727368000,
    "baiId": "20261231-21h-12"
   },
   {
@@ -35447,7 +35447,7 @@ window.TNO = {
    "tieuDe": "Theo một người làm app Trung Quốc, app thu quy năm hơn 10 triệu USD vẫn lo năm sau khách không trả tiếp",
    "tomTat": "Người làm app Hoàng Xảo Linh (黄巧玲) kể nhóm có sản phẩm thu quy năm hơn 10 triệu USD nhưng không chắc khách trả tiếp. Đây là trải nghiệm một người, con số không kèm bằng chứng.",
    "noiDung": "Dữ kiện:\n- Người viết tự nêu nhóm có sản phẩm mới đạt hơn 10 triệu USD doanh thu định kỳ quy năm, không kèm bằng chứng (Huxiu 19:22 31/12)\n- Người viết kể đã nhờ ChatGPT dạy nói tiếng Anh theo ý mình và không mở kho ứng dụng; công ty làm app mất khách mà số liệu không có dấu vết (Huxiu 19:22 31/12)\n- Theo ước tính của Sensor Tower, nửa đầu năm kho Apple thêm khoảng 560.000 ứng dụng, gấp đôi cùng kỳ; lượt tải toàn kho chỉ tăng khoảng 2% (Huxiu 19:22 31/12)\n- Ngành phần mềm Trung Quốc 11 tháng thu 14.749,7 tỷ NDT, tăng 8,4%, nhưng lãi chỉ tăng 0,3% (36Kr khoảng 16:30 31/12)\n\nGóc nhìn: Hỏi khách cũ vì sao họ còn trả tiền trước khi làm thêm tính năng. Đừng coi một câu chuyện cá nhân là số của cả ngành.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-13"
   },
   {
@@ -35459,7 +35459,7 @@ window.TNO = {
    "tieuDe": "Theo Bilibili, khu chấm AI có hơn 300 triệu lượt xem từ 16/9; đề đời sống được xem gấp 2,5 lần",
    "tomTat": "Theo Bilibili, khu “Đấu trường AI vô hạn” có hơn 300 triệu lượt xem cộng dồn từ 16/9. Đề đời sống, sở thích có lượt xem trung bình gấp 2,5 lần đề kiểu học thuật.",
    "noiDung": "Dữ kiện:\n- Theo Bilibili, cả khu đạt hơn 300 triệu lượt xem cộng dồn từ 16/9 (QbitAI 13:30 31/12)\n- Theo Bilibili, đề về đời sống và sở thích có lượt xem trung bình gấp 2,5 lần đề chấm điểm kiểu học thuật (QbitAI 13:30 31/12)\n- Số của Bilibili nói chung, không riêng khu: video đánh giá AI một năm qua tăng 461% số đăng, 261% lượt xem so cùng kỳ (QbitAI 13:30 31/12)\n- Một video cho 9 mô hình thi xây cầu tiết kiệm tiền trong 90 phút đạt 5,513 triệu lượt xem (QbitAI 13:30 31/12)\n- Mặt yếu: ở tập đầu cuộc đấu thuật toán, các mô hình không dùng công cụ ngang nhau và bị người xem bắt lỗi; bài có giọng khen Bilibili (QbitAI 13:30 31/12)\n\nGóc nhìn: Đề khó làm nhưng dễ kiểm thì người xem tự phân xử được. Cho các AI dùng cùng điều kiện, không thì người xem sẽ bắt lỗi.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-14"
   },
   {
@@ -35471,7 +35471,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: theo bài trên 36Kr, ứng dụng Claude trên Mac còn gửi 78 thông số máy trong 6 giây đầu",
    "tomTat": "Theo bài trên 36Kr, Claude bản 20.10192.1 trên Mac gửi 78 thông số trong 6 giây đầu, khi người dùng chưa gõ câu nào. Anthropic nói phép thử chống gian lận đã bị nêu trước đó sẽ được gỡ.",
    "noiDung": "Dữ kiện:\n- Theo bài, đo trên Mac bản Claude 20.10192.1: 78 thông số gửi đi trong 6 giây đầu; 11 lần gửi thành công từ 18/12 đến 30/12; đổi tài khoản thì dấu vết máy vẫn như cũ (36Kr 07:15 31/12)\n- Hai bộ phận bị nêu thêm: Sift, dịch vụ chống gian lận của một công ty Mỹ, và Glistening Summit, bài đoán là Anthropic tự làm (36Kr 07:15 31/12)\n- Hãng bảo mật Symbolic Software mổ xẻ phần Umber Finch và đếm được 185 khả năng khác nhau (36Kr 07:15 31/12)\n- Anthropic nói đây là phép thử chống gian lận, ảnh hưởng chưa tới 10% người dùng và sẽ gỡ; bài không có phản hồi của hãng về hai bộ phận mới (36Kr 07:15 31/12)\n- Theo bài, một hãng luật Mỹ đã mở điều tra; cơ quan bảo vệ dữ liệu Hàn Quốc điều tra từ 10/11; luật EU cho phạt tối đa 4% doanh thu toàn cầu với vi phạm nặng (36Kr 07:15 31/12)\n\nGóc nhìn: Phân biệt ba loại ý: số đo được, suy đoán của bài và điều hãng đã trả lời. Doanh nghiệp có dữ liệu khách nên hỏi rõ phần mềm thu gì trước khi cài.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-15"
   },
   {
@@ -35480,10 +35480,10 @@ window.TNO = {
    "nguon": "Bản tin AI Trung Quốc",
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
-   "tieuDe": "Cập nhật: nếu Nhật bị áp luật chip Mỹ, ba hãng Nhật có thể mất tối đa 20–25% lãi (theo Bloomberg Intelligence)",
+   "tieuDe": "Cập nhật: dự luật chip Mỹ có thể làm ba hãng Nhật mất tối đa 20–25% lãi, theo Bloomberg Intelligence",
    "tomTat": "Bloomberg Intelligence ước tính: nếu Nhật bị áp mức kiểm soát ngang Mỹ và châu Âu, ba hãng thiết bị chip Nhật có thể mất tối đa 20–25% lãi hoạt động mỗi năm.",
    "noiDung": "Dữ kiện:\n- Theo Bloomberg Intelligence, nếu Nhật bị áp mức kiểm soát ngang Mỹ và châu Âu, ba hãng thiết bị Nhật có thể mất tối đa 20–25% lãi hoạt động mỗi năm (Huxiu 14:56 31/12)\n- Trung Quốc đóng góp 36,4% doanh thu của Tokyo Electron trong tháng 7–9/2026 (Huxiu 14:56 31/12)\n- Trung Quốc đại lục mua 49,3 tỷ USD thiết bị chip năm 2025, bằng 36,5% toàn cầu, theo hiệp hội SEMI (Huxiu 14:56 31/12)\n- Dịch vụ và nâng cấp máy toàn cầu đem về cho ASML 5,249 tỷ euro nửa đầu 2026 (Huxiu 14:56 31/12)\n- Ông Tống Dục (宋煜), hãng bán chip AI nội địa Iluvatar CoreX, ước còn cần khoảng một năm kiểm chứng chip nội địa cho huấn luyện quy mô lớn (Huxiu 14:56 31/12)\n\nGóc nhìn: Con số 20–25% là kịch bản có điều kiện, chưa phải thiệt hại đã xảy ra. Bài học cho người bán dịch vụ: tiền sau bán có giá trị nhưng cũng chịu rủi ro chính sách.",
-   "tao": 1798727204000,
+   "tao": 1798727368000,
    "baiId": "20261231-21h-16"
   },
   {
@@ -35901,7 +35901,7 @@ window.TNO = {
    "icon": "bell",
    "text": "Bản tin 21h 31/12: 16 bài mới",
    "link": "bai-viet.html?id=20261231-21h-00",
-   "thoiGian": "2026-12-31T21:26:44+07:00"
+   "thoiGian": "2026-12-31T21:29:28+07:00"
   },
   {
    "id": "n2",
@@ -35922,7 +35922,7 @@ window.TNO = {
    "icon": "target",
    "text": "Cơ hội “Loạt video: ba AI làm một việc, người xem chấm” vừa cập nhật",
    "link": "co-hoi.html#co-benchmark-ai",
-   "thoiGian": "2026-12-31T21:26:44+07:00"
+   "thoiGian": "2026-12-31T21:29:28+07:00"
   }
  ]
 };
