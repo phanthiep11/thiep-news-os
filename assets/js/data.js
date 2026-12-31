@@ -2,17 +2,17 @@
  * DỮ LIỆU THẬT — Thiệp News OS
  * File do Tổng Biên Tập AI sinh tự động (.claude/skills/tong-bien-tap/scripts/xuat_ban.py).
  * ĐỪNG sửa tay: sửa file projects/tong-bien-tap/so-bai/<phiên>.json rồi chạy lại script.
- * Phiên mới nhất: 2026-12-31-07h · xuất bản 2026-12-31T07:25:50+07:00 · 323 bài trong 19 lần chạy.
+ * Phiên mới nhất: 2026-12-31-07h · xuất bản 2026-12-31T07:28:14+07:00 · 323 bài trong 19 lần chạy.
  */
 window.TNO = {
  "meta": {
-  "capNhat": "2026-12-31T07:25:50+07:00",
+  "capNhat": "2026-12-31T07:28:14+07:00",
   "phien": "2026-12-31-07h",
   "khung": "07h",
   "ngay": "2026-12-31",
   "soPhien": 19,
   "soBai": 323,
-  "phienBan": "2026-12-31-07h@2026-12-31T07:25:50+07:00"
+  "phienBan": "2026-12-31-07h@2026-12-31T07:28:14+07:00"
  },
  "nguon": {
   "21jingji": {
@@ -233,7 +233,7 @@ window.TNO = {
     "Giao đồ ăn"
    ],
    "nguon": "tong-bien-tap",
-   "thoiGian": "2026-12-31T07:25:50+07:00",
+   "thoiGian": "2026-12-31T07:28:14+07:00",
    "tuBanTin": "ca-hai",
    "anh": null,
    "namCauHoi": [
@@ -270,7 +270,7 @@ window.TNO = {
        "id": "20261231-07h-01"
       },
       {
-       "t": "Fed: vài người dự họp còn nhắc khả năng tăng hơn 0,25 điểm phần trăm một lần, nếu lạm phát không chịu giảm.",
+       "t": "Fed: nguồn chỉ nêu mối lo lạm phát. Vài người dự họp nhắc khả năng tăng hơn 0,25 điểm phần trăm một lần, nếu lạm phát không chịu giảm.",
        "id": "20261231-07h-06"
       },
       {
@@ -287,7 +287,7 @@ window.TNO = {
        "id": "20261231-07h-15"
       },
       {
-       "t": "Dòng vốn và AI: mới 2% công ty S&P 500 nêu được tác động của AI bằng số. Baidu có công bố: AI chiếm 53% doanh thu mảng chung, không tính iQiyi, nhưng doanh thu tập đoàn vẫn giảm.",
+       "t": "Dòng vốn và AI: theo J.P. Morgan, mới 2% công ty S&P 500 nêu tác động AI bằng số khi báo kết quả quý II. Nếu nhà đầu tư đòi số rõ hơn, tỷ trọng AI của Baidu có thể được soi kỹ hơn.",
        "id": "20261231-07h-07"
       },
       {
@@ -329,7 +329,7 @@ window.TNO = {
        "id": "20261231-07h-12"
       },
       {
-       "t": "Mở một ca thực hành AI cho chủ quán: chụp thực đơn trên app giao đồ ăn, nhờ AI so với bảng giá gốc.",
+       "t": "Trong tháng: mở một ca thực hành AI cho chủ quán. Chụp thực đơn trên app giao đồ ăn, nhờ AI so với bảng giá gốc.",
        "id": "20261231-07h-11"
       }
      ]
@@ -611,7 +611,7 @@ window.TNO = {
      "Hãng chip đang dẫn đầu — có thể mất một phần đơn của khách lớn"
     ],
     "dongTien": "Nếu khách chuyển đơn thật, một phần tiền mua chip có thể sang AMD và Google. Nếu cầu vẫn vượt cung, Nvidia vẫn có thể bán hết hàng.",
-    "coHoi": "Gọi ba khách lớn nhất của anh trước Tết, hỏi thẳng họ đang xem nhà cung cấp nào khác và vì sao."
+    "coHoi": "Làm ca thực hành AI cho chủ doanh nghiệp: chọn một phần mềm đang phụ thuộc, nhờ AI lập bảng tiền và công phải bỏ ra nếu đổi sang nhà cung cấp khác."
    },
    "chuoi": [
     "Khách lớn của Nvidia cân nhắc chip AMD và Google",
@@ -769,7 +769,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261231-07h-06",
-     "ly": "Lãi suất: bài này nhắc dự báo lãi tăng làm vốn đắt hơn. Nếu Fed tăng tiếp như nhiều người dự họp nghĩ, thương vụ dùng vốn vay có thể tốn hơn."
+     "ly": "Lãi suất: bài này nhắc dự báo lãi tăng làm vốn đắt hơn. Nếu Fed tăng lãi thêm, thương vụ dùng vốn vay có thể tốn hơn."
     }
    ],
    "tk": [
@@ -882,7 +882,7 @@ window.TNO = {
     "coHoi": "Chào một đơn vị cho thuê máy móc một video AI: khi vay mua máy đắt lên, thuê theo tháng được gì, mất gì."
    },
    "chuoi": [
-    "Hầu hết người dự họp Fed nghĩ có thể tăng lãi thêm",
+    "Hầu hết người dự họp Fed: tăng lãi có thể phù hợp",
     "Nếu Fed tăng tiếp, lãi vay USD mới có thể cao hơn",
     "Doanh nghiệp vay ngoại tệ có thể hoãn khoản mới",
     "Một phần nhu cầu có thể chuyển sang vay tiền đồng"
@@ -1154,7 +1154,7 @@ window.TNO = {
    "capNhat": false,
    "tieuDe": "Theo báo chí, SpaceX từng lén dùng Claude huấn luyện Grok, thu khoảng 100.000 mẫu rồi dừng",
    "tieuDeNgan": "Theo báo chí, SpaceX lén dùng Claude để huấn luyện Grok",
-   "phuDe": "Theo báo chí, Anthropic đã cắt quyền dùng mô hình của cả những khách lớn như SpaceX và Tesla.",
+   "phuDe": "Theo báo chí, Anthropic đã cắt quyền dùng mô hình của SpaceX và Tesla trong tháng 11.",
    "tomTat": "Theo báo chí, kỹ sư SpaceX từng bí mật dùng Claude để huấn luyện Grok, dừng sau khoảng 100.000 ví dụ. Theo báo chí, Anthropic cắt quyền của SpaceX, Tesla trong tháng 11.",
    "vung": "qt",
    "chuDe": [
@@ -1279,7 +1279,7 @@ window.TNO = {
      "huong": "ngang"
     }
    ],
-   "gn": "Cam kết có chữ để quán đem ra đòi, nhưng chưa có mức phạt cho việc thất hứa. Giá trị thật phải chờ xem ba sàn công khai sửa gì.",
+   "gn": "Cam kết có chữ để quán đem ra đòi. Bài không nêu mức phạt nếu sàn thất hứa, nên giá trị thật phải chờ xem ba sàn công khai sửa gì.",
    "lienHe": [
     {
      "id": "20261230-21h-10",
@@ -1497,7 +1497,7 @@ window.TNO = {
     "taiSao": "Hình Lỗi (邢磊), người quảng bá, nói tiền của người bảo lãnh Trương Liệt Vân (张烈云) kẹt trong vụ bán cổ phần. Lời này trái với cam kết cho vay nhà, nên một số người nghi tiền bị dùng sai.",
     "kinhTe": "Người mua có nguy cơ mất vốn lớn. Bài không nêu tác động rộng hơn lên thị trường Hồng Kông.",
     "huongLoi": [
-     "Kênh gửi tiền và đầu tư công bố rõ bên nợ, mục đích dùng tiền — người mua dễ kiểm tra",
+     "Ngân hàng nhận tiền gửi thật — khách có thể quay về nơi ghi rõ ngân hàng là bên nợ",
      "Dịch vụ tư vấn pháp lý, rà hợp đồng — người mua cần đọc điều khoản trước khi ký"
     ],
     "batLoi": [
@@ -1683,20 +1683,20 @@ window.TNO = {
     "taiSao": "Theo bài, nguyên nhân chính là tiền USD ngại vào, do lãi trái phiếu Mỹ cao và cổ phiếu Mỹ mạnh. Việc liên tục đưa công ty lên sàn, bán thêm cổ phiếu đẩy giá xuống tiếp.",
     "kinhTe": "Công ty muốn gọi vốn qua Hồng Kông gặp thị trường khó hơn. Lợi nhuận của sàn đi theo tổng giá trị giao dịch.",
     "huongLoi": [
-     "Công ty đã đủ tiền, chưa cần gọi vốn — không phải bán cổ phiếu lúc giá yếu"
+     "Quỹ đầu tư tư nhân — có thể thương lượng giá tốt hơn khi cửa lên sàn khó"
     ],
     "batLoi": [
      "Công ty chờ lên sàn Hồng Kông, gồm nhiều hãng AI — gọi vốn khó hơn",
      "Sàn và công ty chứng khoán — giao dịch thấp thì thu phí có thể giảm"
     ],
     "dongTien": "Nếu lãi Mỹ còn cao và cổ phiếu mới còn dồn ra, thì tiền có thể tiếp tục đứng ngoài Hồng Kông.",
-    "coHoi": "Trước khi thêm buổi livestream, so tổng đơn cả tuần chứ không so số buổi: thêm giờ có thể chỉ chia mỏng cùng lượng khách."
+    "coHoi": "Làm một video AI 60 giây giải thích vì sao cổ phiếu mới có thể rớt dưới giá phát hành, lấy Hồng Kông làm ví dụ. Ghi rõ trên hình đây không phải lời khuyên đầu tư."
    },
    "chuoi": [
-    "Tiền đại lục sang Hồng Kông còn 450 tỷ HKD tới 25/12",
-    "Cổ phiếu ở đây có thể thiếu người mua",
-    "Giá trị giao dịch mỗi ngày có thể còn thấp",
-    "Lãi của sàn và công ty chứng khoán có thể giảm"
+    "Lãi trái phiếu Mỹ cao, tiền USD ngại vào Hồng Kông",
+    "Cổ phiếu mới ở đây có thể khó giữ giá",
+    "Hãng AI có thể chuyển sang gọi vốn quỹ tư nhân",
+    "Quỹ có thể đòi định giá thấp hơn"
    ],
    "phien": "2026-12-31-07h",
    "lq": [
@@ -31435,7 +31435,7 @@ window.TNO = {
     "20261231-07h-12",
     "20261226-21h-13"
    ],
-   "capNhat": "2026-12-31T07:25:50+07:00"
+   "capNhat": "2026-12-31T07:28:14+07:00"
   },
   {
    "id": "co-video-re-nhanh",
@@ -31467,7 +31467,7 @@ window.TNO = {
    "bai": [
     "20261231-07h-16"
    ],
-   "capNhat": "2026-12-31T07:25:50+07:00"
+   "capNhat": "2026-12-31T07:28:14+07:00"
   },
   {
    "id": "co-mo-hinh-vua-du",
@@ -31826,7 +31826,7 @@ window.TNO = {
   },
   {
    "id": "g3",
-   "text": "Trước Tết: gọi ba khách lớn nhất, hỏi họ đang xem nhà cung cấp nào khác và vì sao."
+   "text": "Trong tháng: mở ca thực hành AI cho chủ quán, so thực đơn trên app giao đồ ăn với bảng giá gốc."
   }
  ],
  "cauHoiGoiY": [
@@ -31869,7 +31869,7 @@ window.TNO = {
    "tieuDe": "Bản tin 07h 31/12: VN-Index nhiều khả năng giảm tháng thứ tư liền; biên bản Fed nghiêng về tăng lãi suất thêm",
    "tomTat": "VN-Index mất hơn 78 điểm trong tháng 12, còn một phiên. Hồ sơ người phụ thuộc phải nộp trước ngày 31/12. Theo báo chí, SpaceX từng lén dùng Claude huấn luyện Grok. Ba sàn đồ ăn Trung Quốc cam kết 12 điều với quán.",
    "noiDung": "",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-00"
   },
   {
@@ -31881,7 +31881,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: VN-Index nhiều khả năng giảm tháng thứ tư liên tiếp; tháng 12 đã mất hơn 78 điểm (−4,73%)",
    "tomTat": "Trước phiên 31/12, VN-Index mất hơn 78 điểm trong tháng 12 (−4,73%). Theo CafeF, từ 21/9 khối ngoại bán ròng thêm khoảng 46.000 tỷ đồng.",
    "noiDung": "Dữ kiện:\n- Tháng 12, VN-Index mất hơn 78 điểm (−4,73%), chỉ còn phiên 31/12; CafeF viết “nhiều khả năng” giảm tháng thứ tư, chưa phải kết quả chốt (CafeF 00:05 31/12)\n- Từ 21/9 khối ngoại bán ròng thêm khoảng 46.000 tỷ đồng, khoảng 1,8 tỷ USD, tính tới 30/12 (CafeF 00:05 31/12)\n- Phiên 30/12 khối ngoại mua ròng khoảng 237 tỷ trên HOSE, phiên thứ ba liên tiếp; Vietstock ghi 126 tỷ (VietnamBiz 15:28, Vietstock 19:07 30/12)\n- Một nguyên nhân khiến thanh khoản thấp là lãi tiền gửi cao; khoản gửi lớn được trả thực tế khoảng 9–9,5%/năm (CafeF 00:05 31/12)\n- Việt Nam đã được FTSE Russell xếp vào nhóm mới nổi thứ cấp, hoạt động lên sàn sôi động trở lại (CafeF 00:05 31/12)\n\nGóc nhìn: Được nâng hạng chưa đủ giữ vốn ngoại. CafeF cho rằng còn cần hàng tốt hơn và minh bạch hơn.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-01"
   },
   {
@@ -31893,7 +31893,7 @@ window.TNO = {
    "tieuDe": "Hồ sơ người phụ thuộc cho thuế thu nhập 2026 phải nộp trước ngày 31/12; mỗi người được trừ 6,2 triệu/tháng",
    "tomTat": "Bài ghi hồ sơ người phụ thuộc phải nộp trước ngày 31/12/2026, không nói rõ trong ngày 31/12 còn nhận không. Mỗi người phụ thuộc được trừ 6,2 triệu đồng/tháng.",
    "noiDung": "Dữ kiện:\n- Hồ sơ người phụ thuộc phải xong trước ngày 31/12/2026 và không còn nộp kèm lúc quyết toán; bài không nói rõ trong ngày 31/12 còn nhận không (VietNamNet 05:45 31/12)\n- Mức trừ cho bản thân là 15,5 triệu đồng/tháng, mỗi người phụ thuộc 6,2 triệu; người phụ thuộc có thu nhập bình quân không quá 3 triệu/tháng (VietNamNet 05:45 31/12)\n- Biểu thuế còn 5 bậc thay vì 7; khoản trừ mới gồm khám chữa bệnh tối đa 23 triệu đồng/năm, học phí tối đa 24 triệu đồng/năm (VietNamNet 05:45 31/12)\n- Nơi trả lương nộp hồ sơ quyết toán chậm nhất 31/3/2027; cá nhân tự quyết toán chậm nhất 4/5/2027 (VietNamNet 05:45 31/12)\n\nGóc nhìn: Hãy hỏi kế toán hoặc cơ quan thuế ngay hôm nay, đừng đợi tới mùa quyết toán.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-02"
   },
   {
@@ -31905,7 +31905,7 @@ window.TNO = {
    "tieuDe": "Theo Reuters, khách Nvidia cân nhắc chip AMD, Google; Meta thuê phần lớn chip Google của Crux AI cho 2027",
    "tomTat": "Theo Reuters, khách của Nvidia sẵn sàng xem chip đối thủ. Nvidia nói cầu vẫn vượt cung và dự kiến doanh thu năm tài chính tới tăng 75%, vượt 700 tỷ USD.",
    "noiDung": "Dữ kiện:\n- Khách của Nvidia nói với Reuters họ sẵn sàng xem xét chip đối thủ; chip AMD và Google được cân nhắc ngày càng nhiều (VnExpress 00:05 31/12)\n- Theo nguồn tin của Reuters, Meta thuê phần lớn năng lực chip Google do Crux AI nắm cho năm 2027; Crux AI là liên doanh được Google và Blackstone hậu thuẫn (VnExpress 00:05 31/12)\n- Một số nhà phân phối thấy đơn bị hủy tăng vài tháng nay; bài gắn việc này với xáo trộn lãnh đạo, điều tra chip chuyển sang Trung Quốc và vốn khó huy động (VnExpress 00:05 31/12)\n- Nvidia nói cầu vượt cung, dự kiến doanh thu năm tài chính tới tăng 75%, vượt 700 tỷ USD; tác động tài chính trước mắt có thể khá hạn chế (VnExpress 00:05 31/12)\n- Ông Elon Musk nói theo ông biết, SpaceX trả giá chip như mọi khách khác; ông chưa nói cụ thể về hoàn tiền và quyền ưu tiên linh kiện (CafeBiz 19:59 30/12)\n\nGóc nhìn: Đây mới là dấu hiệu khách mở thêm lựa chọn, chưa phải Nvidia mất vị thế.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-03"
   },
   {
@@ -31917,7 +31917,7 @@ window.TNO = {
    "tieuDe": "REE lập hai công ty con làm 449 MW điện gió ở Vĩnh Long, vốn 21.277 tỷ đồng, dự kiến vay 75%",
    "tomTat": "REE lập hai công ty con làm hai dự án điện gió ở Vĩnh Long, tổng vốn 21.277 tỷ đồng, dự kiến vay 75%. Cổ phiếu mất 31% từ 27/3 tới 30/12.",
    "noiDung": "Dữ kiện:\n- Hai dự án cộng lại 449 MW, vốn 21.277 tỷ đồng, dự kiến vay 75%; ⚠️ tiêu đề bài gốc ghi 329 MW, thân bài ghi 449 MW (Tin nhanh CK 22:34 30/12)\n- Dự án V3-7 có 329 MW, vốn 15.587,6 tỷ đồng; V3-5 có 120 MW, vốn 5.689,57 tỷ đồng (Tin nhanh CK 22:34 30/12)\n- Hai công ty con lúc đầu có vốn điều lệ 50 tỷ và 30 tỷ đồng, dự kiến nâng dần bằng phần vốn chủ của từng dự án (Tin nhanh CK 22:34 30/12)\n- 9 tháng, REE đạt doanh thu 8.166,72 tỷ (+14,5%), lãi sau thuế 2.646,73 tỷ (+11,2%); biên lãi gộp 37,4%, từ 38,5% (Tin nhanh CK 22:34 30/12)\n- Cổ phiếu REE từ 62.350 đồng ngày 27/3 xuống 43.000 đồng ngày 30/12, mất 31% (Tin nhanh CK 22:34 30/12)\n\nGóc nhìn: Nhìn cách chia nhỏ: mỗi dự án một công ty, vốn đầu nhỏ rồi nâng dần.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-04"
   },
   {
@@ -31929,7 +31929,7 @@ window.TNO = {
    "tieuDe": "Mua bán, sáp nhập toàn cầu 2026 vượt 5.100 tỷ USD, cao thứ hai lịch sử; 75 thương vụ từ 10 tỷ USD",
    "tomTat": "Theo LSEG, giá trị mua bán, sáp nhập năm 2026 vượt 5.100 tỷ USD, sau kỷ lục 2021. Riêng châu Á – Thái Bình Dương giảm 13%, còn 508 tỷ USD.",
    "noiDung": "Dữ kiện:\n- Theo dữ liệu LSEG, cả năm vượt 5.100 tỷ USD, sau kỷ lục khoảng 5.600 tỷ của năm 2021; riêng quý cuối có 1.200 tỷ USD (Tin nhanh CK 17:17 30/12)\n- Có 75 thương vụ từ 10 tỷ USD trở lên, kỷ lục; nhóm thương vụ lớn chiếm gần 40% tổng giá trị (Tin nhanh CK 17:17 30/12)\n- NextEra hợp nhất với Dominion Energy, định giá 420 tỷ USD; Marvell mua Lumentum 115 tỷ USD; CrowdStrike đạt thỏa thuận mua Zscaler 44 tỷ USD (Tin nhanh CK 17:17 30/12)\n- Châu Á – Thái Bình Dương giảm 13% còn 508 tỷ USD; quỹ đầu tư tư nhân bán lại công ty chậm vì chưa được giá (Tin nhanh CK 17:17 30/12)\n\nGóc nhìn: Kỷ lục thương vụ lớn không có nghĩa mọi khu vực đều sôi động.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-05"
   },
   {
@@ -31941,7 +31941,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: biên bản Fed cho thấy gần như mọi người dự họp nghĩ tăng lãi suất thêm có thể là phù hợp",
    "tomTat": "Theo 36Kr, gần như mọi người dự họp Fed ngày 8–9/12 cho rằng tăng lãi suất thêm có thể là phù hợp. Vài người nhắc khả năng tăng hơn 0,25 điểm một lần nếu lạm phát không chịu giảm.",
    "noiDung": "Dữ kiện:\n- Biên bản họp 8–9/12 cho thấy Fed nhất trí nâng lãi suất thêm 0,25 điểm phần trăm, lên 4,00–4,25% (36Kr khoảng 06:06 31/12)\n- Gần như mọi người dự họp đều cho rằng tăng lãi suất thêm có thể là phù hợp (36Kr khoảng 06:06 31/12)\n- Vài người còn nhắc khả năng tăng hơn 0,25 điểm trong một lần nếu lạm phát không chịu giảm (36Kr khoảng 06:06 31/12)\n\nGóc nhìn: Đọc chữ “có thể”: biên bản chưa quyết lần tăng tiếp theo.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-06"
   },
   {
@@ -31953,7 +31953,7 @@ window.TNO = {
    "tieuDe": "Theo J.P. Morgan, mới 2% công ty S&P 500 nêu được tác động AI bằng số, dù khoảng hai phần ba có nhắc tới",
    "tomTat": "Khi công bố kết quả quý II, khoảng hai phần ba công ty S&P 500 nhắc tới AI, nhưng chỉ 2% nêu được tác động bằng số (J.P. Morgan).",
    "noiDung": "Dữ kiện:\n- Khi công bố kết quả quý II, khoảng hai phần ba công ty S&P 500 nhắc tới AI, chỉ 2% nêu được tác động bằng số, theo J.P. Morgan (VnExpress 00:02 31/12)\n- Theo BlackRock, 12 tháng qua quỹ ETF công nghệ hút ròng 91 tỷ USD, hơn gấp đôi năm 2025 (VnExpress 00:02 31/12)\n- Cổ phiếu công nghệ chiếm gần 36% chỉ số S&P 500, tính tới 18/12 (VnExpress 00:02 31/12)\n- Goldman Sachs dự báo các hãng điện toán đám mây lớn nhất chi 1.200 tỷ USD năm 2027, từ khoảng 800 tỷ năm nay (VnExpress 00:02 31/12)\n\nGóc nhìn: Dùng AI mà không đo được thì khó thuyết phục người trả tiền.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-07"
   },
   {
@@ -31965,7 +31965,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: TP.HCM cần 1,3 đến hơn 1,4 triệu tỷ đồng vốn đầu tư năm 2027, gần 72% từ tư nhân, nước ngoài",
    "tomTat": "TP.HCM cần 1,3 đến hơn 1,4 triệu tỷ đồng vốn đầu tư năm 2027, gần 72% từ tư nhân và nước ngoài. Vốn công dự kiến giải ngân ít nhất 20% trong quý I.",
    "noiDung": "Dữ kiện:\n- Theo báo cáo của Sở Tài chính sáng 30/12, TP.HCM cần 1,3 đến hơn 1,4 triệu tỷ đồng, gần 72% từ tư nhân và nước ngoài (VietnamBiz 20:30 30/12)\n- Nhà nước gần 393.500–412.600 tỷ, tư nhân trong nước gần 707.000–741.400 tỷ, vốn nước ngoài 297.500–312.000 tỷ đồng (VietnamBiz 20:30 30/12)\n- Vốn công tăng gần 64% so với kế hoạch hơn 148.945 tỷ đồng của 2026 (VietnamBiz 20:30 30/12)\n- Mốc giải ngân ít nhất 20% quý I, 45% tới hết quý II, 75% tới hết quý III, 100% cuối năm; hiểu là số cộng dồn (suy luận) (VietnamBiz 20:30 30/12)\n- Tiến độ vẫn vướng thủ tục, giải phóng mặt bằng và năng lực chủ đầu tư (VietnamBiz 20:30 30/12)\n\nGóc nhìn: Con số cần vốn chưa phải vốn đã có. Hãy theo dõi mốc giải ngân từng quý.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-08"
   },
   {
@@ -31977,7 +31977,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: sàn tiền số SCEX cảnh báo tùy loại tài sản, khách có thể không được rút về ví cá nhân",
    "tomTat": "Phần công bố rủi ro của SCEX nói tùy loại tài sản, khách có thể không được rút về ví cá nhân hoặc chuyển ra nước ngoài. Sàn mở dịch vụ từ 5/1/2027.",
    "noiDung": "Dữ kiện:\n- SCEX cảnh báo tùy loại tài sản, khách có thể không được rút về ví cá nhân hoặc chuyển sang tổ chức cung cấp dịch vụ ở nước ngoài (Vietstock 09:52 30/12)\n- Nạp, rút tài sản mã hóa và tiền đồng theo pháp luật và điều khoản sàn; khách có thể phải dùng tài khoản ngân hàng chính chủ (Vietstock 09:52 30/12)\n- Nếu giá trên sàn bất lợi hoặc đồng tiền bị tạm ngừng, hủy niêm yết, khách có thể khó bán ở nơi khác (Vietstock 09:52 30/12)\n- Bài chưa liệt kê đồng nào bị chặn rút (Vietstock 09:52 30/12)\n\nGóc nhìn: Trước khi nạp, nên hỏi sàn đồng nào rút được và rút về đâu.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-09"
   },
   {
@@ -31989,7 +31989,7 @@ window.TNO = {
    "tieuDe": "Theo báo chí, SpaceX từng lén dùng Claude huấn luyện Grok, thu khoảng 100.000 mẫu rồi dừng",
    "tomTat": "Theo báo chí, kỹ sư SpaceX từng bí mật dùng Claude để huấn luyện Grok, dừng sau khoảng 100.000 ví dụ. Theo báo chí, Anthropic cắt quyền của SpaceX, Tesla trong tháng 11.",
    "noiDung": "Dữ kiện:\n- Theo báo chí, kỹ sư SpaceX bí mật dùng Claude và mô hình khác của Anthropic để huấn luyện chatbot Grok; tin không nêu tên báo gốc (36Kr khoảng 06:15 31/12)\n- Theo báo chí, hàng trăm nhân viên gán nhãn dữ liệu và huấn luyện mô hình có liên quan; họ vào bằng tài khoản cá nhân (36Kr khoảng 06:15 31/12)\n- Theo báo chí, kế hoạch là gom 1 triệu ví dụ từng bước về cách mô hình Anthropic lập trình, nhưng dừng sau khoảng 100.000 (36Kr khoảng 06:15 31/12)\n- Theo Cailianshe, Anthropic phát hiện rồi làm việc với lãnh đạo SpaceX; SpaceX đóng quyền những người liên quan và dừng dự án (Cailianshe 22:31 30/12)\n- Hai nguồn vênh nhau: tiêu đề 36Kr nói SpaceX và Tesla không còn dùng được; Cailianshe nói một phần Tesla đã được mở lại (36Kr khoảng 06:15 31/12)\n\nGóc nhìn: Đây là tin báo chí thuật lại, chưa bên nào lên tiếng trong bài. Dù kết quả ra sao, nên đọc điều khoản của công cụ AI đang dùng.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-10"
   },
   {
@@ -32000,8 +32000,8 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: Meituan, Taobao Shangou, JD cam kết 12 điều với quán, không ép giữ giá thấp nhất toàn mạng",
    "tomTat": "Ba sàn cam kết không ép giá thấp nhất toàn mạng, không tự đưa quán vào khuyến mãi quán phải trả tiền. Đây là cam kết, chưa phải quy định pháp luật mới.",
-   "noiDung": "Dữ kiện:\n- Ngày 29/12, cơ quan quản lý thị trường Bắc Kinh và Thượng Hải gọi ba sàn lên làm việc; ba sàn cùng công bố 12 cam kết với quán (Ebrun 05:25 31/12, tin máy viết)\n- Meituan và Taobao Shangou mỗi bên bị phạt 2 triệu NDT vì tự đăng khuyến mãi hoặc sửa giá món thay quán; án phạt của Meituan là phần mới (Ebrun 05:25 31/12)\n- Sàn không buộc giá thấp nhất toàn mạng, không mặc định đưa quán vào khuyến mãi quán phải bỏ tiền; muốn đổi quy tắc thu phí phải công bố ít nhất 7 ngày (The Paper 16:38 30/12)\n- Không dùng ưu đãi phí hay lượt hiển thị để ép quán bán độc quyền; quán tự chọn bên giao hàng, chỗ hiển thị trả tiền ghi rõ “quảng cáo” (The Paper 16:38 30/12)\n- Đây là cam kết công khai của sàn, chưa phải quy định mới; bài không nêu mức phạt nếu sàn thất hứa (Ebrun 05:25 31/12)\n\nGóc nhìn: Cam kết có chữ để quán đem ra đòi, nhưng chưa có mức phạt cho việc thất hứa. Giá trị thật phải chờ xem ba sàn công khai sửa gì.",
-   "tao": 1798676750000,
+   "noiDung": "Dữ kiện:\n- Ngày 29/12, cơ quan quản lý thị trường Bắc Kinh và Thượng Hải gọi ba sàn lên làm việc; ba sàn cùng công bố 12 cam kết với quán (Ebrun 05:25 31/12, tin máy viết)\n- Meituan và Taobao Shangou mỗi bên bị phạt 2 triệu NDT vì tự đăng khuyến mãi hoặc sửa giá món thay quán; án phạt của Meituan là phần mới (Ebrun 05:25 31/12)\n- Sàn không buộc giá thấp nhất toàn mạng, không mặc định đưa quán vào khuyến mãi quán phải bỏ tiền; muốn đổi quy tắc thu phí phải công bố ít nhất 7 ngày (The Paper 16:38 30/12)\n- Không dùng ưu đãi phí hay lượt hiển thị để ép quán bán độc quyền; quán tự chọn bên giao hàng, chỗ hiển thị trả tiền ghi rõ “quảng cáo” (The Paper 16:38 30/12)\n- Đây là cam kết công khai của sàn, chưa phải quy định mới; bài không nêu mức phạt nếu sàn thất hứa (Ebrun 05:25 31/12)\n\nGóc nhìn: Cam kết có chữ để quán đem ra đòi. Bài không nêu mức phạt nếu sàn thất hứa, nên giá trị thật phải chờ xem ba sàn công khai sửa gì.",
+   "tao": 1798676894000,
    "baiId": "20261231-07h-11"
   },
   {
@@ -32013,7 +32013,7 @@ window.TNO = {
    "tieuDe": "AI chiếm 53% doanh thu mảng chung của Baidu quý 3 (không tính iQiyi); quảng cáo còn 40% tập đoàn",
    "tomTat": "Quý 3/2026, AI chiếm 53% doanh thu mảng chung của Baidu (không tính iQiyi). Quảng cáo trực tuyến còn 40% doanh thu tập đoàn; doanh thu tập đoàn vẫn giảm 1,2%.",
    "noiDung": "Dữ kiện:\n- Quý 3/2026, AI chiếm 53% doanh thu mảng chung (không tính iQiyi), thêm 14 điểm phần trăm so với quý 3/2025 (Huxiu 06:39 30/12, bản đọc được thiếu phần cuối)\n- Doanh thu tập đoàn quý 3 đạt 30,8 tỷ NDT, giảm 1,2% so cùng kỳ; mảng chung tăng 1,3%, iQiyi giảm 10% (Huxiu 06:39 30/12)\n- Ba nguồn thu AI trong quý: hạ tầng đám mây 8,2 tỷ NDT, ứng dụng AI 2,6 tỷ, tiếp thị bằng AI 2,4 tỷ (Huxiu 06:39 30/12)\n- Quảng cáo trên doanh thu tập đoàn: 80% năm 2018, 52% năm 2025, riêng quý 3/2026 là 40% (Huxiu 06:39 30/12)\n- Đám mây GPU tăng 191%, bài không ghi so với kỳ nào; tiền khách ngoài gọi mô hình trên Qianfan tăng 1.159% so cùng kỳ, không nêu mức gốc (Huxiu 06:39 30/12)\n\nGóc nhìn: Tỷ trọng AI cao chưa phải là tăng trưởng: doanh thu tập đoàn vẫn giảm. Theo tác giả, tiếp thị bằng AI còn là sản phẩm thử nghiệm, khá xa mới bùng lên.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-12"
   },
   {
@@ -32025,7 +32025,7 @@ window.TNO = {
    "tieuDe": "Nhà đầu tư nói khoảng 800 triệu HKD kẹt trong “tiền gửi lớn” ở Hồng Kông; hợp đồng là trái phiếu",
    "tomTat": "Theo nhà đầu tư, khoảng 800 triệu HKD liên quan tới sản phẩm gọi là tiền gửi lớn, còn hợp đồng ghi trái phiếu. 143 người đã trình báo cảnh sát, chưa ai bị bắt.",
    "noiDung": "Dữ kiện:\n- Sản phẩm “港湾尊享” ngừng trả lãi, gốc từ 1/12/2026; người bán gọi là tiền gửi lớn, hợp đồng là trái phiếu của Dingying (鼎盈), công ty chưa niêm yết (Huxiu 22:07 30/12)\n- Theo nhà đầu tư, số tiền liên quan khoảng 800 triệu HKD; cảnh sát Hồng Kông nhận trình báo của 143 người, tổng tiền còn đang kiểm (Huxiu 22:07 30/12)\n- Lời chào: lãi 6% một năm cho kỳ một năm, 7% cho kỳ hai năm, mua tối thiểu 100.000 USD hoặc 1 triệu HKD (Huxiu 22:07 30/12)\n- Cảnh sát Hồng Kông tạm xếp vụ này là lừa đảo, chưa bắt ai; Tập đoàn 亨利加 (03638.HK) nói không tham gia phát hành, không nhận tiền (Huxiu 22:07 30/12)\n- Mốc phát hành vênh nhau: theo thông báo của 亨利加, người khiếu nại nói tháng 10/2026; bài báo ghi chào bán từ 2023 (Huxiu 22:07 30/12)\n\nGóc nhìn: Ba thứ người bán đưa ra gồm bảo toàn vốn, chủ tịch công ty niêm yết bảo lãnh và chuyện người nổi tiếng đã mua. Không thứ nào đổi được việc đây là trái phiếu.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-13"
   },
   {
@@ -32037,7 +32037,7 @@ window.TNO = {
    "tieuDe": "Theo Ebrun, một shop ở Mỹ bán 3 cây vợt trong 12 tháng mà mất 2.543,68 USD phí Amazon",
    "tomTat": "TikTok Shop cho công ty đủ điều kiện ở đại lục, Hồng Kông mở gian hàng tại 12 nước châu Âu. Theo Ebrun, một shop Mỹ bán 3 vợt trong 12 tháng, mất 2.543,68 USD phí.",
    "noiDung": "Dữ kiện:\n- TikTok Shop cho công ty đủ điều kiện ở Trung Quốc đại lục và Hồng Kông mở gian hàng tại 12 nước châu Âu; tin không liệt kê tên nước (36Kr 14:26 30/12)\n- Theo Ebrun, hai người bạn góp mỗi người 5.000 USD làm thương hiệu vợt pickleball, gửi 250 cây vào kho Amazon đầu năm 2025, 12 tháng gần nhất bán được 3 cây (Ebrun 05:40 31/12, tin máy viết, chưa có nguồn thứ hai)\n- Theo Ebrun, phí Amazon của họ là 2.543,68 USD, gồm 1.231,40 USD phụ phí hàng tồn lâu và 728,40 USD gói bán chuyên nghiệp (Ebrun 05:40 31/12, chưa có nguồn thứ hai)\n- Theo Ebrun, hai người đã rút hết hàng khỏi kho Amazon, chuyển sang web riêng, sự kiện và bán sỉ (Ebrun 05:40 31/12, tin máy viết)\n\nGóc nhìn: Theo Ebrun, hai người bạn trong ca này đã rời kho Amazon. Mở thêm thị trường không làm mất tiền phí của hàng không ai mua.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-14"
   },
   {
@@ -32049,7 +32049,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: theo 36Kr, hơn 70% cổ phiếu mới ở Hồng Kông năm 2026 thấp hơn giá phát hành",
    "tomTat": "Theo 36Kr, tính tới 24/12, gần 100 trong hơn 130 cổ phiếu mới ở Hồng Kông thấp hơn giá phát hành. Tiền từ đại lục sang đạt 450 tỷ HKD tính tới 25/12.",
    "noiDung": "Dữ kiện:\n- Tính tới 24/12, gần 100 trong hơn 130 mã lên sàn năm 2026 thấp hơn giá phát hành, tức hơn 70% (36Kr 10:23 30/12)\n- Giá trị giao dịch mỗi ngày khoảng 250 tỷ HKD trong 2025–2026, từ tháng 9/2026 còn khoảng 160 tỷ HKD (36Kr 10:23 30/12)\n- Tiền từ đại lục chảy sang là 450 tỷ HKD tính tới 25/12/2026, so với 1.400 tỷ HKD cả năm 2025 (36Kr 10:23 30/12)\n- Huy động khi lên sàn hơn 410 tỷ HKD năm 2026; bán thêm cổ phiếu cho nhà đầu tư lớn khoảng 330 tỷ HKD (36Kr 10:23 30/12)\n- Sàn đang lấy ý kiến kéo dài giao dịch lên 15,5 giờ mỗi ngày; bài cho rằng cách này giúp ít (36Kr 10:23 30/12)\n\nGóc nhìn: Theo bài, sàn vừa là trọng tài vừa hưởng lợi khi có thêm công ty lên sàn. Công ty định gọi vốn ở Hồng Kông nên tính tới giá chào khó giữ.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-15"
   },
   {
@@ -32061,7 +32061,7 @@ window.TNO = {
    "tieuDe": "Studio Trung Quốc 10 người ra 16 phim tương tác AI, giữ chi phí mỗi tác phẩm dưới 1 triệu NDT",
    "tomTat": "Studio 10 người đã ra 16 phim tương tác AI. Một tác phẩm thu hơn 1,5 triệu NDT sau hai tháng. Bài không nói nó làm bằng AI hay người đóng.",
    "noiDung": "Dữ kiện:\n- Mystery Crown (背后工作室) có 10 người chính thức; tới tháng 12 ra 16 tác phẩm AI và 5 tác phẩm người thật đóng (36Kr 13:50 30/12)\n- “Ghi chép của người sống sót” (幸存者笔记) lên Steam tháng 9, hai tháng sau thu hơn 1,5 triệu NDT, người chơi trung bình hơn 11 giờ, đã có lãi; bài không nói làm bằng AI hay người đóng (36Kr 13:50 30/12)\n- Chi phí mỗi tác phẩm giữ dưới 1 triệu NDT; doanh thu năm nay gấp đôi nhưng bài không nêu số tuyệt đối (36Kr 13:50 30/12)\n- Theo thông tin tại hội nghị Volcano Engine, thị trường Trung Quốc có thể vượt 1 tỷ NDT trong năm 2026; nền tảng Tencent có 661 tác phẩm tính tới 1/12 (36Kr 13:50 30/12)\n\nGóc nhìn: Đừng đem con số 1,5 triệu NDT làm bằng chứng rằng phim AI tự bán được. Bài không nói tác phẩm đó làm bằng AI.",
-   "tao": 1798676750000,
+   "tao": 1798676894000,
    "baiId": "20261231-07h-16"
   },
   {
@@ -32479,7 +32479,7 @@ window.TNO = {
    "icon": "bell",
    "text": "Bản tin 07h 31/12: 16 bài mới",
    "link": "bai-viet.html?id=20261231-07h-00",
-   "thoiGian": "2026-12-31T07:25:50+07:00"
+   "thoiGian": "2026-12-31T07:28:14+07:00"
   },
   {
    "id": "n2",
@@ -32500,7 +32500,7 @@ window.TNO = {
    "icon": "target",
    "text": "Cơ hội “Trang dịch vụ có dữ kiện để AI dẫn lại” vừa cập nhật",
    "link": "co-hoi.html#co-geo-trang-san-pham",
-   "thoiGian": "2026-12-31T07:25:50+07:00"
+   "thoiGian": "2026-12-31T07:28:14+07:00"
   }
  ]
 };
