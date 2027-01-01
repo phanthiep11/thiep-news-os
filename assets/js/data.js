@@ -318,7 +318,7 @@ window.TNO = {
        "id": "20270101-07h-11"
       },
       {
-       "t": "Rủi ro: vay rẻ rồi phải vay lại đắt. Ít nhất 790 doanh nghiệp nhà hàng ở Mỹ nộp đơn phá sản năm 2026, tính tới 16/12.",
+       "t": "Rủi ro: nhiều chi phí cùng tăng lúc khách giảm. Lương, thực phẩm, mặt bằng, lãi vay đè lên nhà hàng Mỹ; ít nhất 790 doanh nghiệp nộp đơn phá sản năm 2026, tính tới 16/12.",
        "id": "20270101-07h-08"
       }
      ]
@@ -533,12 +533,12 @@ window.TNO = {
   {
    "id": "20270101-07h-03",
    "loai": "phan-tich",
-   "noiBat": true,
+   "noiBat": false,
    "capNhat": false,
    "tieuDe": "TCBS: than mỡ đắt thêm 10 USD/tấn, Hòa Phát có thể mất khoảng 2.655 tỷ đồng lãi trước thuế một năm",
    "tieuDeNgan": "TCBS: than mỡ đắt có thể ăn mòn lãi Hòa Phát",
    "phuDe": "TCBS vẫn dự báo Hòa Phát tăng lãi năm 2027, nhưng nêu giá than mỡ là rủi ro lớn.",
-   "tomTat": "TCBS dự báo lãi sau thuế 2027 của Hòa Phát 34.100–35.650 tỷ, tăng 10–15%; kịch bản xấu còn khoảng 9.000 tỷ. Than mỡ thêm 10 USD/tấn có thể mất khoảng 2.655 tỷ.",
+   "tomTat": "TCBS dự báo lãi sau thuế 2027 của Hòa Phát tăng 10–15%. Than mỡ thêm 10 USD/tấn có thể làm mất khoảng 2.655 tỷ đồng lãi trước thuế. Nếu than đắt mà thép cuộn cán nóng cũng rẻ đi, lãi sau thuế còn khoảng 9.000 tỷ.",
    "vung": "vn",
    "chuDe": [
     "chung-khoan"
@@ -557,9 +557,9 @@ window.TNO = {
    "dk": [
     "TCBS dự báo lãi sau thuế 2027 của Hòa Phát đạt 34.100–35.650 tỷ đồng, tăng 10–15% so với số ước 2026 (CafeF 00:06 01/01)",
     "Kịch bản xấu: than mỡ giữ 260 USD/tấn, đồng thời thép cuộn cán nóng (HRC) về 500 USD/tấn, thì lãi sau thuế còn khoảng 9.000 tỷ, giảm 71% (CafeF 00:06 01/01)",
-    "TCBS ước tính than mỡ thêm 10 USD/tấn thì lãi trước thuế cả năm mất khoảng 2.655 tỷ (7,7%), khi các yếu tố khác giữ nguyên (CafeF 00:06 01/01)",
+    "TCBS ước tính than mỡ thêm 10 USD/tấn thì lãi trước thuế cả năm mất khoảng 2.655 tỷ (7,7%); quặng sắt thêm 10 USD thì mất 6.068 tỷ, khi các yếu tố khác giữ nguyên (CafeF 00:06 01/01)",
     "Giá than mỡ ngày 4/12 là 256,7 USD/tấn; TCBS giả định bình quân 2027 là 230 USD, Fitch dự báo 210 USD (CafeF 00:06 01/01)",
-    "Làm một tấn HRC tốn khoảng 180 USD than mỡ và 137 USD quặng sắt, theo bài (CafeF 00:06 01/01)"
+    "Làm một tấn HRC tốn khoảng 180 USD than mỡ và 137 USD quặng sắt; quý IV/2024 thì ngược lại, 142 và 162 USD (CafeF 00:06 01/01)"
    ],
    "bc": "Báo cáo triển vọng ngành thép của Chứng khoán Kỹ Thương (TCBS) ra ngày 30/12 vẫn đánh giá tích cực cả ngành. Quý I/2027 còn chịu lượng than mua giá cao từ quý IV/2026.",
    "cs": [
@@ -597,23 +597,21 @@ window.TNO = {
    "cauHoi": {
     "xayRa": "TCBS ước tính than mỡ đắt thêm 10 USD/tấn thì Hòa Phát mất khoảng 2.655 tỷ đồng lãi trước thuế một năm. Dự báo chính vẫn là lãi sau thuế 2027 tăng 10–15%.",
     "taiSao": "Than mỡ là nguyên liệu của lò cao nên giá than tác động mạnh tới lãi. Dự báo tăng dựa vào Dung Quất 2, quặng sắt rẻ hơn và biện pháp phòng vệ với thép nhập.",
-    "kinhTe": "Nếu than còn đắt, chi phí luyện thép có thể cao. Giá thép và chi phí xây dựng có thể chịu sức ép theo.",
+    "kinhTe": "Nếu than còn đắt, lãi của hãng thép lò cao có thể mỏng đi. Nếu giá thép cũng giảm, mức giảm lãi có thể nặng hơn nhiều.",
     "huongLoi": [
      "Đơn vị bán than mỡ: có thể hưởng lợi khi giá than giữ cao"
     ],
     "batLoi": [
-     "Hãng thép lò cao: tốn thêm tiền than, lãi có thể mỏng đi",
-     "Nhà thầu xây dựng: có thể mua vật liệu đắt hơn nếu hãng thép nâng giá"
+     "Hãng thép lò cao: tốn thêm tiền than, lãi có thể mỏng đi"
     ],
     "dongTien": "Nếu than hạ như giả định và thép giữ giá, thì ngành thép có thể được ưa hơn. Nếu than vẫn đắt mà thép rẻ đi, thì tiền có thể tránh nhóm này.",
     "coHoi": "Soạn mẫu câu lệnh AI cho xưởng, tiệm bánh, quán ăn: nguyên liệu chính tăng một nấc giá thì mỗi tháng mất bao nhiêu lãi. Chủ tự điền số thật."
    },
    "chuoi": [
-    "Than mỡ ở mức 256,7 USD/tấn ngày 4/12",
-    "Chi phí luyện thép lò cao có thể còn cao",
-    "Hãng thép có thể muốn nâng giá bán",
-    "Nhà thầu có thể tốn thêm tiền vật liệu",
-    "Báo giá công trình mới có thể tăng"
+    "Than mỡ nay tốn hơn quặng sắt khi luyện thép",
+    "Lãi hãng thép lò cao có thể nhạy hơn với giá than",
+    "Họ có thể muốn chốt giá than sớm hơn",
+    "Bên bán than có thể có thêm đơn dài hạn"
    ],
    "phien": "2027-01-01-07h",
    "lq": [
@@ -623,7 +621,7 @@ window.TNO = {
   {
    "id": "20270101-07h-04",
    "loai": "phan-tich",
-   "noiBat": true,
+   "noiBat": false,
    "capNhat": true,
    "tieuDe": "Cập nhật: lãi vay mua nhà ở Mỹ vượt 7%; lợi suất trái phiếu 10 năm sắp khép năm trên 5%, lần đầu từ 2001",
    "tieuDeNgan": "Lãi vay mua nhà ở Mỹ vượt 7%",
@@ -880,7 +878,7 @@ window.TNO = {
      "Địa phương có nhà máy: nguồn thu từ thuế thu nhập có thể giảm"
     ],
     "dongTien": "Nếu chênh lệch giá còn hẹp, thì tiền có thể bớt mặn mà với lọc dầu. Nếu nguồn cung hồi chậm, thì nhóm này có thể được chú ý lại.",
-    "coHoi": "Trong quý I, chọn hai tuần vắng khách của quý II để dừng nhận việc. Dùng hai tuần đó làm lại kho bài giảng và video AI cũ."
+    "coHoi": "Làm một ảnh infographic bằng AI: ba kịch bản lãi của BSC, mỗi kịch bản kèm giả định chênh lệch giá. Ghi rõ đây là dự báo, không phải lời khuyên đầu tư."
    },
    "chuoi": [
     "Chênh lệch giá xăng dầu với dầu thô còn 25,4 USD/thùng",
@@ -921,7 +919,7 @@ window.TNO = {
    "dk": [
     "Các tập đoàn công nghệ lớn chi khoảng 900 tỷ USD cho AI năm 2026, tăng gần 90%, theo bài của European Business Magazine (CafeF 00:00 01/01)",
     "Morningstar dự báo năm 2027 mức chi có thể tới 1.200 tỷ USD, nhưng tốc độ tăng giảm còn khoảng 30% (CafeF 00:00 01/01)",
-    "Tạp chí cho rằng điện có thể thành nút thắt hơn chip; khoảng 300 GW nhu cầu ở châu Âu đang chờ nối lưới (CafeF 00:00 01/01)",
+    "Tạp chí cho rằng điện có thể thành nút thắt hơn chip; khoảng 300 GW nhu cầu ở châu Âu đang chờ nối lưới, gồm nhà máy, trung tâm dữ liệu và trạm sạc xe điện (CafeF 00:00 01/01)",
     "Tạp chí đoán năm 2027 ít nhất một hãng lớn sẽ phải cắt kế hoạch đầu tư, và cổ phiếu hãng đó có thể lại tăng (CafeF 00:00 01/01)",
     "OpenAI được cho là định lên sàn nửa đầu 2027; tạp chí đoán vẫn trong năm nhưng muộn hơn, định giá thấp hơn (CafeF 00:00 01/01)"
    ],
@@ -987,9 +985,9 @@ window.TNO = {
    },
    "chuoi": [
     "Morningstar dự báo chi cho AI tăng chậm lại",
-    "Nếu đúng, hãng máy chủ có thể đặt ít linh kiện hơn",
-    "Xưởng linh kiện có thể hoãn mở rộng",
-    "Hãng bán máy cho các xưởng đó có thể chậm đơn"
+    "Nếu đúng, đơn linh kiện máy chủ có thể tăng chậm hơn",
+    "Xưởng linh kiện có thể mở rộng dè dặt hơn",
+    "Đơn máy móc cho các xưởng đó có thể tăng chậm hơn"
    ],
    "phien": "2027-01-01-07h",
    "lq": [
@@ -1179,7 +1177,7 @@ window.TNO = {
   {
    "id": "20270101-07h-10",
    "loai": "nghien-cuu",
-   "noiBat": true,
+   "noiBat": false,
    "capNhat": true,
    "tieuDe": "Cập nhật: sáu nền tảng Trung Quốc cam kết ít nhất 6 tỷ NDT cho phim ngắn người thật; AI chiếm hơn 90% số phim",
    "tieuDeNgan": "Phim ngắn Trung Quốc: ít nhất 6 tỷ NDT cho phim người thật",
@@ -1636,7 +1634,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261230-07h-04",
-     "ly": "Thuế: TikTok Shop Việt Nam cũng giữ lại 1% của bên bán xuyên biên giới từ 1/1; nếu người bán Trung Quốc thuộc diện thí điểm đưa hàng sang đây, họ có thể bị giữ tiền ở cả hai đầu."
+     "ly": "Thuế: theo tin của Ebrun, mức chưa đối chiếu được văn bản gốc, TikTok Shop Việt Nam cũng giữ lại 1% của bên bán xuyên biên giới từ 1/1; nếu người bán Trung Quốc thuộc diện thí điểm đưa hàng sang đây, họ có thể bị giữ tiền ở cả hai đầu."
     }
    ],
    "tk": [
@@ -1657,7 +1655,6 @@ window.TNO = {
     "taiSao": "Phần lớn người bán lẻ xuất khẩu là hộ vừa và nhỏ. Khi dữ liệu sàn chỉ rõ chủ hàng, họ dễ dùng hai ưu đãi có sẵn. Một là miễn thuế giá trị gia tăng, tiêu thụ khi thiếu hóa đơn mua vào. Hai là tính thuế thu nhập trên mức lãi ấn định.",
     "kinhTe": "Doanh thu của người bán có thể hiện rõ hơn với cơ quan thuế. Sàn phải nối dữ liệu với hải quan và thuế, và có thể bị loại nếu vi phạm nặng.",
     "huongLoi": [
-     "Cơ quan thuế: có dữ liệu sàn để biết ai là chủ hàng",
      "Dịch vụ kế toán, khai thuế: người bán cần đối chiếu số sàn nộp thay"
     ],
     "batLoi": [
@@ -1669,9 +1666,9 @@ window.TNO = {
    },
    "chuoi": [
     "Sàn nộp trước thuế bằng 1% doanh thu của người bán",
-    "Tiền về tay người bán mỗi quý có thể ít đi",
-    "Người bán ít vốn có thể nhập lô hàng nhỏ hơn",
-    "Xưởng cung cấp có thể nhận đơn nhỏ hơn"
+    "Người bán có thể phải chừa sẵn tiền mỗi quý",
+    "Họ có thể cần đối soát khoản nộp thay từng sàn",
+    "Bên làm sổ sách cho người bán có thể thêm việc"
    ],
    "phien": "2027-01-01-07h",
    "lq": [
@@ -31908,8 +31905,8 @@ window.TNO = {
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "TCBS: than mỡ đắt thêm 10 USD/tấn, Hòa Phát có thể mất khoảng 2.655 tỷ đồng lãi trước thuế một năm",
-   "tomTat": "TCBS dự báo lãi sau thuế 2027 của Hòa Phát 34.100–35.650 tỷ, tăng 10–15%; kịch bản xấu còn khoảng 9.000 tỷ. Than mỡ thêm 10 USD/tấn có thể mất khoảng 2.655 tỷ.",
-   "noiDung": "Dữ kiện:\n- TCBS dự báo lãi sau thuế 2027 của Hòa Phát đạt 34.100–35.650 tỷ đồng, tăng 10–15% so với số ước 2026 (CafeF 00:06 01/01)\n- Kịch bản xấu: than mỡ giữ 260 USD/tấn, đồng thời thép cuộn cán nóng (HRC) về 500 USD/tấn, thì lãi sau thuế còn khoảng 9.000 tỷ, giảm 71% (CafeF 00:06 01/01)\n- TCBS ước tính than mỡ thêm 10 USD/tấn thì lãi trước thuế cả năm mất khoảng 2.655 tỷ (7,7%), khi các yếu tố khác giữ nguyên (CafeF 00:06 01/01)\n- Giá than mỡ ngày 4/12 là 256,7 USD/tấn; TCBS giả định bình quân 2027 là 230 USD, Fitch dự báo 210 USD (CafeF 00:06 01/01)\n- Làm một tấn HRC tốn khoảng 180 USD than mỡ và 137 USD quặng sắt, theo bài (CafeF 00:06 01/01)\n\nGóc nhìn: Một nguyên liệu có thể làm đổi cả năm lãi. Chủ xưởng nên biết trước nguyên liệu chính tăng giá thì mình mất bao nhiêu.",
+   "tomTat": "TCBS dự báo lãi sau thuế 2027 của Hòa Phát tăng 10–15%. Than mỡ thêm 10 USD/tấn có thể làm mất khoảng 2.655 tỷ đồng lãi trước thuế. Nếu than đắt mà thép cuộn cán nóng cũng rẻ đi, lãi sau thuế còn khoảng 9.000 tỷ.",
+   "noiDung": "Dữ kiện:\n- TCBS dự báo lãi sau thuế 2027 của Hòa Phát đạt 34.100–35.650 tỷ đồng, tăng 10–15% so với số ước 2026 (CafeF 00:06 01/01)\n- Kịch bản xấu: than mỡ giữ 260 USD/tấn, đồng thời thép cuộn cán nóng (HRC) về 500 USD/tấn, thì lãi sau thuế còn khoảng 9.000 tỷ, giảm 71% (CafeF 00:06 01/01)\n- TCBS ước tính than mỡ thêm 10 USD/tấn thì lãi trước thuế cả năm mất khoảng 2.655 tỷ (7,7%); quặng sắt thêm 10 USD thì mất 6.068 tỷ, khi các yếu tố khác giữ nguyên (CafeF 00:06 01/01)\n- Giá than mỡ ngày 4/12 là 256,7 USD/tấn; TCBS giả định bình quân 2027 là 230 USD, Fitch dự báo 210 USD (CafeF 00:06 01/01)\n- Làm một tấn HRC tốn khoảng 180 USD than mỡ và 137 USD quặng sắt; quý IV/2024 thì ngược lại, 142 và 162 USD (CafeF 00:06 01/01)\n\nGóc nhìn: Một nguyên liệu có thể làm đổi cả năm lãi. Chủ xưởng nên biết trước nguyên liệu chính tăng giá thì mình mất bao nhiêu.",
    "tao": 1798763121000,
    "baiId": "20270101-07h-03"
   },
@@ -31957,7 +31954,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: Morningstar dự báo chi cho AI 2027 chỉ tăng khoảng 30%; tạp chí đoán điện có thể nghẽn hơn chip",
    "tomTat": "Morningstar dự báo chi cho AI năm 2027 tăng chậm lại còn khoảng 30%. European Business Magazine cho rằng điện có thể là nút thắt lớn hơn chip.",
-   "noiDung": "Dữ kiện:\n- Các tập đoàn công nghệ lớn chi khoảng 900 tỷ USD cho AI năm 2026, tăng gần 90%, theo bài của European Business Magazine (CafeF 00:00 01/01)\n- Morningstar dự báo năm 2027 mức chi có thể tới 1.200 tỷ USD, nhưng tốc độ tăng giảm còn khoảng 30% (CafeF 00:00 01/01)\n- Tạp chí cho rằng điện có thể thành nút thắt hơn chip; khoảng 300 GW nhu cầu ở châu Âu đang chờ nối lưới (CafeF 00:00 01/01)\n- Tạp chí đoán năm 2027 ít nhất một hãng lớn sẽ phải cắt kế hoạch đầu tư, và cổ phiếu hãng đó có thể lại tăng (CafeF 00:00 01/01)\n- OpenAI được cho là định lên sàn nửa đầu 2027; tạp chí đoán vẫn trong năm nhưng muộn hơn, định giá thấp hơn (CafeF 00:00 01/01)\n\nGóc nhìn: Chi vẫn tăng, chỉ là tăng chậm hơn. Đừng bán khóa học bằng nỗi sợ bong bóng, cũng đừng hứa AI tăng mãi.",
+   "noiDung": "Dữ kiện:\n- Các tập đoàn công nghệ lớn chi khoảng 900 tỷ USD cho AI năm 2026, tăng gần 90%, theo bài của European Business Magazine (CafeF 00:00 01/01)\n- Morningstar dự báo năm 2027 mức chi có thể tới 1.200 tỷ USD, nhưng tốc độ tăng giảm còn khoảng 30% (CafeF 00:00 01/01)\n- Tạp chí cho rằng điện có thể thành nút thắt hơn chip; khoảng 300 GW nhu cầu ở châu Âu đang chờ nối lưới, gồm nhà máy, trung tâm dữ liệu và trạm sạc xe điện (CafeF 00:00 01/01)\n- Tạp chí đoán năm 2027 ít nhất một hãng lớn sẽ phải cắt kế hoạch đầu tư, và cổ phiếu hãng đó có thể lại tăng (CafeF 00:00 01/01)\n- OpenAI được cho là định lên sàn nửa đầu 2027; tạp chí đoán vẫn trong năm nhưng muộn hơn, định giá thấp hơn (CafeF 00:00 01/01)\n\nGóc nhìn: Chi vẫn tăng, chỉ là tăng chậm hơn. Đừng bán khóa học bằng nỗi sợ bong bóng, cũng đừng hứa AI tăng mãi.",
    "tao": 1798763121000,
    "baiId": "20270101-07h-07"
   },
