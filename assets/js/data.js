@@ -293,12 +293,12 @@ window.TNO = {
        "id": "20270101-21h-16"
       },
       {
-       "t": "Dòng vốn và AI: Anthropic có thể trả SpaceX khoảng 3,1 tỷ USD mỗi tháng thuê máy chủ. Nếu một bên hủy hợp đồng, chi tiêu cho AI năm 2027 có thể tăng chậm hơn dự báo.",
+       "t": "Dòng vốn và AI: Anthropic có thể trả SpaceX khoảng 3,1 tỷ USD mỗi tháng thuê máy chủ, khi đã giao đủ công suất. Nếu sau thời hạn đầu một bên hủy, chi cho AI năm 2027 có thể tăng chậm hơn dự báo.",
        "id": "20270101-21h-08"
       },
       {
-       "t": "Nhân công Việt Nam: Luxshare ICT mới ký ghi nhớ vào khu công nghiệp ở Nghệ An, Foxconn góp thêm vốn ở Quảng Ninh. Nếu cả hai cùng tuyển, lương thợ điện tử có thể tăng.",
-       "id": "20270101-21h-09"
+       "t": "Lãi vay ở Việt Nam: ngày 28/12 ngân hàng vay nhau 1 tuần tốn 9,5%/năm. Nếu một ngân hàng bị rút tiền lúc như vậy, kênh ngoại tệ của Nghị định 465 có thể bớt sức ép vay gấp.",
+       "id": "20270101-21h-02"
       }
      ]
     },
@@ -889,11 +889,11 @@ window.TNO = {
      "Người đang giữ cổ phiếu doanh nghiệp có lãnh đạo bị giải chấp – chịu thêm sức ép bán"
     ],
     "dongTien": "Nếu giá còn giảm, tiền cho vay ký quỹ có thể được thu hồi thêm. Nếu giá ổn định, sức ép bán giải chấp có thể dịu đi.",
-    "coHoi": "Gửi email cho khách là chủ doanh nghiệp, nêu ba câu phải hỏi trước khi thế chấp tài sản. Đó là: mức nào bị ép bán, báo trước mấy ngày, bù bằng gì."
+    "coHoi": "Soạn một mẫu câu lệnh AI cho chủ doanh nghiệp: dán hợp đồng vay đã xóa tên, AI chỉ ra mức bị ép bán tài sản và số ngày báo trước. Kế toán kiểm lại."
    },
    "chuoi": [
     "Gia đình Chủ tịch Hodeco bị bán giải chấp cổ phiếu",
-    "Họ có thể phải bù thêm tài sản thế chấp",
+    "Họ có thể ngại vay thêm bằng cổ phiếu",
     "Họ có thể ít tiền hơn để mua cổ phiếu mới",
     "Công ty có thể khó gọi vốn từ cổ đông lớn"
    ],
@@ -980,10 +980,10 @@ window.TNO = {
     "coHoi": "Viết một trang giới thiệu dịch vụ AI cho doanh nghiệp tư nhân nhỏ. Nhóm này không nằm trong phần bộ, ngành, cơ quan nhà nước mà MobiFone đang bán."
    },
    "chuoi": [
-    "MobiFone ước lãi 7.501 tỷ đồng, bán thêm giải pháp số",
-    "Công ty có thể chào giải pháp số giá mềm hơn",
+    "MobiFone bán giải pháp số cho bộ, ngành, cơ quan nhà nước",
     "Công ty phần mềm nhỏ có thể khó thắng thầu hơn",
-    "Họ có thể chuyển sang tìm khách tư nhân nhỏ"
+    "Họ có thể chuyển sang tìm khách tư nhân nhỏ",
+    "Chủ cửa hàng có thể được chào phần mềm nhiều hơn"
    ],
    "phien": "2027-01-01-21h",
    "lq": [
@@ -1043,7 +1043,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20270101-07h-07",
-     "ly": "Dòng vốn: Anthropic có thể trả SpaceX khoảng 3,1 tỷ USD mỗi tháng tiền thuê máy chủ. Nếu một bên hủy hợp đồng, chi tiêu cho AI năm 2027 có thể tăng chậm hơn mức khoảng 30% mà Morningstar dự báo."
+     "ly": "Dòng vốn: khi SpaceX giao đủ công suất, Anthropic có thể trả khoảng 3,1 tỷ USD mỗi tháng thuê máy chủ. Nếu sau thời hạn đầu một bên báo trước 90 ngày để hủy, chi cho AI năm 2027 có thể tăng chậm hơn mức khoảng 30% Morningstar dự báo."
     },
     {
      "id": "20270101-14h-06",
@@ -1156,7 +1156,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261230-14h-09",
-     "ly": "Chi phí: Luxshare ICT mới ký ghi nhớ ở Nghệ An, Foxconn góp thêm 370 triệu USD ở Quảng Ninh; nếu cả hai cùng tuyển, lương thợ điện tử có thể tăng."
+     "ly": "Chi phí: Luxshare ICT mới ký ghi nhớ ở Nghệ An, Foxconn góp thêm 370 triệu USD ở Quảng Ninh nhưng chưa rõ tiến độ; nếu cả hai rót vốn và cùng tuyển, lương thợ điện tử có thể tăng."
     }
    ],
    "tk": [
