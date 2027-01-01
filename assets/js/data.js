@@ -297,11 +297,11 @@ window.TNO = {
        "id": "20270101-14h-09"
       },
       {
-       "t": "Chi phí và AI: một số công ty Trung Quốc bị trộm hàng triệu nhân dân tệ, nên ngân hàng lớn nước này kiểm tra tay khoản thanh toán của doanh nghiệp. Làm tay cần thêm người.",
+       "t": "Chi phí và AI: vì sợ tin tặc dùng AI, một số ngân hàng, công ty chứng khoán châu Á quay lại làm tay. Ngân hàng lớn Trung Quốc kiểm tay khoản trả tiền của doanh nghiệp; việc này cần thêm người.",
        "id": "20270101-14h-11"
       },
       {
-       "t": "Lạm phát và AI: máy chủ AI hút bộ nhớ làm máy tính thường đắt lên. Biên bản Fed cũng kể vật tư xây trung tâm dữ liệu là một nguồn lạm phát, nên lãi suất Mỹ có thể khó hạ.",
+       "t": "Lạm phát và AI: máy chủ AI hút bộ nhớ làm máy tính thường đắt lên. Biên bản Fed kể vật tư trung tâm dữ liệu là một nguồn lạm phát. Hai việc riêng, cùng có thể làm lãi suất Mỹ khó hạ.",
        "id": "20270101-14h-08"
       }
      ]
@@ -314,7 +314,7 @@ window.TNO = {
        "id": "20270101-14h-03"
       },
       {
-       "t": "Cơ hội: cửa hàng, nhà thầu phụ gần công trường. TP.HCM dự kiến khởi công 12 dự án ngày 4/1, vốn ước hơn 38.600 tỷ đồng.",
+       "t": "Cơ hội: nhà thầu hạ tầng, xưởng vật liệu có thể thêm đơn nếu khởi công đúng hẹn. TP.HCM dự kiến khởi công 12 dự án ngày 4/1, vốn ước hơn 38.600 tỷ đồng.",
        "id": "20270101-14h-05"
       },
       {
@@ -695,7 +695,7 @@ window.TNO = {
     "Doanh nghiệp, hộ kinh doanh phải lập hóa đơn đúng lúc, đúng thuế suất theo Điều 4 và Điều 9 Nghị định 254/2026/NĐ-CP (CafeBiz 12:22 01/01)",
     "Xử lý nghiêm nơi đã được cảnh báo mà cố tình không rà soát, sửa sai; nơi khai gian, mua bán hóa đơn (CafeBiz 12:22 01/01)"
    ],
-   "bc": "Từ 1/1/2027 mức giảm 2% hết hiệu lực; việc không gia hạn đã được đưa tin ngày 25/12. Xuất thêm hóa đơn cuối năm tự nó không phải vi phạm nếu giao dịch có thật và đúng thời điểm.",
+   "bc": "Từ 1/1/2027 mức giảm 2% hết hiệu lực; việc không gia hạn đã được đưa tin ngày 25/12. Bản tin nguồn suy luận rằng xuất thêm hóa đơn cuối năm tự nó không phải vi phạm nếu giao dịch có thật và đúng thời điểm; đây không phải lời cơ quan thuế.",
    "cs": [
     {
      "ten": "Mức giảm VAT đã hết",
@@ -927,7 +927,7 @@ window.TNO = {
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 90,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: một video 60 giây dạy đọc bảng điểm."
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: một video 60 giây dạy đọc bảng điểm. Điểm chấm việc làm video, không chấm Grok 5."
      },
      {
       "ten": "Khả năng tự động hóa",
@@ -1082,7 +1082,7 @@ window.TNO = {
     "Wispr, hãng chuyển giọng nói thành chữ, vẫn gọi được 280 triệu USD bốn tháng sau khi Google ra bản miễn phí (Huxiu 10:37 01/01)",
     "Tính tới 15/12, 21 sản phẩm AI của 11 hãng đã ngừng, báo sẽ ngừng hoặc mất trang riêng (Huxiu 10:37 01/01)"
    ],
-   "bc": "Đây là số 动察Beating tự đếm từ tài liệu công khai của các hãng để trả lời 12 câu hỏi về AI năm 2026.",
+   "bc": "Đây là số 动察Beating tự đếm từ tài liệu công khai của các hãng để trả lời 12 câu hỏi về AI năm 2026. Cùng bài, theo một chủ tiệm ở Thâm Quyến, máy chủ AI hút bộ nhớ nên bộ máy chơi game 5.000 NDT năm 2025 nay cần 8.000–10.000 NDT (Huxiu 10:37 01/01).",
    "cs": [
     {
      "ten": "Phần mềm trả phí có một phần tính năng dùng miễn phí được",
@@ -1233,7 +1233,7 @@ window.TNO = {
     "taiSao": "Ông Trần Đức Anh (KBSV) nói kỳ vọng nâng hạng đã vào giá từ trước. Ông Đinh Quang Hinh (VNDirect) nói xung đột Trung Đông đẩy dầu, lạm phát, lãi suất lên, nên vốn kén chọn hơn và ưu tiên nơi hưởng lợi trực tiếp từ AI.",
     "kinhTe": "Vốn ngoại thận trọng có thể làm doanh nghiệp khó gọi vốn mới hơn. Ông Hinh cũng kể điểm đỡ: lợi nhuận doanh nghiệp tăng, định giá thấp, các đợt mua theo lộ trình FTSE.",
     "huongLoi": [
-     "Nước, ngành hưởng lợi trực tiếp từ AI: có thể hút thêm vốn quốc tế"
+     "Ngành phục vụ nhu cầu AI ở nước khác: có thể hút thêm vốn nếu nhà đầu tư còn ưu tiên mảng này"
     ],
     "batLoi": [
      "Doanh nghiệp cần phát hành cổ phiếu cho quỹ ngoại: có thể khó bán hơn",
@@ -1499,7 +1499,7 @@ window.TNO = {
     "taiSao": "Bản tin nguồn không nêu vì sao từng hãng tăng nhanh hay chậm. Bối cảnh chung: xe năng lượng mới chiếm 72,6% bán lẻ ô tô con tháng 11/2026, xe xăng bán ít hơn 48% so cùng kỳ.",
     "kinhTe": "Xe xăng mất chỗ nhanh, đại lý xe xăng chịu sức ép tồn kho. Giữa các hãng xe năng lượng mới, mức tăng chênh nhau lớn nên cạnh tranh có thể gắt hơn.",
     "huongLoi": [
-     "Hãng xe năng lượng mới đang tăng nhanh: có thêm đà về doanh số.",
+     "Chuỗi linh kiện, trạm sạc cho xe năng lượng mới: có thể thêm đơn nếu số xe giao còn tăng",
      "Người mua xe: có thể được thêm ưu đãi nếu các hãng giành khách."
     ],
     "batLoi": [
@@ -1652,7 +1652,7 @@ window.TNO = {
      "Nhóm kinh doanh vàng: giá biến động mạnh có thể làm giao dịch khó hơn"
     ],
     "dongTien": "Nếu Fed còn siết và USD mạnh, tiền có thể nghiêng về tài sản trả lãi bằng USD. Nếu trần nợ công và bất đồng chính trị ở Mỹ thành khủng hoảng, nhu cầu trú ẩn vào vàng có thể tăng lại.",
-    "coHoi": "Soát trang bán khóa học và mẫu quảng cáo, bỏ câu ép mua kiểu \"mua ngay kẻo tăng giá\". Thay bằng lý do và hạn thật."
+    "coHoi": "Người mua vàng lúc giá cao nhất nay lỗ nặng, nên lời giục “mua ngay kẻo tăng giá” dễ làm khách mất tin. Soát trang bán khóa học và mẫu quảng cáo, thay câu kiểu đó bằng lý do và hạn thật."
    },
    "chuoi": [
     "SJC bán ra 133,1 triệu, thấp xa đỉnh 191,3 triệu",
@@ -1840,12 +1840,12 @@ window.TNO = {
      {
       "ten": "Phù hợp với năng lực cá nhân",
       "gt": 90,
-      "ly": "Làm được ngay tuần này bằng thứ anh đang có: số tiền quảng cáo và danh sách học viên."
+      "ly": "Làm được ngay tuần này bằng thứ anh đang có: tính hai con số từ tiền quảng cáo và danh sách học viên. Điểm chấm việc này, không chấm việc làm app."
      },
      {
       "ten": "Khả năng tự động hóa",
-      "gt": 45,
-      "ly": "Chỉ tự động phần phụ, việc chính làm tay: cộng số liệu tự động, còn dạy và triển khai cần người."
+      "gt": 70,
+      "ly": "Tự động phần lớn, người chỉ duyệt: AI cộng tiền quảng cáo và đếm học viên, anh kiểm ai do học viên cũ giới thiệu."
      },
      {
       "ten": "Tiềm năng tại Việt Nam",
