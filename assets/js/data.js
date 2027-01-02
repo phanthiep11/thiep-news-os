@@ -2,17 +2,17 @@
  * DỮ LIỆU THẬT — Thiệp News OS
  * File do Tổng Biên Tập AI sinh tự động (.claude/skills/tong-bien-tap/scripts/xuat_ban.py).
  * ĐỪNG sửa tay: sửa file projects/tong-bien-tap/so-bai/<phiên>.json rồi chạy lại script.
- * Phiên mới nhất: 2027-01-02-21h · xuất bản 2027-01-02T21:26:15+07:00 · 357 bài trong 21 lần chạy.
+ * Phiên mới nhất: 2027-01-02-21h · xuất bản 2027-01-02T21:29:52+07:00 · 357 bài trong 21 lần chạy.
  */
 window.TNO = {
  "meta": {
-  "capNhat": "2027-01-02T21:26:15+07:00",
+  "capNhat": "2027-01-02T21:29:52+07:00",
   "phien": "2027-01-02-21h",
   "khung": "21h",
   "ngay": "2027-01-02",
   "soPhien": 21,
   "soBai": 357,
-  "phienBan": "2027-01-02-21h@2027-01-02T21:26:15+07:00"
+  "phienBan": "2027-01-02-21h@2027-01-02T21:29:52+07:00"
  },
  "nguon": {
   "10jqka": {
@@ -256,7 +256,7 @@ window.TNO = {
     "An ninh ngân hàng"
    ],
    "nguon": "tong-bien-tap",
-   "thoiGian": "2027-01-02T21:26:15+07:00",
+   "thoiGian": "2027-01-02T21:29:52+07:00",
    "tuBanTin": "ca-hai",
    "anh": null,
    "namCauHoi": [
@@ -306,16 +306,16 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Chi phí: ngân hàng Thụy Sĩ dùng AI và bớt người. Ngân hàng Trung Quốc lại khuyên khách thêm người duyệt lệnh chi, nên phần tiết kiệm nhờ AI có thể bị ăn bớt.",
-       "id": "20270102-21h-14"
+       "t": "Chi phí: đầu năm, ngân hàng lớn của Trung Quốc đã kiểm tra tay các khoản trả tiền của doanh nghiệp. Nay khách được khuyên thêm người duyệt, nên mỗi lệnh chi tốn thêm công và thời gian.",
+       "id": "20270102-21h-06"
       },
       {
-       "t": "Chi phí: Trung Quốc ra tiêu chuẩn mã số cho robot, gồm robot dịch vụ. Nếu đề xuất bắt buộc được thông qua, hãng tự làm robot mát-xa có thêm khâu cấp mã.",
-       "id": "20270102-21h-12"
+       "t": "Chuỗi cung ứng: chip nhớ đắt lên có thể làm hãng điện thoại ra ít mẫu giá rẻ hơn, vì thế nhu cầu màn hình giá rẻ của Trung Quốc có thể yếu đi.",
+       "id": "20270102-21h-15"
       },
       {
-       "t": "Chi phí vận tải ở Việt Nam: 45 dự án BOT đã gửi phương án tăng phí đường. Nếu dầu giữ giá cao cùng lúc, xe tải chịu cả hai khoản.",
-       "id": "20270102-21h-04"
+       "t": "Dòng vốn: vốn đổ vào AI ở Mỹ là một trong các lý do USD mạnh. Euro mất hơn 10,2% so với USD trong năm 2026.",
+       "id": "20270102-21h-08"
       }
      ]
     },
@@ -323,7 +323,7 @@ window.TNO = {
      "q": "Nó tạo ra cơ hội và rủi ro gì?",
      "y": [
       {
-       "t": "Cơ hội: chuỗi mát-xa bằng robot bán lượt thử 29,9 NDT cho 10 phút. Giá thấp, một việc, khách thấy kết quả ngay; số lãi do hãng tự báo.",
+       "t": "Cơ hội: một chuỗi mát-xa bằng robot bán gói ngắn, giá từ 29,9 NDT cho 10 phút. Hãng tự báo cả 5 tiệm có lãi mỗi tháng.",
        "id": "20270102-21h-11"
       },
       {
@@ -350,10 +350,6 @@ window.TNO = {
       {
        "t": "Tuần này: đăng hai tập video nối tiếp cùng một nhân vật AI, đếm người xem tập một quay lại xem tập hai.",
        "id": "20270102-21h-16"
-      },
-      {
-       "t": "Tuần này: lập một trang cho khách đang dùng AI, ghi phần mềm nào giữ tiền, giữ dữ liệu, nếu ngừng thì bao lâu thay được.",
-       "id": "20270102-21h-06"
       },
       {
        "t": "Tuần này: soạn mẫu câu lệnh AI cho chủ xe tải, nhập tuyến, số trạm, số chuyến để tính tiền phí đường mỗi tháng.",
@@ -517,7 +513,7 @@ window.TNO = {
     "Kịch bản xấu của IMF (Quỹ Tiền tệ Quốc tế), không phải dự báo chính. Dầu 130 USD trong quý I thì tăng trưởng thế giới còn khoảng 2,9% (VietnamBiz 19:37 02/01)",
     "Ngày 1/1, cơ quan hàng hải Anh UKMTO báo 2 tàu chở dầu trúng vật thể phóng ngoài khơi Oman (Tin nhanh Chứng khoán 20:08 02/01)"
    ],
-   "bc": "Khảo sát làm trước đòn đánh dự báo Brent bình quân 82,33 USD năm 2027. IEA (Cơ quan Năng lượng Quốc tế) dự báo thừa 2,5 triệu thùng/ngày nhưng tự nhận mong manh. Bản tin tài chính ghi giá chưa phản ứng vì nghỉ lễ, còn 36Kr có giá ngoài sàn. Một lô 190 tủ pin lưu trữ của Sungrow rời Thượng Hải đi Oman ngày 31/12. Còn hai tàu dầu trúng đòn ngoài khơi Oman ngày 1/1.",
+   "bc": "Khảo sát làm trước đòn đánh dự báo Brent bình quân 82,33 USD năm 2027. IEA (Cơ quan Năng lượng Quốc tế) dự báo thừa 2,5 triệu thùng/ngày nhưng tự nhận mong manh. Thị trường chính nghỉ lễ; giá sáng 2/1 là giá ngoài sàn, chưa rõ mức tăng tính từ mốc nào.",
    "cs": [
     {
      "ten": "Brent ngoài sàn 09:04 ngày 2/1",
@@ -539,7 +535,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20270102-21h-01",
-     "ly": "Chi phí: đòn đánh Iran và lời dọa cấm tàu dầu cập cảng vùng Vịnh là lý do các chuyên gia nêu kịch bản giá dầu cao."
+     "ly": "Chi phí: ông Kavonic nêu kịch bản dầu gần 130 USD vì cho rằng xung đột với Iran dễ kéo dài; chiến dịch mới làm điều kiện đó dễ xảy ra hơn."
     },
     {
      "id": "20270102-07h-05",
@@ -561,11 +557,6 @@ window.TNO = {
      "nguon": "vietnambiz",
      "tieuDe": "Rủi ro với kinh tế thế giới khi xung đột leo thang",
      "url": "https://vietnambiz.vn/nhung-rui-ro-voi-kinh-te-the-gioi-khi-xung-dot-trung-dong-leo-thang-tro-lai-202712191745900.htm"
-    },
-    {
-     "nguon": "kr36",
-     "tieuDe": "Bến cảng Thượng Hải xuất tủ pin lưu trữ điện",
-     "url": "https://36kr.com/newsflashes/4138435188844288"
     }
    ],
    "coHoi": null,
@@ -788,7 +779,7 @@ window.TNO = {
    "tieuDe": "Lãnh đạo BYD Electronic bị công an Trung Quốc tạm giữ, chưa rõ lý do; lãi 9 tháng giảm 69,3%",
    "tieuDeNgan": "Lãnh đạo BYD Electronic bị tạm giữ, chưa công bố lý do",
    "phuDe": "Một công ty phải đình chỉ chức vụ lãnh đạo chỉ trong ít ngày, bài học cho việc dự phòng người thay.",
-   "tomTat": "Ông Giang Hướng Vinh, Giám đốc vận hành BYD Electronic, bị công an Trung Quốc tạm giữ, chưa rõ lý do. Riêng về kinh doanh, lãi 9 tháng 2026 của công ty giảm 69,3%.",
+   "tomTat": "Ông Giang Hướng Vinh, Giám đốc vận hành BYD Electronic và Phó Tổng Giám đốc BYD, bị công an Trung Quốc tạm giữ hình sự, chưa rõ lý do. Riêng về kinh doanh, lãi 9 tháng 2026 của BYD Electronic giảm 69,3%.",
    "vung": "cn",
    "chuDe": [
     "chung-khoan",
@@ -811,7 +802,7 @@ window.TNO = {
     "9 tháng 2026, doanh thu 127,46 tỷ tệ, tăng 3,38%; lãi ròng 963 triệu tệ, giảm 69,3% (CafeBiz 20:06 02/01)",
     "Cổ phiếu BYD Electronic chốt năm ở 17,96 HKD, mất hơn 46%; tập đoàn BYD nắm 65,76% vốn (CafeBiz 20:06 02/01)"
    ],
-   "bc": "Ông Giang còn là Phó Tổng Giám đốc tập đoàn mẹ BYD, vào làm từ năm 1999. Chưa rõ cáo buộc, người thay phần việc điều hành, hay chức vụ ở tập đoàn mẹ có đổi không.",
+   "bc": "Ông Giang còn là Phó Tổng Giám đốc tập đoàn mẹ BYD, vào làm từ năm 1999. Chưa rõ cáo buộc, người thay phần việc điều hành, hay chức vụ ở tập đoàn mẹ có đổi không. Mức giảm của cổ phiếu là của cả năm 2026, không phải phản ứng với vụ tạm giữ.",
    "cs": [
     {
      "ten": "Lãi ròng 9 tháng 2026",
@@ -864,9 +855,9 @@ window.TNO = {
    },
    "chuoi": [
     "BYD Electronic đình chỉ chức vụ lãnh đạo bị tạm giữ",
-    "Hội đồng quản trị có thể phải cử người điều hành thay",
-    "Cổ đông có thể hỏi người mới cách kéo lãi lên",
-    "Công ty có thể phải công bố kế hoạch rõ hơn"
+    "Người khác có thể phải gánh phần việc điều hành",
+    "Các quyết định lớn có thể chậm hơn",
+    "Hội đồng quản trị có thể phải sớm chọn người thay"
    ],
    "phien": "2027-01-02-21h",
    "lq": [
@@ -903,7 +894,7 @@ window.TNO = {
     "Ngày 16/12, EU xếp 19 nhà cung cấp công nghệ vào diện trọng yếu, có đơn vị của AWS, Google Cloud và Microsoft (Huxiu 12:40 02/01)",
     "Cảnh sát Thượng Hải công bố một công ty mất hơn 18 triệu NDT qua hơn 400 lệnh chuyển trộm (Huxiu 12:40 02/01)",
     "Sau các vụ mất tiền, ngân hàng khuyên doanh nghiệp thêm người duyệt, xác nhận lại tài khoản nhận và số tiền (Huxiu 15:17 02/01)",
-    "Kingdee (金蝶) tuyển người đứng đầu an ninh sản phẩm ở Thâm Quyến, lương 2–4 triệu NDT một năm (Huxiu 15:17 02/01)"
+    "Kingdee (金蝶), hãng phần mềm quản trị doanh nghiệp, tuyển người đứng đầu an ninh sản phẩm, lương 2–4 triệu NDT một năm (Huxiu 15:17 02/01)"
    ],
    "bc": "Chuỗi vụ rút tiền qua cổng nối doanh nghiệp với ngân hàng đã được đưa tin từ 27/12. Câu hỏi mới là rủi ro có tụ lại khi nhiều tổ chức dựa vào cùng một hãng hay mô hình AI. Đường tấn công, phần AI làm và tổng thiệt hại chưa rõ; nhiều chi tiết đến từ người giấu tên trong ngành thanh toán. Ở mảng tiền số, hãng dữ liệu TRM Labs nghĩ AI có thể giúp kẻ tấn công tìm lỗ hổng nhanh hơn, nhưng chưa đo được (Tin nhanh Chứng khoán 20:11 02/01).",
    "cs": [
@@ -928,10 +919,6 @@ window.TNO = {
     {
      "id": "20270101-14h-11",
      "ly": "Chi phí: ngân hàng lớn của Trung Quốc đã kiểm tra tay các khoản trả tiền của doanh nghiệp; nay khách còn được khuyên thêm người duyệt, vì thế mỗi lệnh chi tốn thêm công và thời gian."
-    },
-    {
-     "id": "20270102-21h-14",
-     "ly": "Công nghệ: ngân hàng Thụy Sĩ dùng AI và tinh giản bộ máy; nếu nhiều nơi cùng dựa vào vài mô hình giống nhau, lúc sự cố có thể thiếu người làm tay thay."
     }
    ],
    "tk": [
@@ -951,7 +938,7 @@ window.TNO = {
      "url": "https://www.tinnhanhchungkhoan.vn/thi-truong-tien-dien-tu-doi-mat-lan-song-tan-cong-mang-ky-luc-trong-nam-2026-post404216.html"
     }
    ],
-   "coHoi": null,
+   "coHoi": "co-lam-tay-du-phong",
    "cauHoi": {
     "xayRa": "Sau các vụ tiền doanh nghiệp bị rút, câu hỏi mở rộng sang rủi ro cả hệ thống tài chính. Ngày 16/12, EU đã xếp 19 nhà cung cấp công nghệ vào diện trọng yếu.",
     "taiSao": "Khâu bên ngoài đang là chỗ yếu. Từ 2024 tới cuối tháng 11/2026, sự cố ngân hàng Hồng Kông báo cáo chủ yếu do nhà cung cấp ngoài bị xâm nhập.",
@@ -975,8 +962,7 @@ window.TNO = {
    ],
    "phien": "2027-01-02-21h",
    "lq": [
-    "20270101-14h-11",
-    "20270102-21h-14"
+    "20270101-14h-11"
    ]
   },
   {
@@ -986,7 +972,7 @@ window.TNO = {
    "capNhat": false,
    "tieuDe": "Theo Douyin, người có ảnh hưởng dưới 1 triệu theo dõi tạo gần 85% giá trị bán hàng của nhóm này năm 2026",
    "tieuDeNgan": "Theo Douyin, tài khoản nhỏ tạo gần 85% doanh số nhóm ảnh hưởng",
-   "phuDe": "Chủ shop có thêm số liệu khi chọn người quảng bá: các tài khoản nhỏ cộng lại chiếm phần lớn doanh số.",
+   "phuDe": "Chủ shop có thêm số liệu khi chọn người quảng bá: trong kênh người có ảnh hưởng, nhóm dưới 1 triệu theo dõi chiếm phần lớn doanh số.",
    "tomTat": "Theo Douyin, người có ảnh hưởng dưới 1 triệu theo dõi chiếm gần 85% giá trị giao dịch của kênh này năm 2026. Số do nền tảng tự công bố.",
    "vung": "cn",
    "chuDe": [
@@ -1048,8 +1034,7 @@ window.TNO = {
     "dangQuanTam": "Số liệu cho thấy doanh số của kênh này không chỉ nằm ở vài tên lớn. Nền tảng cũng đưa AI vào việc sửa nội dung cho công ty quản lý người livestream.",
     "moHinh": [
      "Người có ảnh hưởng bán hàng",
-     "Shop tự livestream bán hàng",
-     "Bán trực tiếp tại hội chợ"
+     "Shop tự livestream bán hàng"
     ],
     "vietNam": "Shop mỹ phẩm, đồ ăn, người bán khóa học đang định thuê người nổi tiếng có thể thử trước vài kênh nhỏ. Khi có năm người nhận lời, đưa mỗi người một link riêng, rồi so đơn trên mỗi đồng chi.",
     "ruiRo": "Số do nền tảng tự công bố và chưa rõ đã trừ hoàn hàng. Phải tìm được người nhận lời và theo dõi từng link, nên tốn công quản lý.",
@@ -1135,15 +1120,11 @@ window.TNO = {
      "huong": "giam"
     }
    ],
-   "gn": "Người bán hàng sang châu Âu nên hỏi khách sớm về đồng tiền thanh toán. Đừng đoán chiều tỷ giá năm tới khi báo giá dài hạn.",
+   "gn": "USD khép năm tăng mạnh nhất từ 2015. Người bán hàng sang châu Âu nên hỏi khách sớm về đồng tiền thanh toán. Đừng đoán chiều tỷ giá năm tới khi báo giá dài hạn.",
    "lienHe": [
     {
      "id": "20270101-07h-07",
      "ly": "Dòng vốn: vốn đổ vào AI ở Mỹ là một trong các lý do USD mạnh; nếu chi cho AI tăng chậm lại như Morningstar dự báo, USD có thể bớt một lực đỡ."
-    },
-    {
-     "id": "20270102-21h-10",
-     "ly": "Tỷ giá: XPeng bán xe ở châu Âu thu bằng euro; euro yếu đi nên cùng một giá bán đổi ra USD được ít hơn năm trước."
     }
    ],
    "tk": [
@@ -1181,8 +1162,7 @@ window.TNO = {
    ],
    "phien": "2027-01-02-21h",
    "lq": [
-    "20270101-07h-07",
-    "20270102-21h-10"
+    "20270101-07h-07"
    ]
   },
   {
@@ -1252,20 +1232,21 @@ window.TNO = {
     "taiSao": "Theo dự báo, công nghiệp tăng nhờ đầu tư công và hàng không phục hồi; tài chính nhờ tín dụng tăng, chi phí vốn giảm. Năng lượng giảm vì hết hưởng giá dầu cao.",
     "kinhTe": "Nếu dự báo đúng, doanh nghiệp có thể có thêm nguồn lực cho đầu tư và tuyển người. Giá dầu giữ cao có thể làm bức tranh giữa các ngành khác đi.",
     "huongLoi": [
-     "Nhóm công nghiệp có thể hưởng lợi từ đầu tư công, theo dự báo.",
-     "Nhóm công nghệ thông tin có thể tăng lãi, theo dự báo."
+     "Công nghiệp có thể hưởng lợi từ đầu tư công và hàng không phục hồi.",
+     "Tài chính có thể tăng lãi nhờ tín dụng tăng, chi phí vốn giảm."
     ],
     "batLoi": [
-     "Nhóm năng lượng và tiện ích có thể giảm lãi vì mức nền cao."
+     "Năng lượng có thể giảm lãi vì hết hưởng giá dầu cao.",
+     "Tiện ích có thể giảm lãi vì mức nền cao."
     ],
     "dongTien": "Nếu dầu hạ nhiệt và kinh tế tăng như giả định, thì tiền có thể nghiêng về công nghiệp và công nghệ thông tin. Nếu dầu giữ giá cao, thì mức chênh giữa các ngành có thể khác dự báo.",
     "coHoi": "Thêm vào kế hoạch bán khóa AI năm 2027 một dòng \"giả định dễ sai nhất\", kèm việc sẽ làm nếu nó sai."
    },
    "chuoi": [
-    "KBSV dự báo lãi ngành năng lượng giảm khoảng 25%",
-    "Nếu đúng, doanh nghiệp năng lượng có thể bớt tiền mặt",
-    "Họ có thể chia cổ tức ít hơn",
-    "Người cần cổ tức đều có thể tìm ngành khác"
+    "KBSV dự báo lãi mỗi cổ phiếu tăng 9% năm 2027",
+    "Nếu đúng, doanh nghiệp có thể có thêm tiền giữ lại",
+    "Họ có thể chi thêm cho máy móc, nhà xưởng",
+    "Bên bán máy, bên xây lắp có thể thêm đơn"
    ],
    "phien": "2027-01-02-21h",
    "lq": [
@@ -1302,9 +1283,9 @@ window.TNO = {
     "Hãng hạ dự báo lãi ròng 2026 từ khoảng 5 tỷ còn khoảng 3 tỷ NDT, thấp hơn dự báo cũ (36Kr 13:24 02/01)",
     "Xe A10 của Leapmotor giá từ 65.800 NDT, bán sỉ 212.700 chiếc trong 11 tháng (36Kr 13:24 02/01)",
     "Leapmotor xuất hơn 240.000 xe nhờ mạng đại lý của Stellantis, hơn ba lần năm 2025 (36Kr 13:24 02/01)",
-    "XPeng bán ở châu Âu bình quân khoảng 45.000 euro một xe (36Kr 13:24 02/01)"
+    "11 tháng đầu 2026, ô tô con bán lẻ trong nước giảm 22,4% so cùng kỳ; xuất khẩu xe năng lượng mới tăng 133,6% (36Kr 13:24 02/01)"
    ],
-   "bc": "Chery cũng bán 3,0237 triệu xe năm 2026, trong đó xuất khẩu 2,1097 triệu (36Kr khoảng 16:40 02/01). Ở thị trường Trung Quốc, ô tô con bán lẻ 11 tháng đầu 2026 giảm 22,4% so cùng kỳ.",
+   "bc": "Chery cũng bán 3,0237 triệu xe năm 2026, trong đó xuất khẩu 2,1097 triệu (36Kr khoảng 16:40 02/01). Ở Li Auto, phần tăng từ xe thuần điện gần như bị phần giảm của xe có máy phát xăng bù hết.",
    "cs": [
     {
      "ten": "Leapmotor giao xe 2026",
@@ -1327,10 +1308,6 @@ window.TNO = {
     {
      "id": "20270102-14h-05",
      "ly": "Chi phí: khuyến mãi là khoản Leapmotor phải chi thêm để bán xe khi thị trường trong nước co lại; cùng năm đó BYD gần như không tăng số xe bán ra."
-    },
-    {
-     "id": "20270102-21h-08",
-     "ly": "Tỷ giá: XPeng thu tiền bán xe ở châu Âu bằng euro; euro mất giá so với USD nên cùng một chiếc xe quy ra USD được ít hơn."
     }
    ],
    "tk": [
@@ -1359,7 +1336,7 @@ window.TNO = {
      "Hãng xe phụ thuộc khuyến mãi: lãi trên mỗi xe có thể mỏng đi"
     ],
     "dongTien": "Nếu cuộc đua giá còn kéo dài, thì vốn có thể dồn về hãng xuất khẩu tốt và giữ được lãi trên mỗi xe.",
-    "coHoi": "Trước khi mở khóa học mới, đếm xem bao nhiêu người đăng ký là học viên khóa cũ chuyển sang. Li Auto mất phần tăng đúng ở chỗ này."
+    "coHoi": "Trước khi mở khóa học mới, đếm xem bao nhiêu người đăng ký là học viên khóa cũ chuyển sang. Li Auto thêm dòng xe mới nhưng dòng cũ giảm theo, nên tổng số gần như đứng yên."
    },
    "chuoi": [
     "Leapmotor hạ dự báo lãi ròng dù bán nhiều xe hơn",
@@ -1369,8 +1346,7 @@ window.TNO = {
    ],
    "phien": "2027-01-02-21h",
    "lq": [
-    "20270102-14h-05",
-    "20270102-21h-08"
+    "20270102-14h-05"
    ]
   },
   {
@@ -1435,7 +1411,7 @@ window.TNO = {
      "url": "https://36kr.com/p/4137839154292482"
     }
    ],
-   "coHoi": null,
+   "coHoi": "co-mon-nho-gia-thap",
    "baoCao": {
     "tomTat": "Feichang Jieya tự báo cả 5 tiệm mát-xa robot có lãi mỗi tháng, hoàn vốn khoảng 10 tháng. Khách trả theo phút, từ 29,9 NDT cho 10 phút.",
     "dangQuanTam": "Gói ngắn giá thấp giúp khách dám thử. Cả ngành mát-xa bằng máy năm 2024 mới khoảng 2,7 tỷ NDT, bằng 0,5% thị trường mát-xa, theo Frost & Sullivan.",
@@ -1444,7 +1420,7 @@ window.TNO = {
      "Tự mở tiệm bán lẻ",
      "Bán máy (hãng khác)"
     ],
-    "vietNam": "Spa, phòng trị liệu, khu văn phòng là nhóm khách có thể học cách bán gói ngắn. Tuần này, mở năm suất “một việc, 20 phút” thu phí thấp, làm xong một việc AI cho khách ngay trong buổi.",
+    "vietNam": "Chủ spa, phòng trị liệu muốn thử AI trước khi chi lớn là nhóm khách có thể mời. Tuần này, mở năm suất “một việc, 20 phút” thu phí thấp, làm xong một việc AI cho khách ngay trong buổi.",
     "ruiRo": "Mở tiệm robot thật cần vốn mua máy và thuê mặt bằng. Số lãi của hãng chưa được kiểm, và mô hình chưa được chứng minh là nhân rộng được.",
     "diem": [
      {
@@ -1460,7 +1436,7 @@ window.TNO = {
      {
       "ten": "Tiềm năng tại Việt Nam",
       "gt": 70,
-      "ly": "Chấm cho việc thử: spa, phòng trị liệu, khu văn phòng là có ngành/nhóm khách Việt Nam tương ứng rõ, chưa có số. Gói một việc hợp người muốn thử trước khi chi lớn."
+      "ly": "Chấm cho việc thử: chủ spa, phòng trị liệu là nhóm khách Việt Nam tương ứng rõ, chưa có số. Họ quen bán gói ngắn nên dễ hiểu kiểu suất thử này."
      },
      {
       "ten": "Dễ thử nghiệm",
@@ -1658,12 +1634,12 @@ window.TNO = {
    "capNhat": false,
    "tieuDe": "Thụy Sĩ: 4.762 người ngành tài chính thất nghiệp tháng 11/2026, tỷ lệ 3,8%, cao nhất từ năm 1993",
    "tieuDeNgan": "Thụy Sĩ: 4.762 người ngành tài chính thất nghiệp, tỷ lệ 3,8%",
-   "phuDe": "Ngân hàng dùng AI và tinh giản bộ máy, người làm văn phòng lâu năm khó tìm việc mới.",
+   "phuDe": "Một ngân hàng lớn biến mất, các ngân hàng còn lại dùng AI và tinh giản bộ máy, nên việc làm ngành này ít đi.",
    "tomTat": "Tháng 11/2026, Thụy Sĩ có 4.762 người ngành tài chính đăng ký thất nghiệp, tỷ lệ 3,8%. Đây là mức cao nhất từ năm 1993. Cả nước là 3,1%.",
    "vung": "qt",
    "chuDe": [
     "tai-chinh",
-    "cong-nghe"
+    "vi-mo"
    ],
    "nhan": "Tài chính – Ngân hàng",
    "the": [
@@ -1683,7 +1659,7 @@ window.TNO = {
     "Tin tuyển dụng ở Zurich giảm 58% so với năm 2019, theo Hiệp hội Các nhà tuyển dụng ngân hàng (CafeF 10:20 02/01)",
     "UBS dự kiến cắt khoảng 3.000 việc ở Thụy Sĩ; Raiffeisen dự kiến bớt tới 180 việc dù lãi tăng (CafeF 10:20 02/01)"
    ],
-   "bc": "Tiêu đề bài gốc ghi mất việc vì AI, nhưng con số 4.762 rộng hơn. Bản tin nguồn suy luận rằng đó là tổng số đăng ký thất nghiệp, gồm cả phần do vụ Credit Suisse. Bà Natalia Ferrara (Hiệp hội Nhân viên Ngân hàng) nêu khó khăn của nhóm ngoài 50 tuổi.",
+   "bc": "Tiêu đề bài gốc ghi mất việc vì AI, nhưng con số 4.762 rộng hơn. Bản tin nguồn suy luận rằng đó là tổng số đăng ký thất nghiệp, gồm cả phần do vụ Credit Suisse. Bà Natalia Ferrara (Hiệp hội Nhân viên Ngân hàng) nêu khó khăn của nhóm ngoài 50 tuổi. CafeF dẫn Financial Times.",
    "cs": [
     {
      "ten": "Người ngành tài chính thất nghiệp",
@@ -1704,8 +1680,8 @@ window.TNO = {
    "gn": "AI chỉ là một trong ba nguyên nhân. Người làm văn phòng lâu năm cần được học công cụ mới trên chính việc của mình, từng bước chậm.",
    "lienHe": [
     {
-     "id": "20270102-21h-06",
-     "ly": "Chi phí: ngân hàng dùng AI và bớt người để tiết kiệm; trong khi đó sau các vụ rút tiền, ngân hàng Trung Quốc khuyên khách thêm người duyệt, vì thế phần tiết kiệm nhờ AI có thể bị ăn bớt."
+     "id": "20270102-07h-11",
+     "ly": "Công nghệ: lãnh đạo mảng AI của Microsoft dự đoán phần lớn việc trên máy tính sẽ được tự động hóa; nếu đúng, người ngành tài chính đang thất nghiệp có thể khó tìm lại việc cũ hơn."
     }
    ],
    "tk": [
@@ -1739,7 +1715,7 @@ window.TNO = {
    ],
    "phien": "2027-01-02-21h",
    "lq": [
-    "20270102-21h-06"
+    "20270102-07h-11"
    ]
   },
   {
@@ -1791,7 +1767,7 @@ window.TNO = {
      "huong": "giam"
     }
    ],
-   "gn": "Số năm 2027 là dự báo của CINNO Research và Counterpoint, còn 51% là ước cho năm 2026. Đừng đọc số chiếc tăng thành tiền tăng.",
+   "gn": "Số năm 2027 là dự báo của CINNO Research, còn 51% là ước cho năm 2026. Đừng đọc số chiếc tăng thành tiền tăng.",
    "lienHe": [
     {
      "id": "20270102-14h-07",
@@ -1859,9 +1835,9 @@ window.TNO = {
    "anh": null,
    "dk": [
     "Đài An Huy tiếp sóng chương trình do AI tạo hết; tỷ suất xem không vào top 5, đoạn cắt được bàn nhiều (Huxiu 21:13 01/01)",
-    "Tiết mục của đài Hồ Nam đạt đỉnh tỷ suất xem 2,52%, thị phần 9,81%, theo chính đài này (Huxiu 21:13 01/01)",
-    "Thành phố Cù Châu (衢州) tổ chức cùng đài Chiết Giang bốn năm liền; người có vé được đi xe buýt miễn phí bảy ngày (Huxiu 21:13 01/01)",
-    "Vé ở Cù Châu còn cho vào 14 điểm tham quan (Huxiu 21:13 01/01)"
+    "Đài Hồ Nam mời sáu người của một chương trình thực tế lên hát chung, đỉnh tỷ suất xem 2,52%, thị phần 9,81%, theo chính đài này (Huxiu 21:13 01/01)",
+    "Người có vé ở Cù Châu (衢州) đi xe buýt miễn phí bảy ngày và vào 14 điểm tham quan (Huxiu 21:13 01/01)",
+    "Một hướng các đài dùng là đưa lại nhân vật, phim cũ mà khán giả đang theo dõi (Huxiu 21:13 01/01)"
    ],
    "bc": "Đêm 31/12, các đài vệ tinh, nền tảng video và ca sĩ cùng giành khán giả. Các đài tranh cùng nhóm ca sĩ hàng đầu, nên dàn sao không còn đủ tạo khác biệt.",
    "cs": [
@@ -1890,18 +1866,17 @@ window.TNO = {
      "url": "https://m.huxiu.com/article/4919151.html"
     }
    ],
-   "coHoi": null,
+   "coHoi": "co-video-ai-nhan-vat-tu-tao",
    "baoCao": {
     "tomTat": "Đài An Huy tiếp sóng chương trình giao thừa do AI tạo hết. Chương trình được bàn nhiều trên mạng nhưng không vào top 5 tỷ suất xem đêm đó.",
     "dangQuanTam": "Được bàn tán nhiều chưa chắc đã đông người xem. Theo tác giả, giá trị hiện nay của chương trình này nằm ở chỗ thử công nghệ.",
     "moHinh": [
      "Vé kèm xe buýt miễn phí",
      "Vé kèm điểm tham quan",
-     "Khách sạn, quán ăn thêm khách",
-     "Show AI: chưa nêu thu tiền"
+     "Khách sạn, quán ăn thêm khách"
     ],
     "vietNam": "Shop và trung tâm dạy học đang làm video nhân vật AI có thể thử kể chuyện nhiều tập. Tuần này đăng hai tập nối tiếp cùng một nhân vật, đếm người xem tập một quay lại xem tập hai.",
-    "ruiRo": "Một đêm của một chương trình không đại diện cho mọi video AI. Hai tập cũng là mẫu nhỏ, chỉ cho dấu hiệu ban đầu.",
+    "ruiRo": "Một đêm của một chương trình không đại diện cho mọi video AI. Hai tập cũng là mẫu nhỏ, chỉ cho dấu hiệu ban đầu. Nguồn chưa nêu cách chương trình AI thu tiền.",
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
@@ -35067,7 +35042,7 @@ window.TNO = {
     "20270102-21h-06",
     "20261229-14h-16"
    ],
-   "capNhat": "2027-01-02T21:26:15+07:00"
+   "capNhat": "2027-01-02T21:29:52+07:00"
   },
   {
    "id": "co-mon-nho-gia-thap",
@@ -35100,7 +35075,7 @@ window.TNO = {
     "20270102-21h-11",
     "20261229-21h-16"
    ],
-   "capNhat": "2027-01-02T21:26:15+07:00"
+   "capNhat": "2027-01-02T21:29:52+07:00"
   },
   {
    "id": "co-video-ai-nhan-vat-tu-tao",
@@ -35113,7 +35088,7 @@ window.TNO = {
     "Nội dung"
    ],
    "ngan": "Đếm người xem quay lại tập sau",
-   "bangChung": "Chương trình giao thừa do AI tạo hết trên đài An Huy được bàn nhiều nhưng không vào top 5 tỷ suất xem (Huxiu 21:13 01/01).",
+   "bangChung": "Tiết mục của nhóm khách mời một chương trình thực tế, tức nhân vật khán giả đang theo dõi, đạt đỉnh 2,52% theo đài Hồ Nam. Chương trình toàn AI không vào top 5 (Huxiu 21:13 01/01).",
    "hanhDong": "Tuần này: đăng hai tập nối tiếp",
    "buoc": [
     [
@@ -35133,7 +35108,7 @@ window.TNO = {
     "20270102-21h-16",
     "20261230-07h-08"
    ],
-   "capNhat": "2027-01-02T21:26:15+07:00"
+   "capNhat": "2027-01-02T21:29:52+07:00"
   },
   {
    "id": "co-bo-de-cham-ai",
@@ -35505,7 +35480,7 @@ window.TNO = {
    "tieuDe": "Bản tin 21h 02/01: Mỹ, Israel tấn công Iran; Brent ngoài sàn có lúc 95,62 USD; đề xuất nới 1.144 km cao tốc",
    "tomTat": "Mỹ và Israel mở chiến dịch lớn vào Iran tối 1/1 giờ Mỹ. Dầu Brent ngoài sàn có lúc 95,62 USD/thùng. Việt Nam có đề xuất mở rộng 1.144 km cao tốc Bắc – Nam. Ở Trung Quốc, ngân hàng khuyên thêm người duyệt lệnh chi.",
    "noiDung": "",
-   "tao": 1798899975000,
+   "tao": 1798900192000,
    "baiId": "20270102-21h-00"
   },
   {
@@ -35517,7 +35492,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: Mỹ và Israel tấn công lớn vào Iran tối 1/1; Iran phóng tên lửa vào Israel, dọa đánh ra ngoài khu vực",
    "tomTat": "Tối 1/1 giờ Mỹ, Mỹ và Israel mở chiến dịch lớn vào Iran. Iran phóng tên lửa đáp trả và dọa đánh ra ngoài khu vực; quân đội Mỹ nói chiến dịch còn tiếp diễn.",
    "noiDung": "Dữ kiện:\n- Mỹ lần đầu trong cuộc chiến này dùng bom GBU-43 nặng khoảng 10 tấn; chiến dịch công bố tối 1/1 giờ Mỹ (VnEconomy 12:12 02/01)\n- Iran phóng tên lửa đáp trả; quan chức an ninh Mohsen Rezaei nói đòn trả đũa có thể vượt ra ngoài khu vực (VnEconomy 12:12 02/01)\n- Ông Trump cáo buộc Iran âm mưu ám sát quan chức Mỹ, đánh tàu buôn. Đây là lời một bên tham chiến (CafeF 19:31 02/01)\n- Vệ binh Cách mạng Iran dọa cấm tàu dầu cập cảng vùng Vịnh từ 17h ngày 2/1 giờ địa phương (Tin nhanh Chứng khoán 20:08 02/01)\n- Các hãng bay Việt Nam không bay qua không phận Israel và Iran; Vietnam Airlines nói chuyến đi châu Âu vẫn bình thường (VietnamBiz 16:30 02/01)\n\nGóc nhìn: Phần lớn thông tin là lời của các bên tham chiến và còn đang đổi. Người có hàng đi qua vùng Vịnh hoặc vé đi châu Âu cần hỏi lại đối tác trước khi báo giá.",
-   "tao": 1798899975000,
+   "tao": 1798900192000,
    "baiId": "20270102-21h-01"
   },
   {
@@ -35529,7 +35504,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: sáng 2/1 dầu Brent ngoài sàn có lúc 95,62 USD; ông Lipow: lên 100 USD nếu hạ tầng năng lượng hư hại",
    "tomTat": "Lúc 09:04 giờ VN ngày 2/1, Brent giao dịch ngoài sàn ở 95,62 USD/thùng. Ông Andy Lipow cho rằng giá sẽ nhanh chóng lên 100 USD nếu hạ tầng năng lượng hư hại.",
    "noiDung": "Dữ kiện:\n- Giá ngoài sàn lúc 09:04 giờ VN: Brent tăng hơn 6% lên 95,62 USD, dầu Mỹ tăng hơn 8% lên 87,3 USD. Tin không nêu lý do (36Kr khoảng 10:40 02/01)\n- Ông Andy Lipow (Lipow Oil Associates) nói Brent sẽ nhanh chóng lên 100 USD nếu hạ tầng năng lượng hư hại (Tin nhanh Chứng khoán 20:08 02/01)\n- Ông Saul Kavonic (MST Marquee) nghĩ dầu có thể gần 130 USD trong vài tuần tới, vì xung đột dễ kéo dài (Tin nhanh Chứng khoán 20:08 02/01)\n- Kịch bản xấu của IMF (Quỹ Tiền tệ Quốc tế), không phải dự báo chính. Dầu 130 USD trong quý I thì tăng trưởng thế giới còn khoảng 2,9% (VietnamBiz 19:37 02/01)\n- Ngày 1/1, cơ quan hàng hải Anh UKMTO báo 2 tàu chở dầu trúng vật thể phóng ngoài khơi Oman (Tin nhanh Chứng khoán 20:08 02/01)\n\nGóc nhìn: Đừng lấy giá ngoài sàn làm giá đã chốt. Khi tính chi phí, hãy ghi rõ mỗi mức dầu do ai nêu và cần điều kiện gì.",
-   "tao": 1798899975000,
+   "tao": 1798900192000,
    "baiId": "20270102-21h-02"
   },
   {
@@ -35541,7 +35516,7 @@ window.TNO = {
    "tieuDe": "Đề xuất mở rộng 1.144 km cao tốc Bắc – Nam lên 6 làn, vốn sơ bộ 176.472 tỷ đồng, chia năm dự án",
    "tomTat": "Bộ Xây dựng báo cáo Thủ tướng đề xuất mở rộng 1.144 km cao tốc Bắc – Nam từ 4 lên 6 làn. Vốn sơ bộ 176.472 tỷ đồng, chia năm dự án, chưa được duyệt.",
    "noiDung": "Dữ kiện:\n- Bộ Xây dựng đề xuất mở rộng 1.144 km trên trục Hà Nội – TP.HCM lên 6 làn, vốn sơ bộ 176.472 tỷ đồng (VnEconomy 10:51 02/01)\n- 15 đoạn Nhà nước đã đầu tư được gom thành hai dự án BOT: 415 km vốn 72.186 tỷ và 551 km vốn 78.223 tỷ (VnEconomy 10:51 02/01)\n- Ba đoạn BOT đang khai thác dài 178 km, vốn 26.063 tỷ, tách thành ba dự án riêng (CafeF 16:28 02/01)\n- Với ba đoạn BOT này, nhà đầu tư đề xuất sơ bộ ngân sách có thể góp 60–70%, tức 15.600–18.200 tỷ (VnEconomy 10:51 02/01)\n- Nhà đầu tư ba đoạn BOT dự kiến nộp phương án trước 20/1/2027; họ xin thêm thời gian làm việc với ngân hàng (VnEconomy 10:51 02/01)\n\nGóc nhìn: Đây mới là đề xuất. Nhà thầu có thể chuẩn bị hồ sơ sớm, nhưng chưa nên tính doanh thu từ dự án này.",
-   "tao": 1798899975000,
+   "tao": 1798900192000,
    "baiId": "20270102-21h-03"
   },
   {
@@ -35553,7 +35528,7 @@ window.TNO = {
    "tieuDe": "45 trong 50 dự án BOT thuộc Bộ Xây dựng đã gửi phương án tăng phí đường bộ; thời điểm tăng chưa chốt",
    "tomTat": "Tới hết tháng 11/2026, 45 trong 50 dự án BOT thuộc Bộ Xây dựng đã gửi phương án giá kèm đề xuất điều chỉnh. Thời điểm tăng phí còn chờ đánh giá tác động.",
    "noiDung": "Dữ kiện:\n- Tới hết tháng 11/2026, Cục Đường bộ Việt Nam nhận 45 phương án giá trên tổng 50 dự án BOT (CafeF 16:11 02/01)\n- Cục gửi hồ sơ cho Cục Thống kê và một học viện để đánh giá tác động tới giá vận tải, giá tiêu dùng (CafeF 16:11 02/01)\n- Năm cao tốc đã chịu lùi tăng phí: Diễn Châu – Bãi Vọt, Pháp Vân – Cầu Giẽ, Hà Nội – Hải Phòng, Cam Lâm – Vĩnh Hảo, Nha Trang – Cam Lâm (CafeF 16:11 02/01)\n- Lãnh đạo Cục nói cần cân giữa hiệu quả dự án và mục tiêu kiềm chế lạm phát (CafeF 16:11 02/01)\n\nGóc nhìn: Chưa có mức tăng thì đừng vội đổi bảng giá cước. Hãy tính sẵn số tiền phí mỗi tháng để khi công bố là so được ngay.",
-   "tao": 1798899975000,
+   "tao": 1798900192000,
    "baiId": "20270102-21h-04"
   },
   {
@@ -35563,9 +35538,9 @@ window.TNO = {
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Lãnh đạo BYD Electronic bị công an Trung Quốc tạm giữ, chưa rõ lý do; lãi 9 tháng giảm 69,3%",
-   "tomTat": "Ông Giang Hướng Vinh, Giám đốc vận hành BYD Electronic, bị công an Trung Quốc tạm giữ, chưa rõ lý do. Riêng về kinh doanh, lãi 9 tháng 2026 của công ty giảm 69,3%.",
+   "tomTat": "Ông Giang Hướng Vinh, Giám đốc vận hành BYD Electronic và Phó Tổng Giám đốc BYD, bị công an Trung Quốc tạm giữ hình sự, chưa rõ lý do. Riêng về kinh doanh, lãi 9 tháng 2026 của BYD Electronic giảm 69,3%.",
    "noiDung": "Dữ kiện:\n- BYD Electronic báo sàn Hong Kong ngày 31/12: ông Giang, 49 tuổi, bị công an Trung Quốc tạm giữ (VietnamBiz 14:50 02/01)\n- Công ty đình chỉ ngay chức vụ, quyền hạn của ông trong hội đồng quản trị và hai ủy ban (VietnamBiz 14:50 02/01)\n- Công ty nói vụ việc không liên quan tới mình và các công ty con; lời này chưa nói về tập đoàn mẹ (CafeBiz 20:06 02/01)\n- 9 tháng 2026, doanh thu 127,46 tỷ tệ, tăng 3,38%; lãi ròng 963 triệu tệ, giảm 69,3% (CafeBiz 20:06 02/01)\n- Cổ phiếu BYD Electronic chốt năm ở 17,96 HKD, mất hơn 46%; tập đoàn BYD nắm 65,76% vốn (CafeBiz 20:06 02/01)\n\nGóc nhìn: Tạm giữ là bước điều tra, chưa phải truy tố hay kết tội. Chủ doanh nghiệp có thể rút ra một việc: ghi sẵn ai thay khi người chủ chốt vắng.",
-   "tao": 1798899975000,
+   "tao": 1798900192000,
    "baiId": "20270102-21h-05"
   },
   {
@@ -35576,8 +35551,8 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: ngân hàng dùng chung nhà cung cấp, AI giống nhau có thể làm rủi ro lan; EU xếp 19 hãng trọng yếu",
    "tomTat": "Theo Microsoft, một bộ công cụ tấn công tốn ước 30 USD tiền AI. EU xếp 19 nhà cung cấp công nghệ vào diện trọng yếu. Ngân hàng khuyên doanh nghiệp thêm người duyệt lệnh chi.",
-   "noiDung": "Dữ kiện:\n- Microsoft công bố một bộ công cụ tấn công gọi AI hơn 17.000 lần trong chưa tới 5 ngày, tốn ước 30 USD (Huxiu 12:40 02/01)\n- Ngày 16/12, EU xếp 19 nhà cung cấp công nghệ vào diện trọng yếu, có đơn vị của AWS, Google Cloud và Microsoft (Huxiu 12:40 02/01)\n- Cảnh sát Thượng Hải công bố một công ty mất hơn 18 triệu NDT qua hơn 400 lệnh chuyển trộm (Huxiu 12:40 02/01)\n- Sau các vụ mất tiền, ngân hàng khuyên doanh nghiệp thêm người duyệt, xác nhận lại tài khoản nhận và số tiền (Huxiu 15:17 02/01)\n- Kingdee (金蝶) tuyển người đứng đầu an ninh sản phẩm ở Thâm Quyến, lương 2–4 triệu NDT một năm (Huxiu 15:17 02/01)\n\nGóc nhìn: Chưa có kết luận công khai rằng lỗi nằm ở sản phẩm tiêu chuẩn của Kingdee hay Yonyou (用友). Theo chuyên gia Uông Liệt Quân (汪列军) của Qi An Xin, đa số ca đã công khai vẫn là kẻ tấn công dùng AI làm trợ thủ. Việc làm được ngay là thêm một người duyệt tài khoản nhận tiền.",
-   "tao": 1798899975000,
+   "noiDung": "Dữ kiện:\n- Microsoft công bố một bộ công cụ tấn công gọi AI hơn 17.000 lần trong chưa tới 5 ngày, tốn ước 30 USD (Huxiu 12:40 02/01)\n- Ngày 16/12, EU xếp 19 nhà cung cấp công nghệ vào diện trọng yếu, có đơn vị của AWS, Google Cloud và Microsoft (Huxiu 12:40 02/01)\n- Cảnh sát Thượng Hải công bố một công ty mất hơn 18 triệu NDT qua hơn 400 lệnh chuyển trộm (Huxiu 12:40 02/01)\n- Sau các vụ mất tiền, ngân hàng khuyên doanh nghiệp thêm người duyệt, xác nhận lại tài khoản nhận và số tiền (Huxiu 15:17 02/01)\n- Kingdee (金蝶), hãng phần mềm quản trị doanh nghiệp, tuyển người đứng đầu an ninh sản phẩm, lương 2–4 triệu NDT một năm (Huxiu 15:17 02/01)\n\nGóc nhìn: Chưa có kết luận công khai rằng lỗi nằm ở sản phẩm tiêu chuẩn của Kingdee hay Yonyou (用友). Theo chuyên gia Uông Liệt Quân (汪列军) của Qi An Xin, đa số ca đã công khai vẫn là kẻ tấn công dùng AI làm trợ thủ. Việc làm được ngay là thêm một người duyệt tài khoản nhận tiền.",
+   "tao": 1798900192000,
    "baiId": "20270102-21h-06"
   },
   {
@@ -35589,7 +35564,7 @@ window.TNO = {
    "tieuDe": "Theo Douyin, người có ảnh hưởng dưới 1 triệu theo dõi tạo gần 85% giá trị bán hàng của nhóm này năm 2026",
    "tomTat": "Theo Douyin, người có ảnh hưởng dưới 1 triệu theo dõi chiếm gần 85% giá trị giao dịch của kênh này năm 2026. Số do nền tảng tự công bố.",
    "noiDung": "Dữ kiện:\n- Trên Douyin (抖音), nhóm dưới 1 triệu theo dõi chiếm gần 85% giao dịch kênh người có ảnh hưởng, không phải cả Douyin (Ebrun 15:58 02/01)\n- Hơn 1,24 triệu người tăng 100% so cùng kỳ, trong đó hơn 970.000 người tăng trên 200% (Ebrun 15:58 02/01)\n- Hơn 160.000 người bán đi từ 0 tới mốc 1 triệu NDT, theo Douyin tự công bố (Ebrun 15:58 02/01)\n- Kuaishou (快手) nói sửa nội dung bằng trợ lý Wanmiao (AI万妙), tương tác mỗi video tăng thêm 2 lần; không nêu cỡ mẫu (Ebrun 15:58 02/01)\n\nGóc nhìn: Con số 85% là tổng của rất nhiều người, không chứng minh một tài khoản nhỏ bán giỏi hơn. Số do từng nền tảng tự công bố, chưa rõ đã trừ hoàn hàng và quảng cáo. Cũng chưa rõ bao nhiêu người bán thất bại.",
-   "tao": 1798899975000,
+   "tao": 1798900192000,
    "baiId": "20270102-21h-07"
   },
   {
@@ -35600,8 +35575,8 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: euro mất hơn 10,2% so với USD trong năm 2026; một USD đổi hơn 162,9 yên",
    "tomTat": "Chốt 31/12, 1 euro còn 1,0544 USD, cả năm giảm hơn 10,2%; 1 USD đổi hơn 162,9 yên. Bảng Anh giảm 6%, đô la Úc giảm 3% so với USD.",
-   "noiDung": "Dữ kiện:\n- Chốt 31/12, 1 euro còn 1,0544 USD, cả năm giảm hơn 10,2% (VnEconomy 10:05 02/01)\n- 1 USD đổi hơn 162,9 yên, USD tăng 4% cả năm so với yên (VnEconomy 10:05 02/01)\n- Bảng Anh còn gần 1,27 USD, giảm 6%; đô la Úc gần 0,65 USD, giảm 3% (VnEconomy 10:05 02/01)\n- Giới giao dịch đặt cược cao rằng Fed (ngân hàng trung ương Mỹ) tăng lãi cả tháng 1 và tháng 3/2027, theo Reuters (VnEconomy 10:05 02/01)\n- USD mạnh vì Fed cứng rắn, kinh tế và việc làm Mỹ bền, vốn đổ vào AI ở Mỹ, có lúc vì nhu cầu trú ẩn (VnEconomy 10:05 02/01)\n\nGóc nhìn: Người bán hàng sang châu Âu nên hỏi khách sớm về đồng tiền thanh toán. Đừng đoán chiều tỷ giá năm tới khi báo giá dài hạn.",
-   "tao": 1798899975000,
+   "noiDung": "Dữ kiện:\n- Chốt 31/12, 1 euro còn 1,0544 USD, cả năm giảm hơn 10,2% (VnEconomy 10:05 02/01)\n- 1 USD đổi hơn 162,9 yên, USD tăng 4% cả năm so với yên (VnEconomy 10:05 02/01)\n- Bảng Anh còn gần 1,27 USD, giảm 6%; đô la Úc gần 0,65 USD, giảm 3% (VnEconomy 10:05 02/01)\n- Giới giao dịch đặt cược cao rằng Fed (ngân hàng trung ương Mỹ) tăng lãi cả tháng 1 và tháng 3/2027, theo Reuters (VnEconomy 10:05 02/01)\n- USD mạnh vì Fed cứng rắn, kinh tế và việc làm Mỹ bền, vốn đổ vào AI ở Mỹ, có lúc vì nhu cầu trú ẩn (VnEconomy 10:05 02/01)\n\nGóc nhìn: USD khép năm tăng mạnh nhất từ 2015. Người bán hàng sang châu Âu nên hỏi khách sớm về đồng tiền thanh toán. Đừng đoán chiều tỷ giá năm tới khi báo giá dài hạn.",
+   "tao": 1798900192000,
    "baiId": "20270102-21h-08"
   },
   {
@@ -35613,7 +35588,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: KBSV dự báo lãi mỗi cổ phiếu toàn thị trường tăng 9% năm 2027; năng lượng giảm khoảng 25%",
    "tomTat": "Chứng khoán KBSV dự báo EPS (lãi trên mỗi cổ phiếu) toàn thị trường tăng 9% năm 2027. Công nghiệp được dự báo tăng 29%, năng lượng giảm khoảng 25%.",
    "noiDung": "Dữ kiện:\n- KBSV dự báo EPS (lãi trên mỗi cổ phiếu) toàn thị trường tăng 9%. Bỏ phần suy giảm của VIC và VHM có thể đạt 14% (VnEconomy 10:31 02/01)\n- Dự báo công nghiệp tăng 29% nhờ đầu tư công và hàng không phục hồi; tài chính tăng 18%, công nghệ thông tin tăng 13% (VnEconomy 10:31 02/01)\n- Dự báo năng lượng giảm khoảng 25% vì BSR hết hưởng giá dầu cao; tiện ích giảm 6% (VnEconomy 10:31 02/01)\n- KBSV dự báo dựa trên giả định giá dầu và căng thẳng Trung Đông hạ nhiệt (VnEconomy 10:31 02/01)\n\nGóc nhìn: Đọc 9% như một dự báo có điều kiện, không phải kết quả. Kế hoạch năm của doanh nghiệp cũng nên ghi rõ giả định nào dễ sai nhất.",
-   "tao": 1798899975000,
+   "tao": 1798900192000,
    "baiId": "20270102-21h-09"
   },
   {
@@ -35624,8 +35599,8 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: Leapmotor giao 1,0033 triệu xe năm 2026, tăng 68,2%, vẫn hạ dự báo lãi ròng còn khoảng 3 tỷ NDT",
    "tomTat": "Leapmotor giao 1,0033 triệu xe năm 2026, tăng 68,2%, nhưng hạ dự báo lãi ròng từ khoảng 5 tỷ còn khoảng 3 tỷ NDT. Lý do gồm xe rẻ tăng tỷ trọng, khuyến mãi, nguyên liệu.",
-   "noiDung": "Dữ kiện:\n- Leapmotor (零跑) giao 1,0033 triệu xe năm 2026, tăng 68,2% và đạt mục tiêu năm (36Kr 13:24 02/01)\n- Hãng hạ dự báo lãi ròng 2026 từ khoảng 5 tỷ còn khoảng 3 tỷ NDT, thấp hơn dự báo cũ (36Kr 13:24 02/01)\n- Xe A10 của Leapmotor giá từ 65.800 NDT, bán sỉ 212.700 chiếc trong 11 tháng (36Kr 13:24 02/01)\n- Leapmotor xuất hơn 240.000 xe nhờ mạng đại lý của Stellantis, hơn ba lần năm 2025 (36Kr 13:24 02/01)\n- XPeng bán ở châu Âu bình quân khoảng 45.000 euro một xe (36Kr 13:24 02/01)\n\nGóc nhìn: Đây là hạ so với dự báo cũ, không phải lãi giảm so với năm trước. Khi so các hãng, nhớ rằng giao xe, bán sỉ và bán lẻ là ba cách đếm khác nhau.",
-   "tao": 1798899975000,
+   "noiDung": "Dữ kiện:\n- Leapmotor (零跑) giao 1,0033 triệu xe năm 2026, tăng 68,2% và đạt mục tiêu năm (36Kr 13:24 02/01)\n- Hãng hạ dự báo lãi ròng 2026 từ khoảng 5 tỷ còn khoảng 3 tỷ NDT, thấp hơn dự báo cũ (36Kr 13:24 02/01)\n- Xe A10 của Leapmotor giá từ 65.800 NDT, bán sỉ 212.700 chiếc trong 11 tháng (36Kr 13:24 02/01)\n- Leapmotor xuất hơn 240.000 xe nhờ mạng đại lý của Stellantis, hơn ba lần năm 2025 (36Kr 13:24 02/01)\n- 11 tháng đầu 2026, ô tô con bán lẻ trong nước giảm 22,4% so cùng kỳ; xuất khẩu xe năng lượng mới tăng 133,6% (36Kr 13:24 02/01)\n\nGóc nhìn: Đây là hạ so với dự báo cũ, không phải lãi giảm so với năm trước. Khi so các hãng, nhớ rằng giao xe, bán sỉ và bán lẻ là ba cách đếm khác nhau.",
+   "tao": 1798900192000,
    "baiId": "20270102-21h-10"
   },
   {
@@ -35637,7 +35612,7 @@ window.TNO = {
    "tieuDe": "Chuỗi mát-xa bằng robot ở Trung Quốc tự báo cả 5 tiệm có lãi, giá từ 29,9 NDT cho 10 phút",
    "tomTat": "Hãng Feichang Jieya tự báo cả 5 tiệm mát-xa robot có lãi mỗi tháng, hoàn vốn khoảng 10 tháng. Giá từ 29,9 NDT cho 10 phút. Chưa ai chứng minh mô hình nhân rộng được.",
    "noiDung": "Dữ kiện:\n- Feichang Jieya (非常解压), lập tháng 12/2025, tự làm robot, tự mở tiệm và bán cho khách lẻ (36Kr 07:00 02/01)\n- Giá 29,9 NDT cho 10 phút, 39,9 NDT cho 15 phút, 49,9 NDT cho 20 phút (36Kr 07:00 02/01)\n- Hãng tự báo sau gần ba tháng: cả 5 tiệm có lãi mỗi tháng, hoàn vốn khoảng 10 tháng (36Kr 07:00 02/01)\n- Hãng tự báo hơn 20% khách quay lại trong tuần; mỗi tiệm rộng 40–60 m², có 4–8 robot (36Kr 07:00 02/01)\n\nGóc nhìn: Lãi, khách quay lại và thời gian hoàn vốn đều do hãng tự nói; 36Kr không ghi đã kiểm sổ sách. Chưa ai chứng minh mô hình này nhân rộng được.",
-   "tao": 1798899975000,
+   "tao": 1798900192000,
    "baiId": "20270102-21h-11"
   },
   {
@@ -35649,7 +35624,7 @@ window.TNO = {
    "tieuDe": "Trung Quốc ra tiêu chuẩn mã 20 ký tự cho từng robot, dự kiến hiệu lực 1/2/2027, ban đầu tự nguyện",
    "tomTat": "Trung Quốc công bố tiêu chuẩn mã 20 ký tự cho từng robot, dự kiến hiệu lực 1/2/2027, ban đầu tự nguyện. Đề xuất bắt buộc cấp mã chưa được thông qua.",
    "noiDung": "Dữ kiện:\n- Tiêu chuẩn quốc gia công bố tháng 12/2026, dự kiến hiệu lực 1/2/2027, ban đầu theo hướng tự nguyện (VnEconomy 10:30 02/01)\n- Mã 20 ký tự cho biết hãng, loại và số sê-ri; áp dụng cho robot công nghiệp, dịch vụ và máy chuyên dụng (VnEconomy 10:30 02/01)\n- Bộ Công nghiệp và Công nghệ thông tin đề xuất bắt buộc cấp mã trước khi xuất xưởng; đề xuất chưa thông qua (VnEconomy 10:30 02/01)\n- Năm 2025 Trung Quốc lắp 354.000 robot công nghiệp, tăng 20%, bằng 59% lượng lắp mới toàn cầu (VnEconomy 10:30 02/01)\n\nGóc nhìn: Đừng hiểu đây là lệnh bắt buộc. Người mua robot Trung Quốc có thể hỏi hãng ngay từ bây giờ về mã và cách tra lỗi.",
-   "tao": 1798899975000,
+   "tao": 1798900192000,
    "baiId": "20270102-21h-12"
   },
   {
@@ -35661,7 +35636,7 @@ window.TNO = {
    "tieuDe": "Theo Ebrun, Wildberries ngừng nhận đơn ở điểm gửi hàng trong nước Nga với người bán xuyên biên giới",
    "tomTat": "Theo Ebrun, Wildberries dừng nhận đơn của người bán xuyên biên giới tại điểm gửi trong nước Nga. Hàng vẫn gửi được từ các điểm nhận ở Trung Quốc.",
    "noiDung": "Dữ kiện:\n- Wildberries báo dừng nhận đơn tại các điểm gửi trong nước Nga, vì luật Nga thay đổi, quy định hiệu lực từ 1/1/2027 (Ebrun 14:41 02/01)\n- Sàn không dừng mọi hình thức: vẫn gửi được từ điểm nhận ở Trung Quốc (Ebrun 14:41 02/01)\n- Wildberries có 6 kho hợp tác tại Trung Quốc, gồm Hồn Xuân, Thành Đô, Đông Hoản, Hắc Hà, Đông Ninh và Hồng Kông (Ebrun 14:41 02/01)\n- Sàn khuyên người bán chuyển sang WB Plus, dịch vụ sàn lo kho và giao hàng; cách hỗ trợ chưa được nêu (Ebrun 14:41 02/01)\n\nGóc nhìn: Mới có một nguồn, chưa có báo khác xác nhận. Chưa rõ hàng trong kho, hàng đang đi và đơn đã tạo sẽ được xử lý ra sao. Ebrun khuyên thương lượng hoãn tiền kho và chưa vội bán tháo.",
-   "tao": 1798899975000,
+   "tao": 1798900192000,
    "baiId": "20270102-21h-13"
   },
   {
@@ -35673,7 +35648,7 @@ window.TNO = {
    "tieuDe": "Thụy Sĩ: 4.762 người ngành tài chính thất nghiệp tháng 11/2026, tỷ lệ 3,8%, cao nhất từ năm 1993",
    "tomTat": "Tháng 11/2026, Thụy Sĩ có 4.762 người ngành tài chính đăng ký thất nghiệp, tỷ lệ 3,8%. Đây là mức cao nhất từ năm 1993. Cả nước là 3,1%.",
    "noiDung": "Dữ kiện:\n- Tháng 11/2026, 4.762 người ngành tài chính đăng ký thất nghiệp, gần gấp đôi lúc UBS mua lại Credit Suisse năm 2023 (CafeF 10:20 02/01)\n- Tỷ lệ thất nghiệp ngành là 3,8%, cao nhất từ năm 1993 và cao hơn mức 3,1% của cả nước (CafeF 10:20 02/01)\n- Nguyên nhân được nêu gồm Credit Suisse biến mất, ngân hàng dùng AI và tinh giản bộ máy (CafeF 10:20 02/01)\n- Tin tuyển dụng ở Zurich giảm 58% so với năm 2019, theo Hiệp hội Các nhà tuyển dụng ngân hàng (CafeF 10:20 02/01)\n- UBS dự kiến cắt khoảng 3.000 việc ở Thụy Sĩ; Raiffeisen dự kiến bớt tới 180 việc dù lãi tăng (CafeF 10:20 02/01)\n\nGóc nhìn: AI chỉ là một trong ba nguyên nhân. Người làm văn phòng lâu năm cần được học công cụ mới trên chính việc của mình, từng bước chậm.",
-   "tao": 1798899975000,
+   "tao": 1798900192000,
    "baiId": "20270102-21h-14"
   },
   {
@@ -35684,8 +35659,8 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "CINNO: năm 2027 hãng màn hình Trung Quốc bán nhiều hơn, phần doanh thu toàn cầu có thể dưới 50%",
    "tomTat": "CINNO Research dự báo hãng màn hình Trung Quốc tăng thị phần số lượng năm 2027. Phần doanh thu toàn cầu có thể dưới 50%, so ước 51% năm 2026.",
-   "noiDung": "Dữ kiện:\n- CINNO Research ước hãng Trung Quốc chiếm 51% doanh thu màn hình toàn cầu năm 2026, năm 2027 có thể dưới 50% (Huxiu 08:52 02/01)\n- Dự báo thị phần số lượng màn hình máy tính bàn từ 71% lên 74%, màn hình laptop từ 58% lên 60% (Huxiu 08:52 02/01)\n- Dự báo toàn ngành 2027: diện tích xuất xưởng tăng 1,5%, doanh thu giảm 0,7% (Huxiu 08:52 02/01)\n- BOE (京东方) có nhà máy OLED (màn hình tự phát sáng) mới ở Thành Đô vốn 63 tỷ NDT, chạy hàng loạt từ 17/6/2026 (Huxiu 08:52 02/01)\n\nGóc nhìn: Số năm 2027 là dự báo của CINNO Research và Counterpoint, còn 51% là ước cho năm 2026. Đừng đọc số chiếc tăng thành tiền tăng.",
-   "tao": 1798899975000,
+   "noiDung": "Dữ kiện:\n- CINNO Research ước hãng Trung Quốc chiếm 51% doanh thu màn hình toàn cầu năm 2026, năm 2027 có thể dưới 50% (Huxiu 08:52 02/01)\n- Dự báo thị phần số lượng màn hình máy tính bàn từ 71% lên 74%, màn hình laptop từ 58% lên 60% (Huxiu 08:52 02/01)\n- Dự báo toàn ngành 2027: diện tích xuất xưởng tăng 1,5%, doanh thu giảm 0,7% (Huxiu 08:52 02/01)\n- BOE (京东方) có nhà máy OLED (màn hình tự phát sáng) mới ở Thành Đô vốn 63 tỷ NDT, chạy hàng loạt từ 17/6/2026 (Huxiu 08:52 02/01)\n\nGóc nhìn: Số năm 2027 là dự báo của CINNO Research, còn 51% là ước cho năm 2026. Đừng đọc số chiếc tăng thành tiền tăng.",
+   "tao": 1798900192000,
    "baiId": "20270102-21h-15"
   },
   {
@@ -35696,8 +35671,8 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Đài An Huy tiếp sóng chương trình giao thừa do AI tạo hết: được bàn nhiều, không vào top 5 tỷ suất xem",
    "tomTat": "Đài An Huy tiếp sóng chương trình giao thừa do AI tạo hết, từ người dẫn tới khán giả. Đoạn cắt được bàn nhiều, nhưng tỷ suất xem không vào top 5 đêm đó.",
-   "noiDung": "Dữ kiện:\n- Đài An Huy tiếp sóng chương trình do AI tạo hết; tỷ suất xem không vào top 5, đoạn cắt được bàn nhiều (Huxiu 21:13 01/01)\n- Tiết mục của đài Hồ Nam đạt đỉnh tỷ suất xem 2,52%, thị phần 9,81%, theo chính đài này (Huxiu 21:13 01/01)\n- Thành phố Cù Châu (衢州) tổ chức cùng đài Chiết Giang bốn năm liền; người có vé được đi xe buýt miễn phí bảy ngày (Huxiu 21:13 01/01)\n- Vé ở Cù Châu còn cho vào 14 điểm tham quan (Huxiu 21:13 01/01)\n\nGóc nhìn: Đây là một chương trình trong một đêm, chưa đủ để kết luận cho mọi video AI. Ý rằng khán giả cần kết nối giữa người với người là nhận định của tác giả bài.",
-   "tao": 1798899975000,
+   "noiDung": "Dữ kiện:\n- Đài An Huy tiếp sóng chương trình do AI tạo hết; tỷ suất xem không vào top 5, đoạn cắt được bàn nhiều (Huxiu 21:13 01/01)\n- Đài Hồ Nam mời sáu người của một chương trình thực tế lên hát chung, đỉnh tỷ suất xem 2,52%, thị phần 9,81%, theo chính đài này (Huxiu 21:13 01/01)\n- Người có vé ở Cù Châu (衢州) đi xe buýt miễn phí bảy ngày và vào 14 điểm tham quan (Huxiu 21:13 01/01)\n- Một hướng các đài dùng là đưa lại nhân vật, phim cũ mà khán giả đang theo dõi (Huxiu 21:13 01/01)\n\nGóc nhìn: Đây là một chương trình trong một đêm, chưa đủ để kết luận cho mọi video AI. Ý rằng khán giả cần kết nối giữa người với người là nhận định của tác giả bài.",
+   "tao": 1798900192000,
    "baiId": "20270102-21h-16"
   },
   {
@@ -36115,7 +36090,7 @@ window.TNO = {
    "icon": "bell",
    "text": "Bản tin 21h 02/01: 16 bài mới",
    "link": "bai-viet.html?id=20270102-21h-00",
-   "thoiGian": "2027-01-02T21:26:15+07:00"
+   "thoiGian": "2027-01-02T21:29:52+07:00"
   },
   {
    "id": "n2",
@@ -36136,7 +36111,7 @@ window.TNO = {
    "icon": "target",
    "text": "Cơ hội “Trang “phần mềm nào giữ tiền, giữ dữ liệu”” vừa cập nhật",
    "link": "co-hoi.html#co-lam-tay-du-phong",
-   "thoiGian": "2027-01-02T21:26:15+07:00"
+   "thoiGian": "2027-01-02T21:29:52+07:00"
   }
  ]
 };
