@@ -268,7 +268,7 @@ window.TNO = {
        "id": "20270102-14h-01"
       },
       {
-       "t": "Việt Nam: 20 mã bất động sản nhà ở lớn nhất, không tính Vingroup, có mức giảm trung vị khoảng 40% năm 2026. Khối ngoại bán ròng hơn 47.000 tỷ đồng cổ phiếu bất động sản.",
+       "t": "Việt Nam: cổ phiếu bất động sản nhà ở có mức giảm trung vị khoảng 40% năm 2026. Khối ngoại bán ròng hơn 47.000 tỷ đồng cổ phiếu bất động sản.",
        "id": "20270102-14h-02"
       },
       {
@@ -314,10 +314,6 @@ window.TNO = {
        "id": "20270102-14h-07"
       },
       {
-       "t": "Dòng vốn: theo Global SWF, tiền của nhà đầu tư nhà nước vào Trung Quốc gấp bốn lần trong năm 2026. Vốn vào robot AI ở nước này lại nguội dần cuối năm.",
-       "id": "20270102-14h-06"
-      },
-      {
        "t": "Thuế và lãi vay: tủ bếp gỗ vào Mỹ đắt thêm vì thuế, đúng lúc lãi vay mua nhà ở Mỹ đang cao. Xưởng tủ Việt Nam có thể gặp khách Mỹ dè chi hơn.",
        "id": "20270102-14h-09"
       }
@@ -327,7 +323,7 @@ window.TNO = {
      "q": "Nó tạo ra cơ hội và rủi ro gì?",
      "y": [
       {
-       "t": "Cơ hội: kính chuyên nghiệp đắt, kính rẻ hay tuột. Goodr chọn khoảng giữa với giá 25 USD và hai lời hứa: không tuột, không nảy.",
+       "t": "Cơ hội: kính chuyên nghiệp đắt, kính rẻ hay tuột. Goodr chọn khoảng giữa, giá 30 USD từ tháng 1/2026 (trước là 25 USD), chỉ hứa không tuột, không nảy.",
        "id": "20270102-14h-15"
       },
       {
@@ -358,6 +354,10 @@ window.TNO = {
       {
        "t": "Tuần này: soạn bộ câu lệnh AI giúp doanh nghiệp nhỏ soát hồ sơ vay còn thiếu giấy gì; kế toán duyệt lại.",
        "id": "20270102-14h-08"
+      },
+      {
+       "t": "Tuần này: nhờ AI soạn ba thư tiếng Anh cho xưởng tủ gửi khách Mỹ về mức thuế mới; người phụ trách kiểm mã hàng với đại lý hải quan.",
+       "id": "20270102-14h-09"
       }
      ]
     }
@@ -397,7 +397,7 @@ window.TNO = {
     "Chủ nợ đòi khoảng 1.200 tỷ tệ (171 tỷ USD); công ty còn khoảng 380 triệu tệ tiền mặt (CafeBiz 12:53 02/01)",
     "Tòa chấp thuận đơn yêu cầu thanh lý từ tháng 8; không có đơn xin tái cơ cấu hay dàn xếp nợ (CafeBiz 12:53 02/01)",
     "Công ty mẹ Evergrande ở Hong Kong bị lệnh thanh lý từ tháng 1/2024, hủy niêm yết tháng 8/2025 (CafeBiz 12:53 02/01)",
-    "Khi đó bên thanh lý công ty mẹ mới bán được khoảng 255 triệu USD tài sản, so với 45 tỷ USD bị đòi (CafeBiz 12:53 02/01)"
+    "Lúc hủy niêm yết, bên thanh lý công ty mẹ mới bán được khoảng 255 triệu USD tài sản, so với 45 tỷ USD bị đòi (CafeBiz 12:53 02/01)"
    ],
    "bc": "Evergrande vỡ nợ năm 2021 với khoảng 300 tỷ USD nợ. Nhà sáng lập Hứa Gia Ấn bị tù chung thân; năm cựu lãnh đạo khác nhận án từ 6 đến 18 năm tù. Hengda còn bị phạt 7 tỷ tệ.",
    "cs": [
@@ -416,7 +416,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20270101-07h-02",
-     "ly": "Dòng vốn: bên thanh lý Evergrande mới bán được khoảng 255 triệu USD tài sản so với 45 tỷ USD bị đòi; nếu chủ nợ Country Garden lấy đó làm mốc thì có thể đòi điều khoản chặt hơn khi tái cơ cấu."
+     "ly": "Dòng vốn: khi công ty mẹ Evergrande hủy niêm yết tháng 8/2025, bên thanh lý mới bán được khoảng 255 triệu USD tài sản so với 45 tỷ USD bị đòi; nếu chủ nợ Country Garden lấy đó làm mốc thì có thể đòi điều khoản chặt hơn khi tái cơ cấu."
     }
    ],
    "tk": [
@@ -477,7 +477,7 @@ window.TNO = {
    "tuBanTin": "tai-chinh",
    "anh": null,
    "dk": [
-    "Mức giảm trung vị khoảng 40%; thống kê 20 mã địa ốc nhà ở vốn hóa lớn nhất, không tính Vingroup, chỉ VPI tăng (VnExpress 07:00 02/01)",
+    "Mức giảm trung vị của nhóm khoảng 40%; trong 20 mã nhà ở vốn hóa lớn nhất, không tính Vingroup, chỉ VPI tăng (VnExpress 07:00 02/01)",
     "18 mã giảm trên 10% (câu ở bài gốc thiếu chữ, hiểu theo mạch bài); NTL, DXG, PDR, AGG, HDC, CEO, KDH mất gần một nửa giá (VnExpress 07:00 02/01)",
     "Lãi vay bình quân hơn 11% (Ngân hàng Nhà nước); doanh nghiệp trong nhóm trả khoảng 19.600 tỷ lãi vay năm 2026, theo TCBS (VnExpress 07:00 02/01)",
     "9 tháng, giao dịch đất nền giảm 23%, chung cư và nhà riêng lẻ giảm khoảng 20% (Bộ Xây dựng, qua MBS) (VnExpress 07:00 02/01)",
@@ -521,7 +521,7 @@ window.TNO = {
    ],
    "coHoi": null,
    "cauHoi": {
-    "xayRa": "Mức giảm trung vị của 20 mã địa ốc nhà ở lớn nhất khoảng 40% năm 2026. Thống kê không tính Vingroup. Chỉ VPI tăng giá.",
+    "xayRa": "Cổ phiếu bất động sản nhà ở có mức giảm trung vị khoảng 40% năm 2026. Trong 20 mã lớn nhất, không tính Vingroup, chỉ VPI tăng giá.",
     "taiSao": "Thứ nhất, lãi suất cao: lãi vay bình quân hơn 11% (Ngân hàng Nhà nước). Thứ hai, nhà đất khó bán (Bộ Xây dựng, qua MBS); VIS Rating nêu dòng tiền âm. Thứ ba, khối ngoại bán ròng mạnh (TCBS).",
     "kinhTe": "Doanh nghiệp địa ốc có thể khó gọi vốn và chậm làm dự án mới. Người vay mua nhà chịu lãi thả nổi cao, sức mua có thể yếu thêm.",
     "huongLoi": [
@@ -552,7 +552,7 @@ window.TNO = {
    "noiBat": false,
    "capNhat": true,
    "tieuDe": "Cập nhật: vàng SJC bán 133,5 triệu đồng/lượng; Citi: vàng thế giới có thể quanh 3.700 USD trong 3 tháng",
-   "tieuDeNgan": "Cập nhật: SJC bán 133,5 triệu; Citi dự báo thận trọng",
+   "tieuDeNgan": "Cập nhật: SJC bán 133,5 triệu; Citi đoán thế giới quanh 3.700 USD",
    "phuDe": "Giá trong nước tăng, còn các ngân hàng lớn đưa ra những dự báo cách nhau khá xa.",
    "tomTat": "SJC sáng 2/1 ở 129,5–133,5 triệu đồng/lượng. Citi nghĩ vàng thế giới có thể quanh 3.700 USD ba tháng tới; Société Générale đặt 5.000 USD cho quý IV/2027.",
    "vung": "vn",
@@ -576,7 +576,7 @@ window.TNO = {
     "Société Générale đặt 5.000 USD cho quý IV/2027, bình quân 4.625 USD (CafeF 12:38 02/01)",
     "Goldman Sachs ước ngân hàng trung ương mua khoảng 60 tấn mỗi tháng 2026–2028; giá có thể lên 5.600 USD năm 2028 (CafeF 12:38 02/01)"
    ],
-   "bc": "Ngày 01/01 web đã đăng giá vàng chốt năm 2026 cùng các dự báo khác. Giá SJC lấy 129,5–133,5 triệu, trùng Tin nhanh CK; phần dưới bài CafeF ghi 129,1–133,1. Ở kịch bản xấu của Bank of America, dầu lên 150 USD/thùng, giá vàng bình quân có thể còn khoảng 3.500 USD.",
+   "bc": "Ngày 01/01 web đã đăng giá vàng chốt năm 2026 cùng các dự báo khác. Giá SJC lấy 129,5–133,5 triệu, trùng Tin nhanh CK; phần dưới bài CafeF ghi 129,1–133,1. Ở kịch bản xấu của Bank of America, dầu lên 150 USD/thùng, giá vàng bình quân có thể còn khoảng 3.500 USD. Vàng thế giới chốt phiên 31/12 ở 3.576,5 USD/ounce, nên mốc 3.700 USD của Citi vẫn cao hơn giá đó.",
    "cs": [
     {
      "ten": "Vàng miếng SJC bán ra",
@@ -715,10 +715,10 @@ window.TNO = {
     "taiSao": "Trên HOSE, bán ra giảm hơn 38,6%, mạnh hơn mức giảm 14,65% của mua vào. Báo chưa nêu vì sao họ bớt bán.",
     "kinhTe": "Nếu lực bán tiếp tục thấp, áp lực lên giá cổ phiếu có thể nhẹ hơn. Một tuần chưa đủ để nói xu hướng đã đổi.",
     "huongLoi": [
-     "Nhóm ngân hàng – có mã được mua ròng nhiều nhất tuần"
+     "Công ty chứng khoán: nếu khối ngoại tiếp tục bớt bán, khách trong nước có thể yên tâm giao dịch hơn"
     ],
     "batLoi": [
-     "Nhóm bất động sản – có mã bị bán ròng nhiều nhất tuần"
+     "Doanh nghiệp bất động sản niêm yết: VIC bị bán ròng nhiều nhất tuần, cả nhóm bị bán ròng nhiều nhất năm"
     ],
     "dongTien": "Nếu khối ngoại tiếp tục bớt bán thì tiền trong nước có thể bớt phải đỡ hàng và chuyển sang nhóm khác.",
     "coHoi": "Soạn một ca thực hành AI cho chủ trung tâm dạy học: nhờ AI tách “học viên tăng vì thêm người mới hay vì ít người nghỉ”."
@@ -766,7 +766,7 @@ window.TNO = {
     "Mẫu Ti7 vẫn bị cấm bán trên toàn EU trong tranh chấp thiết kế với Jaguar Land Rover (VnExpress 11:00 02/01)",
     "BYD đàm phán độc quyền mua nhà máy của Ineos Automotive ở Pháp, dự kiến sản xuất ở Hungary năm 2027 (VnExpress 11:00 02/01)"
    ],
-   "bc": "Rào cản thương mại mới nhất là luật Mỹ cấm bán xe Trung Quốc tới ít nhất năm 2042, tin đã đưa trước đó. Yếu tố đỡ là chính sách đổi xe cũ lấy xe mới được mở rộng. Hiệp hội Xe chở khách Trung Quốc nâng dự báo tăng doanh số năm 2027 lên 3%.",
+   "bc": "Rào cản thương mại mới nhất là luật Mỹ cấm bán xe Trung Quốc tới ít nhất năm 2042, tin đã đưa trước đó. Yếu tố đỡ là chính sách đổi xe cũ lấy xe mới được mở rộng. Hiệp hội Xe chở khách Trung Quốc nâng dự báo tăng doanh số năm 2027 lên 3%. Hai hãng khác cũng báo số: SAIC bán 4,513 triệu xe năm 2026, tăng so với 2025; Changan bán ở nước ngoài 1,0229 triệu xe, tăng 60,5% (36Kr, sáng 02/01).",
    "cs": [
     {
      "ten": "Doanh số 2026",
@@ -788,7 +788,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20270101-21h-01",
-     "ly": "Xuất khẩu: luật Mỹ cấm ô tô Trung Quốc là một trong các rào cản nguồn nêu, khiến xe BYD ra nước ngoài khó hơn."
+     "ly": "Thuế và rào cản: luật Mỹ cấm ô tô Trung Quốc là một trong các rào cản nguồn nêu, khiến xe BYD ra nước ngoài khó hơn."
     },
     {
      "id": "20270101-14h-12",
@@ -800,6 +800,16 @@ window.TNO = {
      "nguon": "vnexpress",
      "tieuDe": "Cạnh tranh gay gắt kéo tụt tăng trưởng của BYD",
      "url": "https://vnexpress.net/canh-tranh-gay-gat-keo-tut-tang-truong-cua-byd-5162743.html"
+    },
+    {
+     "nguon": "kr36",
+     "tieuDe": "Tin nhanh 36Kr: SAIC",
+     "url": "https://36kr.com/newsflashes/4138350195828480"
+    },
+    {
+     "nguon": "kr36",
+     "tieuDe": "Tin nhanh 36Kr: Changan",
+     "url": "https://36kr.com/newsflashes/4138259059975687"
     }
    ],
    "coHoi": null,
@@ -1059,7 +1069,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20270102-14h-02",
-     "ly": "Lãi vay: doanh nghiệp địa ốc nhà ở đang trả lãi cao; chỉ tiêu tín dụng 2027 quyết định ngân hàng còn bao nhiêu phần cho vay thêm."
+     "ly": "Chi phí: doanh nghiệp địa ốc nhà ở đang trả lãi cao; chỉ tiêu tín dụng 2027 quyết định ngân hàng còn bao nhiêu phần cho vay thêm."
     }
    ],
    "tk": [
@@ -1128,7 +1138,7 @@ window.TNO = {
     "Tủ bếp, tủ phòng tắm gỗ và bộ phận: thuế bổ sung từ 25% lên 50% từ 1/1/2027; một số đồ gỗ bọc nệm từ 25% lên 30% (Ebrun 08:25 02/01)",
     "Một số gỗ tròn, gỗ xẻ loại mềm giữ 10%; đây mới là phần thuế theo Mục 232, chưa gồm các loại thuế khác (Ebrun 08:25 02/01)",
     "Ví dụ của Ebrun: lô tủ khai giá 100.000 USD nộp thuế này 50.000 USD, trước đó 25.000 USD (Ebrun 08:25 02/01)",
-    "Theo ALS International, trần riêng: Anh 10%, EU và Nhật 15%, Hàn Quốc và Đài Loan 15%; Việt Nam và Trung Quốc chịu mức đầy đủ (Ebrun 08:25 02/01)",
+    "Theo ALS International, trần riêng: Anh 10%, EU và Nhật 15%, Hàn Quốc và Đài Loan 15%; Việt Nam và Trung Quốc chịu mức đầy đủ (nguồn: ALS International, 29/12)",
     "Đây là tin máy viết, đối chiếu với bài ALS International ngày 29/12, trước ngày áp thuế; chưa mở văn bản của chính phủ Mỹ (Ebrun 08:25 02/01)"
    ],
    "bc": "Đợt tăng này vốn định chạy từ 1/1/2026, sau được hoãn một năm. Mục 232 là nhóm thuế Mỹ áp vì lý do an ninh quốc gia.",
@@ -1203,7 +1213,7 @@ window.TNO = {
    "tieuDe": "Cập nhật: vốn vào robot dùng AI ở Trung Quốc còn 6,72 tỷ NDT tháng 11/2026, từ 11,028 tỷ tháng 9",
    "tieuDeNgan": "Cập nhật: vốn robot AI Trung Quốc còn 6,72 tỷ NDT tháng 11",
    "phuDe": "Nhà đầu tư hỏi nhiều hơn robot có được dùng thật và bán được hàng hay không.",
-   "tomTat": "Vốn rót vào robot dùng AI ở Trung Quốc từ 11,028 tỷ NDT tháng 9/2026 còn 6,72 tỷ NDT tháng 11. Một nhà đầu tư giấu tên nói đơn lớn từng công bố phần nhiều là thỏa thuận khung.",
+   "tomTat": "Vốn vào robot dùng AI ở Trung Quốc từ 11,028 tỷ NDT tháng 9/2026 còn 6,72 tỷ NDT tháng 11; bài không nói cách đếm có giống nhau. Một nhà đầu tư giấu tên nói đơn lớn phần nhiều là thỏa thuận khung.",
    "vung": "cn",
    "chuDe": [
     "cong-nghe",
@@ -1400,7 +1410,7 @@ window.TNO = {
    "noiBat": false,
    "capNhat": false,
    "tieuDe": "Trung Quốc hướng dẫn nền tảng mini program: soát người bán ít nhất 6 tháng/lần, không tự ý xóa đánh giá",
-   "tieuDeNgan": "Trung Quốc: app nhỏ bán hàng phải soát người bán 6 tháng/lần",
+   "tieuDeNgan": "Trung Quốc: nền tảng mini program phải soát người bán định kỳ",
    "phuDe": "Ứng dụng nhỏ chạy trong WeChat và app khác nay có hướng dẫn riêng về soát người bán và giữ đánh giá của khách.",
    "tomTat": "Ba cơ quan Trung Quốc ra hướng dẫn cho nền tảng mini program bán hàng: xác minh lại người bán ít nhất sáu tháng một lần, không tự ý xóa đánh giá. Tin không nêu mức phạt.",
    "vung": "cn",
@@ -1574,8 +1584,8 @@ window.TNO = {
    },
    "chuoi": [
     "New York buộc hãng AI lớn báo sự cố trong 72 giờ",
-    "Hãng có thể phải lập đội trực sự cố",
-    "Chi phí tuân thủ của hãng có thể tăng",
+    "Hãng có thể phải rà lại cách phát hiện sự cố",
+    "Hãng có thể thuê bên ngoài kiểm định",
     "Dịch vụ kiểm định AI có thể thêm khách"
    ],
    "phien": "2027-01-02-14h",
@@ -33808,7 +33818,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Tòa Quảng Châu tuyên bố Hengda, công ty con của Evergrande, phá sản; chủ nợ đòi khoảng 171 tỷ USD",
    "tomTat": "Ngày 31/12, tòa Quảng Châu tuyên Hengda phá sản. Chủ nợ đòi khoảng 1.200 tỷ tệ (171 tỷ USD), tiền mặt còn khoảng 380 triệu tệ.",
-   "noiDung": "Dữ kiện:\n- Ngày 31/12 Tòa án Nhân dân Trung cấp Quảng Châu tuyên bố Tập đoàn Bất động sản Hengda phá sản, theo Reuters (CafeBiz 12:53 02/01)\n- Chủ nợ đòi khoảng 1.200 tỷ tệ (171 tỷ USD); công ty còn khoảng 380 triệu tệ tiền mặt (CafeBiz 12:53 02/01)\n- Tòa chấp thuận đơn yêu cầu thanh lý từ tháng 8; không có đơn xin tái cơ cấu hay dàn xếp nợ (CafeBiz 12:53 02/01)\n- Công ty mẹ Evergrande ở Hong Kong bị lệnh thanh lý từ tháng 1/2024, hủy niêm yết tháng 8/2025 (CafeBiz 12:53 02/01)\n- Khi đó bên thanh lý công ty mẹ mới bán được khoảng 255 triệu USD tài sản, so với 45 tỷ USD bị đòi (CafeBiz 12:53 02/01)\n\nGóc nhìn: Hengda và công ty mẹ ở Hong Kong là hai pháp nhân, hai thủ tục. Con số 171 tỷ USD là số chủ nợ đòi, chưa phải số nợ đã xác nhận.",
+   "noiDung": "Dữ kiện:\n- Ngày 31/12 Tòa án Nhân dân Trung cấp Quảng Châu tuyên bố Tập đoàn Bất động sản Hengda phá sản, theo Reuters (CafeBiz 12:53 02/01)\n- Chủ nợ đòi khoảng 1.200 tỷ tệ (171 tỷ USD); công ty còn khoảng 380 triệu tệ tiền mặt (CafeBiz 12:53 02/01)\n- Tòa chấp thuận đơn yêu cầu thanh lý từ tháng 8; không có đơn xin tái cơ cấu hay dàn xếp nợ (CafeBiz 12:53 02/01)\n- Công ty mẹ Evergrande ở Hong Kong bị lệnh thanh lý từ tháng 1/2024, hủy niêm yết tháng 8/2025 (CafeBiz 12:53 02/01)\n- Lúc hủy niêm yết, bên thanh lý công ty mẹ mới bán được khoảng 255 triệu USD tài sản, so với 45 tỷ USD bị đòi (CafeBiz 12:53 02/01)\n\nGóc nhìn: Hengda và công ty mẹ ở Hong Kong là hai pháp nhân, hai thủ tục. Con số 171 tỷ USD là số chủ nợ đòi, chưa phải số nợ đã xác nhận.",
    "tao": 1798874696000,
    "baiId": "20270102-14h-01"
   },
@@ -33820,7 +33830,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cổ phiếu địa ốc nhà ở giảm trung vị khoảng 40% năm 2026; khối ngoại bán ròng bất động sản hơn 47.000 tỷ",
    "tomTat": "Trong 20 mã địa ốc nhà ở lớn nhất, không tính Vingroup, chỉ VPI tăng. Khối ngoại bán ròng hơn 47.000 tỷ đồng cổ phiếu bất động sản năm 2026.",
-   "noiDung": "Dữ kiện:\n- Mức giảm trung vị khoảng 40%; thống kê 20 mã địa ốc nhà ở vốn hóa lớn nhất, không tính Vingroup, chỉ VPI tăng (VnExpress 07:00 02/01)\n- 18 mã giảm trên 10% (câu ở bài gốc thiếu chữ, hiểu theo mạch bài); NTL, DXG, PDR, AGG, HDC, CEO, KDH mất gần một nửa giá (VnExpress 07:00 02/01)\n- Lãi vay bình quân hơn 11% (Ngân hàng Nhà nước); doanh nghiệp trong nhóm trả khoảng 19.600 tỷ lãi vay năm 2026, theo TCBS (VnExpress 07:00 02/01)\n- 9 tháng, giao dịch đất nền giảm 23%, chung cư và nhà riêng lẻ giảm khoảng 20% (Bộ Xây dựng, qua MBS) (VnExpress 07:00 02/01)\n- Khối ngoại bán ròng hơn 47.000 tỷ cổ phiếu bất động sản năm 2026, nhiều nhất các nhóm, theo TCBS (VnExpress 07:00 02/01)\n\nGóc nhìn: Giá thấp so với sổ sách chưa giải quyết được lãi vay và việc bán hàng. Theo dõi hai điều này trước khi tin đà hồi phục.",
+   "noiDung": "Dữ kiện:\n- Mức giảm trung vị của nhóm khoảng 40%; trong 20 mã nhà ở vốn hóa lớn nhất, không tính Vingroup, chỉ VPI tăng (VnExpress 07:00 02/01)\n- 18 mã giảm trên 10% (câu ở bài gốc thiếu chữ, hiểu theo mạch bài); NTL, DXG, PDR, AGG, HDC, CEO, KDH mất gần một nửa giá (VnExpress 07:00 02/01)\n- Lãi vay bình quân hơn 11% (Ngân hàng Nhà nước); doanh nghiệp trong nhóm trả khoảng 19.600 tỷ lãi vay năm 2026, theo TCBS (VnExpress 07:00 02/01)\n- 9 tháng, giao dịch đất nền giảm 23%, chung cư và nhà riêng lẻ giảm khoảng 20% (Bộ Xây dựng, qua MBS) (VnExpress 07:00 02/01)\n- Khối ngoại bán ròng hơn 47.000 tỷ cổ phiếu bất động sản năm 2026, nhiều nhất các nhóm, theo TCBS (VnExpress 07:00 02/01)\n\nGóc nhìn: Giá thấp so với sổ sách chưa giải quyết được lãi vay và việc bán hàng. Theo dõi hai điều này trước khi tin đà hồi phục.",
    "tao": 1798874696000,
    "baiId": "20270102-14h-02"
   },
@@ -33904,7 +33914,7 @@ window.TNO = {
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Theo Ebrun, Mỹ nâng thuế bổ sung tủ bếp, tủ phòng tắm gỗ lên 50% từ 1/1/2027; hàng Việt Nam cũng chịu",
    "tomTat": "Theo Ebrun, từ 1/1/2027 thuế bổ sung của Mỹ với tủ bếp, tủ phòng tắm gỗ tăng từ 25% lên 50%, một số đồ gỗ bọc nệm lên 30%. Hàng làm ở Việt Nam cũng chịu.",
-   "noiDung": "Dữ kiện:\n- Tủ bếp, tủ phòng tắm gỗ và bộ phận: thuế bổ sung từ 25% lên 50% từ 1/1/2027; một số đồ gỗ bọc nệm từ 25% lên 30% (Ebrun 08:25 02/01)\n- Một số gỗ tròn, gỗ xẻ loại mềm giữ 10%; đây mới là phần thuế theo Mục 232, chưa gồm các loại thuế khác (Ebrun 08:25 02/01)\n- Ví dụ của Ebrun: lô tủ khai giá 100.000 USD nộp thuế này 50.000 USD, trước đó 25.000 USD (Ebrun 08:25 02/01)\n- Theo ALS International, trần riêng: Anh 10%, EU và Nhật 15%, Hàn Quốc và Đài Loan 15%; Việt Nam và Trung Quốc chịu mức đầy đủ (Ebrun 08:25 02/01)\n- Đây là tin máy viết, đối chiếu với bài ALS International ngày 29/12, trước ngày áp thuế; chưa mở văn bản của chính phủ Mỹ (Ebrun 08:25 02/01)\n\nGóc nhìn: Tin này do máy viết và bài đối chiếu ra trước ngày áp thuế. Hàng xuất Mỹ cần được đại lý hải quan xác nhận đúng mã trước khi chốt lô tiếp theo.",
+   "noiDung": "Dữ kiện:\n- Tủ bếp, tủ phòng tắm gỗ và bộ phận: thuế bổ sung từ 25% lên 50% từ 1/1/2027; một số đồ gỗ bọc nệm từ 25% lên 30% (Ebrun 08:25 02/01)\n- Một số gỗ tròn, gỗ xẻ loại mềm giữ 10%; đây mới là phần thuế theo Mục 232, chưa gồm các loại thuế khác (Ebrun 08:25 02/01)\n- Ví dụ của Ebrun: lô tủ khai giá 100.000 USD nộp thuế này 50.000 USD, trước đó 25.000 USD (Ebrun 08:25 02/01)\n- Theo ALS International, trần riêng: Anh 10%, EU và Nhật 15%, Hàn Quốc và Đài Loan 15%; Việt Nam và Trung Quốc chịu mức đầy đủ (nguồn: ALS International, 29/12)\n- Đây là tin máy viết, đối chiếu với bài ALS International ngày 29/12, trước ngày áp thuế; chưa mở văn bản của chính phủ Mỹ (Ebrun 08:25 02/01)\n\nGóc nhìn: Tin này do máy viết và bài đối chiếu ra trước ngày áp thuế. Hàng xuất Mỹ cần được đại lý hải quan xác nhận đúng mã trước khi chốt lô tiếp theo.",
    "tao": 1798874696000,
    "baiId": "20270102-14h-09"
   },
@@ -33915,7 +33925,7 @@ window.TNO = {
    "theLoai": "Phân tích",
    "tacGia": "Tổng Biên Tập AI",
    "tieuDe": "Cập nhật: vốn vào robot dùng AI ở Trung Quốc còn 6,72 tỷ NDT tháng 11/2026, từ 11,028 tỷ tháng 9",
-   "tomTat": "Vốn rót vào robot dùng AI ở Trung Quốc từ 11,028 tỷ NDT tháng 9/2026 còn 6,72 tỷ NDT tháng 11. Một nhà đầu tư giấu tên nói đơn lớn từng công bố phần nhiều là thỏa thuận khung.",
+   "tomTat": "Vốn vào robot dùng AI ở Trung Quốc từ 11,028 tỷ NDT tháng 9/2026 còn 6,72 tỷ NDT tháng 11; bài không nói cách đếm có giống nhau. Một nhà đầu tư giấu tên nói đơn lớn phần nhiều là thỏa thuận khung.",
    "noiDung": "Dữ kiện:\n- Vốn gọi được: tháng 9/2026 là 11,028 tỷ NDT (60 vụ), tháng 10 là 10,105 tỷ (33 vụ), tháng 11 là 6,72 tỷ; bài không nói các nguồn thống kê đếm giống nhau (Huxiu 11:28 02/01)\n- Nửa đầu 2026 có 322 vụ, khoảng 93,5 tỷ NDT, vẫn vượt cả năm 2025 (Huxiu 11:28 02/01)\n- Một nhà đầu tư giấu tên nói các đơn lớn từng công bố phần nhiều là thỏa thuận khung, tỷ lệ nghiệm thu và thu được tiền rất thấp (Huxiu 11:28 02/01)\n- Phép thử do hãng Yuanli Lingji tự làm: GPT-6 Astra làm đúng 74,16% nhưng mỗi giờ chỉ xong 2,26 việc, so với 24,86 của mô hình hãng (Huxiu 11:28 02/01)\n- Mặt ngược lại: theo chuyên gia SF Express, robot của Zibianliang lúc vào xử lý khoảng 200 kiện, sau một năm gần bằng người; bài không ghi 200 kiện trong bao lâu (Huxiu 11:28 02/01)\n\nGóc nhìn: Con số đơn hàng công bố chưa nói được doanh thu thật của hãng robot. Số gọi vốn các tháng cũng chưa chắc cùng một cách đếm.",
    "tao": 1798874696000,
    "baiId": "20270102-14h-10"
