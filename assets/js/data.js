@@ -289,7 +289,7 @@ window.TNO = {
      "q": "Nó có mối liên hệ với những vấn đề nào khác?",
      "y": [
       {
-       "t": "Xuất khẩu và AI: Mỹ xây trung tâm dữ liệu, vì thế mua nhiều cáp điện Việt Nam. Micron báo đã bán hết HBM, bộ nhớ cho chip AI, của năm 2027; nếu chip lắp đúng hạn, cầu cáp có thể còn giữ.",
+       "t": "Xuất khẩu và AI: Mỹ xây trung tâm dữ liệu, nâng cấp lưới điện nên cần nhiều dây, cáp điện. Micron báo đã bán hết bộ nhớ HBM năm 2027; nếu chip AI lắp đúng hạn, cầu cáp có thể còn giữ.",
        "id": "20270102-07h-07"
       },
       {
@@ -297,8 +297,8 @@ window.TNO = {
        "id": "20270102-07h-15"
       },
       {
-       "t": "Dòng vốn: Foxconn chuyển sang làm sẵn nền xe cho hãng khác gắn tên. Nếu có thêm hãng đặt xe, công ty linh kiện mà Foxconn vừa góp vốn ở Quảng Ninh có thể thêm đơn.",
-       "id": "20270102-07h-12"
+       "t": "Giá đồng: Mỹ công bố thuế với đồng tinh luyện từ 1/1/2027, theo bài tối 31/12. Nếu giá đồng lên tiếp, hãng cáp điện Việt Nam có thể khó giữ lãi dù bán sang Mỹ nhiều hơn.",
+       "id": "20270102-07h-07"
       }
      ]
     },
@@ -518,8 +518,7 @@ window.TNO = {
    "chuoi": [
     "Agribank Nam Đà Nẵng tăng lãi một dự án lên 7%/năm",
     "Tiền trả hằng tháng của người vay mới có thể tăng",
-    "Một số hộ có thể vay ít lại",
-    "Phần tiền tự có phải góp có thể lớn hơn",
+    "Một số hộ có thể phải để dành thêm trước khi vay",
     "Người mua ở dự án này có thể chốt chậm hơn"
    ],
    "phien": "2027-01-02-07h",
@@ -920,7 +919,7 @@ window.TNO = {
     "Mỹ mua nhiều do xây trung tâm dữ liệu, nâng cấp lưới điện và chuyển sang dùng điện (CafeF 00:05 02/01)",
     "CRU dự báo nhu cầu dây, cáp kim loại có cách điện tăng 2,9% trong năm 2026 (CafeF 00:05 02/01)"
    ],
-   "bc": "Hơn 200 doanh nghiệp làm và xuất khẩu mặt hàng này, gồm cả doanh nghiệp vốn nước ngoài và liên doanh. Theo Chứng khoán Kỹ Thương, giá đồng tăng thì hãng dây cáp khó giữ biên lãi.",
+   "bc": "Hơn 200 doanh nghiệp làm và xuất khẩu mặt hàng này, gồm cả doanh nghiệp vốn nước ngoài và liên doanh. Theo Chứng khoán Kỹ Thương, giá đồng tăng thì hãng dây cáp khó giữ biên lãi. Tối 31/12 web đã đăng tin Mỹ công bố thuế với đồng tinh luyện từ 1/1/2027, giá đồng ở London lên mạnh sau tin này.",
    "cs": [
     {
      "ten": "Xuất khẩu 11 tháng (sơ bộ)",
@@ -947,6 +946,10 @@ window.TNO = {
     {
      "id": "20270102-07h-08",
      "ly": "Giá đồng: giá bình quân năm 2026 vẫn tăng dù tháng 11 giảm mạnh. Đồng là nguyên liệu chính nên hãng cáp khó giữ biên lãi."
+    },
+    {
+     "id": "20261231-21h-03",
+     "ly": "Giá đồng: Mỹ công bố thuế với đồng tinh luyện từ 1/1/2027. Nếu giá đồng lên tiếp, hãng cáp Việt Nam có thể tốn thêm tiền nguyên liệu và khó giữ lãi."
     }
    ],
    "tk": [
@@ -981,7 +984,8 @@ window.TNO = {
    "phien": "2027-01-02-07h",
    "lq": [
     "20270102-07h-15",
-    "20270102-07h-08"
+    "20270102-07h-08",
+    "20261231-21h-03"
    ]
   },
   {
@@ -1168,7 +1172,7 @@ window.TNO = {
    "noiBat": true,
    "capNhat": false,
    "tieuDe": "Bain, Worldpanel: 21% người dùng AI tạo sinh Trung Quốc đã nhờ AI so giá hoặc quyết định mua",
-   "tieuDeNgan": "Bain, Worldpanel: 21% người dùng AI ở Trung Quốc nhờ AI chọn mua",
+   "tieuDeNgan": "Bain: 21% người dùng AI tạo sinh Trung Quốc nhờ AI chọn mua",
    "phuDe": "Khách bắt đầu hỏi AI trước khi mua, trong lúc hàng tiêu dùng nhanh ở thành thị Trung Quốc gần như đứng yên.",
    "tomTat": "Theo Bain và Worldpanel, 21% người dùng AI tạo sinh ở Trung Quốc đã nhờ AI so giá hoặc quyết định mua. Ba quý đầu 2026, doanh số hàng tiêu dùng nhanh ở thành thị chỉ tăng 0,1%.",
    "vung": "cn",
@@ -1220,7 +1224,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20270102-07h-16",
-     "ly": "Giá: nhãn riêng của nhà bán lẻ tăng nhanh. Hàng này chiếm thêm chỗ trên kệ thì nhà phân phối hàng hãng có thể càng phải bán dưới giá nhập."
+     "ly": "Giá: nhãn riêng của nhà bán lẻ tăng nhanh nhưng mới khoảng 2% ngành. Nếu hàng này chiếm thêm kệ, nhà phân phối hàng hãng có thể càng khó giữ giá."
     },
     {
      "id": "20270101-14h-16",
@@ -1366,7 +1370,7 @@ window.TNO = {
    "noiBat": false,
    "capNhat": false,
    "tieuDe": "Foxconn hụt mục tiêu 5% thị trường xe điện, nay làm sẵn 12 mẫu xe tham khảo cho hãng khác gắn tên",
-   "tieuDeNgan": "Foxconn bỏ kiểu lắp thuê iPhone, chào 12 mẫu xe làm sẵn",
+   "tieuDeNgan": "Foxconn làm sẵn 12 mẫu xe tham khảo để hãng khác gắn tên",
    "phuDe": "Cách làm sẵn sản phẩm mẫu để khách chỉ sửa và gắn tên cho thấy cả cơ hội lẫn rủi ro bỏ vốn trước.",
    "tomTat": "Foxconn không đạt mục tiêu 5% thị trường xe điện toàn cầu năm 2025. Hãng tự làm trước khung gầm và 12 mẫu xe tham khảo để hãng xe khác chọn, sửa rồi gắn tên.",
    "vung": "cn",
@@ -1413,7 +1417,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20261230-14h-09",
-     "ly": "Dòng vốn: Foxconn vừa góp thêm vốn vào công ty linh kiện ở Quảng Ninh, nơi có dự án sạc điện cho xe điện. Nếu nhiều hãng chọn nền xe của Foxconn, xưởng này có thể thêm đơn."
+     "ly": "Dòng vốn: Foxconn vừa góp thêm vốn vào công ty linh kiện ở Quảng Ninh, nơi có dự án sạc điện cho xe điện. Nếu nhiều hãng chọn nền xe của Foxconn, xưởng này có thể thêm đơn. Bài 30/12 lưu ý chưa chắc khoản tiền mới đi vào xe điện."
     }
    ],
    "tk": [
@@ -1432,12 +1436,12 @@ window.TNO = {
      "Hãng xe chọn, gắn tên mình",
      "Tự bán xe tên FOXTRON"
     ],
-    "vietNam": "Người làm dịch vụ AI, phần mềm cho cửa hàng, phòng khám, trung tâm dạy học thử được trong tháng. Soạn bộ quy trình AI mẫu cho đúng một ngành, khách chỉ đổi tên, bảng giá, giọng nói. Có hai khách đặt tiền rồi mới làm mẫu thứ hai.",
+    "vietNam": "Người làm dịch vụ AI, phần mềm cho phòng khám, trung tâm dạy học thử được khi có một khách quen nhận lời. Soạn bộ quy trình AI mẫu cho đúng một ngành, khách chỉ đổi tên, bảng giá, giọng nói. Có hai khách đặt tiền rồi mới làm mẫu thứ hai.",
     "ruiRo": "Tiền làm mẫu phải bỏ ra trước, chưa đủ khách thì lỗ. Bài cho rằng phép thử thật là Mitsubishi có giao tiếp mẫu xe thứ hai, thứ ba hay không.",
     "diem": [
      {
       "ten": "Phù hợp với năng lực cá nhân",
-      "gt": 80,
+      "gt": 75,
       "ly": "Bộ quy trình AI mẫu làm được trong 1 tháng, cần học thêm một phần về nghiệp vụ ngành được chọn."
      },
      {
@@ -1452,8 +1456,8 @@ window.TNO = {
      },
      {
       "ten": "Dễ thử nghiệm",
-      "gt": 70,
-      "ly": "Làm được trong 1 tháng, cần học thêm một phần, vì phải tìm hai khách chịu đặt tiền trước."
+      "gt": 60,
+      "ly": "Cần đối tác mới: phải tìm được khách nhận lời làm mẫu và chịu đặt tiền trước."
      }
     ]
    },
@@ -1618,7 +1622,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20270101-21h-12",
-     "ly": "Chi phí: mở thêm tiệm lúc đông thì tiền thuê, tiền điện vẫn còn khi khách bớt. Quán gà phải tạm đóng hai chi nhánh. Một tiệm bánh ở Phật Sơn cũng đông ngày đầu rồi đóng."
+     "ly": "Chi phí: quán gà phải tạm đóng hai chi nhánh khi khách bớt. Một tiệm bánh ở Phật Sơn cũng đông ngày đầu rồi đóng, chủ yếu vì vị trí và khâu kéo khách về sau."
     }
    ],
    "tk": [
@@ -1697,7 +1701,7 @@ window.TNO = {
     "Theo Micron, để ra cùng dung lượng, HBM4E cần khoảng 4 lần lượng tấm silic, HBM3E là 3 lần (36Kr 11:31 01/01)",
     "Xuất khẩu Hàn Quốc tháng 12 tăng 103,3% so cùng kỳ, tin không tách riêng chip (nguồn: 36Kr dẫn Cailianshe, sáng 01/01)"
    ],
-   "bc": "Tin SK hynix bắt đầu sản xuất hàng loạt HBM4E đã đăng ngày 27/12. Cùng ngày, web dẫn Goldman Sachs dự báo giá chip nhớ vào kỳ giảm năm 2028. JPMorgan cho rằng đà tăng giá chung có thể yếu đi sau quý 2/2027. Giá bộ nhớ NAND đã bắt đầu giảm.",
+   "bc": "Tin SK hynix bắt đầu sản xuất hàng loạt HBM4E đã đăng ngày 27/12. Bài nguồn lần này nhắc cụm đó gần với giao hàng mẫu để khách kiểm, chưa phải giao số lượng lớn. Cùng ngày 27/12, web dẫn Goldman Sachs dự báo giá chip nhớ vào kỳ giảm năm 2028. JPMorgan cho rằng đà tăng giá chung có thể yếu đi sau quý 2/2027. Giá bộ nhớ NAND đã bắt đầu giảm.",
    "cs": [
     {
      "ten": "Phần HBM của Samsung 2027, dự báo",
@@ -1819,7 +1823,7 @@ window.TNO = {
    "lienHe": [
     {
      "id": "20270102-07h-10",
-     "ly": "Giá: siêu thị giá rẻ tự làm nhãn riêng. Hàng tiêu dùng nhanh ở thành thị gần như đứng yên, nên phần nhãn riêng thêm vào có thể lấy bớt của hàng hãng."
+     "ly": "Giá: nhãn riêng mới khoảng 2% hàng tiêu dùng nhanh ở thành thị. Cả ngành gần như đứng yên, nên phần nhãn riêng thêm vào có thể lấy bớt của hàng hãng."
     }
    ],
    "tk": [
